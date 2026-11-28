@@ -1,4 +1,4 @@
-# DataHub Commons entries
+# DataHub Commons datasets
 
 Source for [datahub.io/commons](https://datahub.io/commons): one folder per Commons entry, each published to DataHub as a dataset in the `commons` publication.
 
@@ -12,4 +12,8 @@ A Commons entry describes and points to a dataset or catalogue that someone else
 
 ## Publishing
 
-`./publish.sh <name>...` links each folder to DataHub (`dh publish --github datasets/commons-entries --subdir <name> -p commons`). After that, DataHub syncs on every push.
+`./publish.sh <name>...` links each folder to DataHub (`dh publish --github datasets/commons-datasets --subdir <name> -p commons`). After that, DataHub syncs on every push.
+
+## Why one repo
+
+Entries are light (a README, a `datapackage.json` and a screenshot), so one repo keeps fixes and bulk edits easy. One limit: DataHub currently adds one GitHub webhook for each linked dataset, and GitHub allows 20 per repo. Before this repo goes past about 15 entries, DataHub needs to share one webhook per repo (bead `datahub-next` "one webhook per repo"). An entry that grows its own data or refresh job moves to its own repo, as Core datasets have.

@@ -2,7 +2,7 @@
 # Publish Commons entries to datahub.io/commons/<name>.
 # Usage: ./publish.sh [--create-publication] [--dry-run] <name>...
 set -euo pipefail
-REPO=datasets/commons-entries
+REPO=datasets/commons-datasets
 DRY=0; CREATE=0; NAMES=()
 for a in "$@"; do case $a in --dry-run) DRY=1;; --create-publication) CREATE=1;; *) NAMES+=("$a");; esac; done
 run() { if [ $DRY = 1 ]; then echo "would run: $*"; else "$@"; fi; }
