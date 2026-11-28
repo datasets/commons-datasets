@@ -1,0 +1,54 @@
+{
+  "name": "itiner-e",
+  "title": "Itiner-e: roads of the Roman Empire",
+  "homepage": "https://itiner-e.org/",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "Not stated on the Zenodo record",
+      "path": "https://zenodo.org/records/17122148"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Itiner-e project (de Soto, Pažout, Brughmans et al.)",
+      "path": "https://itiner-e.org/"
+    },
+    {
+      "title": "Scientific Data paper (2025)",
+      "path": "https://www.nature.com/articles/s41597-025-06140-z"
+    },
+    {
+      "title": "Zenodo record",
+      "path": "https://zenodo.org/records/17122148"
+    }
+  ],
+  "keywords": [
+    "history",
+    "roads",
+    "roman-empire",
+    "geospatial",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "itinere-roads",
+      "path": "https://zenodo.org/api/records/17122148/files/itinere_roads.geojson/content",
+      "format": "geojson",
+      "bytes": 78054413,
+      "description": "Road segments with metadata and certainty category (static version 2024)"
+    }
+  ]
+}
