@@ -1,0 +1,47 @@
+{
+  "name": "opencitations",
+  "title": "OpenCitations: open citation data for scholarly works",
+  "homepage": "https://opencitations.net/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Research Centre for Open Scholarly Metadata, University of Bologna",
+      "path": "https://opencitations.net/"
+    },
+    {
+      "title": "Licence statement",
+      "path": "https://opencitations.net/"
+    }
+  ],
+  "keywords": [
+    "bibliographic-data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-28",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "opencitations-access",
+      "path": "https://download.opencitations.net/",
+      "format": "html",
+      "description": "Download page for the Index and Meta dumps (CSV, RDF, N-Triples, Scholix on Zenodo and Figshare). Not itself a data file."
+    }
+  ]
+}

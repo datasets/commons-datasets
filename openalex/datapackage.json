@@ -1,0 +1,47 @@
+{
+  "name": "openalex",
+  "title": "OpenAlex: an open index of the world's research",
+  "homepage": "https://openalex.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAlex (formerly OurResearch)",
+      "path": "https://openalex.org/"
+    },
+    {
+      "title": "Licence statement",
+      "path": "https://help.openalex.org/access/pricing/"
+    }
+  ],
+  "keywords": [
+    "bibliographic-data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-28",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "openalex-access",
+      "path": "https://help.openalex.org/access/snapshot",
+      "format": "html",
+      "description": "Access page for the snapshot (S3 bucket openalex, prefix data/; JSON Lines and Parquet). Not itself a data file."
+    }
+  ]
+}

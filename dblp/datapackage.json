@@ -1,0 +1,48 @@
+{
+  "name": "dblp",
+  "title": "dblp: the computer science bibliography",
+  "homepage": "https://dblp.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schloss Dagstuhl – Leibniz Center for Informatics (dblp team)",
+      "path": "https://dblp.org/"
+    },
+    {
+      "title": "Licence statement",
+      "path": "https://www.dagstuhl.de/en/dblp/news/2019/license-change-to-cc0"
+    }
+  ],
+  "keywords": [
+    "bibliographic-data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-28",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "dblp-xml",
+      "path": "https://dblp.org/xml/dblp.xml.gz",
+      "format": "xml",
+      "compression": "gzip",
+      "description": "Full dblp dump (continuously updated)"
+    }
+  ]
+}
