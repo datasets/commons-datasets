@@ -1,0 +1,51 @@
+{
+  "name": "noaa-gsod",
+  "title": "NOAA Global Surface Summary of the Day (GSOD): daily weather at 9,000+ stations since 1929",
+  "homepage": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C00516/html",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "No restrictions on use (US Government data); NOAA asks for attribution",
+      "path": "https://registry.opendata.aws/noaa-gsod/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Centers for Environmental Information (NCEI)",
+      "path": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C00516/html"
+    }
+  ],
+  "keywords": [
+    "weather",
+    "climate",
+    "temperature",
+    "precipitation",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "gsod-2024-archive",
+      "path": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2024.tar.gz",
+      "format": "csv",
+      "compression": "tar.gz",
+      "description": "All stations for 2024, one CSV per station (about 106 MB)"
+    },
+    {
+      "name": "gsod-example-station-2024",
+      "path": "https://noaa-gsod-pds.s3.amazonaws.com/2024/01001099999.csv",
+      "format": "csv",
+      "description": "Example: one station-year (2024) from the AWS copy (84 KB)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "v-dem",
+  "title": "V-Dem: democracy ratings for every country, by year",
+  "homepage": "https://v-dem.net/",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://v-dem.net/data/the-v-dem-dataset/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Varieties of Democracy (V-Dem) Institute, University of Gothenburg",
+      "path": "https://v-dem.net/"
+    }
+  ],
+  "keywords": [
+    "democracy",
+    "politics",
+    "governance",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "v-dem-download",
+      "path": "https://v-dem.net/data/the-v-dem-dataset/",
+      "format": "html",
+      "description": "Download page for the Country-Year and Country-Date datasets (CSV, Stata, R, SPSS in a ZIP, after a short form). Not itself a data file."
+    }
+  ]
+}
