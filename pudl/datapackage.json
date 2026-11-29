@@ -1,0 +1,45 @@
+{
+  "name": "pudl",
+  "title": "PUDL: cleaned, linked US power-sector data (EIA, FERC, EPA)",
+  "homepage": "https://catalyst.coop/pudl/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://docs.catalyst.coop/pudl/en/latest/data_access.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Catalyst Cooperative",
+      "path": "https://catalyst.coop/pudl/"
+    }
+  ],
+  "keywords": [
+    "energy",
+    "electricity",
+    "utilities",
+    "emissions",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "pudl-duckdb",
+      "path": "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/pudl.duckdb",
+      "format": "duckdb",
+      "description": "The whole PUDL database as one DuckDB file (about 9 GB; nightly build)"
+    }
+  ]
+}

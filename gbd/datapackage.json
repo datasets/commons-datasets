@@ -1,0 +1,44 @@
+{
+  "name": "gbd",
+  "title": "Global Burden of Disease (GBD 2023): deaths and ill health by cause, country and year",
+  "homepage": "https://www.healthdata.org/research-analysis/gbd",
+  "licenses": [
+    {
+      "name": "other-nc",
+      "title": "IHME Free-of-Charge Non-Commercial User Agreement",
+      "path": "https://www.healthdata.org/data-tools-practices/data-practices/ihme-free-charge-non-commercial-user-agreement"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Institute for Health Metrics and Evaluation (IHME), University of Washington",
+      "path": "https://www.healthdata.org/research-analysis/gbd"
+    }
+  ],
+  "keywords": [
+    "health",
+    "mortality",
+    "disease",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "web",
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "gbd-results-tool",
+      "path": "https://vizhub.healthdata.org/gbd-results/",
+      "format": "html",
+      "description": "GBD Results tool: choose measures, causes, locations and years, then download CSV. Not itself a data file."
+    }
+  ]
+}

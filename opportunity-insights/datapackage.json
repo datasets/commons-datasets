@@ -1,0 +1,43 @@
+{
+  "name": "opportunity-insights",
+  "title": "Opportunity Insights: data on economic mobility across the US",
+  "homepage": "https://opportunityinsights.org/data/",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "Not stated on the data library page",
+      "path": "https://opportunityinsights.org/data/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Opportunity Insights (Harvard University)",
+      "path": "https://opportunityinsights.org/data/"
+    }
+  ],
+  "keywords": [
+    "economic-mobility",
+    "inequality",
+    "united-states",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "stub",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "avg-credit-score-county-2020",
+      "path": "https://opportunityinsights.org/wp-content/uploads/2025/07/avg_credit_score_2020_cty.csv",
+      "format": "csv",
+      "description": "Example file: average credit score by US county, 2020 (about 2 MB)"
+    }
+  ]
+}
