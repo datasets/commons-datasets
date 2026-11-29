@@ -1,0 +1,45 @@
+{
+  "name": "ncd-risc-height",
+  "title": "NCD-RisC: height of children and adolescents by country, 1985-2019",
+  "homepage": "https://ncdrisc.org/",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "Not stated; the site says All Rights Reserved",
+      "path": "https://ncdrisc.org/about-us.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NCD Risk Factor Collaboration (NCD-RisC)",
+      "path": "https://ncdrisc.org/"
+    }
+  ],
+  "keywords": [
+    "health",
+    "height",
+    "children",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "stub",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "height-child-adolescent-countries",
+      "path": "https://ncdrisc.org/downloads/bmi-height-2020/height/all_countries/NCD_RisC_Lancet_2020_height_child_adolescent_country.zip",
+      "format": "csv",
+      "compression": "zip",
+      "description": "Mean height by country, year, sex and age 5-19, 1985-2019 (about 5 MB zipped)"
+    }
+  ]
+}

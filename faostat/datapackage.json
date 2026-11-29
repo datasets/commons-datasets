@@ -1,0 +1,47 @@
+{
+  "name": "faostat",
+  "title": "FAOSTAT: food and agriculture statistics for every country since 1961",
+  "homepage": "https://www.fao.org/faostat/en/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (unless the dataset metadata says otherwise)",
+      "path": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Food and Agriculture Organization of the United Nations (FAO)",
+      "path": "https://www.fao.org/faostat/en/"
+    }
+  ],
+  "keywords": [
+    "agriculture",
+    "food",
+    "crops",
+    "livestock",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web",
+      "api"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "production-crops-livestock",
+      "path": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+      "format": "csv",
+      "compression": "zip",
+      "description": "Crop and livestock production, all countries and years, normalised CSV (about 34 MB zipped)"
+    }
+  ]
+}
