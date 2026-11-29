@@ -1,0 +1,44 @@
+{
+  "name": "atlas-economic-complexity",
+  "title": "Atlas of Economic Complexity: world trade by country and product",
+  "homepage": "https://atlas.hks.harvard.edu/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "CC0 1.0 (Harvard Dataverse record)",
+      "path": "https://doi.org/10.7910/DVN/T4CHWJ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Growth Lab, Harvard University",
+      "path": "https://atlas.hks.harvard.edu/"
+    }
+  ],
+  "keywords": [
+    "trade",
+    "exports",
+    "economic-complexity",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "hs92-country-country-year",
+      "path": "https://dataverse.harvard.edu/api/access/datafile/13685107",
+      "format": "csv",
+      "description": "Bilateral trade totals by country pair and year, HS 1992 (about 31 MB)"
+    }
+  ]
+}

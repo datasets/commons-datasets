@@ -1,0 +1,45 @@
+{
+  "name": "un-wpp",
+  "title": "UN World Population Prospects: population by country, age and sex, 1950-2100",
+  "homepage": "https://population.un.org/wpp/",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "Not stated on the WPP website; see the UN terms of use",
+      "path": "https://www.un.org/en/aboutun/copyright/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UN Department of Economic and Social Affairs, Population Division",
+      "path": "https://population.un.org/wpp/"
+    }
+  ],
+  "keywords": [
+    "population",
+    "demographics",
+    "projections",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-11-29",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "wpp2024-demographic-indicators",
+      "path": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "format": "csv",
+      "compression": "gz",
+      "description": "WPP 2024 demographic indicators, medium variant, all countries, 1950-2100 (about 17 MB gzipped)"
+    }
+  ]
+}
