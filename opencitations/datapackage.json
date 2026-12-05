@@ -1,6 +1,8 @@
 {
   "name": "opencitations",
   "title": "OpenCitations: open citation data for scholarly works",
+  "description": "Who cites whom across the scholarly literature, as open data. About 2.56 billion citation links in the July 2026 dump, free under CC0.",
+  "image": "screenshot.png",
   "homepage": "https://opencitations.net/",
   "licenses": [
     {

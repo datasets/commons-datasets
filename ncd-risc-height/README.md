@@ -1,5 +1,3 @@
-# NCD-RisC: height of children and adolescents by country, 1985-2019
-
 > A DataHub Commons entry: we describe and point to this dataset; NCD Risk Factor Collaboration (NCD-RisC) maintains it.
 
 NCD-RisC is a network of health scientists that pools thousands of population studies to track risk factors such as height, weight, blood pressure and diabetes in every country. Its height estimates for school-aged children cover 200 countries and territories from 1985 to 2019, built from 2,181 studies with 65 million participants (Lancet, 2020). Earlier estimates for adults are in the site's archives.

@@ -1,6 +1,8 @@
 {
   "name": "pudl",
   "title": "PUDL: cleaned, linked US power-sector data (EIA, FERC, EPA)",
+  "description": "US electricity data from the EIA, FERC and EPA, cleaned and linked into one database. Over 300 tables on plants, generation, fuel, costs and emissions, under CC BY 4.0.",
+  "image": "screenshot.png",
   "homepage": "https://catalyst.coop/pudl/",
   "licenses": [
     {

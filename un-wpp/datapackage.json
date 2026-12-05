@@ -1,6 +1,8 @@
 {
   "name": "un-wpp",
   "title": "UN World Population Prospects: population by country, age and sex, 1950-2100",
+  "description": "The UN's official estimates and projections of population for 237 countries and areas, 1950 to 2100. The 2024 revision is the source behind many quoted population figures.",
+  "image": "screenshot.png",
   "homepage": "https://population.un.org/wpp/",
   "licenses": [
     {

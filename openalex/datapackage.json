@@ -1,6 +1,8 @@
 {
   "name": "openalex",
   "title": "OpenAlex: an open index of the world's research",
+  "description": "An open catalogue of the world's research: works, authors, institutions, topics and citations. About 476 million works in the September 2026 snapshot, free under CC0.",
+  "image": "screenshot.png",
   "homepage": "https://openalex.org/",
   "licenses": [
     {

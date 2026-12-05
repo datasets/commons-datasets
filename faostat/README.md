@@ -1,5 +1,3 @@
-# FAOSTAT: food and agriculture statistics for every country since 1961
-
 > A DataHub Commons entry: we describe and point to this dataset; Food and Agriculture Organization of the United Nations (FAO) maintains it.
 
 FAOSTAT is the UN's database of food and farming: what every country grows and raises, what it trades, what food is available per person, land use, prices and agricultural emissions, mostly from 1961 onward. It is the standard source for global crop and livestock figures.

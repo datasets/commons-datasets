@@ -1,6 +1,8 @@
 {
   "name": "ncd-risc-height",
   "title": "NCD-RisC: height of children and adolescents by country, 1985-2019",
+  "description": "How tall children and teenagers are in 200 countries, 1985 to 2019. Built from 2,181 studies of 65 million people by the NCD Risk Factor Collaboration.",
+  "image": "screenshot.png",
   "homepage": "https://ncdrisc.org/",
   "licenses": [
     {

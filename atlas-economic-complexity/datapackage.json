@@ -1,6 +1,8 @@
 {
   "name": "atlas-economic-complexity",
   "title": "Atlas of Economic Complexity: world trade by country and product",
+  "description": "Who sells what to whom: over 6,000 products across 250 countries and territories since 1995. Harvard's Growth Lab cleans the UN's raw trade records, free under CC0.",
+  "image": "screenshot.png",
   "homepage": "https://atlas.hks.harvard.edu/",
   "licenses": [
     {

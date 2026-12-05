@@ -6,9 +6,16 @@ A Commons entry describes and points to a dataset or catalogue that someone else
 
 ## An entry
 
-- `README.md`: what it is, a screenshot, what it's good for, how to get the data, caveats.
-- `datapackage.json`: name, title, homepage, licence, sources, and `resources` pointing at the source's files (remote URLs). The `commons` block holds `type` (dataset | catalogue), `access`, `status` (stub | curated), `core`, `cached` and `checked`.
-- `screenshot.png`: a screenshot we took of the page where the data lives.
+The full rules are in the "Commons entries" section of the DataPressr [page skill](https://github.com/datasets/datapressr/blob/main/docs/drafts/2026-12-04-page-skill-draft.md).
+
+- `README.md` has no h1, because DataHub prints the title. It contains the one-line Commons note, a lede with a number and a date, the screenshot with a dated caption, then "What it's good for", "Getting the data" and "Caveats".
+- `datapackage.json` carries:
+  - the name, a title (the dataset's own name, then what it is) and a two-sentence `description`;
+  - `"image": "screenshot.png"`, which becomes the social card and the hero image;
+  - licence, sources, and `resources` pointing at the source's files;
+  - a `commons` block (`type`, `access`, `status`, `core`, `cached`, `checked`, `screenshot`).
+- `screenshot.png` is a screenshot we took of the page where the data lives. Every entry has one.
+- **Optional chart:** when the licence allows caching (CC0, CC BY, CC BY-SA, public domain), add a small cached headline series and one view.
 
 ## Publishing
 

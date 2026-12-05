@@ -1,6 +1,8 @@
 {
   "name": "opportunity-insights",
   "title": "Opportunity Insights: data on economic mobility across the US",
+  "description": "Data on how children's adult outcomes depend on where they grew up in the US. Mobility by tract, county and commuting zone, from the Opportunity Insights team at Harvard.",
+  "image": "screenshot.png",
   "homepage": "https://opportunityinsights.org/data/",
   "licenses": [
     {

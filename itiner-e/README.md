@@ -1,5 +1,3 @@
-# Itiner-e: roads of the Roman Empire
-
 > A DataHub Commons entry: we describe and point to this dataset; the Itiner-e project maintains it.
 
 Itiner-e is the most detailed open map of the roads of the Roman Empire. The team identified roads from archaeological and historical sources, located them on modern and historical maps and remote-sensing imagery, and digitised them segment by segment, with a certainty grade for each. The result nearly doubles the known length of Roman roads, and shows how little is certain: only about 2.7% of the network's location is known for sure. The dataset is described in [Scientific Data (2025)](https://www.nature.com/articles/s41597-025-06140-z) by de Soto, Pažout, Brughmans and colleagues, and the static 2024 version is on [Zenodo](https://zenodo.org/records/17122148).

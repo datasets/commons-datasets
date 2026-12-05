@@ -1,6 +1,8 @@
 {
   "name": "gbd",
   "title": "Global Burden of Disease (GBD 2023): deaths and ill health by cause, country and year",
+  "description": "How people die and what makes them ill, by cause, age, sex and country, 1990 to 2023. Modelled estimates for 204 countries and territories from IHME.",
+  "image": "screenshot.png",
   "homepage": "https://www.healthdata.org/research-analysis/gbd",
   "licenses": [
     {

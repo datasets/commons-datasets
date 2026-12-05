@@ -1,6 +1,8 @@
 {
   "name": "v-dem",
   "title": "V-Dem: democracy ratings for every country, by year",
+  "description": "Expert ratings of democracy for every country, by year. Version 16 (March 2026) has 531 indicators and 251 indices, from free elections to free speech.",
+  "image": "screenshot.png",
   "homepage": "https://v-dem.net/",
   "licenses": [
     {

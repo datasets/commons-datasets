@@ -1,5 +1,3 @@
-# OpenCitations: open citation data for scholarly works
-
 > A DataHub Commons entry: we describe and point to this dataset; Research Centre for Open Scholarly Metadata, University of Bologna maintains it.
 
 OpenCitations publishes who-cites-whom for the scholarly literature as open data. It has two parts. The **Index** holds citation links between works, gathered from sources such as Crossref: about 2.56 billion citations in the July 2026 dump. **Meta** holds the bibliographic records behind them: over 147 million works, 422 million authors and 2.3 million venues in the June 2026 dump ([downloads](https://download.opencitations.net/)). It is run as community-guided open infrastructure by a research centre at the University of Bologna.

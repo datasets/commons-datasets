@@ -1,6 +1,8 @@
 {
   "name": "dblp",
   "title": "dblp: the computer science bibliography",
+  "description": "The standard index of computer science papers, with hand-curated author records. Over 6.5 million publications by more than 3 million authors (2023), free under CC0.",
+  "image": "screenshot.png",
   "homepage": "https://dblp.org/",
   "licenses": [
     {

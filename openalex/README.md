@@ -1,5 +1,3 @@
-# OpenAlex: an open index of the world's research
-
 > A DataHub Commons entry: we describe and point to this dataset; OpenAlex (formerly OurResearch) maintains it.
 
 OpenAlex is an open catalogue of scholarly works and everything around them: authors, institutions, journals and other sources, topics, funders and the citation links between works. It is the main open replacement for closed indexes such as Scopus and Web of Science. As of the September 2026 release the full snapshot holds about 626 million records, including about 476 million works ([OpenAlex help](https://help.openalex.org/access/snapshot/)).

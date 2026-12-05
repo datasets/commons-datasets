@@ -1,6 +1,8 @@
 {
   "name": "itiner-e",
   "title": "Itiner-e: roads of the Roman Empire",
+  "description": "The most detailed open map of the roads of the Roman Empire. It nearly doubles the known length of Roman roads, yet only 2.7% of the network's location is certain.",
+  "image": "screenshot.png",
   "homepage": "https://itiner-e.org/",
   "licenses": [
     {
