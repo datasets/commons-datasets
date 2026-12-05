@@ -34,7 +34,11 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
+    "cached": {
+      "date": "2026-12-05",
+      "source": "https://download.opencitations.net/ (Index dumps, Oct 2023 to Jul 2026) and https://api.figshare.com/v2/articles/6741422/versions (COCI CSV dataset, versions 1 to 19, Jul 2018 to Jan 2023)",
+      "path": "data/citations-per-release.csv"
+    },
     "checked": "2026-11-28",
     "screenshot": "screenshot.png"
   },
@@ -44,6 +48,175 @@
       "path": "https://download.opencitations.net/",
       "format": "html",
       "description": "Download page for the Index and Meta dumps (CSV, RDF, N-Triples, Scholix on Zenodo and Figshare). Not itself a data file."
+    },
+    {
+      "name": "citations-per-release",
+      "title": "Citations in each OpenCitations release",
+      "path": "data/citations-per-release.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of citation links in each OpenCitations release: COCI (Crossref DOI-to-DOI citations) from July 2018 to January 2023, then the multi-source OpenCitations Index from October 2023. Counts as stated in each release's description, collected on 5 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "release_date",
+            "type": "date",
+            "description": "Release date of the dump"
+          },
+          {
+            "name": "collection",
+            "type": "string",
+            "description": "COCI (Crossref only, to Jan 2023) or Index (all sources, from Oct 2023)"
+          },
+          {
+            "name": "citations",
+            "type": "integer",
+            "description": "Citation links in the release"
+          },
+          {
+            "name": "citations_billions",
+            "type": "number",
+            "description": "Citation links in the release, billions"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "citations-per-release",
+      "title": "Open citation links per OpenCitations release since 2018",
+      "description": "Citation links in each OpenCitations data release. COCI, the Crossref-only index, grew from 316 million in July 2018 to 1.46 billion in January 2023. The multi-source Index that replaced it began at 1.84 billion in October 2023 and reached 2.56 billion in July 2026.",
+      "resourceName": "citations-per-release",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "dateFields": [
+          "release_date"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            3
+          ],
+          "label": "Citation links (billions)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "release_date",
+            "y": "citations_billions",
+            "stroke": "#8b929d",
+            "sort": "release_date",
+            "filter": [
+              {
+                "field": "collection",
+                "eq": "COCI"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "release_date",
+            "y": "citations_billions",
+            "fill": "#8b929d",
+            "stroke": "#8b929d",
+            "r": 3,
+            "filter": [
+              {
+                "field": "collection",
+                "eq": "COCI"
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "release_date",
+            "y": "citations_billions",
+            "stroke": "#111827",
+            "sort": "release_date",
+            "filter": [
+              {
+                "field": "collection",
+                "eq": "Index"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "release_date",
+            "y": "citations_billions",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 3,
+            "filter": [
+              {
+                "field": "collection",
+                "eq": "Index"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2018-07-04",
+                "citations_billions": 0.316,
+                "label": "COCI (Crossref only), Jul 2018: 0.32bn"
+              }
+            ],
+            "x": "release_date",
+            "y": "citations_billions",
+            "text": "label",
+            "dx": 8,
+            "dy": 14,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2023-01-23",
+                "citations_billions": 1.464,
+                "label": "COCI, Jan 2023: 1.46bn"
+              }
+            ],
+            "x": "release_date",
+            "y": "citations_billions",
+            "text": "label",
+            "dx": -6,
+            "dy": -10,
+            "textAnchor": "end",
+            "fontSize": 11,
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2026-07-28",
+                "citations_billions": 2.559,
+                "label": "Index (all sources), Jul 2026: 2.56bn"
+              }
+            ],
+            "x": "release_date",
+            "y": "citations_billions",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end",
+            "fontSize": 11,
+            "stroke": "#111827"
+          }
+        ]
+      }
     }
   ]
 }

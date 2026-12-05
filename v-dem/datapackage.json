@@ -30,7 +30,11 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
+    "cached": {
+      "date": "2026-12-05",
+      "source": "https://github.com/vdeminstitute/vdemdata/raw/master/data/vdem.RData (V-Dem v16, commit 'v16 release' 17 Mar 2026; v2x_regime <= 1 counted by year from 1900)",
+      "path": "data/share-of-countries-autocracies.csv"
+    },
     "checked": "2026-11-29",
     "screenshot": "screenshot.png"
   },
@@ -40,6 +44,148 @@
       "path": "https://v-dem.net/data/the-v-dem-dataset/",
       "format": "html",
       "description": "Download page for the Country-Year and Country-Date datasets (CSV, Stata, R, SPSS in a ZIP, after a short form). Not itself a data file."
+    },
+    {
+      "name": "share-of-countries-autocracies",
+      "title": "Share of countries that are autocracies, by year",
+      "path": "data/share-of-countries-autocracies.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Countries rated each year by V-Dem's Regimes of the World measure (v2x_regime), and how many are closed or electoral autocracies (v2x_regime 0 or 1), 1900 to 2025. Unweighted by population. From the V-Dem Country-Year dataset v16 as shipped in the vdemdata R package; cached 5 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year"
+          },
+          {
+            "name": "countries",
+            "type": "integer",
+            "description": "Countries with a v2x_regime rating that year"
+          },
+          {
+            "name": "autocracies",
+            "type": "integer",
+            "description": "Countries rated closed or electoral autocracy"
+          },
+          {
+            "name": "autocracies_pct",
+            "type": "number",
+            "description": "Autocracies as a percentage of rated countries"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "name": "CC-BY-SA-4.0",
+          "title": "Creative Commons Attribution-ShareAlike 4.0",
+          "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "share-of-countries-autocracies",
+      "title": "Share of countries that are autocracies since 1900",
+      "description": "The share of countries that V-Dem rates as closed or electoral autocracies each year, counting each country once. It fell from 96% (115 of 120) in 1900 to a low of 46% in 2003 and 2004. In 2024 autocracies were again the majority for the first time since 2002, and in 2025 they were 92 of 179 countries (51%).",
+      "resourceName": "share-of-countries-autocracies",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Countries that are autocracies (%)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            100
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "autocracies_pct",
+            "stroke": "#111827"
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "autocracies_pct",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 2
+          },
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "v": 50
+              }
+            ],
+            "y": "v",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1900,
+                "v": 50,
+                "label": "Half of all countries"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 6,
+            "dy": -8
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2003,
+                "v": 46.3,
+                "label": "2003: low of 46%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 51.4,
+                "label": "2025: 51%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ]
+      }
     }
   ]
 }

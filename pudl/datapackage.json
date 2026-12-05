@@ -32,7 +32,11 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
+    "cached": {
+      "date": "2026-12-05",
+      "source": "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/out_eia923__yearly_generation_fuel_combined.parquet (stable release, Nov 2026): sum of net_generation_mwh by year of report_date and fuel_type_code_pudl, with wind+solar and hydro+oil+waste+other grouped",
+      "path": "data/net-generation-by-fuel.csv"
+    },
     "checked": "2026-11-29",
     "screenshot": "screenshot.png"
   },
@@ -42,6 +46,107 @@
       "path": "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/pudl.duckdb",
       "format": "duckdb",
       "description": "The whole PUDL database as one DuckDB file (about 9 GB; nightly build)"
+    },
+    {
+      "name": "net-generation-by-fuel",
+      "title": "US net electricity generation by fuel",
+      "path": "data/net-generation-by-fuel.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "US net electricity generation in terawatt-hours by year and fuel group, 2001 to 2025, summed from PUDL's out_eia923__yearly_generation_fuel_combined table (EIA-923 plant reports; utility-scale plants only, so rooftop solar is not included). Cached from the PUDL stable release on 5 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year"
+          },
+          {
+            "name": "fuel",
+            "type": "string",
+            "description": "Fuel group: coal, gas, nuclear, wind and solar, or hydro and other (hydro, oil, waste and other)"
+          },
+          {
+            "name": "net_generation_twh",
+            "type": "number",
+            "description": "Net generation, terawatt-hours"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "net-generation-by-fuel",
+      "title": "US electricity generation by fuel since 2001",
+      "description": "Net generation at US utility-scale power plants by fuel, in terawatt-hours, from EIA-923 as cleaned by PUDL. Coal fell from 1,912 TWh in 2001 to 736 in 2025, and gas overtook it in 2016. Wind and solar grew from 7 TWh to 760, passing coal in 2024 and nearly matching nuclear (785).",
+      "resourceName": "net-generation-by-fuel",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            2200
+          ],
+          "tickFormat": ",d",
+          "label": "Net generation (TWh)"
+        },
+        "color": {
+          "legend": true
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 2016
+              }
+            ],
+            "x": "year",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "net_generation_twh",
+            "stroke": "fuel",
+            "sort": "year"
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "net_generation_twh",
+            "fill": "fuel",
+            "stroke": "fuel",
+            "r": 2
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2016,
+                "y": 2150,
+                "label": "Gas overtakes coal (2016)"
+              }
+            ],
+            "x": "year",
+            "y": "y",
+            "text": "label",
+            "dx": 6,
+            "textAnchor": "start",
+            "fontSize": 11
+          }
+        ]
+      }
     }
   ]
 }

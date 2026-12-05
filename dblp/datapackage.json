@@ -34,7 +34,11 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
+    "cached": {
+      "date": "2026-12-05",
+      "source": "https://sparql.dblp.org/sparql with query: PREFIX dblp: <https://dblp.org/rdf/schema#> SELECT ?year (COUNT(?publ) AS ?publications) WHERE { ?publ a dblp:Publication ; dblp:yearOfPublication ?year . } GROUP BY ?year ORDER BY ?year",
+      "path": "data/publications-per-year.csv"
+    },
     "checked": "2026-11-28",
     "screenshot": "screenshot.png"
   },
@@ -45,6 +49,122 @@
       "format": "xml",
       "compression": "gzip",
       "description": "Full dblp dump (continuously updated)"
+    },
+    {
+      "name": "publications-per-year",
+      "title": "dblp publications per year",
+      "path": "data/publications-per-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of dblp publication records by year of publication, 1936 to 2025 (all record types, including preprints). Counted with the public dblp SPARQL endpoint on 5 Dec 2026; 2026 is left out because it is incomplete.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of publication"
+          },
+          {
+            "name": "publications",
+            "type": "integer",
+            "description": "dblp publication records with that year of publication"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "publications-per-year",
+      "title": "Computer science papers in dblp per year since 1936",
+      "description": "Publications indexed in dblp by year of publication: journal articles, conference papers, books and theses, including preprints. About 81,000 in 2000, 230,000 in 2010 and 605,000 in 2025, a 7.5-fold rise in 25 years. 2026 is left out because it is still being added.",
+      "resourceName": "publications-per-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 64,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            700000
+          ],
+          "tickFormat": ",d",
+          "label": "Publications per year"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "publications",
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "publications",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 2
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2000,
+                "publications": 80801,
+                "label": "2000: about 81,000"
+              }
+            ],
+            "x": "year",
+            "y": "publications",
+            "text": "label",
+            "dx": -6,
+            "dy": -8,
+            "textAnchor": "end",
+            "fontSize": 11
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2010,
+                "publications": 230464,
+                "label": "2010: 230,000"
+              }
+            ],
+            "x": "year",
+            "y": "publications",
+            "text": "label",
+            "dx": -6,
+            "dy": -8,
+            "textAnchor": "end",
+            "fontSize": 11
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "publications": 605301,
+                "label": "2025: 605,000"
+              }
+            ],
+            "x": "year",
+            "y": "publications",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end",
+            "fontSize": 11
+          }
+        ]
+      }
     }
   ]
 }

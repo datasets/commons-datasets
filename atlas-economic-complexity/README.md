@@ -15,6 +15,7 @@ Harvard's Growth Lab cleans the UN's raw trade records (where exporters' and imp
 
 - Data downloads: [atlas.hks.harvard.edu/data-downloads](https://atlas.hks.harvard.edu/data-downloads), by classification (HS 1992, HS 2012, SITC) and level of detail.
 - Archive with DOIs: [Harvard Dataverse](https://doi.org/10.7910/DVN/T4CHWJ). Files range from 31 MB to several GB.
+- Cached here: [world goods exports by year](data/world-goods-exports.csv), 1995 to 2024 in billion current US dollars, summed from the Growth Lab's `hs92_product_year_1.csv` on [Dataverse](https://doi.org/10.7910/DVN/T4CHWJ) on 5 Dec 2026.
 - Licence: CC0 on Dataverse. The Atlas asks you to cite it and the underlying data sources.
 
 ## Caveats

@@ -15,6 +15,7 @@ GSOD is daily weather for the whole world: mean, maximum and minimum temperature
 
 - One file per station per year, on AWS: `s3://noaa-gsod-pds` ([browse](https://noaa-gsod-pds.s3.amazonaws.com/index.html); no account needed).
 - Yearly archives from NCEI, for example [2024.tar.gz](https://www.ncei.noaa.gov/data/global-summary-of-the-day/archive/2024.tar.gz) (about 106 MB).
+- Cached here: [stations per year](data/stations-per-year.csv), 1929 to 2025, a count of the station files in each yearly folder of [NCEI's GSOD directory](https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/), taken on 5 Dec 2026.
 - Licence: no restrictions on use; NOAA asks for attribution and no implied endorsement.
 
 ## Caveats

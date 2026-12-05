@@ -15,6 +15,7 @@ dblp is the standard index of computer science publications: journal articles, c
 
 - Full dump: [dblp.org/xml/](https://dblp.org/xml/): `dblp.xml.gz` (about 1 GB compressed, updated continuously) plus its DTD.
 - Citable monthly snapshots with DOIs: [drops.dagstuhl.de](https://drops.dagstuhl.de/entities/collection/10.4230/dblp.xml) (for example `10.4230/dblp.xml.2026-11-01`).
+- Cached here: [`data/publications-per-year.csv`](data/publications-per-year.csv), dblp publications per year from 1936 to 2025, counted with the public [dblp SPARQL endpoint](https://sparql.dblp.org/) on 5 Dec 2026.
 - Search API and web interface: [dblp.org](https://dblp.org/).
 - Licence: CC0 1.0 since November 2019 (it was ODC-By 1.0 from 2011). dblp asks users to credit it and link to dblp.org, though CC0 doesn't require that.
 

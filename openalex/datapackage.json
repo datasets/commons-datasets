@@ -34,7 +34,11 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
+    "cached": {
+      "date": "2026-12-05",
+      "source": "https://api.openalex.org/works?filter=type:article&group_by=publication_year&mailto=hello@datahub.io",
+      "path": "data/articles-per-year.csv"
+    },
     "checked": "2026-11-28",
     "screenshot": "screenshot.png"
   },
@@ -44,6 +48,123 @@
       "path": "https://help.openalex.org/access/snapshot",
       "format": "html",
       "description": "Access page for the snapshot (S3 bucket openalex, prefix data/; JSON Lines and Parquet). Not itself a data file."
+    },
+    {
+      "name": "articles-per-year",
+      "title": "OpenAlex articles per publication year",
+      "path": "data/articles-per-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of works of type article in OpenAlex by publication year, 1900 to 2025, from the OpenAlex API (group_by=publication_year) on 5 Dec 2026. The API's default view, so counts differ a little from the snapshot; 2026 is left out because it is incomplete.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Publication year"
+          },
+          {
+            "name": "articles",
+            "type": "integer",
+            "description": "OpenAlex works of type article with that publication year"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "articles-per-year",
+      "title": "Research articles in OpenAlex per year since 1900",
+      "description": "Articles in OpenAlex by year of publication, the largest type of work it indexes. About 60,000 in 1900, a dip to 97,000 in 1944 during the Second World War, 2.3 million in 2000 and 7.0 million in 2025. The y axis is a log scale; 2026 is left out because it is not complete.",
+      "resourceName": "articles-per-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "type": "log",
+          "domain": [
+            30000,
+            10000000
+          ],
+          "tickFormat": "~s",
+          "label": "Articles per year (log scale)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "articles",
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "articles",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 2
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1944,
+                "articles": 97011,
+                "label": "1944: 97,000"
+              }
+            ],
+            "x": "year",
+            "y": "articles",
+            "text": "label",
+            "dx": 0,
+            "dy": 14,
+            "textAnchor": "middle",
+            "fontSize": 11
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2000,
+                "articles": 2303620,
+                "label": "2000: 2.3 million"
+              }
+            ],
+            "x": "year",
+            "y": "articles",
+            "text": "label",
+            "dx": -6,
+            "dy": -8,
+            "textAnchor": "end",
+            "fontSize": 11
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "articles": 7000910,
+                "label": "2025: 7.0 million"
+              }
+            ],
+            "x": "year",
+            "y": "articles",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end",
+            "fontSize": 11
+          }
+        ]
+      }
     }
   ]
 }

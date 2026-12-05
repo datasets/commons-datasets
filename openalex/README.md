@@ -14,6 +14,7 @@ OpenAlex is an open catalogue of scholarly works and everything around them: aut
 ## Getting the data
 
 - Full snapshot: free, in the S3 bucket `openalex` under `data/`, no AWS account needed (`aws s3 sync --no-sign-request`). JSON Lines (about 745 GB compressed) or Parquet (about 770 GB). Released quarterly.
+- Cached here: [`data/articles-per-year.csv`](data/articles-per-year.csv), OpenAlex articles per publication year from 1900 to 2025, from the [API](https://api.openalex.org/works?filter=type:article&group_by=publication_year) on 5 Dec 2026.
 - API: [help.openalex.org/api](https://help.openalex.org/api/). It works without a key, but a free key raises the daily budget.
 - Licence: CC0.
 

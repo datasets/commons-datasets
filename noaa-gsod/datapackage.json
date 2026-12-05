@@ -31,7 +31,11 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
+    "cached": {
+      "date": "2026-12-05",
+      "source": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/{YYYY}/ (count of .csv files in each yearly directory listing, 1929 to 2025)",
+      "path": "data/stations-per-year.csv"
+    },
     "checked": "2026-11-29",
     "screenshot": "screenshot.png"
   },
@@ -48,6 +52,118 @@
       "path": "https://noaa-gsod-pds.s3.amazonaws.com/2024/01001099999.csv",
       "format": "csv",
       "description": "Example: one station-year (2024) from the AWS copy (84 KB)"
+    },
+    {
+      "name": "stations-per-year",
+      "title": "GSOD stations per year",
+      "path": "data/stations-per-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of stations with a GSOD file for each year, 1929 to 2025: a count of the per-station CSV files in each yearly folder of NCEI's global-summary-of-the-day/access directory, taken on 5 Dec 2026. The current year (2026) has no folder yet and is left out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year"
+          },
+          {
+            "name": "stations",
+            "type": "integer",
+            "description": "Stations with a GSOD file for that year"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "stations-per-year",
+      "title": "Weather stations in GSOD since 1929",
+      "description": "How many weather stations have daily records in GSOD each year. There were 21 in 1929 and about 4,000 by 1959. Only 587 are in the file for 1972, then 7,996 in 1973, when near-complete coverage begins. The count peaked at 12,426 in 2018 and was 11,656 in 2025.",
+      "resourceName": "stations-per-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Stations with data",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            14000
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "stations",
+            "stroke": "#111827"
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "stations",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 3
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1972,
+                "v": 587,
+                "label": "1972: 587"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": -8,
+            "dy": 4,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1973,
+                "v": 7996,
+                "label": "1973: 7,996"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": -8,
+            "dy": -6,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2018,
+                "v": 12426,
+                "label": "2018 peak: 12,426"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": -6,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ]
+      }
     }
   ]
 }

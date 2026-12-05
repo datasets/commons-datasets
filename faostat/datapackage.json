@@ -33,7 +33,11 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
+    "cached": {
+      "date": "2026-12-05",
+      "source": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip (Area 5000 World, Item 1717 Cereals, primary, Element 5510 Production)",
+      "path": "data/world-cereal-production.csv"
+    },
     "checked": "2026-11-29",
     "screenshot": "screenshot.png"
   },
@@ -44,6 +48,118 @@
       "format": "csv",
       "compression": "zip",
       "description": "Crop and livestock production, all countries and years, normalised CSV (about 34 MB zipped)"
+    },
+    {
+      "name": "world-cereal-production",
+      "title": "World cereal production by year",
+      "path": "data/world-cereal-production.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "World production of primary cereals (FAOSTAT item 1717, element 5510) in million tonnes, 1961 to 2024. Cached from the FAOSTAT bulk file on 5 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year"
+          },
+          {
+            "name": "cereal_production_mt",
+            "type": "number",
+            "description": "World cereal production, million tonnes"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-cereal-production",
+      "title": "World cereal production since 1961",
+      "description": "The world's harvest of wheat, maize, rice and other cereals each year, in million tonnes. It rose from 877 million tonnes in 1961 to 3,133 million in 2024, more than three and a half times as much. It first passed 2,000 million in 1996 and 3,000 million in 2020.",
+      "resourceName": "world-cereal-production",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Cereal production (million tonnes)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            3500
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "cereal_production_mt",
+            "stroke": "#111827"
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "cereal_production_mt",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 3
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1961,
+                "v": 876.9,
+                "label": "1961: 877 million tonnes"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": 18,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1996,
+                "v": 2051.7,
+                "label": "1996: 2,052"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 6,
+            "dy": 20,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 3133.2,
+                "label": "2024: 3,133"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ]
+      }
     }
   ]
 }

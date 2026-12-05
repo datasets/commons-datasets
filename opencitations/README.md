@@ -14,6 +14,7 @@ OpenCitations publishes who-cites-whom for the scholarly literature as open data
 ## Getting the data
 
 - Bulk dumps: [download.opencitations.net](https://download.opencitations.net/), hosted on Zenodo, Figshare and the Internet Archive. Index as CSV (about 36 GB zipped), N-Triples, Scholix or RDF; Meta as CSV (about 8.4 GB) or RDF.
+- Cached here: [`data/citations-per-release.csv`](data/citations-per-release.csv), the citation count of each release since July 2018 (COCI to January 2023, then the Index), from [download.opencitations.net](https://download.opencitations.net/) and the [COCI release notes on Figshare](https://doi.org/10.6084/m9.figshare.6741422), collected 5 Dec 2026.
 - API: [api.opencitations.net/index/v2](https://api.opencitations.net/index/v2). No key is needed, but an access token is encouraged.
 - Licence: data CC0; website text and API docs CC BY 4.0.
 
