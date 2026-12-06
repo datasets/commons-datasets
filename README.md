@@ -23,4 +23,4 @@ The full rules are in the "Commons entries" section of the DataPressr [page skil
 
 ## Why one repo
 
-Entries are light (a README, a `datapackage.json` and a screenshot), so one repo keeps fixes and bulk edits easy. One limit: DataHub currently adds one GitHub webhook for each linked dataset, and GitHub allows 20 per repo. Before this repo goes past about 15 entries, DataHub needs to share one webhook per repo (bead `datahub-next` "one webhook per repo"). An entry that grows its own data or refresh job moves to its own repo, as Core datasets have.
+Entries are light (a README, a `datapackage.json` and a screenshot), so one repo keeps fixes and bulk edits easy. DataHub shares one GitHub webhook per repo and syncs only the entries whose folders a push changes (datahub-next#1023, 6 Dec 2026), so there is no cap on entries. An entry that grows its own data or refresh job moves to its own repo, as Core datasets have.
