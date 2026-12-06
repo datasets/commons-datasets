@@ -1,0 +1,66 @@
+{
+  "name": "adsbiq",
+  "title": "ADSBiq: daily ADS-B aircraft positions from a volunteer receiver network",
+  "description": "Every aircraft position the ADSBiq volunteer receiver network heard, as one Parquet file per day from 28 June to 10 October 2026. About 42 GB in all, with a typical day holding 34 million rows for about 67,000 aircraft.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/Sky-Power-Services/adsbiq-data",
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License 1.0 (credit \"ADSBiq feeder network\")",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADSBiq feeder network (Sky Power Services LLC)",
+      "path": "https://github.com/Sky-Power-Services/adsbiq-data"
+    }
+  ],
+  "keywords": [
+    "aviation",
+    "aircraft",
+    "ads-b",
+    "flight-tracking",
+    "geospatial",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-06",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "aircraft-diffs-2026-10-09",
+      "title": "Aircraft state diffs, 9 October 2026",
+      "path": "https://github.com/Sky-Power-Services/adsbiq-data/releases/download/2026-10/aircraft_diffs_2026-10-09.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "bytes": 537805453,
+      "description": "One day's file, as an example: 34.1 million rows of aircraft state changes for 9 October 2026 (about 513 MB, zstd Parquet). Other days follow the pattern releases/download/YYYY-MM/aircraft_diffs_YYYY-MM-DD.parquet, from 2026-06-28 to 2026-10-10."
+    },
+    {
+      "name": "releases",
+      "title": "Monthly releases (all daily files)",
+      "path": "https://github.com/Sky-Power-Services/adsbiq-data/releases",
+      "format": "html",
+      "description": "Five monthly GitHub releases (June to October 2026) holding 102 daily Parquet files, about 42 GB in all, with row counts and SHA-256 checksums in each release's notes. Not itself a data file."
+    },
+    {
+      "name": "sample",
+      "title": "200-row sample",
+      "path": "https://github.com/Sky-Power-Services/adsbiq-data/raw/main/sample.parquet",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "bytes": 11360,
+      "description": "A 200-row sample in the same format, for a quick look at the schema."
+    }
+  ]
+}

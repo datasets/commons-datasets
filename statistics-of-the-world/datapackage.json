@@ -1,0 +1,64 @@
+{
+  "name": "statistics-of-the-world",
+  "title": "Statistics of the World: open high-frequency economic series",
+  "description": "Commodity prices, exchange rates, Treasury yields, inflation, jobs, output and trade from public sources, gathered into one free CSV. About 1.5 million readings across 317 series and up to 265 countries and areas, as of December 2026.",
+  "image": "screenshot.png",
+  "homepage": "https://statisticsoftheworld.com/open-data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0 for Statistics of the World's own work; each row keeps its source licence (also Eurostat reuse terms, OECD data terms, public domain, UK and Canadian OGL)",
+      "path": "https://statisticsoftheworld.com/open-data"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Statistics of the World",
+      "path": "https://statisticsoftheworld.com/open-data"
+    }
+  ],
+  "keywords": [
+    "economics",
+    "commodity-prices",
+    "inflation",
+    "labour",
+    "time-series",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-06",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "observations",
+      "title": "Readings",
+      "path": "https://statisticsoftheworld.com/api/v1/open/observations.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every reading of every open series: series_id, geo, freq, period, period_start, value, obs_status and licence. About 1.5 million rows and 103 MB (6 Dec 2026), rebuilt on each download."
+    },
+    {
+      "name": "datapackage",
+      "title": "Series list and Data Package",
+      "path": "https://statisticsoftheworld.com/api/v1/open/datapackage.json",
+      "format": "json",
+      "description": "Frictionless Data Package describing the CSV and listing all 317 series with name, unit, frequency, publisher, licence and credit line."
+    },
+    {
+      "name": "zenodo-snapshot",
+      "title": "Dated snapshots on Zenodo",
+      "path": "https://doi.org/10.5281/zenodo.24486852",
+      "format": "html",
+      "description": "Citable dated snapshots of the same files under CC BY 4.0; this DOI always resolves to the newest. Not itself a data file."
+    }
+  ]
+}
