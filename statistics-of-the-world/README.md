@@ -1,5 +1,3 @@
-> A DataHub Commons entry: we describe and point to this dataset; Statistics of the World maintains it.
-
 Statistics of the World gathers economic series from public sources (the World Bank, OECD, Eurostat, the ILO, US federal agencies, the UK's ONS and Statistics Canada) and republishes the ones with open licences as a single free CSV. On 6 December 2026 it held about 1.5 million readings across 317 series: commodity prices, exchange rates, US Treasury yields, consumer prices, jobs, output, national accounts, money, trade, energy and forecasts, for up to 265 countries, areas and groupings. Most readings are monthly and date from 2000 on; US inflation goes back to 1913.
 
 ![Statistics of the World open data page](screenshot.png)

@@ -1,5 +1,3 @@
-> A DataHub Commons entry: we describe and point to this dataset; Growth Lab, Harvard University maintains it.
-
 Harvard's Growth Lab cleans the UN's raw trade records (where exporters' and importers' reports often disagree) into one consistent picture of who sells what to whom: over 6,000 products across 250 countries and territories, from 1995. It adds its own measures of economic complexity, which rank countries by how diverse and sophisticated their exports are. The data is on Harvard Dataverse (version 18, April 2026).
 
 ![Atlas of Economic Complexity data downloads](screenshot.png)

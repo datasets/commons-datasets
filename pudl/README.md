@@ -1,5 +1,3 @@
-> A DataHub Commons entry: we describe and point to this dataset; Catalyst Cooperative maintains it.
-
 US electricity data is public but scattered across agencies, formats and decades. The Public Utility Data Liberation project (PUDL), run by Catalyst Cooperative, gathers data from the EIA, FERC, EPA and others (power plants, generation, fuel use, costs and emissions), cleans it and links it into one database with over 300 tables ([PUDL viewer](https://data.catalyst.coop/)). Stable releases come out roughly quarterly, and there is a nightly build.
 
 ![PUDL Data Viewer](screenshot.png)

@@ -1,5 +1,3 @@
-> A DataHub Commons entry: we describe and point to this dataset; Schloss Dagstuhl – Leibniz Center for Informatics (dblp team) maintains it.
-
 dblp is the standard index of computer science publications: journal articles, conference papers and books, with their authors, venues and links to the full text. It started at the University of Trier with a focus on databases and logic programming (hence the name) and now covers all of computer science. Schloss Dagstuhl has run it since 2018. In 2023 it listed over 6.5 million publications by more than 3 million authors ([Dagstuhl](https://www.dagstuhl.de/en/dblp)). Author records are curated by hand, which makes dblp unusually good at telling people with the same name apart.
 
 ![dblp monthly snapshot releases on Dagstuhl's publishing site](screenshot.png)

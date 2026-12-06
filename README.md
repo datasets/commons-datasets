@@ -8,7 +8,7 @@ A Commons entry describes and points to a dataset or catalogue that someone else
 
 The full rules are in the "Commons entries" section of the DataPressr [page skill](https://github.com/datasets/datapressr/blob/main/docs/drafts/2026-12-04-page-skill-draft.md).
 
-- `README.md` has no h1, because DataHub prints the title. It contains the one-line Commons note, a lede with a number and a date, the screenshot with a dated caption, then "What it's good for", "Getting the data" and "Caveats".
+- `README.md` has no h1, because DataHub prints the title. It opens with a lede with a number and a date (no disclaimer line: who maintains the data goes in `datapackage.json` `sources` and `homepage`), then the screenshot with a dated caption, then "What it's good for", "Getting the data" and "Caveats".
 - `datapackage.json` carries:
   - the name, a title (the dataset's own name, then what it is) and a two-sentence `description`;
   - `"image": "screenshot.png"`, which becomes the social card and the hero image;

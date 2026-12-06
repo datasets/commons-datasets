@@ -1,5 +1,3 @@
-> A DataHub Commons entry: we describe and point to this dataset; UN Department of Economic and Social Affairs, Population Division maintains it.
-
 World Population Prospects is the UN's official count and forecast of the world's people. The Population Division estimates population, births, deaths and migration for 237 countries and areas from 1950 to the present, and projects them to 2100 under several scenarios. The current release is the 2024 revision, and it is the source behind many of the population figures you see quoted.
 
 ![UN World Population Prospects download files page](screenshot.png)
