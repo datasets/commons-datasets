@@ -1,0 +1,91 @@
+{
+  "name": "allswap-multichain-address-validation",
+  "title": "Multi-Chain Cryptographic Address & Memo Validation Rules",
+  "description": "CC-BY-4.0 reference dataset of deterministic address regexes, checksum algorithms, and mandatory exchange memo/tag rules across major blockchain families. Curated by AllSwap (2026) with interactive validation at allswap.io.",
+  "image": "screenshot.png",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AllSwap Address Validator & Documentation",
+      "path": "https://allswap.io/tools/address-validator"
+    },
+    {
+      "title": "AllSwap Partner API v2 OpenAPI 3.1 Specification",
+      "path": "https://allswap.io/docs/partner-v2.openapi.json"
+    }
+  ],
+  "keywords": [
+    "blockchain",
+    "cryptography",
+    "address-validation",
+    "web3-security",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-08",
+      "source": "https://allswap.io/tools/address-validator",
+      "path": "data/chain-validation-rules.csv"
+    },
+    "checked": "2026-12-08",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "chain-validation-rules",
+      "title": "Multi-chain address & memo validation rules",
+      "path": "data/chain-validation-rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Deterministic regex patterns, checksum algorithms (EIP-55, Bech32/Bech32m, Base58Check, CRC16), memo-requirement flags, and sample valid addresses across 12 major blockchain formats (December 2026).",
+      "schema": {
+        "fields": [
+          {
+            "name": "network_id",
+            "type": "string",
+            "description": "Canonical network format identifier"
+          },
+          {
+            "name": "network_name",
+            "type": "string",
+            "description": "Human-readable blockchain network name"
+          },
+          {
+            "name": "checksum_algorithm",
+            "type": "string",
+            "description": "Address checksum algorithm specification"
+          },
+          {
+            "name": "memo_required_for_exchange",
+            "type": "boolean",
+            "description": "Whether centralized exchanges commonly require a destination tag or memo"
+          },
+          {
+            "name": "regex_pattern",
+            "type": "string",
+            "description": "Deterministic regular expression for pre-flight format validation"
+          },
+          {
+            "name": "sample_valid_address",
+            "type": "string",
+            "description": "Reference valid address matching the specification"
+          }
+        ]
+      }
+    }
+  ]
+}
