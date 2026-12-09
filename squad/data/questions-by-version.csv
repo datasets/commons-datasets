@@ -1,7 +1,4 @@
-version,released,split,answer_type,questions
-SQuAD 1.1,2016,train,answerable,87599
-SQuAD 1.1,2016,dev,answerable,10570
-SQuAD 2.0,2018,train,answerable,86821
-SQuAD 2.0,2018,train,unanswerable,43498
-SQuAD 2.0,2018,dev,answerable,5928
-SQuAD 2.0,2018,dev,unanswerable,5945
+version,released,answer_type,questions
+SQuAD 1.1,2016,answerable,98169
+SQuAD 2.0,2018,answerable,92749
+SQuAD 2.0,2018,unanswerable,49443
