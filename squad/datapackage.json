@@ -147,6 +147,27 @@
             "x": "version",
             "y": "questions",
             "fill": "answer_type"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "version": "SQuAD 1.1",
+                "questions": 98169,
+                "label": "98,169, all answerable"
+              },
+              {
+                "version": "SQuAD 2.0",
+                "questions": 142192,
+                "label": "142,192, incl. 49,443 unanswerable"
+              }
+            ],
+            "x": "version",
+            "y": "questions",
+            "text": "label",
+            "dy": -8,
+            "fontSize": 11,
+            "stroke": "#111827"
           }
         ]
       }
