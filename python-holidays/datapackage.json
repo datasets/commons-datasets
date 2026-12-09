@@ -1,0 +1,68 @@
+{
+  "name": "python-holidays",
+  "title": "holidays: public holidays by country, as a Python library",
+  "description": "Public holiday dates for countries, their states and provinces, and stock exchanges, from an open-source Python library with free calendar downloads. Version 0.110 (1 Dec 2026) covers 250 countries and territories and 41 financial markets.",
+  "image": "screenshot.png",
+  "homepage": "https://holidays.readthedocs.io/en/latest/",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License",
+      "path": "https://github.com/vacanza/holidays/blob/dev/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vacanza team and contributors (vacanza/holidays on GitHub)",
+      "path": "https://github.com/vacanza/holidays"
+    },
+    {
+      "title": "Licence statement",
+      "path": "https://github.com/vacanza/holidays/blob/dev/LICENSE"
+    }
+  ],
+  "keywords": [
+    "public-holidays",
+    "bank-holidays",
+    "holiday-calendar",
+    "stock-market-holidays",
+    "working-days",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "library",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "holiday-calendars",
+      "title": "Download Holiday Calendars",
+      "path": "https://holidays.readthedocs.io/en/latest/downloads/",
+      "format": "html",
+      "description": "Page for downloading .ics calendar files by country or subdivision, financial market, language, category and year (2015 to 2035). Not itself a data file."
+    },
+    {
+      "name": "holidays-wheel",
+      "title": "holidays 0.110 Python package",
+      "path": "https://files.pythonhosted.org/packages/b8/14/5e5b204e3533d891cf753bcfa220323e336454cad5d2bf8cfe511ea776ec/holidays-0.110-py3-none-any.whl",
+      "format": "whl",
+      "description": "The library itself (1.9 MB wheel, Python 3.11 or later), released 1 Dec 2026. Holiday dates are computed from rules in code for any year asked; install with pip install holidays."
+    },
+    {
+      "name": "available-countries",
+      "title": "Supported countries, subdivisions and markets",
+      "path": "https://holidays.readthedocs.io/en/latest/#available-countries",
+      "format": "html",
+      "description": "Table of every supported country with its ISO code, subdivisions, holiday-name languages and extra categories, followed by the financial markets. Not itself a data file."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "name": "squad",
+  "title": "SQuAD: the Stanford Question Answering Dataset",
+  "description": "Reading comprehension questions written by crowdworkers about Wikipedia passages, where the answer is a span of the text or, in version 2.0, there is none. SQuAD 2.0 (2018) holds about 142,000 public questions, 49,000 of them unanswerable.",
+  "image": "screenshot.png",
+  "homepage": "https://rajpurkar.github.io/SQuAD-explorer/",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stanford NLP Group (Rajpurkar, Jia, Zhang, Lopyrev and Liang)",
+      "path": "https://rajpurkar.github.io/SQuAD-explorer/"
+    },
+    {
+      "title": "Licence statement",
+      "path": "https://rajpurkar.github.io/SQuAD-explorer/"
+    }
+  ],
+  "keywords": [
+    "question-answering",
+    "reading-comprehension",
+    "nlp",
+    "machine-learning",
+    "benchmark",
+    "wikipedia",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-09",
+      "source": "Counted from https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json, dev-v1.1.json, train-v2.0.json and dev-v2.0.json",
+      "path": "data/questions-by-version.csv"
+    },
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "train-v2.0",
+      "title": "SQuAD 2.0 training set",
+      "path": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v2.0.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "130,319 questions (43,498 unanswerable) on 19,035 paragraphs from 442 Wikipedia articles. About 42 MB."
+    },
+    {
+      "name": "dev-v2.0",
+      "title": "SQuAD 2.0 dev set",
+      "path": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "11,873 questions (5,945 unanswerable) on 1,204 paragraphs from 35 Wikipedia articles. About 4 MB."
+    },
+    {
+      "name": "train-v1.1",
+      "title": "SQuAD 1.1 training set",
+      "path": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "87,599 answerable questions on 18,896 paragraphs from 442 Wikipedia articles. About 30 MB."
+    },
+    {
+      "name": "dev-v1.1",
+      "title": "SQuAD 1.1 dev set",
+      "path": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "10,570 answerable questions on 2,067 paragraphs from 48 Wikipedia articles, with about three reference answers each on average. About 5 MB."
+    },
+    {
+      "name": "questions-by-version",
+      "title": "Questions in each SQuAD version",
+      "path": "data/questions-by-version.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of questions in the public training and dev sets of SQuAD 1.1 and 2.0, split into answerable and unanswerable. Counted from the official JSON files on 9 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "version",
+            "type": "string",
+            "description": "SQuAD 1.1 or SQuAD 2.0"
+          },
+          {
+            "name": "released",
+            "type": "year",
+            "description": "Year the version was released"
+          },
+          {
+            "name": "split",
+            "type": "string",
+            "description": "train or dev (the test sets are hidden)"
+          },
+          {
+            "name": "answer_type",
+            "type": "string",
+            "description": "answerable (the answer is a span of the passage) or unanswerable"
+          },
+          {
+            "name": "questions",
+            "type": "integer",
+            "description": "Number of questions"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "questions-by-version",
+      "title": "Questions in SQuAD 1.1 and 2.0 since 2016",
+      "description": "Public questions (training plus dev sets) in each SQuAD release. SQuAD 1.1 (2016) has about 98,000, all answerable from the passage. SQuAD 2.0 (2018) adds about 49,000 unanswerable questions written to look answerable, for about 142,000 in all. Hidden test sets are not counted.",
+      "resourceName": "questions-by-version",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 64,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            150000
+          ],
+          "tickFormat": ",d",
+          "label": "Questions"
+        },
+        "color": {
+          "legend": true,
+          "range": [
+            "#111827",
+            "#8b929d"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barY",
+            "x": "version",
+            "y": "questions",
+            "fill": "answer_type"
+          }
+        ]
+      }
+    }
+  ]
+}

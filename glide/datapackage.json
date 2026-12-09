@@ -1,0 +1,64 @@
+{
+  "name": "glide",
+  "title": "GLIDE: the global identifier number for disasters",
+  "description": "GLIDE gives each disaster, from floods and cyclones to epidemics, a unique code such as EQ-2001-000033-IND so records about it can be linked across agencies. On 9 December 2026 it listed 8,860 events, with about 250 added each year lately.",
+  "image": "screenshot.png",
+  "homepage": "https://glidenumber.net/glide/public/search/search.jsp",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "No licence stated; the API asks users to agree terms with ADRC by email first",
+      "path": "https://glidenumber.net/glide/public/disclaimer.jsp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GLIDEnumber.net, Asian Disaster Reduction Center (ADRC)",
+      "path": "https://glidenumber.net/glide/public/about.jsp"
+    }
+  ],
+  "keywords": [
+    "disasters",
+    "identifiers",
+    "humanitarian",
+    "natural-hazards",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "glideset-json",
+      "title": "Full GLIDE set (JSON)",
+      "path": "https://glidenumber.net/glide/jsonglideset.jsp",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Every GLIDE record: number, hazard type, country, date, location, coordinates, comments and status. 9,151 records and about 7 MB (9 Dec 2026), built on each request; add parameters to filter."
+    },
+    {
+      "name": "glideset-xml",
+      "title": "Full GLIDE set (XML)",
+      "path": "https://glidenumber.net/glide/xmlglideset.jsp",
+      "format": "xml",
+      "mediatype": "text/xml",
+      "description": "The same records as XML, about 53 MB (9 Dec 2026)."
+    },
+    {
+      "name": "api-docs",
+      "title": "API documentation",
+      "path": "https://glidenumber.net/glide/public/GLIDEnumber%20API.docx",
+      "format": "docx",
+      "description": "ADRC's description of the read and create API: query parameters, record fields and terms of use. Not itself a data file."
+    }
+  ]
+}

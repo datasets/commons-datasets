@@ -1,0 +1,68 @@
+{
+  "name": "cldr",
+  "title": "Unicode CLDR: locale data for the world's languages",
+  "description": "How software writes dates, numbers, currencies, plurals and sort orders in each language, as open data from the Unicode Consortium. CLDR 49, released in October 2026, covers 185 languages, 100 of them complete enough for a full user interface.",
+  "image": "screenshot.png",
+  "homepage": "https://cldr.unicode.org/",
+  "licenses": [
+    {
+      "name": "Unicode-3.0",
+      "title": "Unicode License v3",
+      "path": "https://www.unicode.org/license.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode CLDR Project, Unicode Consortium",
+      "path": "https://cldr.unicode.org/"
+    },
+    {
+      "title": "Licence statement (Unicode Terms of Use)",
+      "path": "https://www.unicode.org/copyright.html"
+    }
+  ],
+  "keywords": [
+    "locales",
+    "languages",
+    "internationalization",
+    "unicode",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "cldr-common",
+      "title": "CLDR 49 data (XML)",
+      "path": "https://unicode.org/Public/cldr/49/cldr-common-49.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "The production data for CLDR 49 in LDML (XML): locale files for every language at Basic coverage or above, plus supplemental data such as plural rules, currencies, time zones and territory facts. About 36 MB (22 Oct 2026)."
+    },
+    {
+      "name": "cldr-json-full",
+      "title": "CLDR 49 data (JSON)",
+      "path": "https://github.com/unicode-org/cldr-json/releases/download/49.0.0/cldr-49.0.0-json-full.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "The same data converted to JSON, all 657 locales including regional variants, split into packages such as cldr-core, cldr-dates-full and cldr-numbers-full. About 76 MB."
+    },
+    {
+      "name": "cldr-downloads",
+      "title": "All releases",
+      "path": "https://cldr.unicode.org/index/downloads",
+      "format": "html",
+      "description": "Download table for every release since CLDR 1.0 in December 2003, with release notes, charts, the LDML specification and GitHub tags. Not itself a data file."
+    }
+  ]
+}
