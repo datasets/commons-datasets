@@ -1,0 +1,227 @@
+{
+  "name": "foia-gov",
+  "title": "FOIA.gov: US federal FOIA offices and request statistics",
+  "description": "Contacts for every US federal FOIA office, plus each agency's annual Freedom of Information Act statistics since 2008. Agencies received a record 1.7 million requests in fiscal year 2025, nearly three times the 2010 figure.",
+  "image": "screenshot.png",
+  "homepage": "https://www.foia.gov/reports.html",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain (US federal government work)",
+      "path": "https://www.justice.gov/legalpolicies"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FOIA.gov, Office of Information Policy, US Department of Justice",
+      "path": "https://www.foia.gov/"
+    },
+    {
+      "title": "DOJ Office of Information Policy: Summary of Annual FOIA Reports for Fiscal Year 2025",
+      "path": "https://www.justice.gov/oip/media/1450791/dl?inline"
+    }
+  ],
+  "keywords": [
+    "freedom-of-information",
+    "foia",
+    "government-transparency",
+    "united-states",
+    "federal-agencies",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-09",
+      "source": "https://www.foia.gov/foia-dataset-download.html (All Agency CSV data sets, FY2010 to FY2025: the 'All agencies' row of the received-processed-and-pending and backlogs files)",
+      "path": "data/foia-requests-by-year.csv"
+    },
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "foia-dataset-download",
+      "title": "Annual report data sets (download page)",
+      "path": "https://www.foia.gov/foia-dataset-download.html",
+      "format": "html",
+      "description": "Download page for every agency's annual FOIA report data, fiscal years 2008 to 2025: one CSV zip and one XML zip per year. Not itself a data file."
+    },
+    {
+      "name": "all-agencies-csv-2025",
+      "title": "All agency annual report data, FY2025 (CSV, zipped)",
+      "path": "https://www.foia.gov/downloads/all_agencies_csv_2025.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "32 CSV tables for fiscal year 2025, one row per agency plus an 'All agencies' total: requests received, processed and pending, dispositions, exemptions used, response times, backlogs, appeals, fees and staff. About 130 KB."
+    },
+    {
+      "name": "foia-dataset-xml-2025",
+      "title": "Full FOIA data set, FY2025 (XML, zipped)",
+      "path": "https://www.foia.gov/2025-FOIASetFull.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "Every agency's FY2025 annual report as XML in the FOIA Annual Report schema, with component-level detail. About 700 KB."
+    },
+    {
+      "name": "foia-contacts",
+      "title": "FOIA contacts list (download page)",
+      "path": "https://www.foia.gov/foia-contact-download.html",
+      "format": "html",
+      "description": "Button that builds FOIA-Agency-Contacts.csv in the browser from the agency components API: component, department, contact name, title, email, address, phone and fax. 977 rows for about 370 FOIA offices (9 Dec 2026). Not itself a data file."
+    },
+    {
+      "name": "developer-api",
+      "title": "FOIA.gov API documentation",
+      "path": "https://www.foia.gov/developer/",
+      "format": "html",
+      "description": "Docs for the agency components API (JSON:API) and the annual report XML API at api.foia.gov. Both need a free api.data.gov key. Not itself a data file."
+    },
+    {
+      "name": "foia-requests-by-year",
+      "title": "FOIA requests government-wide by fiscal year",
+      "path": "data/foia-requests-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Government-wide FOIA requests received, processed and backlogged at year end, fiscal years 2010 to 2025, from the 'All agencies' rows of FOIA.gov's All Agency CSV data sets, collected 9 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "description": "US federal fiscal year (1 October to 30 September, named for the year it ends)"
+          },
+          {
+            "name": "requests_received",
+            "type": "integer",
+            "description": "FOIA requests received by all agencies in the fiscal year"
+          },
+          {
+            "name": "requests_processed",
+            "type": "integer",
+            "description": "FOIA requests processed by all agencies in the fiscal year"
+          },
+          {
+            "name": "backlogged_requests",
+            "type": "integer",
+            "description": "Requests pending past the statutory time limit (20 working days, up to 30 in unusual circumstances) at the end of the fiscal year"
+          },
+          {
+            "name": "agencies_reporting",
+            "type": "integer",
+            "description": "Agencies with an 'Agency Overall' row in that year's received, processed and pending file"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "foia-requests-by-year",
+      "title": "US federal FOIA requests received since 2010",
+      "description": "Freedom of Information Act requests received by all US federal agencies each fiscal year (black) and requests backlogged at year end (grey). Requests rose from about 600,000 in 2010 to a record 1.7 million in 2025, nearly doubling since 2022; the backlog grew from 70,000 to 340,000.",
+      "resourceName": "foia-requests-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 72,
+        "x": {
+          "label": "Fiscal year",
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            1900000
+          ],
+          "label": "Requests",
+          "tickFormat": ",d"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "fiscal_year",
+            "y": "backlogged_requests",
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "line",
+            "x": "fiscal_year",
+            "y": "requests_received",
+            "stroke": "#111827"
+          },
+          {
+            "type": "dot",
+            "x": "fiscal_year",
+            "y": "requests_received",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 3
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "fiscal_year": 2025,
+                "requests_received": 1707197,
+                "label": "Received, FY2025: 1.71 million"
+              }
+            ],
+            "x": "fiscal_year",
+            "y": "requests_received",
+            "text": "label",
+            "dx": -8,
+            "dy": -12,
+            "textAnchor": "end",
+            "fontSize": 11,
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "fiscal_year": 2010,
+                "requests_received": 597415,
+                "label": "FY2010: 597,415"
+              }
+            ],
+            "x": "fiscal_year",
+            "y": "requests_received",
+            "text": "label",
+            "dx": 4,
+            "dy": -14,
+            "textAnchor": "start",
+            "fontSize": 11,
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "fiscal_year": 2025,
+                "backlogged_requests": 339671,
+                "label": "Backlog at year end: 339,671"
+              }
+            ],
+            "x": "fiscal_year",
+            "y": "backlogged_requests",
+            "text": "label",
+            "dx": -8,
+            "dy": -12,
+            "textAnchor": "end",
+            "fontSize": 11,
+            "stroke": "#8b929d"
+          }
+        ]
+      }
+    }
+  ]
+}

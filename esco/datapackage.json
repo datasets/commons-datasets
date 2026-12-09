@@ -1,0 +1,63 @@
+{
+  "name": "esco",
+  "title": "ESCO: European classification of occupations and skills",
+  "description": "The European Commission's multilingual dictionary of jobs and skills, with occupation titles and their synonyms in 28 languages. Version 1.2.1 (December 2025) lists 3,039 occupations and 13,939 skills, free to download and reuse.",
+  "image": "screenshot.png",
+  "homepage": "https://esco.ec.europa.eu/",
+  "licenses": [
+    {
+      "name": "EC-reuse-2011-833-EU",
+      "title": "European Commission reuse terms (Decision 2011/833/EU), with attribution",
+      "path": "https://esco.ec.europa.eu/en/about-esco/faq"
+    }
+  ],
+  "sources": [
+    {
+      "title": "European Commission, DG Employment, Social Affairs and Inclusion",
+      "path": "https://esco.ec.europa.eu/"
+    },
+    {
+      "title": "Licence statement (FAQ: What license agreement am I bound to?)",
+      "path": "https://esco.ec.europa.eu/en/about-esco/faq"
+    }
+  ],
+  "keywords": [
+    "occupations",
+    "job-titles",
+    "skills",
+    "classification",
+    "taxonomy",
+    "labour-market",
+    "multilingual",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "esco-download",
+      "title": "ESCO download page",
+      "path": "https://esco.ec.europa.eu/en/use-esco/download",
+      "format": "html",
+      "description": "Build a package by version, content, language and format (CSV, ODS, RDF, TTL, XML, JSON-LD); a download link is emailed after you accept a privacy statement. Not itself a data file."
+    },
+    {
+      "name": "esco-api",
+      "title": "ESCO web-service API",
+      "path": "https://ec.europa.eu/esco/api/search?type=occupation&language=en&selectedVersion=v1.2.1",
+      "format": "json",
+      "description": "Free JSON API with no key: search and fetch occupations and skills with preferred and alternative labels in every ESCO language."
+    }
+  ]
+}

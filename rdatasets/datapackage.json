@@ -1,0 +1,65 @@
+{
+  "name": "rdatasets",
+  "title": "Rdatasets: datasets from R packages as CSV",
+  "description": "Thousands of example datasets from R and its add-on packages, each as a CSV with its documentation page. As of June 2026 it holds 3,648 datasets from 104 packages, from airquality and Titanic to fivethirtyeight and nycflights13.",
+  "image": "screenshot.png",
+  "homepage": "https://vincentarelbundock.github.io/Rdatasets/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Varies by dataset: no single licence for the data; code GPL-3, copied R docs believed GPL",
+      "path": "https://vincentarelbundock.github.io/Rdatasets/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rdatasets, by Vincent Arel-Bundock",
+      "path": "https://github.com/vincentarelbundock/Rdatasets"
+    }
+  ],
+  "keywords": [
+    "r",
+    "statistics",
+    "teaching",
+    "example-data",
+    "csv",
+    "commons"
+  ],
+  "commons": {
+    "type": "catalogue",
+    "access": [
+      "download",
+      "web",
+      "git"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "datasets-index",
+      "title": "Index of all datasets",
+      "path": "https://vincentarelbundock.github.io/Rdatasets/datasets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per dataset: package, item, title, rows, columns, counts of column types, and links to its CSV and documentation page. 3,648 rows, about 870 KB (9 Dec 2026)."
+    },
+    {
+      "name": "browse",
+      "title": "Searchable list of datasets",
+      "path": "https://vincentarelbundock.github.io/Rdatasets/articles/data.html",
+      "format": "html",
+      "description": "The same index as a searchable table, with a CSV and a Doc link for each dataset. Not itself a data file."
+    },
+    {
+      "name": "github-repo",
+      "title": "GitHub repository",
+      "path": "https://github.com/vincentarelbundock/Rdatasets",
+      "format": "html",
+      "description": "All CSV, Parquet and documentation files, plus the R scripts that scrape packages and rebuild the site. Not itself a data file."
+    }
+  ]
+}

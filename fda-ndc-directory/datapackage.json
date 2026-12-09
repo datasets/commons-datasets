@@ -1,0 +1,166 @@
+{
+  "name": "fda-ndc-directory",
+  "title": "FDA National Drug Code Directory: every drug listed for sale in the US",
+  "description": "The US register of drug products and their National Drug Codes, with name, ingredients, strength, dosage form, maker and package. The December 2026 file lists about 117,000 finished products from 7,900 labelers; 44% are generics.",
+  "image": "screenshot.png",
+  "homepage": "https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal (US public domain)",
+      "path": "https://open.fda.gov/license/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Food and Drug Administration, National Drug Code Directory",
+      "path": "https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory"
+    },
+    {
+      "title": "openFDA NDC API",
+      "path": "https://open.fda.gov/apis/drug/ndc/"
+    },
+    {
+      "title": "Licence statement (openFDA)",
+      "path": "https://open.fda.gov/license/"
+    }
+  ],
+  "keywords": [
+    "national drug code",
+    "NDC",
+    "drug names",
+    "pharmaceuticals",
+    "FDA",
+    "health",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-09",
+      "source": "https://www.accessdata.fda.gov/cder/ndctext.zip (product.txt, file dated 9 Dec 2026), products counted by MARKETINGCATEGORYNAME",
+      "path": "data/products-by-marketing-category.csv"
+    },
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "ndc-text",
+      "title": "NDC Directory, finished drugs (text)",
+      "path": "https://www.accessdata.fda.gov/cder/ndctext.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "Zip (about 11 MB) of two tab-separated files: product.txt (one row per product, 117,259 on 9 Dec 2026) and package.txt (one row per package NDC, 220,061). Rebuilt daily. Columns are defined on FDA's product and package file definition pages."
+    },
+    {
+      "name": "ndc-unfinished",
+      "title": "NDC Directory, unfinished drugs",
+      "path": "https://www.accessdata.fda.gov/cder/ndc_unfinished.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "Zip (about 3.5 MB) of product and package files for unfinished drugs such as active pharmaceutical ingredients and bulk ingredients."
+    },
+    {
+      "name": "ndc-excluded",
+      "title": "NDC Directory, excluded drugs",
+      "path": "https://www.accessdata.fda.gov/cder/ndc_excluded.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "Zip (about 32 MB) of product and package listings dropped from the main directory: discontinued by the firm, inactivated by FDA, removed for uncorrected submissions, or expired for lack of certification."
+    },
+    {
+      "name": "ndc-compounded",
+      "title": "NDC Directory, compounded drugs",
+      "path": "https://www.accessdata.fda.gov/cder/compounders_ndc_directory.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "Zip (about 0.6 MB) of drugs reported by outsourcing facilities that compound and assign NDCs, covering the last two years."
+    },
+    {
+      "name": "openfda-ndc-json",
+      "title": "openFDA NDC bulk download (JSON)",
+      "path": "https://download.open.fda.gov/drug/ndc/drug-ndc-0001-of-0001.json.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "The same listings as JSON from openFDA (about 27 MB zipped, 138,906 records exported 9 Dec 2026: 117,246 finished and 21,660 unfinished), with nested packages and openFDA cross-references such as RxNorm codes (RxCUIs)."
+    },
+    {
+      "name": "products-by-marketing-category",
+      "title": "NDC products by marketing category",
+      "path": "data/products-by-marketing-category.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Count of finished drug products in the NDC Directory by marketing category (the regulatory route each was listed under), from the FDA product file dated 9 Dec 2026, counted on 9 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "marketing_category",
+            "type": "string",
+            "description": "Marketing category as FDA names it (MARKETINGCATEGORYNAME)"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Plain-English label for the category"
+          },
+          {
+            "name": "products",
+            "type": "integer",
+            "description": "Number of finished drug products listed"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of all 117,259 finished products, per cent"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "products-by-marketing-category",
+      "title": "US drug products by marketing category, December 2026",
+      "description": "Finished drug products in the FDA's NDC Directory on 9 December 2026, by the route each was listed under. Generics approved through ANDAs make up 51,000 of the 117,000, over-the-counter monograph drugs 37,000 and unapproved homeopathics 13,000; new-drug NDAs number 7,400 and biologics 4,100.",
+      "resourceName": "products-by-marketing-category",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 210,
+        "x": {
+          "grid": true,
+          "label": "Finished drug products",
+          "tickFormat": ",d"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "products",
+            "y": "label",
+            "fill": "#111827",
+            "sort": {
+              "y": "-x"
+            },
+            "filter": [
+              {
+                "field": "products",
+                "gte": 100
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

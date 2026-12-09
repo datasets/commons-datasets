@@ -1,0 +1,98 @@
+{
+  "name": "iati",
+  "title": "IATI: open data on aid and development projects",
+  "description": "What donors, agencies and charities spend on aid and development projects, and where, published to the IATI standard. Over 1 million activities from about 1,850 publishers, as of December 2026.",
+  "image": "screenshot.png",
+  "homepage": "https://iatistandard.org/en/",
+  "licenses": [
+    {
+      "name": "other-open",
+      "title": "Each publisher's own licence, as listed on the IATI Registry",
+      "path": "https://web-terms.iatistandard.org/en/latest/copyright/"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (IATI codelists)",
+      "path": "https://github.com/IATI/IATI-Guidance/blob/main/en/license.rst"
+    }
+  ],
+  "sources": [
+    {
+      "title": "International Aid Transparency Initiative (IATI)",
+      "path": "https://iatistandard.org/en/"
+    },
+    {
+      "title": "IATI copyright and licensing terms",
+      "path": "https://web-terms.iatistandard.org/en/latest/copyright/"
+    }
+  ],
+  "keywords": [
+    "aid",
+    "development-finance",
+    "humanitarian",
+    "aid-transparency",
+    "codelists",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-09",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "iati-bulk-data",
+      "title": "All IATI data files (ZIP)",
+      "path": "https://bulk-data.iatistandard.org/iati-data.zip",
+      "format": "zip",
+      "description": "Every data file registered with IATI, as published (IATI XML), refreshed continuously by the IATI Bulk Data Service. About 820 MB zipped, 13,814 files (9 Dec 2026)."
+    },
+    {
+      "name": "iati-dataset-index",
+      "title": "Dataset index",
+      "path": "https://bulk-data.iatistandard.org/datasets-full",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "One record per registered data file: publisher, source URL, cached copy, licence and the latest fetch status. About 34 MB (9 Dec 2026)."
+    },
+    {
+      "name": "iati-reporting-orgs",
+      "title": "Reporting organisations index",
+      "path": "https://bulk-data.iatistandard.org/reporting-orgs",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "One record per registered publisher, with its description, default licence and registration date. About 2 MB (9 Dec 2026)."
+    },
+    {
+      "name": "iati-codelists",
+      "title": "List of IATI codelists",
+      "path": "https://cdn.iatistandard.org/prod-iati-website/reference_downloads/203/codelists/downloads/clv3/codelists.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Names of the 70 codelists in version 2.03 of the IATI Standard. Each one downloads as CSV, JSON or XML under clv3/csv/en/, clv3/json/en/ and clv3/xml/, for example Sector.csv."
+    },
+    {
+      "name": "iati-sector-codelist",
+      "title": "Sector codelist (DAC 5-digit)",
+      "path": "https://cdn.iatistandard.org/prod-iati-website/reference_downloads/203/codelists/downloads/clv3/csv/en/Sector.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 333 five-digit OECD DAC purpose codes IATI uses to say what an activity is for, with category, name and description. Replicated from the OECD."
+    },
+    {
+      "name": "iati-datastore",
+      "title": "IATI Datastore Search",
+      "path": "https://datastore.iatistandard.org/",
+      "format": "html",
+      "description": "Search activities in the browser and export results as IATI XML, JSON or CSV; an API with a free key is also available. Not itself a data file."
+    }
+  ]
+}
