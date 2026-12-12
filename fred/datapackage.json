@@ -1,0 +1,78 @@
+{
+  "name": "fred",
+  "title": "FRED: Federal Reserve Economic Data",
+  "description": "The Federal Reserve Bank of St. Louis's free database of US and international economic time series, from GDP and inflation to interest rates and house prices. On 13 December 2026 it held 853,000 series from 127 sources.",
+  "image": "screenshot.png",
+  "homepage": "https://fred.stlouisfed.org/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Mixed: each series keeps its source's rights, labelled public domain, copyrighted with citation, or copyrighted with pre-approval",
+      "path": "https://fred.stlouisfed.org/legal/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Federal Reserve Bank of St. Louis, Research Division",
+      "path": "https://fred.stlouisfed.org/"
+    },
+    {
+      "title": "FRED terms of use",
+      "path": "https://fred.stlouisfed.org/legal/"
+    }
+  ],
+  "keywords": [
+    "economics",
+    "time-series",
+    "macroeconomics",
+    "interest-rates",
+    "inflation",
+    "employment",
+    "federal-reserve",
+    "commons"
+  ],
+  "commons": {
+    "type": "catalogue",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "gdp-csv",
+      "title": "Example series: US gross domestic product (CSV)",
+      "path": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Quarterly US GDP in billions of dollars, 1947 Q1 to 2026 Q3 (13 Dec 2026). Any FRED series downloads the same way: replace GDP with its series id. No key needed."
+    },
+    {
+      "name": "fred-api",
+      "title": "FRED API documentation",
+      "path": "https://fred.stlouisfed.org/docs/api/fred/",
+      "format": "html",
+      "description": "Web service for series, observations, releases, categories, sources and tags (JSON or XML). Needs a free API key from a FRED account. Not itself a data file."
+    },
+    {
+      "name": "fred-api-v2",
+      "title": "FRED API version 2 (bulk release observations)",
+      "path": "https://fred.stlouisfed.org/docs/api/fred/v2/index.html",
+      "format": "html",
+      "description": "Returns the observations for every series in a release, with full history, up to 500,000 observations per call (larger releases page on). Needs an API key. Not itself a data file."
+    },
+    {
+      "name": "categories",
+      "title": "Browse series by category",
+      "path": "https://fred.stlouisfed.org/categories",
+      "format": "html",
+      "description": "Category tree with series counts; each series page has a chart and a download menu. Not itself a data file."
+    }
+  ]
+}

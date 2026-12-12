@@ -1,0 +1,77 @@
+{
+  "name": "world-development-indicators",
+  "title": "World Development Indicators: the World Bank's country statistics",
+  "description": "The World Bank's main database of development statistics, from population and GDP to poverty, health, education and emissions. The November 2026 release covers about 1,500 indicators for 217 economies, yearly from 1960 to 2025.",
+  "image": "screenshot.png",
+  "homepage": "https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://datacatalog.worldbank.org/public-licenses"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Bank, Development Data Group",
+      "path": "https://datatopics.worldbank.org/world-development-indicators/"
+    }
+  ],
+  "keywords": [
+    "development",
+    "economics",
+    "countries",
+    "population",
+    "poverty",
+    "health",
+    "education",
+    "world-bank",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "wdi-csv",
+      "title": "WDI bulk download (CSV, zipped)",
+      "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0095335/WDI_CSV_2026_11_11.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "Full database as CSV, release of 11 Nov 2026, 282,495,540 bytes. Contains WDICSV.csv (values, wide by year, 199 MB), WDICountry.csv, WDISeries.csv, WDIcountry-series.csv, WDIfootnote.csv and WDIseries-time.csv."
+    },
+    {
+      "name": "wdi-excel",
+      "title": "WDI bulk download (Excel, zipped)",
+      "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0095336/WDI_EXCEL_2026_11_11.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "The same release as an Excel workbook, 81,879,004 bytes."
+    },
+    {
+      "name": "indicators-api",
+      "title": "World Bank Indicators API (example: total population)",
+      "path": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Free API with no key; WDI is source 2, with 1,498 indicators listed on 13 Dec 2026. Change the indicator code to fetch another series."
+    },
+    {
+      "name": "databank",
+      "title": "DataBank query tool",
+      "path": "https://databank.worldbank.org/source/world-development-indicators",
+      "format": "html",
+      "description": "Build custom tables, charts and maps of WDI in the browser and export them. Not itself a data file."
+    }
+  ]
+}

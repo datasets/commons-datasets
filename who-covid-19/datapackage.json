@@ -1,0 +1,82 @@
+{
+  "name": "who-covid-19",
+  "title": "WHO COVID-19 dashboard: reported cases and deaths by country",
+  "description": "The World Health Organization's record of COVID-19 cases, deaths and hospital admissions reported by 240 countries, territories and areas since January 2020. By late November 2026 it counted about 780 million confirmed cases and 7.1 million deaths.",
+  "image": "screenshot.png",
+  "homepage": "https://data.who.int/dashboards/covid19/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0, with WHO's additional terms (arbitration, no implied endorsement)",
+      "path": "https://data.who.int/about/data/terms-and-conditions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Health Organization, WHO Health Emergencies Programme",
+      "path": "https://data.who.int/dashboards/covid19/data"
+    }
+  ],
+  "keywords": [
+    "covid-19",
+    "pandemic",
+    "health",
+    "mortality",
+    "who",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "weekly-cases-deaths",
+      "title": "Weekly COVID-19 cases and deaths by country",
+      "path": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "New and cumulative cases and deaths by date reported and country (Date_reported, Country_code, Country, WHO_region, New_cases, Cumulative_cases, New_deaths, Cumulative_deaths). 86,400 rows, 240 countries, territories and areas, 5 Jan 2020 to 22 Nov 2026; about 4 MB (file updated 10 Dec 2026)."
+    },
+    {
+      "name": "daily-cases-deaths",
+      "title": "Daily COVID-19 cases and deaths by country",
+      "path": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-daily-data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The same columns at daily resolution, 4 Jan 2020 to 22 Nov 2026: 603,600 rows, about 27 MB. Few countries have reported daily since August 2023."
+    },
+    {
+      "name": "latest-table",
+      "title": "Latest cumulative and seven-day totals by country",
+      "path": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-table-data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per country plus a global row: cumulative cases and deaths, counts in the last seven days and last 24 hours, and rates per 100,000 population. About 12 KB."
+    },
+    {
+      "name": "weekly-hospital-icu",
+      "title": "Weekly COVID-19 hospital and ICU admissions",
+      "path": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-hosp-icu-data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "New hospitalisations and ICU admissions by week and country, for countries that report them. About 3 MB."
+    },
+    {
+      "name": "monthly-deaths-by-age",
+      "title": "Monthly COVID-19 deaths by age group",
+      "path": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-monthly-death-by-age-data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Deaths by month, country and age group, for countries that report age detail; totals can differ from the main series. About 3 MB."
+    }
+  ]
+}

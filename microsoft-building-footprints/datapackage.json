@@ -1,0 +1,74 @@
+{
+  "name": "microsoft-building-footprints",
+  "title": "Microsoft Global ML Building Footprints: building outlines worldwide from aerial imagery",
+  "description": "Building outlines detected by machine learning in Bing Maps imagery, with estimated heights for many, covering most of the world. The 12 November 2026 update holds about 1.4 billion buildings in 225 countries and territories, free under CDLA Permissive 2.0.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+  "licenses": [
+    {
+      "name": "CDLA-Permissive-2.0",
+      "title": "Community Data License Agreement – Permissive, Version 2.0",
+      "path": "https://cdla.dev/permissive-2-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft (Bing Maps)",
+      "path": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+    }
+  ],
+  "keywords": [
+    "buildings",
+    "building-footprints",
+    "geospatial",
+    "machine-learning",
+    "satellite-imagery",
+    "openstreetmap",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "dataset-links",
+      "title": "Index of all tile files (dataset-links.csv), 12 November 2026",
+      "path": "https://bfppub.blob.core.windows.net/%24web/2026-11-12/dataset-links.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per tile: Location (country or region), QuadKey, Url, Size, UploadDate. 30,108 tiles across 225 locations, totalling about 116 GB of gzipped line-delimited GeoJSON (files named .csv.gz). Index about 6.3 MB."
+    },
+    {
+      "name": "buildings-coverage",
+      "title": "Coverage map: regions included (GeoJSON)",
+      "path": "https://minedbuildings.z5.web.core.windows.net/global-buildings/buildings-coverage.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "description": "Polygons of the areas covered by the footprints, about 82 MB."
+    },
+    {
+      "name": "buildings-with-height-coverage",
+      "title": "Coverage map: buildings with height estimates (GeoJSON)",
+      "path": "https://minedbuildings.z5.web.core.windows.net/global-buildings/buildings-with-height-coverage.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "description": "Polygons of the areas where footprints carry height estimates."
+    },
+    {
+      "name": "github-repo",
+      "title": "GitHub repository",
+      "path": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "format": "html",
+      "description": "Update log, method, accuracy metrics by region, licence and example scripts. Not itself a data file."
+    }
+  ]
+}

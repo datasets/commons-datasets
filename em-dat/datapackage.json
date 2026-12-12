@@ -1,0 +1,77 @@
+{
+  "name": "em-dat",
+  "title": "EM-DAT: the international disaster database",
+  "description": "CRED's global record of disasters since 1900, from floods and earthquakes to epidemics and industrial accidents, with deaths, people affected and economic damage by country. The 30 April 2026 snapshot holds about 27,000 records, around 600 a year lately.",
+  "image": "screenshot.png",
+  "homepage": "https://public.emdat.be/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "EM-DAT Database License Agreement: free after registration for non-commercial use by non-commercial organisations; no redistribution of the database or a substantial part; paid licence for any for-profit use",
+      "path": "https://doc.emdat.be/docs/legal/database-license-agreement/"
+    },
+    {
+      "name": "CC-BY-NC-ND-4.0",
+      "title": "EM-DAT Archive snapshot on UCLouvain Dataverse: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0",
+      "path": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Centre for Research on the Epidemiology of Disasters (CRED), UCLouvain",
+      "path": "https://www.emdat.be/"
+    }
+  ],
+  "keywords": [
+    "disasters",
+    "natural-hazards",
+    "mortality",
+    "economic-losses",
+    "humanitarian",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "emdat-archive-xlsx",
+      "title": "EM-DAT Archive table (Excel), 30 April 2026",
+      "path": "https://dataverse.uclouvain.be/api/access/datafile/38893",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "Snapshot of the public table downloaded from the portal on 30 Apr 2026 (file 260430_emdat_archive.xlsx): 26,946 records with start years 1900 to 2024, 47 columns including disaster type, country, location, dates, deaths, injured, affected, homeless and damage in thousand US dollars. About 8 MB. No account needed; CC BY-NC-ND 4.0."
+    },
+    {
+      "name": "emdat-archive-columns",
+      "title": "EM-DAT Archive column descriptions (CSV)",
+      "path": "https://dataverse.uclouvain.be/api/access/datafile/38894",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per column of the archive table with its definition (file 260430_emdat_columns.csv, about 5 KB)."
+    },
+    {
+      "name": "emdat-public-portal",
+      "title": "Public EM-DAT portal",
+      "path": "https://public.emdat.be/",
+      "format": "html",
+      "description": "Register and log in to download the live public table as one Excel file, updated weekly. Free for non-commercial use under the EM-DAT Database License Agreement. Not itself a data file."
+    },
+    {
+      "name": "emdat-documentation",
+      "title": "EM-DAT documentation",
+      "path": "https://doc.emdat.be/docs/introduction/",
+      "format": "html",
+      "description": "Definitions, classification, entry criteria, column descriptions, known biases and legal texts. Not itself a data file."
+    }
+  ]
+}

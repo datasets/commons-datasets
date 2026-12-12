@@ -1,0 +1,65 @@
+{
+  "name": "world-values-survey",
+  "title": "World Values Survey: beliefs and values around the world since 1981",
+  "description": "A survey of adults' beliefs and values, from religion and gender equality to trust and democracy, asked with a common questionnaire in almost 100 countries since 1981. Its seventh wave (2017 to 2022) covers 66 countries and territories, and the series holds almost 400,000 interviews.",
+  "image": "screenshot.png",
+  "homepage": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp",
+  "licenses": [
+    {
+      "name": "other-nc",
+      "title": "WVS conditions of use: non-profit use only, no redistribution, citation required; registration form before download",
+      "path": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Values Survey Association (WVSA)",
+      "path": "https://www.worldvaluessurvey.org/wvs.jsp"
+    }
+  ],
+  "keywords": [
+    "survey",
+    "values",
+    "public-opinion",
+    "religion",
+    "culture",
+    "democracy",
+    "global",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "wave-7",
+      "title": "WVS Wave 7 (2017-2022) downloads",
+      "path": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp",
+      "format": "html",
+      "description": "Final version 6.0 of the wave 7 cross-national file, 66 countries and territories, in CSV, SPSS, Stata, SAS and R, with questionnaire and codebook. Each download asks for a short registration form and acceptance of the conditions of use. Not itself a data file."
+    },
+    {
+      "name": "time-series-1981-2022",
+      "title": "WVS time series 1981-2022 downloads",
+      "path": "https://www.worldvaluessurvey.org/WVSDocumentationWVL.jsp",
+      "format": "html",
+      "description": "All seven waves pooled into one file (data files v5.0) with a common variable list, in the same formats and on the same terms. Not itself a data file."
+    },
+    {
+      "name": "online-analysis",
+      "title": "WVS online analysis",
+      "path": "https://www.worldvaluessurvey.org/WVSOnline.jsp",
+      "format": "html",
+      "description": "Browser tool for tables of any question by country and wave. Not itself a data file."
+    }
+  ]
+}
