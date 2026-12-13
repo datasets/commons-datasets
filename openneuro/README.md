@@ -22,3 +22,4 @@ OpenNeuro is a free public archive of brain imaging studies: MRI, PET, MEG, EEG 
 - Downloading means agreeing not to try to re-identify or contact participants. The data is de-identified but comes from real people.
 - Datasets vary widely in size, quality and documentation: they are deposited by individual labs and checked by the BIDS validator, not curated by OpenNeuro.
 - Uploads can stay private for up to 36 months (48 with extensions) before becoming public, so a study's data may appear well after its paper.
+

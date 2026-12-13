@@ -19,3 +19,4 @@ The Bank of Lithuania's repeat-sales house price index (PSBKI) tracks flat price
 
 - It covers flats in apartment blocks only, not houses, and measures price change, not price levels: there are no euros per square metre.
 - Repeat-sales indexes are revised as later resales come in, so past values shift slightly between releases. Note the release date when quoting a figure.
+

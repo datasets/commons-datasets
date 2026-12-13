@@ -20,3 +20,4 @@ Itiner-e is the most detailed open map of the roads of the Roman Empire. The tea
 - Each road segment carries a certainty category. Most of the network is inferred, not known.
 - The Zenodo version is a static 2024 snapshot. The online atlas may be newer.
 - [NYT coverage, Dec 2025](https://www.nytimes.com/2025/12/09/science/archaeology-roman-empire-roads.html).
+

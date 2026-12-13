@@ -22,3 +22,4 @@ FOIA.gov is the US government's central site for the Freedom of Information Act,
 - The FY2008 and FY2009 CSV sets cover only 71 and 73 agencies, and their totals fall short of DOJ's published figures (560,978 against 605,941 for 2008), so the cached series starts in 2010. The 2016 CSV zip also carries a stray copy of the FY2018 received and processed table.
 - A few totals in the data sets differ slightly from DOJ's annual summaries: FY2022 requests received are 928,261 in the data set and 928,353 in the summary.
 - The figures are agencies' own reports. A "backlogged" request is one pending past the 20 working-day statutory limit (up to 30 in unusual circumstances), and five departments (Homeland Security, Justice, Veterans Affairs, War and Health and Human Services) received 84% of all requests in 2025.
+

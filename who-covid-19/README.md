@@ -26,3 +26,4 @@ All files are plain CSV, linked from the [dashboard's data page](https://data.wh
 - Reporting has thinned out. WHO stopped asking for daily reports in August 2023, and about 60 countries reported cases in November 2026, against 220 in mid-2022. Falling numbers since 2023 partly reflect fewer reports, not just less disease.
 - WHO revises past weeks as countries send corrections, so totals change between downloads.
 - Cases and deaths are counted by date reported to WHO, not by date of infection or death; hospital and ICU figures are by date of admission.
+

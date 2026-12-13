@@ -22,3 +22,4 @@ holidays is a free, open-source Python library that works out public holiday dat
 - It is a library, not a fixed table: dates come from rules written by contributors, so check them against official announcements where it matters.
 - Holidays fixed by lunar sighting or announced late, such as Eid in many countries, are computed ahead of time and marked "(estimated)" in their names. One-off holidays appear only after someone adds them, so keep the package up to date.
 - Coverage of subdivisions and extra categories varies widely: many countries have national holidays only.
+

@@ -20,3 +20,4 @@ The World Values Survey (WVS) has asked nationally representative samples of adu
 
 - Non-commercial use only, and the original files may not be republished elsewhere, so links have to point back to the WVS site.
 - Each wave is a new sample, not a panel, and fieldwork years differ by country within a wave (Wave 7 runs from 2017 to India's survey in 2023), so compare countries with their survey year in mind.
+

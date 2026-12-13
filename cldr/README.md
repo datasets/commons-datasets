@@ -21,3 +21,4 @@ Unicode CLDR is the data behind how phones, browsers and operating systems show 
 - Coverage is uneven. Many locales sit at Basic level, enough to pick a language from a menu but not to format a whole interface, and the bar for Modern rises each release, so locales without active contributors can drop a level (nine did in CLDR 49).
 - Most people use CLDR through a library rather than the raw files: ICU (C, C++, Java, Rust), Babel (Python) and the operating system's own APIs.
 - The spec was renamed in CLDR 49: CLDR now stands for "Common Locale Data & Rules", and UTS #35 follows.
+

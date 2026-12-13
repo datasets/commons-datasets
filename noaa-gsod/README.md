@@ -21,3 +21,4 @@ GSOD is daily weather for the whole world: mean, maximum and minimum temperature
 - Units are imperial (Fahrenheit, inches, knots).
 - A day needs at least four observations; some countries have gaps.
 - Data before 1973 is sparse.
+

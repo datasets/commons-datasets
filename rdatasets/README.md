@@ -23,3 +23,4 @@ Rdatasets, kept by Vincent Arel-Bundock, takes the example datasets that ship wi
 - Check each dataset's licence at its source: its documentation page names the original package and, usually, the study or book it came from, and terms differ from package to package.
 - It is a copy: datasets are refreshed from CRAN packages from time to time, so a package's latest version may differ.
 - Many are teaching extracts or samples of larger sources, not the full original data.
+

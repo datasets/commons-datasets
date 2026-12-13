@@ -22,3 +22,4 @@ The International Aid Transparency Initiative (IATI) is the shared format in whi
 - Publishers report their own data. Coverage, detail and timeliness vary a lot between them, and the same money can appear twice, once from the funder and once from the implementer.
 - The headline counts differ by source: the home page's 1,846 publishers is lower than the 2,160 organisations in the reporting orgs index on the same day.
 - The raw files are nested IATI XML. For tables, start from Datastore CSV exports rather than the ZIP.
+

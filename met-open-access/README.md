@@ -22,3 +22,4 @@ The Metropolitan Museum of Art in New York publishes a record for every catalogu
 - Public-domain share varies widely by department: 97% of Medieval Art but 6% of Modern and Contemporary Art and 18% of Photographs.
 - Drawings and Prints makes up 186,000 rows, over a third of the file, so counts of "objects" lean heavily towards works on paper.
 - Records are incomplete in places (blank accession years, placeholder dates), and the Met does not take pull requests; corrections go to openaccess@metmuseum.org.
+

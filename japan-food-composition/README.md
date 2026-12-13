@@ -19,3 +19,4 @@ The Standard Tables of Food Composition in Japan are the government's reference 
 
 - The files are in Japanese: food names and column headings, though each nutrient column also carries its international INFOODS code. MEXT's [English pages](https://www.mext.go.jp/en/policy/science_technology/policy/title01/detail01/1374030.htm) stop at the 2015 seventh edition.
 - Values are marked "Tr" for trace, "-" for not measured and in brackets when estimated. Reading these as zero or as missing changes totals, so decide how to treat them before adding anything up.
+

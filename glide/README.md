@@ -22,3 +22,4 @@ GLIDE, the GLobal IDEntifier number, gives each disaster a code that agencies ca
 - GLIDE is an identifier, not a statistical database: the [disclaimer](https://glidenumber.net/glide/public/disclaimer.jsp) makes no claim to completeness and discourages secondary analysis. For counts of disasters and losses, use a dataset such as EM-DAT.
 - The site has issued numbers for new events since the start of 2004; the 3,200 or so earlier events, most from 2000 to 2002, were numbered before then, so coverage over time is uneven.
 - Use records with status "A" (active); the full set also holds deleted and inactive ones.
+

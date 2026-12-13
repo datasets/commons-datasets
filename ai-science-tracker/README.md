@@ -21,3 +21,4 @@ AI Science Tracker is a catalogue of scientific results that were reached with t
 - The entries are drafted and reviewed by AI models, and new entries now get a second model checking the draft against its source; older ones may have been checked differently ([methodology](https://aisciencetracker.org/methodology.html)). The tracker does not repeat experiments: figures are as the sources report them.
 - Coverage leans to recent work: about 2,200 of the records were published in 2026, against about 370 in 2020. Every current record was added between 11 November and 12 December 2026, so counts by year say more about the catalogue than about science.
 - The scores and test types are the catalogue's own judgements. Most records (about 3,600) rest on retrospective or benchmark tests; fewer than 200 have a prospective or independent check.
+

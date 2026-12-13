@@ -21,3 +21,4 @@ US electricity data is public but scattered across agencies, formats and decades
 - Big files. Start with the viewer or a single Parquet table.
 - Nightly builds are less checked; cite a stable release for published work.
 - US only.
+

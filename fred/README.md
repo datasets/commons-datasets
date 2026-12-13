@@ -20,3 +20,4 @@ FRED, short for Federal Reserve Economic Data, is the St. Louis Fed's free datab
 
 - Check each series' label before reusing it: pre-approval series may only be used for personal or non-commercial educational purposes without the owner's permission, and the terms forbid using FRED content to train machine learning systems.
 - FRED republishes other agencies' figures; for definitions and revisions, the original source's documentation is the reference.
+

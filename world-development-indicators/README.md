@@ -21,3 +21,4 @@ The World Development Indicators (WDI) are the World Bank's main collection of c
 - Recent years are patchy: many indicators lag by a year or more, and some countries report only every few years, so the latest column is often blank.
 - Regional and income-group aggregates sit in the same files as countries; drop them before ranking countries.
 - Some indicators come from third parties such as the IMF, WHO or UNESCO; check each indicator's source note.
+

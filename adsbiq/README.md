@@ -24,3 +24,4 @@ ADSBiq is a volunteer network of ADS-B receivers, the radios that pick up the po
 - Coverage depends on where volunteers put receivers: dense over the US and Europe, thin elsewhere. A gap in the data does not mean no aircraft was there.
 - The network grew over the period and the processing changed in mid-August (bytes per row doubled), so row counts are not comparable across days as a measure of traffic. The first day (28 June) is partial, and 8 July, 19 July and 30 August are missing.
 - ADSBiq suggested this entry itself ([datasets/commons#448](https://github.com/datasets/commons/pull/448)).
+

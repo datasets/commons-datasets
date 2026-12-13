@@ -22,3 +22,4 @@ EM-DAT, the Emergency Events Database, is the standard global record of disaster
 - Economic losses are patchy: only about one in five records since 2000 has a total damage figure. Epidemics, heatwaves, drought deaths and sub-Saharan Africa are less well covered.
 - Records are per country: Cyclone Idai in 2019 is three rows, for Madagascar, Mozambique and Zimbabwe, sharing the number 2019-0110.
 - Only about one in five records since 2000 carries a [GLIDE](https://datahub.io/commons/glide) number (in External IDs), so linking to other agencies' reports often means matching on country, type and date.
+

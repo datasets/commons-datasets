@@ -20,3 +20,4 @@ OpenCitations publishes who-cites-whom for the scholarly literature as open data
 
 - The API allows 180 requests a minute per IP address. Use the dumps for anything large.
 - Coverage depends on the sources it ingests, so works from publishers that don't share references are missing.
+

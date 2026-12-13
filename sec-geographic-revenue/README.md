@@ -21,3 +21,4 @@ US-listed companies have to say where their sales come from, but each one does i
 - Labels are as each company reports them, so one firm splits by country and another only into "United States" and "International". Shares from different firms are not always comparable, and catch-all lines such as "Other" can be large.
 - Fiscal years are the company's own: Nvidia's fiscal 2025 ended in January 2025, Apple's in September 2025. Amounts are in the reporting currency, which is not always US dollars.
 - The 410 companies are a selection, not every listed company, and the parser's own audit found that many filers give no usable geographic split.
+

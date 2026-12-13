@@ -20,3 +20,4 @@ Quantarctica is a free, ready-made GIS for Antarctica: a single download that op
 
 - It is a curated collection of other people's data, not a new survey: each layer is only as current and accurate as its source, and the sources span 1975 to 2026.
 - The NPI file and the PGC mirror differ slightly in size (10,283 million and 10,402 million bytes on 13 Dec 2026), so check which copy you have if exact reproducibility matters.
+

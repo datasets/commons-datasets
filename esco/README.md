@@ -21,3 +21,4 @@ ESCO is the European Commission's multilingual dictionary of jobs and skills. Ve
 - Without `selectedVersion`, the API search answers from v1.0 and reports 2,942 occupations; pass `selectedVersion=v1.2.1` to get the current 3,039.
 - Each occupation maps to exactly one ISCO-08 code, which gives the top four levels of the hierarchy. ESCO occupations sit below that and are finer than most national codes.
 - Translations are not all equally complete, and alternative titles vary in number from language to language: the "specialist nurse" record has ten in English but four in German.
+

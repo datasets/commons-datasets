@@ -20,3 +20,4 @@ The European Social Survey (ESS) asks a fresh random sample of people aged 15 an
 - The licence is non-commercial (NC) and share-alike (SA): commercial use, and sharing derived data on other terms, are not allowed.
 - Not every country takes part in every round, and files are re-issued in new editions as countries are added or errors fixed, so cite the edition you used.
 - Each round is a new cross-section, not a panel: change over time is between samples, not within people. Use the supplied weights for country estimates.
+

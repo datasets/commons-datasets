@@ -20,3 +20,4 @@ The Global Burden of Disease study is the most complete attempt to count how peo
 - Not an open licence: non-commercial use only, so we can't cache a copy.
 - These are modelled estimates, not raw counts. Where data is thin, the model carries a lot of the weight.
 - There is no single bulk file; large queries are split up.
+

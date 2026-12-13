@@ -22,3 +22,4 @@ Statistics of the World gathers economic series from public sources (the World B
 - It is a republisher, not the source: for official figures and revision histories, go to the original publisher named in the series list.
 - The annual country indicators shown elsewhere on the site, and series whose licences have not been confirmed as open, are not in the file. The site also sells paid API access; this entry covers only the free open file.
 - Coverage differs by series: some are US-only, others span every country.
+
