@@ -23,3 +23,4 @@ SQuAD, the Stanford Question Answering Dataset, is a set of reading comprehensio
 - The benchmark is saturated: dozens of leaderboard entries beat the human baseline, and the newest dates from June 2021.
 - The 2.0 dev set covers only 35 of the 48 articles in the 1.1 dev set and adds unanswerable questions, so scores on the two versions are not directly comparable.
 - Questions were written while looking at the paragraph, so they often reuse its wording and are easier than questions people ask in the wild.
+
