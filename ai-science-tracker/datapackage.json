@@ -1,0 +1,79 @@
+{
+  "name": "ai-science-tracker",
+  "title": "AI Science Tracker: a catalogue of scientific results reached with AI",
+  "description": "A source-linked catalogue of AI-assisted scientific results, from drug discovery to mathematics, recording what the AI did and how each result was tested. On 12 December 2026 it held about 5,700 results published since 2020, more than half of them in medicine.",
+  "image": "screenshot.png",
+  "homepage": "https://aisciencetracker.org/dataset.html",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International (discoveries catalogue)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI Science Tracker (Marcello Pichini)",
+      "path": "https://aisciencetracker.org/"
+    },
+    {
+      "title": "AI Science Tracker Discoveries, Zenodo",
+      "path": "https://doi.org/10.5281/zenodo.24748543"
+    }
+  ],
+  "keywords": [
+    "artificial intelligence",
+    "science",
+    "research",
+    "discoveries",
+    "bibliography",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "discoveries-csv",
+      "title": "Discoveries, current (CSV)",
+      "path": "https://raw.githubusercontent.com/marcello-pichini/ai-science-tracker/main/data/discoveries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per AI-assisted result: id, title, summary, field, AI technology, organisation, source and paper URLs, publication and added dates, publication status, test type, impact/validation/novelty scores (1-5), what was tested and what is unknown; review and relationship fields as JSON cells. 5,658 rows and 9,983,935 bytes on 12 Dec 2026; updated daily."
+    },
+    {
+      "name": "discoveries-json",
+      "title": "Discoveries, current (JSON)",
+      "path": "https://raw.githubusercontent.com/marcello-pichini/ai-science-tracker/main/data/discoveries.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "The same records as JSON with evidence, review scope, follow-up and relationships as nested fields. About 12 MB on 12 Dec 2026."
+    },
+    {
+      "name": "discoveries-zenodo-csv",
+      "title": "Discoveries, Zenodo snapshot of 2 Dec 2026 (CSV)",
+      "path": "https://zenodo.org/records/24748544/files/discoveries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Citable archived snapshot, 5,437 rows, about 9.7 MB. Later versions are listed under the concept DOI 10.5281/zenodo.24748543."
+    },
+    {
+      "name": "discoveries-zenodo-json",
+      "title": "Discoveries, Zenodo snapshot of 2 Dec 2026 (JSON)",
+      "path": "https://zenodo.org/records/24748544/files/discoveries.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "The same snapshot as JSON, about 12 MB."
+    }
+  ]
+}

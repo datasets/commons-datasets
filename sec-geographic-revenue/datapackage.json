@@ -1,0 +1,62 @@
+{
+  "name": "sec-geographic-revenue",
+  "title": "SEC EDGAR geographic revenue breakdowns: where US-listed companies make their sales",
+  "description": "Revenue by country and region for US-listed companies, extracted from their 10-K and 20-F filings on SEC EDGAR. Version 1.4.0 (12 December 2026) covers 410 companies over fiscal years 2023 to 2026 in about 9,900 rows.",
+  "image": "screenshot.png",
+  "homepage": "https://doi.org/10.5281/zenodo.24744818",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License",
+      "path": "https://zenodo.org/records/25126033/files/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MetricsHour, SEC EDGAR Geographic Revenue Breakdowns (FY2023-FY2026), Zenodo; extracted from SEC EDGAR filings",
+      "path": "https://doi.org/10.5281/zenodo.24744818"
+    },
+    {
+      "title": "edgar-geo-revenue parser (GitHub)",
+      "path": "https://github.com/Metricshour/edgar-geo-revenue"
+    }
+  ],
+  "keywords": [
+    "SEC",
+    "EDGAR",
+    "company filings",
+    "revenue",
+    "geographic segments",
+    "trade exposure",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "geo-revenue-lines",
+      "title": "Geographic and segment lines (CSV)",
+      "path": "https://zenodo.org/records/25126033/files/geo_revenue_lines_filtered.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Long format, one row per reported line: ticker, fiscal_year, line_type (revenue, segment, long_lived_assets), label as reported, amount, pct of total, yoy_pp, iso_codes, form, accession, filed_at, period_end, currency, cik. Version 1.4.0: 9,919 rows for 410 companies (4,929 revenue, 2,800 segment, 2,190 long-lived assets), 1,219,425 bytes."
+    },
+    {
+      "name": "geo-revenue-directory",
+      "title": "Company directory (CSV)",
+      "path": "https://zenodo.org/records/25126033/files/geo_revenue_directory.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per company at its latest published fiscal year: ticker, name, fiscal_year, form, accession, filed_at, total_revenue, currency, number of labels. 410 rows, 57,738 bytes."
+    }
+  ]
+}

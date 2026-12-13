@@ -1,0 +1,23 @@
+US-listed companies have to say where their sales come from, but each one does it in its own words and its own table inside the annual report. This dataset pulls those splits out of SEC EDGAR 10-K and 20-F filings into one table: for each company and fiscal year, the revenue it reported for each country or region and its share of the total. Version 1.4.0, published on 12 December 2026, covers 410 companies over fiscal years 2023 to 2026 in about 9,900 rows; about 75 of the companies report a separate China line. It is built by MetricsHour with an open-source parser.
+
+![Zenodo record for the SEC EDGAR geographic revenue dataset](screenshot.png)
+
+*Screenshot of [zenodo.org/records/25126033](https://zenodo.org/records/25126033), taken 13 Dec 2026.*
+
+## What it's good for
+
+- Which large US-listed companies get the biggest share of their revenue from China, and how has that share moved since fiscal 2023?
+- How exposed is a sector, such as semiconductors or medical devices, to sales outside the United States, and so to tariffs and exchange rates?
+
+## Getting the data
+
+- From the [Zenodo record](https://doi.org/10.5281/zenodo.24744818) (this link always resolves to the latest version), no sign-up: [geo_revenue_lines_filtered.csv](https://zenodo.org/records/25126033/files/geo_revenue_lines_filtered.csv) (about 1.2 MB), one row per reported line with ticker, CIK, fiscal year, line type, label as reported, amount, share of total, change in share from the year before, ISO country codes where the label is a country, and the filing's accession number and date; and [geo_revenue_directory.csv](https://zenodo.org/records/25126033/files/geo_revenue_directory.csv) (about 60 KB), one row per company at its latest fiscal year with name and total revenue.
+- The parser that builds it, which can be run on other tickers, is [edgar-geo-revenue on GitHub](https://github.com/Metricshour/edgar-geo-revenue) (MIT). It reads the filings from SEC EDGAR's public APIs.
+- Licence: MIT, as stated on the Zenodo record and in its LICENSE file.
+
+## Caveats
+
+- Not every row is revenue by place: about 4,900 rows are geographic revenue, about 2,800 are business-segment revenue and about 2,200 are long-lived assets by location. Filter on `line_type`.
+- Labels are as each company reports them, so one firm splits by country and another only into "United States" and "International". Shares from different firms are not always comparable, and catch-all lines such as "Other" can be large.
+- Fiscal years are the company's own: Nvidia's fiscal 2025 ended in January 2025, Apple's in September 2025. Amounts are in the reporting currency, which is not always US dollars.
+- The 410 companies are a selection, not every listed company, and the parser's own audit found that many filers give no usable geographic split.

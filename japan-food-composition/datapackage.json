@@ -1,0 +1,97 @@
+{
+  "name": "japan-food-composition",
+  "title": "Standard Tables of Food Composition in Japan (eighth edition, 2023 expansion)",
+  "description": "Japan's official reference tables of the energy and nutrient content of foods, published by the Ministry of Education, Culture, Sports, Science and Technology (MEXT). The 2023 expansion covers 2,538 foods, with the data files last corrected in March 2026.",
+  "image": "screenshot.png",
+  "homepage": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html",
+  "licenses": [
+    {
+      "name": "other-at",
+      "title": "MEXT website terms (Public Data License 1.0), compatible with CC BY 4.0",
+      "path": "https://www.mext.go.jp/b_menu/1351168.htm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+      "path": "https://www.mext.go.jp/a_menu/syokuhinseibun/index.htm"
+    }
+  ],
+  "keywords": [
+    "food",
+    "nutrition",
+    "food-composition",
+    "japan",
+    "health",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "main-table",
+      "title": "Main composition table (Excel)",
+      "path": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "Chapter 2 of the 2023 tables: energy, refuse and nutrients per 100 g edible portion for 2,538 foods, in a sheet for all foods (表全体) and one per food group. Japanese headings with INFOODS tagnames. About 1.9 MB; reissued with corrections 27 Mar 2026."
+    },
+    {
+      "name": "amino-acid-table-1",
+      "title": "Amino acid composition, table 1 (Excel)",
+      "path": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_04.xlsx",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "Amino acids per 100 g edible portion. Tables 2 to 4 (table 2 is per gram of reference nitrogen) are the files ending _05, _06 and _07 on the same page. About 0.9 MB."
+    },
+    {
+      "name": "fatty-acid-table-1",
+      "title": "Fatty acid composition, table 1 (Excel)",
+      "path": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_09.xlsx",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "Fatty acids per 100 g edible portion. Tables 2 and 3 are the files ending _10 and _11 on the same page. About 1.5 MB."
+    },
+    {
+      "name": "carbohydrate-table",
+      "title": "Carbohydrate composition, main table (Excel)",
+      "path": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_13.xlsx",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "Available carbohydrates and sugar alcohols per 100 g edible portion. Annexes 1 (dietary fibre) and 2 (organic acids) are the files ending _14 and _15 on the same page. About 0.3 MB."
+    },
+    {
+      "name": "errata",
+      "title": "List of corrections (Excel)",
+      "path": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_16.xlsx",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "MEXT's errata for the 2023 tables, about 70 KB (27 Mar 2026)."
+    },
+    {
+      "name": "report-pdf",
+      "title": "Report with methods and notes (PDF)",
+      "path": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_0001.pdf",
+      "format": "pdf",
+      "mediatype": "application/pdf",
+      "description": "The tables' report, all chapters except the data in chapter 2: scope, methods, definitions and notes. About 5 MB, Japanese."
+    },
+    {
+      "name": "flat-csv",
+      "title": "Main table as a flat CSV (independent copy)",
+      "path": "https://github.com/w918968-sudo/jp-food-and-prefecture-data/releases/download/v2026.11/jp-food-composition-2023-8th-edition.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per food, 2,538 rows and 57 columns (Japanese headings), with the March 2026 corrections applied with trace (Tr) and estimated values marked and not-measured values left as empty cells. About 0.6 MB, CC BY 4.0, release v2026.11 of github.com/w918968-sudo/jp-food-and-prefecture-data."
+    }
+  ]
+}

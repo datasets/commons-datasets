@@ -1,0 +1,65 @@
+{
+  "name": "quantarctica",
+  "title": "Quantarctica: a ready-made QGIS package of maps and data for Antarctica",
+  "description": "A free GIS package from the Norwegian Polar Institute that opens in QGIS with maps and data for Antarctica, the Southern Ocean and the subantarctic islands already loaded and styled. Version 4, published in October 2026, holds nearly 640 data layers in one 10 GB download under CC BY 4.0.",
+  "image": "screenshot.png",
+  "homepage": "https://data.npolar.no/dataset/1da42c46-3e57-4b5e-aac5-f70e82194ddc",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International; credit Quantarctica and each layer's original source",
+      "path": "https://data.npolar.no/dataset/1da42c46-3e57-4b5e-aac5-f70e82194ddc"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Norwegian Polar Institute (Matsuoka, K. et al., 2026, doi:10.21334/NPOLAR.2026.1DA42C46)",
+      "path": "https://doi.org/10.21334/NPOLAR.2026.1DA42C46"
+    }
+  ],
+  "keywords": [
+    "antarctica",
+    "southern-ocean",
+    "gis",
+    "qgis",
+    "geospatial",
+    "polar",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "quantarctica4-zip",
+      "title": "Quantarctica Version 4 package (zip)",
+      "path": "https://api.npolar.no/dataset/1da42c46-3e57-4b5e-aac5-f70e82194ddc/attachment/d28c9a82-921b-4c87-82b6-102e1f87a994/_blob",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "The full package from the NPI data catalogue: Quantarctica4.zip, 10,283,115,472 bytes (about 10.3 GB), released 28 Oct 2026, sha256 b4879bbe9f98f4ebb055f7803bdbd5fb2bc521bff456368e5834aff51366af4f. GeoTIFF, JPEG2000 and Shapefile layers with a QGIS 3.44 project."
+    },
+    {
+      "name": "quantarctica4-pgc-mirror",
+      "title": "Quantarctica Version 4 package, Polar Geospatial Center mirror (zip)",
+      "path": "https://data.pgc.umn.edu/gis/packages/quantarctica/Quantarctica4.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "Mirror at the University of Minnesota's Polar Geospatial Center, dated 30 Oct 2026: 10,401,915,652 bytes (about 10.4 GB), slightly larger than the NPI file as of 13 Dec 2026."
+    },
+    {
+      "name": "quantarctica3-download",
+      "title": "Quantarctica Version 3 downloads",
+      "path": "https://media.npolar.no/download/quantarctica/",
+      "format": "html",
+      "description": "Directory listing with the previous version, Quantarctica3.zip (about 5.9 GB), an update patch and checksums. Not itself a data file."
+    }
+  ]
+}

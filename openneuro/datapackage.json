@@ -1,0 +1,83 @@
+{
+  "name": "openneuro",
+  "title": "OpenNeuro: the open archive of brain imaging data",
+  "description": "A free public archive of MRI, PET, MEG, EEG and intracranial EEG studies shared by research groups, all organised in the BIDS standard and mostly released under CC0. On 13 December 2026 it held 1,974 public datasets covering about 94,000 participants.",
+  "image": "screenshot.png",
+  "homepage": "https://openneuro.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "CC0 for all newly published datasets and new versions; some early datasets CC BY or PDDL",
+      "path": "https://docs.openneuro.org/faq.html"
+    },
+    {
+      "name": "PDDL-1.0",
+      "title": "Some early datasets: Open Data Commons PDDL",
+      "path": "https://docs.openneuro.org/faq.html"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "Some early datasets: CC BY",
+      "path": "https://docs.openneuro.org/faq.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenNeuro, Stanford University Center for Reproducible Neuroscience",
+      "path": "https://openneuro.org/"
+    }
+  ],
+  "keywords": [
+    "neuroscience",
+    "neuroimaging",
+    "mri",
+    "eeg",
+    "meg",
+    "bids",
+    "commons"
+  ],
+  "commons": {
+    "type": "catalogue",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "search",
+      "title": "OpenNeuro dataset search",
+      "path": "https://openneuro.org/search",
+      "format": "html",
+      "description": "Browse and filter all public datasets by modality and keyword; each dataset page offers file browsing and download of a versioned snapshot. 1,974 public datasets on 13 Dec 2026. Not itself a data file."
+    },
+    {
+      "name": "s3-bucket",
+      "title": "Public S3 bucket s3://openneuro.org (listing)",
+      "path": "https://s3.amazonaws.com/openneuro.org/?list-type=2&max-keys=5&delimiter=/",
+      "format": "xml",
+      "mediatype": "application/xml",
+      "description": "Every public dataset as a top-level prefix (ds000001/, ds000002/ ...), readable without an AWS account, e.g. `aws s3 sync --no-sign-request s3://openneuro.org/ds000001 ds000001/`. Listed in the AWS Open Data registry."
+    },
+    {
+      "name": "github-mirror",
+      "title": "OpenNeuroDatasets on GitHub",
+      "path": "https://github.com/OpenNeuroDatasets",
+      "format": "html",
+      "description": "Read-only git-annex (DataLad) mirror with one repository per dataset; clone with DataLad to fetch files on demand. Not itself a data file."
+    },
+    {
+      "name": "graphql-api",
+      "title": "OpenNeuro API documentation",
+      "path": "https://docs.openneuro.org/api.html",
+      "format": "html",
+      "description": "GraphQL API for dataset metadata, snapshots and file listings. Not itself a data file."
+    }
+  ]
+}

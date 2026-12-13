@@ -1,0 +1,81 @@
+{
+  "name": "lithuania-house-price-index",
+  "title": "Bank of Lithuania repeat-sales house price index (PSBKI)",
+  "description": "The Bank of Lithuania's monthly index of flat prices since 2006, for Lithuania, Vilnius, Kaunas and Klaipėda, built from flats sold more than once. In November 2026 prices stood at roughly three times their 2015 level, up 17% on a year earlier.",
+  "image": "screenshot.png",
+  "homepage": "https://data.gov.lt/datasets/2056/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (as listed on data.gov.lt); the Bank of Lithuania asks reusers to name it as the source",
+      "path": "https://data.gov.lt/datasets/2056/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lietuvos bankas (Bank of Lithuania)",
+      "path": "https://data.gov.lt/datasets/2056/"
+    }
+  ],
+  "keywords": [
+    "house-prices",
+    "housing",
+    "real-estate",
+    "lithuania",
+    "price-index",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-13",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "psbki-csv",
+      "title": "PSBKI, all series (Bank of Lithuania CSV)",
+      "path": "https://data.gov.lt/datasets/2056/distribution/12628/download/",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The Bank of Lithuania's export, semicolon-separated: code, en_long_title, lt_long_title, date, value, power. 18 series (index 2015=100, monthly change, annual change for six areas), January 2006 to November 2026, 4,518 rows, about 2.4 MB (export generated 10 Dec 2026). Redirects to the Bank's export on lb.lt."
+    },
+    {
+      "name": "psbki-sdmx",
+      "title": "PSBKI, all series (Bank of Lithuania SDMX-ML)",
+      "path": "https://data.gov.lt/datasets/2056/distribution/12629/download/",
+      "format": "xml",
+      "mediatype": "application/xml",
+      "description": "The same series as SDMX 2.1 structure-specific XML, about 0.3 MB."
+    },
+    {
+      "name": "bustoduomenys-csv",
+      "title": "Normalised PSBKI history (Būsto duomenys)",
+      "path": "https://bustoduomenys.lt/data/verified/lb-psbki.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "An independent long-format copy of the national, Vilnius, Kaunas and Klaipėda series: territory_code, territory, date, metric, value, source_code. About 3,000 rows to November 2026."
+    },
+    {
+      "name": "bustoduomenys-json",
+      "title": "Normalised PSBKI JSON API (Būsto duomenys)",
+      "path": "https://bustoduomenys.lt/api/v1/psbki.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "The same normalised series as JSON."
+    },
+    {
+      "name": "github-repo",
+      "title": "lt-real-estate-prices repository",
+      "path": "https://github.com/matas-star/lt-real-estate-prices",
+      "format": "html",
+      "description": "Versioned repository of the normalised copy, with a Frictionless datapackage.json, provenance and checksums; its latest tagged snapshot (v2026.06) runs to June 2026, while the CSV and JSON above run to November. Not itself a data file."
+    }
+  ]
+}
