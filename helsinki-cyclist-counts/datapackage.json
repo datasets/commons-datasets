@@ -1,0 +1,52 @@
+{
+  "name": "helsinki-cyclist-counts",
+  "title": "Number of cyclists in Helsinki: hourly bicycle counter readings",
+  "description": "The City of Helsinki publishes hourly bicycle counter readings from January 2014 in an Excel workbook. The December 2026 workbook has 21 named counter columns, and the catalogue documents periods when individual counters were out of service.",
+  "image": "screenshot.png",
+  "homepage": "https://avoindata.suomi.fi/data/en_GB/dataset/helsingin-pyorailijamaarat",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "City of Helsinki Urban Environment Division, via Avoindata.fi",
+      "path": "https://avoindata.suomi.fi/data/en_GB/dataset/helsingin-pyorailijamaarat"
+    },
+    {
+      "title": "European Data Portal catalogue record",
+      "path": "https://data.europa.eu/data/datasets/06d0c180-01c4-468e-8df7-ebda51297284~~1?locale=en"
+    }
+  ],
+  "keywords": [
+    "cycling",
+    "transport",
+    "helsinki",
+    "time-series",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-14",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "helsinki-hourly-cyclist-counts",
+      "path": "https://www.hel.fi/static/avoindata/kymp/Helsingin_pyorailijamaarat.xlsx",
+      "format": "xlsx",
+      "bytes": 12103856,
+      "description": "City of Helsinki workbook with one row per hour and separate columns for the counters. File size checked 14 December 2026."
+    }
+  ]
+}
