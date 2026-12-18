@@ -1,0 +1,75 @@
+{
+  "name": "gdelt",
+  "title": "GDELT: world news coded as events, updated every 15 minutes",
+  "description": "The GDELT Project turns news from print, broadcast and web outlets in more than 100 languages into coded events and a knowledge graph of the people, places, themes and tone in each article. Its event records go back to 1979, and a new batch has been published every 15 minutes since February 2015.",
+  "image": "screenshot.png",
+  "homepage": "https://www.gdeltproject.org/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "GDELT terms of use: unlimited and unrestricted use without fee, citation and link required",
+      "path": "https://www.gdeltproject.org/about.html#termsofuse"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The GDELT Project",
+      "path": "https://www.gdeltproject.org/"
+    }
+  ],
+  "keywords": [
+    "news",
+    "events",
+    "conflict",
+    "media",
+    "knowledge-graph",
+    "geopolitics",
+    "real-time",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "gdelt-v2-lastupdate",
+      "title": "GDELT 2.0: latest 15-minute files (lastupdate.txt)",
+      "path": "https://data.gdeltproject.org/gdeltv2/lastupdate.txt",
+      "format": "txt",
+      "mediatype": "text/plain",
+      "description": "Three lines giving size, MD5 and URL of the newest events (export), mentions and GKG files, zipped CSV. On 18 December 2026 the 22:30 UTC batch was 93,200, 143,862 and 5,959,127 bytes."
+    },
+    {
+      "name": "gdelt-v2-masterfilelist",
+      "title": "GDELT 2.0: list of every 15-minute file since February 2015 (masterfilelist.txt)",
+      "path": "https://data.gdeltproject.org/gdeltv2/masterfilelist.txt",
+      "format": "txt",
+      "mediatype": "text/plain",
+      "description": "Size, MD5 and URL of every GDELT 2.0 events, mentions and GKG file, starting 18 February 2015 23:00 UTC. 130,543,844 bytes on 18 December 2026."
+    },
+    {
+      "name": "gdelt-v1-events-index",
+      "title": "GDELT 1.0 event files, 1979 to date (index page)",
+      "path": "https://data.gdeltproject.org/events/index.html",
+      "format": "html",
+      "description": "Links to the GDELT 1.0 event files: a reduced master file for 1979-2013 (1.1 GB), yearly and monthly files, then one zipped CSV a day (7.3 MB for 17 December 2026), with MD5 sums."
+    },
+    {
+      "name": "data-page",
+      "title": "GDELT data page: BigQuery, Analysis Service, raw files and documentation",
+      "path": "https://www.gdeltproject.org/data.html",
+      "format": "html",
+      "description": "How to query every GDELT dataset in Google BigQuery (live tables updated every 15 minutes), the free Analysis Service, raw file downloads, and codebooks. Not itself a data file."
+    }
+  ]
+}

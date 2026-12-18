@@ -1,0 +1,78 @@
+{
+  "name": "wid-world",
+  "title": "WID.world: the World Inequality Database",
+  "description": "Estimates of how income and wealth are distributed within about 220 countries and territories, from the bottom half to the top 0.001%, some series back to 1800. In 2025 the richest tenth of the world's adults received 53% of pre-tax income and held 74% of personal wealth.",
+  "image": "screenshot.png",
+  "homepage": "https://wid.world/",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "No licence stated on wid.world or in the bulk download's README (checked 18 Dec 2026)",
+      "path": "https://wid.world/data/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Inequality Lab, World Inequality Database (WID.world)",
+      "path": "https://wid.world/"
+    },
+    {
+      "title": "WID.world methodology library",
+      "path": "https://wid.world/methodology/"
+    }
+  ],
+  "keywords": [
+    "inequality",
+    "income",
+    "wealth",
+    "top-incomes",
+    "distribution",
+    "national-accounts",
+    "economics",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "wid-all-data",
+      "title": "Full dataset, all countries and regions (zip of CSVs)",
+      "path": "https://wid.world/bulk_download/wid_all_data.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "986,817,841 bytes, last modified 18 December 2026. 696 files: WID_countries.csv (codes and names), 347 WID_data_XX.csv files (country, variable, percentile, year, value, age, pop; about 7.1 GB unzipped in all) and matching WID_metadata_XX.csv files, plus README.md. Semicolon-separated."
+    },
+    {
+      "name": "data-page",
+      "title": "Data page: choose indicators, countries and years",
+      "path": "https://wid.world/data/",
+      "format": "html",
+      "description": "Interactive selection and export of tables, with a link to the full dataset. Not itself a data file."
+    },
+    {
+      "name": "codes-dictionary",
+      "title": "Codes dictionary",
+      "path": "https://wid.world/codes-dictionary/",
+      "format": "html",
+      "description": "Meaning of the variable codes (type, concept, age group, population unit) and percentile codes. Not itself a data file."
+    },
+    {
+      "name": "wid-r-tool",
+      "title": "R package to download WID.world data",
+      "path": "https://github.com/world-inequality-database/wid-r-tool",
+      "format": "html",
+      "description": "Downloads series from WID.world into R. A Stata equivalent is at github.com/world-inequality-database/wid-stata-tool. Not itself a data file."
+    }
+  ]
+}

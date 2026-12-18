@@ -1,0 +1,70 @@
+{
+  "name": "openaddresses",
+  "title": "OpenAddresses: open address points from around the world",
+  "description": "A free collection of street addresses with coordinates, gathered from thousands of official sources and rebuilt every week, with building outlines, parcels and street centrelines alongside. On 18 December 2026 it held about 840 million address points from about 3,300 sources in 73 countries.",
+  "image": "screenshot.png",
+  "homepage": "https://openaddresses.io/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Mixed: each source keeps its own open licence, summarised in its source file",
+      "path": "https://github.com/openaddresses/openaddresses#license"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAddresses",
+      "path": "https://openaddresses.io/"
+    },
+    {
+      "title": "OpenAddresses source definitions (GitHub)",
+      "path": "https://github.com/openaddresses/openaddresses"
+    }
+  ],
+  "keywords": [
+    "addresses",
+    "geocoding",
+    "geospatial",
+    "parcels",
+    "buildings",
+    "open-data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "data-page",
+      "title": "Download page: collections and individual sources",
+      "path": "https://batch.openaddresses.io/data",
+      "format": "html",
+      "description": "Weekly collections built 14 December 2026: Global (78,440,801,423 bytes zipped), US Northeast, US South, US West, US Midwest and Canada, each also as a deduplicated processed file, plus per-source downloads. Downloads need a free account. Not itself a data file."
+    },
+    {
+      "name": "source-index",
+      "title": "Index of all source layers (JSON)",
+      "path": "https://batch.openaddresses.io/api/data",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "One record per source layer with source path, layer (addresses, buildings, parcels, centerlines), feature count, size and last update. On 18 December 2026: 5,354 layers from 3,235 sources in 73 countries; 3,155 address layers with 841,337,986 address points. No account needed. About 1.5 MB."
+    },
+    {
+      "name": "source-definitions",
+      "title": "Source definitions on GitHub (CC0)",
+      "path": "https://github.com/openaddresses/openaddresses/tree/master/sources",
+      "format": "html",
+      "description": "One JSON file per source giving where the data comes from, how its fields map to the OpenAddresses schema, and a summary of its licence and attribution. Not itself a data file."
+    }
+  ]
+}

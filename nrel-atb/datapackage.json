@@ -1,0 +1,86 @@
+{
+  "name": "nrel-atb",
+  "title": "NREL Annual Technology Baseline: levelized cost of electricity and power plant costs",
+  "description": "Current and projected costs and performance of US electricity generation and storage technologies, including the levelized cost of electricity, from the National Laboratory of the Rockies (formerly NREL). The 2025 edition puts new solar at about $45 and onshore wind at about $37 per megawatt-hour before tax credits.",
+  "image": "screenshot.png",
+  "homepage": "https://atb.nlr.gov/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Laboratory of the Rockies (formerly National Renewable Energy Laboratory)",
+      "path": "https://atb.nlr.gov/"
+    },
+    {
+      "title": "Open Energy Data Initiative (OEDI) submission 8759",
+      "path": "https://data.openei.org/submissions/8759"
+    }
+  ],
+  "keywords": [
+    "energy",
+    "electricity",
+    "levelized-cost",
+    "lcoe",
+    "renewables",
+    "solar",
+    "wind",
+    "projections",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "atb-2025-workbook",
+      "title": "2025 Electricity ATB Excel workbook (version 2, 11 November 2026)",
+      "path": "https://data.openei.org/files/8759/2025_v2_Workbook_11-11-2026.xlsx",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "Cost and performance data and calculations, one sheet per technology. 8.29 MB."
+    },
+    {
+      "name": "atbe-2025-csv",
+      "title": "2025 Electricity ATB summary data, long format (CSV, version 2.0.0)",
+      "path": "https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/csv/2025/v2.0.0/ATBe.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "About 320.7 MB. Columns include atb_year, core_metric_parameter (CAPEX, Fixed O&M, LCOE and others), core_metric_case (R&D, R&D + TC, Exp, Exp + TC), tax_credit_case, crpyears, technology, display_name, scenario (Advanced, Moderate, Conservative), core_metric_variable (year), units and value. 20 technologies. Example: Utility PV Class 5 LCOE, Moderate, R&D, 30-year recovery, no tax credit: 44.6 $/MWh in 2025, 21.2 in 2050; Land-Based Wind Class 4 Technology 1: 37.0 in 2025, 20.8 in 2050; Offshore Wind Class 3: 104.3 in 2025."
+    },
+    {
+      "name": "oedi-data-lake",
+      "title": "OEDI data lake: ATB electricity CSV and Parquet, 2019 to 2025 editions",
+      "path": "https://data.openei.org/s3_viewer?bucket=oedi-data-lake&prefix=ATB%2Felectricity%2F",
+      "format": "html",
+      "description": "Browser for s3://oedi-data-lake/ATB/electricity, about 1.13 GB, by format then edition. Not itself a data file."
+    },
+    {
+      "name": "oedi-submission",
+      "title": "OEDI submission: 2025 ATB cost and performance data",
+      "path": "https://data.openei.org/submissions/8759",
+      "format": "html",
+      "description": "All 2025 files including version 1, model parameters (CSV) and Tableau workbooks, with licence and citation. Not itself a data file."
+    },
+    {
+      "name": "data-page",
+      "title": "Electricity ATB data download page",
+      "path": "https://atb.nlr.gov/electricity/2025/data",
+      "format": "html",
+      "description": "Links to the workbook, CSV, Parquet and Tableau files, the disclaimer and the errata. Not itself a data file."
+    }
+  ]
+}

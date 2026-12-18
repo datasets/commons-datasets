@@ -1,0 +1,78 @@
+{
+  "name": "mercadona-catalog",
+  "title": "Mercadona catalogue: weekly product and price snapshots from a Spanish supermarket",
+  "description": "A weekly copy of every product in Mercadona's online shop, with prices, unit prices, ingredients, allergens and origin, collected by datania since February 2026. On 14 December 2026 it listed about 4,450 products in 26 sections.",
+  "image": "screenshot.png",
+  "homepage": "https://huggingface.co/datasets/datania/mercadona-catalog",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT, as labelled by datania; the product data comes from Mercadona's online shop",
+      "path": "https://huggingface.co/datasets/datania/mercadona-catalog"
+    }
+  ],
+  "sources": [
+    {
+      "title": "datania (mercadona-catalog)",
+      "path": "https://github.com/datania/mercadona-catalog"
+    },
+    {
+      "title": "Mercadona online shop",
+      "path": "https://tienda.mercadona.es"
+    }
+  ],
+  "keywords": [
+    "prices",
+    "groceries",
+    "supermarkets",
+    "food",
+    "spain",
+    "retail",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "product-ids",
+      "title": "Current product IDs (product_ids.json)",
+      "path": "https://huggingface.co/datasets/datania/mercadona-catalog/resolve/main/product_ids.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Count and list of product IDs in the latest snapshot: 4,450 on 14 December 2026. About 58 KB."
+    },
+    {
+      "name": "categories",
+      "title": "Category tree (categories.json)",
+      "path": "https://huggingface.co/datasets/datania/mercadona-catalog/resolve/main/categories.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "26 top-level sections and their subcategories, with IDs and names in Spanish. About 33 KB."
+    },
+    {
+      "name": "product-example",
+      "title": "Example product file (products/10005.json)",
+      "path": "https://huggingface.co/datasets/datania/mercadona-catalog/resolve/main/products/10005.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "One product's full record: name, EAN, categories, price_instructions (unit_price, reference_price, reference_format, tax_percentage), details, nutrition_information (ingredients, allergens), origin and photos. Every product has a file at products/<id>.json."
+    },
+    {
+      "name": "dataset-page",
+      "title": "Hugging Face dataset and weekly history",
+      "path": "https://huggingface.co/datasets/datania/mercadona-catalog",
+      "format": "html",
+      "description": "All files, about 29.7 MB, updated weekly on Mondays since 10 February 2026; each upload is a commit, so past weeks are available by revision. Not itself a data file."
+    }
+  ]
+}
