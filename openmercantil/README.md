@@ -1,0 +1,24 @@
+OpenMercantil turns the notices in Spain's official company gazette, the Boletín Oficial del Registro Mercantil (BORME), into structured records for about 2.5 million companies, with daily editions from 2009 up to 17 Dec 2026. Each record pulls out the company name, tax ID (CIF) where known, province, sector and registry acts such as incorporations, appointments, capital increases and insolvencies. It is an independent aggregator, not the Registro Mercantil or the BOE, and its records carry no legal weight. Its free downloads include the 10,000 companies with the most registry acts: Ibercaja Banco tops the list with about 1,600 since 2011.
+
+![The OpenMercantil downloads page, listing sample files and the top 10,000 companies file under CC BY 4.0](screenshot.png)
+
+*Screenshot of [openmercantil.es/descargas](https://openmercantil.es/descargas), taken 18 Dec 2026.*
+
+## What it's good for
+
+- Which companies have just been set up in a province or sector, and who was appointed to run them?
+- Who sits on the boards of a group of related companies, and when did they join or leave?
+
+## Getting the data
+
+- The [downloads page](https://openmercantil.es/descargas) has the [top 10,000 companies](https://openmercantil.es/descargas/company_top.json) by number of registry acts (JSON, about 2.4 MB: name, CIF, province, sector, act count, first and last appearance) and a [sample of 50 new incorporations](https://openmercantil.es/assets/samples/muestra_nuevas_50.json). No registration needed.
+- The [REST API](https://openmercantil.es/api) covers search, company records, daily BORME summaries, officers, public contracts and grants, described in an [OpenAPI file](https://openmercantil.es/openapi.json) with about 120 paths. Free use without a key is limited to 60 requests a minute and 200 a day per IP address; paid plans raise the limits. There are also RSS feeds of new companies for each province and an MCP server.
+- Full bulk dumps are not public; OpenMercantil supplies them under contract.
+- Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as stated on the downloads page and in the [terms of use](https://openmercantil.es/terminos-de-uso), citing BOE/BORME as the source and OpenMercantil as the intermediary. The API's machine-readable metadata say the BORME data follow the BOE's [reuse conditions](https://www.boe.es/informacion/aviso_legal/index.php), with the credit "Basado en datos de la Agencia Estatal Boletín Oficial del Estado".
+
+## Caveats
+
+- Records are extracted automatically from the gazette's PDFs and XML. OpenMercantil [reports](https://openmercantil.es/metodologia) accuracy above 98% for tax IDs, 96% for company names and 92% for act types; check anything important against the original notice, whose BORME identifier each record keeps.
+- The terms forbid presenting the data as an official source and building commercial profiles of individuals, under EU data protection law.
+- The site carries ads and sells paid plans alongside the free tier.
+- The official gazette itself is free from the BOE at [boe.es/diario_borme](https://www.boe.es/diario_borme/).
