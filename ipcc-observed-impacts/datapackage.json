@@ -1,0 +1,74 @@
+{
+  "name": "ipcc-observed-impacts",
+  "title": "IPCC Observed Climate Change Impacts Database: changes already seen in nature and society",
+  "description": "The IPCC's databases of observed changes in physical, biological and human systems linked to climate change, compiled for its 2007 and 2014 assessment reports. The 2007 version holds more than 29,500 data series from about 80 studies covering 1970 to 2004.",
+  "image": "screenshot.png",
+  "homepage": "https://search.earthdata.nasa.gov/search/granules?p=C3540910465-ESDIS",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Version 2.01: free use with attribution; version 1.0: copyright IPCC and Columbia University, no commercial use or redistribution without permission",
+      "path": "https://cmr.earthdata.nasa.gov/search/concepts/C3540910465-ESDIS.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Intergovernmental Panel on Climate Change (IPCC)",
+      "path": "https://www.ipcc.ch/"
+    },
+    {
+      "title": "NASA Socioeconomic Data and Applications Center (SEDAC), archived on NASA Earthdata",
+      "path": "https://search.earthdata.nasa.gov/search/granules?p=C3540910465-ESDIS"
+    }
+  ],
+  "keywords": [
+    "climate-change",
+    "climate-impacts",
+    "ipcc",
+    "ecology",
+    "glaciers",
+    "biodiversity",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "ar5-observed-impacts-v2-01",
+      "title": "AR5 Observed Climate Change Impacts Database, version 2.01 (Earthdata Search)",
+      "path": "https://search.earthdata.nasa.gov/search/granules?p=C3540910465-ESDIS",
+      "format": "html",
+      "description": "Download page for ipcc-ar5-observed-climate-impacts-v2-01-xlsx.zip (about 0.08 MB) and detection-and-attribution-of-observed-impacts.pdf (about 2 MB). Temporal coverage in the metadata: 2007 to 2014. Free NASA Earthdata Login needed to download. DOI 10.7927/H4FT8J0X."
+    },
+    {
+      "name": "ar4-observed-impacts-v1-0",
+      "title": "AR4 Observed Climate Change Impacts Database, version 1.0 (Earthdata Search)",
+      "path": "https://search.earthdata.nasa.gov/search/granules?p=C3550191570-ESDIS",
+      "format": "html",
+      "description": "Download page for ipcc-ar4-observed-cc-impacts-database-v1-0.xls (about 1 MB) plus the AR4 Working Group II summary and technical summary PDFs. More than 29,500 data series from about 80 studies (Rosenzweig et al. 2008), each a significant trend of at least 20 years between 1970 and 2004. Free NASA Earthdata Login needed to download. DOI 10.7927/H4542KJV."
+    },
+    {
+      "name": "ar5-metadata",
+      "title": "NASA CMR metadata record, AR5 version 2.01",
+      "path": "https://cmr.earthdata.nasa.gov/search/concepts/C3540910465-ESDIS.html",
+      "format": "html",
+      "description": "Abstract, citation, temporal coverage and use constraints. Not itself a data file."
+    },
+    {
+      "name": "ar4-metadata",
+      "title": "NASA CMR metadata record, AR4 version 1.0",
+      "path": "https://cmr.earthdata.nasa.gov/search/concepts/C3550191570-ESDIS.html",
+      "format": "html",
+      "description": "Abstract, citation, temporal coverage and use constraints. Not itself a data file."
+    }
+  ]
+}

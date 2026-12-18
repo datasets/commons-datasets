@@ -1,0 +1,75 @@
+{
+  "name": "whos-on-first",
+  "title": "Who's On First: an open gazetteer of the world's places",
+  "description": "An open list of places from continents down to neighbourhoods and postcodes, each with a permanent ID, geometry, names in many languages, its parent places and links to other gazetteers. On 18 December 2026 it counted more than 10 million places, with the latest global build dated 4 November 2026.",
+  "image": "screenshot.png",
+  "homepage": "https://whosonfirst.org/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Who's On First License: CC BY at most restrictive, CC0 where possible; link to the licence required, sources keep their own licences",
+      "path": "https://whosonfirst.org/docs/licenses/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Who's On First",
+      "path": "https://whosonfirst.org/"
+    },
+    {
+      "title": "Geocode Earth (distributions)",
+      "path": "https://geocode.earth/data/whosonfirst/"
+    }
+  ],
+  "keywords": [
+    "gazetteer",
+    "places",
+    "geospatial",
+    "boundaries",
+    "postcodes",
+    "geocoding",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "admin-sqlite",
+      "title": "Planet: administrative places (SQLite, bzip2)",
+      "path": "https://data.geocode.earth/wof/dist/sqlite/whosonfirst-data-admin-latest.db.bz2",
+      "format": "sqlite",
+      "description": "All administrative places from 260 per-country repositories, built 4 November 2026 from data last updated 27 October 2026. 8,585,285,476 bytes compressed, 42,349,252,608 bytes unpacked. Tables: ancestors, concordances, geojson, geometries, names, spr. Metadata in the matching .json file."
+    },
+    {
+      "name": "postalcode-sqlite",
+      "title": "Planet: postcodes (SQLite, bzip2)",
+      "path": "https://data.geocode.earth/wof/dist/sqlite/whosonfirst-data-postalcode-latest.db.bz2",
+      "format": "sqlite",
+      "description": "Postcode records from 213 per-country repositories, built 3 November 2026. 3,883,759,456 bytes compressed, 30,525,751,296 bytes unpacked."
+    },
+    {
+      "name": "per-country-downloads",
+      "title": "Per-country downloads (SQLite, shapefile, bundles)",
+      "path": "https://geocode.earth/data/whosonfirst/",
+      "format": "html",
+      "description": "Download page for each country's administrative and postcode data in several formats, hosted by Geocode Earth. Not itself a data file."
+    },
+    {
+      "name": "github-data",
+      "title": "Raw GeoJSON records on GitHub (whosonfirst-data)",
+      "path": "https://github.com/whosonfirst-data",
+      "format": "html",
+      "description": "One repository per country and type, one GeoJSON file per place; the source of all downloads. Not itself a data file."
+    }
+  ]
+}

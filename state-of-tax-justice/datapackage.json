@@ -1,0 +1,66 @@
+{
+  "name": "state-of-tax-justice",
+  "title": "State of Tax Justice: tax lost to corporate profit shifting and offshore wealth, by country",
+  "description": "The Tax Justice Network's yearly estimates of how much tax each country loses to multinationals' profit shifting and to undeclared offshore wealth, and which jurisdictions cause those losses. The 2026 edition puts the world's loss at about $580 billion a year, with the United States losing the most.",
+  "image": "screenshot.png",
+  "homepage": "https://taxjustice.net/reports/the-state-of-tax-justice-2026/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International (Tax Justice Network terms, section 4.6)",
+      "path": "https://taxjustice.net/terms-conditions/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tax Justice Network, The State of Tax Justice 2026 (24 November 2026)",
+      "path": "https://taxjustice.net/reports/the-state-of-tax-justice-2026/"
+    }
+  ],
+  "keywords": [
+    "tax",
+    "tax-avoidance",
+    "tax-havens",
+    "profit-shifting",
+    "offshore-wealth",
+    "public-finance",
+    "multinationals",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "sotj-2026-results",
+      "title": "State of Tax Justice 2026: country-level results (Excel)",
+      "path": "https://taxjustice.net/wp-content/uploads/2026/11/State-of-Tax-Justice-2026-results.xlsx",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "147,330 bytes. Sheets: Overview, Corporate tax abuse, Individual tax abuse, Total tax abuse, Companies, Quotes at home vs negotiations, Sources. Amounts in US$ million at 2025 prices, for 2023. World total losses: 583,305 (scaled up to all multinationals) or 513,280 (OECD data only); corporate 474,792 scaled or 404,767; offshore 108,512. Largest losses suffered: United States 64,824, United Kingdom 54,676, China 48,056. Largest losses caused: Singapore 68,027, Switzerland 62,858, Hong Kong 60,854."
+    },
+    {
+      "name": "sotj-2026-interactive",
+      "title": "Interactive tool",
+      "path": "https://taxjustice.net/sotj2026-interactive/",
+      "format": "html",
+      "description": "Map and country views of the 2026 estimates. Not itself a data file."
+    },
+    {
+      "name": "sotj-2026-report",
+      "title": "Report page with PDF and methodology notes",
+      "path": "https://taxjustice.net/reports/the-state-of-tax-justice-2026/",
+      "format": "html",
+      "description": "The report in English, Spanish, French and Portuguese, the Excel file and the methodology notes on corporate and offshore tax abuse. Not itself a data file."
+    }
+  ]
+}
