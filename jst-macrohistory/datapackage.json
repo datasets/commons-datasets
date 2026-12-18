@@ -1,0 +1,78 @@
+{
+  "name": "jst-macrohistory",
+  "title": "Jordà-Schularick-Taylor Macrohistory Database: credit, house prices, crises and asset returns since 1870",
+  "description": "Annual macroeconomic and financial data for 18 advanced economies from 1870 to 2020, including bank credit, house prices, financial crises and returns on housing, equities, bonds and bills. Bank loans to the private sector grew from about a third of GDP on average in 1950 to slightly more than GDP by 2020.",
+  "image": "screenshot.png",
+  "homepage": "https://www.macrohistory.net/database/",
+  "licenses": [
+    {
+      "name": "CC-BY-NC-SA-4.0",
+      "title": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International; commercial data providers may not integrate or resell the data",
+      "path": "https://www.macrohistory.net/database/licence-terms/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Òscar Jordà, Moritz Schularick and Alan M. Taylor, Jordà-Schularick-Taylor Macrohistory Database, release 6 (Macrofinance and Macrohistory Lab)",
+      "path": "https://www.macrohistory.net/database/"
+    },
+    {
+      "title": "Jordà, Schularick and Taylor (2017), Macrofinancial History and the New Business Cycle Facts, NBER Macroeconomics Annual 2016, vol. 31",
+      "path": "https://www.macrohistory.net/database/"
+    }
+  ],
+  "keywords": [
+    "economic-history",
+    "macroeconomics",
+    "credit",
+    "house-prices",
+    "financial-crises",
+    "asset-returns",
+    "interest-rates",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "jst-r6-xlsx",
+      "title": "JST Macrohistory Database, release 6 (Excel)",
+      "path": "https://www.macrohistory.net/app/download/9834512569/JSTdatasetR6.xlsx?t=1763503850",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "1,408,158 bytes. One sheet, 2,718 rows (18 countries, 1870 to 2020) and 59 columns, including gdp, rgdpmad, cpi, debtgdp, tloans, tmort, thh, tbus, hpnom, crisisJST, peg, eq_tr, housing_tr, bond_tr, bill_rate, capital_tr, risky_tr and safe_tr. crisisJST marks 88 crisis start years. Mean of tloans/gdp: 0.35 in 1950 (18 countries), 1.12 in 2020 (17; Japan missing)."
+    },
+    {
+      "name": "jst-r6-dta",
+      "title": "JST Macrohistory Database, release 6 (Stata)",
+      "path": "https://www.macrohistory.net/app/download/9834512469/JSTdatasetR6.dta?t=1763503850",
+      "format": "dta",
+      "description": "1,098,335 bytes. Same data as the Excel file; Stata can load it straight from the URL with `use`. The server labels it text/html."
+    },
+    {
+      "name": "jst-documentation",
+      "title": "Main documentation (PDF)",
+      "path": "https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836",
+      "format": "pdf",
+      "mediatype": "application/pdf",
+      "description": "About 2.2 MB. Variable definitions and sources by country."
+    },
+    {
+      "name": "database-page",
+      "title": "Macrohistory Database download page",
+      "path": "https://www.macrohistory.net/database/",
+      "format": "html",
+      "description": "Downloads, documentation for house prices, returns, the crisis chronology and release 6, variable list and citation guidance. Not itself a data file."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "openmercantil",
+  "title": "OpenMercantil: Spanish company registry data from the BORME gazette",
+  "description": "Structured records of Spanish companies and their registry acts, extracted from the official company gazette (BORME) by an independent aggregator, with downloads and a free JSON API. It covers about 2.5 million companies, with daily gazette editions from 2009 to December 2026.",
+  "image": "screenshot.png",
+  "homepage": "https://openmercantil.es/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0, as stated for OpenMercantil's derived data; cite BOE/BORME as source and OpenMercantil as intermediary",
+      "path": "https://openmercantil.es/terminos-de-uso"
+    },
+    {
+      "name": "other-at",
+      "title": "BOE reuse conditions (Ley 37/2007 and Real Decreto 1495/2011) for the underlying BORME data, as given in the API metadata",
+      "path": "https://www.boe.es/informacion/aviso_legal/index.php"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenMercantil (Diario Económico, S.L.)",
+      "path": "https://openmercantil.es/"
+    },
+    {
+      "title": "Agencia Estatal Boletín Oficial del Estado, Boletín Oficial del Registro Mercantil (BORME)",
+      "path": "https://www.boe.es/diario_borme/"
+    }
+  ],
+  "keywords": [
+    "companies",
+    "company-registry",
+    "business-register",
+    "spain",
+    "borme",
+    "company-officers",
+    "api",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "company-top",
+      "title": "Top 10,000 Spanish companies by number of registry acts (JSON)",
+      "path": "https://openmercantil.es/descargas/company_top.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "2,421,976 bytes, 10,000 records with slug, name, cif, province, cnae_code, cnae_section, capital_cents, acts_count, first_seen and last_seen. All have a CIF; about 6,500 a sector code and about 2,300 a capital figure. Top: Ibercaja Banco SA, 1,586 acts (2011 to 2026); the lowest has 25. Last seen up to 17 Dec 2026."
+    },
+    {
+      "name": "sample-new-companies",
+      "title": "Sample of 50 new incorporations (JSON)",
+      "path": "https://openmercantil.es/assets/samples/muestra_nuevas_50.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "About 12 KB. 50 companies incorporated on 23 April 2026, with slug, name, cif, province, first_seen, last_seen and acts_count. A fixed sample, not a live feed."
+    },
+    {
+      "name": "api-search",
+      "title": "API example: company search",
+      "path": "https://openmercantil.es/api/v1/search?q=inditex",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "JSON search results by company name or CIF. No key needed; free use is limited to 60 requests a minute and 200 a day per IP."
+    },
+    {
+      "name": "openapi",
+      "title": "OpenAPI 3.1 description of the API",
+      "path": "https://openmercantil.es/openapi.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "About 640 KB, 120 paths (version 1.9.7), including /api/v1/company/{slug}, /api/v1/daily/{YYYY-MM-DD}, officers, contracts and grants."
+    },
+    {
+      "name": "downloads-page",
+      "title": "OpenMercantil downloads page",
+      "path": "https://openmercantil.es/descargas",
+      "format": "html",
+      "description": "Downloads, licence, RSS feeds, DCAT-AP catalogue and API links. Not itself a data file."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "eh-net-databases",
+  "title": "EH.net Databases: historical economic data series from the Economic History Association",
+  "description": "A collection of historical economic datasets deposited by economic historians with EH.net, the Economic History Association's website, covering wages, prices, securities markets, public debt and labour surveys, mostly from the 18th to the 20th century. It lists 26 series, the broadest being 36 datasets from US state labour bureau investigations, 1874 to 1920.",
+  "image": "screenshot.png",
+  "homepage": "https://eh.net/databases/",
+  "licenses": [
+    {
+      "name": "other-nc",
+      "title": "EH.net terms of use: download for personal, non-commercial use; no publishing, distribution or systematic retrieval without written permission. Some series add their own citation requests",
+      "path": "https://eh.net/terms-of-use/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Economic History Association, EH.net Databases",
+      "path": "https://eh.net/databases/"
+    }
+  ],
+  "keywords": [
+    "economic-history",
+    "wages",
+    "prices",
+    "securities",
+    "public-debt",
+    "labour",
+    "united-states",
+    "commons"
+  ],
+  "commons": {
+    "type": "catalogue",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2026-12-18",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "databases-page",
+      "title": "EH.net Databases page",
+      "path": "https://eh.net/databases/",
+      "format": "html",
+      "description": "Lists 26 data series with links to a page for each. Of 24 series pages on eh.net, 3 return 404; 117 of the 119 files linked downloaded on 18 Dec 2026. Not itself a data file."
+    },
+    {
+      "name": "hlsp-stata",
+      "title": "Historical Labor Statistics Project: data sets (Stata, zipped)",
+      "path": "https://eh.net/wp-content/uploads/2026/02/hlsp_dta.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "1,389,935 bytes. 36 data sets coded from US state Bureau of Labor Statistics investigations, 1874 to 1920 (University of California HLSP). Uploaded February 2026."
+    },
+    {
+      "name": "hlsp-codebook",
+      "title": "Historical Labor Statistics Project: codebooks (zipped)",
+      "path": "https://eh.net/wp-content/uploads/2026/02/codebook.zip",
+      "format": "zip",
+      "mediatype": "application/zip",
+      "description": "86,512 bytes. Codebooks for the HLSP data sets; the project asks users to cite the relevant codebook."
+    },
+    {
+      "name": "unskilled-wage-index",
+      "title": "Index of the wage of unskilled labor, US, from 1774 (Excel)",
+      "path": "https://eh.net/wp-content/uploads/2013/11/wage-index.xls",
+      "format": "xls",
+      "mediatype": "application/vnd.ms-excel",
+      "description": "17,920 bytes. Samuel H. Williamson's index, built from David and Solar (1977), Margo (2000) and BLS publications."
+    },
+    {
+      "name": "boe-gilts-1949-59",
+      "title": "Bank of England gilt-edged transactions, 1949 to 1959, weekly (Excel)",
+      "path": "https://eh.net/wp-content/uploads/2014/08/Bank-of-England-gilt-edged-transactions-1949-59-weekly.xls",
+      "format": "xls",
+      "mediatype": "application/vnd.ms-excel",
+      "description": "21,807,104 bytes. Bank of England sales and purchases of government bonds, issue by issue. One of six files covering December 1928 to January 1973."
+    }
+  ]
+}
