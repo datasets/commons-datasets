@@ -1,0 +1,181 @@
+{
+  "name": "lichess-database",
+  "title": "Lichess open database: every rated chess game since 2013",
+  "description": "The full record of rated games on Lichess, the free chess site: 8.4 billion games since January 2013, move by move. Players now finish about three million rated games a day.",
+  "image": "screenshot.png",
+  "homepage": "https://database.lichess.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://database.lichess.org/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lichess.org open database",
+      "path": "https://database.lichess.org/"
+    }
+  ],
+  "keywords": [
+    "chess games database",
+    "lichess dataset",
+    "chess data",
+    "chess pgn download",
+    "chess puzzles dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://database.lichess.org/standard/counts.txt",
+      "path": "data/games-per-month.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "standard-games-november-2026",
+      "title": "Rated standard games, November 2026",
+      "path": "https://database.lichess.org/standard/lichess_db_standard_rated_2026-11.pgn.zst",
+      "format": "pgn",
+      "compression": "zst",
+      "description": "95 million games in PGN format, about 31 GB compressed. One such file per month since January 2013."
+    },
+    {
+      "name": "puzzles",
+      "title": "Chess puzzles",
+      "path": "https://database.lichess.org/lichess_db_puzzle.csv.zst",
+      "format": "csv",
+      "compression": "zst",
+      "description": "Lichess puzzles with rating, themes and popularity."
+    },
+    {
+      "name": "games-per-month",
+      "title": "Rated games per month",
+      "path": "data/games-per-month.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Rated standard games on Lichess in each month, from Lichess's own counts file. Snapshot of 22 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "First day of the month"
+          },
+          {
+            "name": "rated_games",
+            "type": "integer",
+            "description": "Rated standard games played in the month"
+          },
+          {
+            "name": "rated_games_millions",
+            "type": "number",
+            "description": "The same, in millions"
+          },
+          {
+            "name": "rated_games_per_day",
+            "type": "integer",
+            "description": "Rated games divided by days in the month"
+          }
+        ],
+        "primaryKey": "month"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "games-per-month",
+      "title": "Games on Lichess doubled in the pandemic, from 44 million a month to over 90 million",
+      "description": "Rated games played on Lichess each month, in millions. The count went from 44 million in February 2020 to 76 million that May and 100 million by March 2021. It peaked at 108 million in March 2023 and was still 95 million in November 2026.",
+      "resourceName": "games-per-month",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Rated games per month (millions)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            120
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "month",
+            "y": "rated_games_millions",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "month",
+            "y": "rated_games_millions",
+            "stroke": "#111827"
+          },
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "month": "2020-03-01"
+              }
+            ],
+            "x": "month",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2020-03-01",
+                "v": 114,
+                "label": "March 2020: first lockdowns"
+              }
+            ],
+            "x": "month",
+            "y": "v",
+            "text": "label",
+            "dx": -6,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2023-03-01",
+                "v": 108.2,
+                "label": "Peak, March 2023: 108 million"
+              }
+            ],
+            "x": "month",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": -6,
+            "textAnchor": "start"
+          }
+        ],
+        "dateFields": [
+          "month"
+        ]
+      }
+    }
+  ]
+}

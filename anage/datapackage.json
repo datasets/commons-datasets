@@ -1,0 +1,265 @@
+{
+  "name": "anage",
+  "title": "AnAge: how long animals live, and how they age",
+  "description": "Growth, reproduction and lifespan for 4,645 species, from house mice to whales, with a maximum lifespan for about 4,100 of them. The longest-lived animals with accepted records include a clam that reached 507 and a shark put at 392.",
+  "image": "screenshot.png",
+  "homepage": "https://genomics.senescence.info/species/",
+  "licenses": [
+    {
+      "name": "CC-BY-3.0",
+      "title": "Creative Commons Attribution 3.0",
+      "path": "https://genomics.senescence.info/legal.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AnAge, Human Ageing Genomic Resources",
+      "path": "https://genomics.senescence.info/species/"
+    }
+  ],
+  "keywords": [
+    "animal lifespan dataset",
+    "animal longevity",
+    "maximum lifespan by species",
+    "oldest animals",
+    "life history traits",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://genomics.senescence.info/species/dataset.zip",
+      "path": "data/anage.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "species-records",
+      "title": "AnAge species records",
+      "path": "data/anage.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per species, AnAge build 15 (July 2023): 4,645 species with taxonomy, maximum recorded lifespan and life-history traits. Column names tidied; the reference lists, growth rate, birth interval, weaning weight and mortality columns are left out and remain in the source file.",
+      "schema": {
+        "fields": [
+          {
+            "name": "hagrid",
+            "type": "string",
+            "description": "AnAge record number"
+          },
+          {
+            "name": "kingdom",
+            "type": "string",
+            "description": "Kingdom"
+          },
+          {
+            "name": "phylum",
+            "type": "string",
+            "description": "Phylum"
+          },
+          {
+            "name": "class",
+            "type": "string",
+            "description": "Class"
+          },
+          {
+            "name": "order",
+            "type": "string",
+            "description": "Order"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Family"
+          },
+          {
+            "name": "genus",
+            "type": "string",
+            "description": "Genus"
+          },
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Species"
+          },
+          {
+            "name": "common_name",
+            "type": "string",
+            "description": "Common name in English"
+          },
+          {
+            "name": "maximum_longevity_years",
+            "type": "number",
+            "description": "Longest recorded or estimated lifespan, in years"
+          },
+          {
+            "name": "specimen_origin",
+            "type": "string",
+            "description": "Whether the record animal was wild, in captivity or unknown"
+          },
+          {
+            "name": "sample_size",
+            "type": "string",
+            "description": "AnAge grade for how many animals the record rests on"
+          },
+          {
+            "name": "data_quality",
+            "type": "string",
+            "description": "AnAge grade for the record: low (no established maximum), questionable, acceptable or high"
+          },
+          {
+            "name": "female_maturity_days",
+            "type": "number",
+            "description": "Age at sexual maturity, females, days"
+          },
+          {
+            "name": "male_maturity_days",
+            "type": "number",
+            "description": "Age at sexual maturity, males, days"
+          },
+          {
+            "name": "gestation_incubation_days",
+            "type": "number",
+            "description": "Gestation or incubation, days"
+          },
+          {
+            "name": "weaning_days",
+            "type": "number",
+            "description": "Age at weaning, days"
+          },
+          {
+            "name": "litter_clutch_size",
+            "type": "number",
+            "description": "Young per litter or eggs per clutch"
+          },
+          {
+            "name": "litters_clutches_per_year",
+            "type": "number",
+            "description": "Litters or clutches a year"
+          },
+          {
+            "name": "birth_weight_g",
+            "type": "number",
+            "description": "Birth weight, grams"
+          },
+          {
+            "name": "adult_weight_g",
+            "type": "number",
+            "description": "Adult weight, grams"
+          },
+          {
+            "name": "metabolic_rate_w",
+            "type": "number",
+            "description": "Metabolic rate, watts"
+          },
+          {
+            "name": "body_mass_g",
+            "type": "number",
+            "description": "Body mass at which metabolic rate was measured, grams"
+          },
+          {
+            "name": "temperature_k",
+            "type": "number",
+            "description": "Body temperature, kelvin"
+          }
+        ],
+        "primaryKey": "hagrid"
+      }
+    },
+    {
+      "name": "longest-lived-animals",
+      "title": "Maximum lifespan of 15 animals",
+      "path": "data/longest-lived-animals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "A selection of long-lived and familiar animals from the main table, for the chart.",
+      "schema": {
+        "fields": [
+          {
+            "name": "animal",
+            "type": "string",
+            "description": "Common name"
+          },
+          {
+            "name": "maximum_longevity_years",
+            "type": "number",
+            "description": "Maximum lifespan in years"
+          },
+          {
+            "name": "data_quality",
+            "type": "string",
+            "description": "AnAge grade for the record"
+          }
+        ],
+        "primaryKey": "animal"
+      }
+    },
+    {
+      "name": "anage-build-15",
+      "title": "AnAge build 15 (original)",
+      "path": "https://genomics.senescence.info/species/dataset.zip",
+      "format": "zip",
+      "description": "The full tab-separated file from the source (169 KB)."
+    }
+  ],
+  "views": [
+    {
+      "name": "longest-lived",
+      "title": "A clam can live 500 years, a Greenland shark almost 400",
+      "description": "Longest accepted lifespan in AnAge for a selection of 15 animals. The ocean quahog leads at 507 years, then the Greenland shark at 392, give or take 120. A bowhead whale is put at 211. The human record is 122.5 years; a house mouse manages four.",
+      "resourceName": "longest-lived-animals",
+      "specType": "plot",
+      "spec": {
+        "height": 440,
+        "marginLeft": 190,
+        "x": {
+          "label": "Maximum lifespan (years)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            560
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "maximum_longevity_years",
+            "y": "animal",
+            "fill": "#b6bcc6",
+            "sort": "maximum_longevity_years"
+          },
+          {
+            "type": "barX",
+            "x": "maximum_longevity_years",
+            "y": "animal",
+            "fill": "#111827",
+            "filter": {
+              "field": "animal",
+              "eq": "Human"
+            }
+          },
+          {
+            "type": "text",
+            "x": "maximum_longevity_years",
+            "y": "animal",
+            "text": "maximum_longevity_years",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

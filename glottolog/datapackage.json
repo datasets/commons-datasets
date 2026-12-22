@@ -1,0 +1,197 @@
+{
+  "name": "glottolog",
+  "title": "Glottolog: the catalogue of the world's languages",
+  "description": "The world's languages, more than 8,000 of them, with family, location and how endangered each one is. Of the 7,850 with a status, only a third are safe and one in eight is extinct.",
+  "image": "screenshot.png",
+  "homepage": "https://glottolog.org/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Glottolog 5.4, Max Planck Institute for Evolutionary Anthropology",
+      "path": "https://glottolog.org/"
+    }
+  ],
+  "keywords": [
+    "list of languages",
+    "endangered languages data",
+    "language families",
+    "languages of the world dataset",
+    "extinct languages",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://github.com/glottolog/glottolog-cldf (cldf/languages.csv, values.csv, codes.csv, Glottolog 5.4)",
+      "path": "data/languages.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "languages",
+      "title": "Languages of the world",
+      "path": "data/languages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per language in Glottolog 5.4: 8,243 languages with place, family and endangerment status. Leaves out dialects, families and 380 \"bookkeeping\" entries for supposed languages that Glottolog no longer accepts as real.",
+      "schema": {
+        "fields": [
+          {
+            "name": "glottocode",
+            "type": "string",
+            "description": "Glottolog identifier"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Language name"
+          },
+          {
+            "name": "iso_639_3",
+            "type": "string",
+            "description": "ISO 639-3 code, where there is one"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Kind of language, such as spoken first language, sign language or pidgin"
+          },
+          {
+            "name": "macroarea",
+            "type": "string",
+            "description": "Part of the world; more than one is separated by semicolons"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of a central point"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of a central point"
+          },
+          {
+            "name": "countries",
+            "type": "string",
+            "description": "ISO 3166 two-letter country codes, separated by semicolons"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Top-level language family; empty for isolates. Sign languages, pidgins, unclassifiable languages and similar carry a group label, not a true family"
+          },
+          {
+            "name": "endangerment_status",
+            "type": "string",
+            "description": "Agglomerated Endangerment Status, from not endangered to extinct; empty if Glottolog gives none"
+          }
+        ],
+        "primaryKey": "glottocode"
+      }
+    },
+    {
+      "name": "languages-by-endangerment",
+      "title": "Languages by endangerment status",
+      "path": "data/languages-by-endangerment.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Spoken first languages and sign languages by status: the same scope and totals as Glottolog's own GlottoScope table.",
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Order from safest to extinct"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Endangerment status"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Number of languages"
+          },
+          {
+            "name": "share_percent",
+            "type": "number",
+            "description": "Share of all languages with a status, percent"
+          }
+        ],
+        "primaryKey": "status"
+      }
+    },
+    {
+      "name": "glottolog-cldf",
+      "title": "Glottolog in CLDF format",
+      "path": "https://github.com/glottolog/glottolog-cldf/tree/master/cldf",
+      "format": "html",
+      "description": "The full release: languages, dialects, families and codes as CSV tables, references as BibTeX."
+    }
+  ],
+  "views": [
+    {
+      "name": "endangerment",
+      "title": "Two in three of the world's languages are endangered or already extinct",
+      "description": "Languages by how endangered they are, out of 7,850 spoken and signed languages with a status in Glottolog. About 2,700 are not endangered. Some 1,800 are shifting, often no longer passed on to children. Nearly 1,000 are classed as extinct, about 60 of them now being revived.",
+      "resourceName": "languages-by-endangerment",
+      "specType": "plot",
+      "spec": {
+        "height": 320,
+        "marginLeft": 130,
+        "x": {
+          "label": "Number of languages",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            3000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Not endangered",
+            "Threatened",
+            "Shifting",
+            "Moribund",
+            "Nearly extinct",
+            "Extinct"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "languages",
+            "y": "status",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "languages",
+            "y": "status",
+            "text": "languages",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

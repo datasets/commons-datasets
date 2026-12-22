@@ -1,0 +1,138 @@
+{
+  "name": "iris",
+  "title": "Iris: the classic flower measurements dataset",
+  "description": "Petal and sepal measurements of 150 iris flowers from three species, the best-known practice dataset in statistics. Petal size alone separates one species completely from the other two.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/53/iris",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://archive.ics.uci.edu/dataset/53/iris"
+    }
+  ],
+  "sources": [
+    {
+      "title": "R. A. Fisher (1936), via the UCI Machine Learning Repository",
+      "path": "https://doi.org/10.24432/C56C76"
+    }
+  ],
+  "keywords": [
+    "iris dataset",
+    "iris dataset csv",
+    "fisher iris data",
+    "machine learning practice dataset",
+    "classification dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://archive.ics.uci.edu/static/public/53/iris.zip",
+      "path": "data/iris.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "iris-flowers",
+      "title": "Iris measurements",
+      "path": "data/iris.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per flower, 50 of each species, from the UCI file iris.data. We added column names and dropped the \"Iris-\" prefix from species. Snapshot of 22 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "sepal_length_cm",
+            "type": "number",
+            "description": "Sepal length in centimetres"
+          },
+          {
+            "name": "sepal_width_cm",
+            "type": "number",
+            "description": "Sepal width in centimetres"
+          },
+          {
+            "name": "petal_length_cm",
+            "type": "number",
+            "description": "Petal length in centimetres"
+          },
+          {
+            "name": "petal_width_cm",
+            "type": "number",
+            "description": "Petal width in centimetres"
+          },
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Setosa, Versicolor or Virginica"
+          }
+        ]
+      }
+    },
+    {
+      "name": "iris-uci",
+      "title": "Original UCI files",
+      "path": "https://archive.ics.uci.edu/static/public/53/iris.zip",
+      "format": "zip",
+      "description": "The files as UCI serves them, with the notes file (4 KB)."
+    }
+  ],
+  "views": [
+    {
+      "name": "petals",
+      "title": "No setosa petal is longer than 2 cm; the other two species start at 3 cm",
+      "description": "Each dot is one flower, by petal length and width, coloured by species. Setosa petals run from 1.0 to 1.9 cm long, so they sit apart. Versicolor (3.0 to 5.1 cm) and virginica (4.5 to 6.9 cm) overlap, which is what makes the dataset a useful test. Some dots sit on top of each other.",
+      "resourceName": "iris-flowers",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 56,
+        "x": {
+          "label": "Petal length (cm)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            7
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Petal width (cm)",
+          "tickFormat": ".1f",
+          "domain": [
+            0,
+            2.6
+          ]
+        },
+        "color": {
+          "legend": true,
+          "range": [
+            "#111827",
+            "#8b929d",
+            "#E17C05"
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "petal_length_cm",
+            "y": "petal_width_cm",
+            "stroke": "species",
+            "fill": "species",
+            "fillOpacity": 0.5,
+            "r": 3.5
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "name": "palmer-penguins",
+  "title": "Palmer Penguins: body measurements of three Antarctic species",
+  "description": "Flipper, bill and weight measurements of 344 penguins of three species near Palmer Station, Antarctica. Gentoos stand apart: they average 5.1 kg against 3.7 kg for the other two.",
+  "image": "screenshot.png",
+  "homepage": "https://allisonhorst.github.io/palmerpenguins/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://allisonhorst.github.io/palmerpenguins/LICENSE.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Horst, Hill and Gorman, palmerpenguins R package",
+      "path": "https://allisonhorst.github.io/palmerpenguins/"
+    },
+    {
+      "title": "Gorman, Williams and Fraser (2014), PLOS ONE",
+      "path": "https://doi.org/10.1371/journal.pone.0090081"
+    }
+  ],
+  "keywords": [
+    "palmer penguins dataset",
+    "penguins dataset csv",
+    "iris dataset alternative",
+    "machine learning practice data",
+    "antarctic penguins",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv",
+      "path": "data/penguins.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "penguins",
+      "title": "Penguin measurements",
+      "path": "data/penguins.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per penguin, 344 in all, measured in 2007, 2008 and 2009. Snapshot of the package file on 22 Dec 2026; missing values are empty.",
+      "schema": {
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Adelie, Chinstrap or Gentoo"
+          },
+          {
+            "name": "island",
+            "type": "string",
+            "description": "Island in the Palmer Archipelago: Biscoe, Dream or Torgersen"
+          },
+          {
+            "name": "bill_length_mm",
+            "type": "number",
+            "description": "Bill length in millimetres"
+          },
+          {
+            "name": "bill_depth_mm",
+            "type": "number",
+            "description": "Bill depth in millimetres"
+          },
+          {
+            "name": "flipper_length_mm",
+            "type": "integer",
+            "description": "Flipper length in millimetres"
+          },
+          {
+            "name": "body_mass_g",
+            "type": "integer",
+            "description": "Body mass in grams"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "male or female; empty if not known"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Study year"
+          }
+        ]
+      }
+    },
+    {
+      "name": "penguins-raw",
+      "title": "Raw study data",
+      "path": "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins_raw.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The original records, with nesting dates and blood isotope values, at the source."
+    }
+  ],
+  "views": [
+    {
+      "name": "flipper-weight",
+      "title": "Gentoo penguins weigh a third more than Adelies and Chinstraps",
+      "description": "Each dot is one penguin, by flipper length and body mass, coloured by species. Gentoos average about 5,100 g, with 217 mm flippers. Adelies and Chinstraps both average about 3,700 g and overlap so much that size alone can't separate them. Bill length mostly can.",
+      "resourceName": "penguins",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 64,
+        "x": {
+          "label": "Flipper length (mm)",
+          "tickFormat": "d",
+          "domain": [
+            170,
+            235
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Body mass (g)",
+          "tickFormat": ",d",
+          "domain": [
+            2500,
+            6500
+          ]
+        },
+        "color": {
+          "legend": true,
+          "range": [
+            "#8b929d",
+            "#E17C05",
+            "#111827"
+          ]
+        },
+        "filter": {
+          "field": "body_mass_g",
+          "notNull": true
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "flipper_length_mm",
+            "y": "body_mass_g",
+            "stroke": "species",
+            "fill": "species",
+            "fillOpacity": 0.5,
+            "r": 3.5
+          }
+        ]
+      }
+    }
+  ]
+}

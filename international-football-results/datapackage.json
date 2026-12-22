@@ -1,0 +1,245 @@
+{
+  "name": "international-football-results",
+  "title": "International football results: 50,000 men's matches since 1872",
+  "description": "Scores of 50,000 men's international football matches, from Scotland 0–0 England in 1872 to November 2026. Teams scored four goals a match between them in the 1950s; today it is under three.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/martj42/international_results",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://github.com/martj42/international_results/blob/master/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mart Jürisoo, international_results on GitHub",
+      "path": "https://github.com/martj42/international_results"
+    }
+  ],
+  "keywords": [
+    "international football results",
+    "football results dataset",
+    "world cup results",
+    "soccer match data",
+    "football scores history",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://raw.githubusercontent.com/martj42/international_results/master/results.csv",
+      "path": "data/results.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "results",
+      "title": "Match results",
+      "path": "data/results.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every match in the source file with a final score, 30 Nov 1872 to 17 Nov 2026: 50,093 rows. Snapshot of 22 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the match"
+          },
+          {
+            "name": "home_team",
+            "type": "string",
+            "description": "Home team, in most cases under its current name"
+          },
+          {
+            "name": "away_team",
+            "type": "string",
+            "description": "Away team, in most cases under its current name"
+          },
+          {
+            "name": "home_score",
+            "type": "integer",
+            "description": "Home goals, including extra time but not penalty shoot-outs"
+          },
+          {
+            "name": "away_score",
+            "type": "integer",
+            "description": "Away goals, including extra time but not penalty shoot-outs"
+          },
+          {
+            "name": "tournament",
+            "type": "string",
+            "description": "Competition, or Friendly"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City where the match was played"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country where it was played, under its name at the time"
+          },
+          {
+            "name": "neutral",
+            "type": "boolean",
+            "description": "True if played at a neutral venue"
+          }
+        ]
+      }
+    },
+    {
+      "name": "goals-per-match-by-year",
+      "title": "Goals per match by year",
+      "path": "data/goals-per-match-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Matches, goals and average goals per match in each calendar year, summed from the results file.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year"
+          },
+          {
+            "name": "matches",
+            "type": "integer",
+            "description": "Matches played"
+          },
+          {
+            "name": "goals",
+            "type": "integer",
+            "description": "Goals scored by both teams"
+          },
+          {
+            "name": "goals_per_match",
+            "type": "number",
+            "description": "Goals divided by matches"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "shootouts",
+      "title": "Penalty shoot-outs",
+      "path": "https://raw.githubusercontent.com/martj42/international_results/master/shootouts.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Winner of each penalty shoot-out, at the source."
+    },
+    {
+      "name": "goalscorers",
+      "title": "Goalscorers",
+      "path": "https://raw.githubusercontent.com/martj42/international_results/master/goalscorers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Who scored in about a third of cases, with own goals and penalties marked, at the source."
+    }
+  ],
+  "views": [
+    {
+      "name": "goals-per-match",
+      "title": "International football went from four goals a match in the 1950s to under three",
+      "description": "Average goals per match, both teams together, in men's internationals each year since 1946. The 1950s averaged 4.0. Scoring fell to a low of 2.2 in 1988, and since 1980 only one year, 2001, has topped three goals a match. The 2020s so far average 2.7.",
+      "resourceName": "goals-per-match-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Goals per match",
+          "tickFormat": ".1f",
+          "domain": [
+            0,
+            5.5
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "goals_per_match",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "goals_per_match",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1954,
+                "v": 4.333,
+                "label": "1950s average: 4.0"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 14,
+            "dy": -16,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1988,
+                "v": 2.217,
+                "label": "1988 low: 2.2"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": 22,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2026,
+                "v": 2.899,
+                "label": "2026 so far: 2.9"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ],
+        "filter": {
+          "field": "year",
+          "gte": 1946
+        }
+      }
+    }
+  ]
+}
