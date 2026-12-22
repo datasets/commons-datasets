@@ -1,0 +1,171 @@
+{
+  "name": "agribalyse",
+  "title": "AGRIBALYSE: the footprint of 2,451 foods, from farm to plate",
+  "description": "France's public database of what food costs the environment, version 3.2. A kilo of beef burger accounts for 45 kg of CO2 equivalent and a kilo of cooked lentils for half a kilo.",
+  "image": "screenshot.png",
+  "homepage": "https://agribalyse.ademe.fr/",
+  "licenses": [
+    {
+      "name": "etalab-2.0",
+      "title": "Licence Ouverte 2.0",
+      "path": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ADEME and INRAE, AGRIBALYSE 3.2 food summary",
+      "path": "https://data.ademe.fr/datasets/agribalyse-31-synthese"
+    }
+  ],
+  "keywords": [
+    "food carbon footprint dataset",
+    "carbon footprint of food",
+    "AGRIBALYSE",
+    "food environmental impact",
+    "food life cycle data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/shxqzuee9i461wn9lmdsbnvr/lines?size=10000&format=csv",
+      "path": "data/foods.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "foods",
+      "title": "Footprint of every food",
+      "path": "data/foods.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "2,451 foods sold in France with greenhouse gases, land use, water use and a combined score, per kilogram of product. Version 3.2.",
+      "schema": {
+        "fields": [
+          {
+            "name": "agribalyse_code",
+            "type": "string",
+            "description": "AGRIBALYSE food code; use this as the key, as a few English names repeat"
+          },
+          {
+            "name": "food",
+            "type": "string",
+            "description": "Food, in English"
+          },
+          {
+            "name": "food_french",
+            "type": "string",
+            "description": "Food, in French"
+          },
+          {
+            "name": "food_group",
+            "type": "string",
+            "description": "Food group, translated from French"
+          },
+          {
+            "name": "kg_co2e_per_kg",
+            "type": "number",
+            "description": "Greenhouse gases, in kilograms of CO2 equivalent per kilogram of product"
+          },
+          {
+            "name": "land_use_points_per_kg",
+            "type": "number",
+            "description": "Land use, in points per kilogram; higher means more land or poorer soil"
+          },
+          {
+            "name": "water_m3_deprived_per_kg",
+            "type": "number",
+            "description": "Water used, in cubic metres per kilogram, weighted by local scarcity"
+          },
+          {
+            "name": "single_score_mpt_per_kg",
+            "type": "number",
+            "description": "European Union single score of 16 impacts, in millipoints per kilogram"
+          }
+        ],
+        "primaryKey": "agribalyse_code"
+      }
+    },
+    {
+      "name": "familiar-foods",
+      "title": "Familiar foods",
+      "path": "data/familiar-foods.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 18 foods on the chart, picked by us from the full table.",
+      "schema": {
+        "fields": [
+          {
+            "name": "food",
+            "type": "string",
+            "description": "Short name"
+          },
+          {
+            "name": "source_name",
+            "type": "string",
+            "description": "Name in AGRIBALYSE"
+          },
+          {
+            "name": "kg_co2e_per_kg",
+            "type": "number",
+            "description": "Greenhouse gases, in kilograms of CO2 equivalent per kilogram of product"
+          }
+        ],
+        "primaryKey": "food"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "familiar-foods",
+      "title": "A kilo of beef burger has nearly 100 times the climate footprint of a kilo of cooked lentils",
+      "description": "Greenhouse gases per kilogram of food in France, in kilograms of CO2 equivalent, for 18 familiar foods. It covers farming, processing, packaging, transport, shops and cooking, but not the trip home from the shop. AGRIBALYSE 3.2.",
+      "resourceName": "familiar-foods",
+      "specType": "plot",
+      "spec": {
+        "height": 500,
+        "marginLeft": 130,
+        "x": {
+          "label": "kg of CO2 equivalent per kg of food",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            58
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "kg_co2e_per_kg",
+            "y": "food",
+            "fill": "#111827",
+            "sort": {
+              "y": "x",
+              "reverse": true
+            }
+          },
+          {
+            "type": "text",
+            "x": "kg_co2e_per_kg",
+            "y": "food",
+            "text": "kg_co2e_per_kg",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
