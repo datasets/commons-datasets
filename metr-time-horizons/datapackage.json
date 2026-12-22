@@ -1,0 +1,278 @@
+{
+  "name": "metr-time-horizons",
+  "title": "METR time horizons: how long a task AI can do",
+  "description": "How long a software task, measured by the time it takes a human expert, each leading AI model has an even chance of finishing. It went from four minutes in March 2023 to about 12 hours in February 2026.",
+  "image": "screenshot.png",
+  "homepage": "https://metr.org/time-horizons/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "METR, Task-Completion Time Horizons of Frontier AI Models",
+      "path": "https://metr.org/time-horizons/"
+    }
+  ],
+  "keywords": [
+    "METR time horizons",
+    "AI progress data",
+    "AI task length",
+    "AI benchmark dataset",
+    "LLM capabilities over time",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://metr.org/assets/benchmark_results_1_1.yaml",
+      "path": "data/time-horizons.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "time-horizons",
+      "title": "Time horizon of each model",
+      "path": "data/time-horizons.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "26 AI models from GPT-2 to Claude Mythos Preview (early), with the length of task each finishes half the time and four times in five. From the Time Horizon 1.1 file, in which GPT-2, GPT-3 and GPT-3.5 are carried over from version 1.0. Snapshot of 22 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "model",
+            "type": "string",
+            "description": "AI model"
+          },
+          {
+            "name": "release_date",
+            "type": "date",
+            "description": "Date the model was released"
+          },
+          {
+            "name": "minutes_50_percent",
+            "type": "number",
+            "description": "Length of task, in minutes of human expert time, that the model finishes half the time"
+          },
+          {
+            "name": "minutes_50_low",
+            "type": "number",
+            "description": "Lower end of the 95% range for that estimate"
+          },
+          {
+            "name": "minutes_50_high",
+            "type": "number",
+            "description": "Upper end of the 95% range"
+          },
+          {
+            "name": "minutes_80_percent",
+            "type": "number",
+            "description": "Length of task, in minutes of human expert time, that the model finishes 80% of the time"
+          },
+          {
+            "name": "minutes_80_low",
+            "type": "number",
+            "description": "Lower end of the 95% range for that estimate"
+          },
+          {
+            "name": "minutes_80_high",
+            "type": "number",
+            "description": "Upper end of the 95% range"
+          },
+          {
+            "name": "hours_50_percent",
+            "type": "number",
+            "description": "The half-the-time figure in hours"
+          },
+          {
+            "name": "record_when_released",
+            "type": "boolean",
+            "description": "True if METR marks the model as the best measured up to its release"
+          },
+          {
+            "name": "within_reliable_range",
+            "type": "boolean",
+            "description": "False if the half-the-time figure is above 16 hours, where METR says its tasks cannot measure reliably"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "task-length",
+      "title": "AI had an even chance at a 4-minute task in March 2023, and a 12-hour one by February 2026",
+      "description": "Each dot is an AI model, placed by release date and by the length of software task it finishes half the time. Length is how long the task takes a human expert. The grey dot, an early Claude Mythos Preview, is above 16 hours, where METR says its tasks can't measure reliably. The estimates are rough: for Claude Opus 4.6 the 95% range runs from 5 to 61 hours.",
+      "resourceName": "time-horizons",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 60,
+        "dateFields": [
+          "release_date"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Length of task finished half the time (hours)",
+          "tickFormat": ",d",
+          "domain": [
+            -0.4,
+            19
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "release_date",
+            "y": "hours_50_percent",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 4,
+            "filter": {
+              "field": "within_reliable_range",
+              "eq": "true"
+            }
+          },
+          {
+            "type": "dot",
+            "x": "release_date",
+            "y": "hours_50_percent",
+            "fill": "#8b929d",
+            "stroke": "#8b929d",
+            "r": 4,
+            "filter": {
+              "field": "within_reliable_range",
+              "eq": "false"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2023-03-14",
+                "v": 0.07,
+                "label": "GPT-4: 4 minutes"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2025-04-16",
+                "v": 2,
+                "label": "o3: 2 hours"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": -10,
+            "dy": -6,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2025-08-07",
+                "v": 3.38,
+                "label": "GPT-5: 3.4 hours"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": -10,
+            "dy": -6,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2026-02-05",
+                "v": 11.98,
+                "label": "Claude Opus 4.6: 12 hours"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": -10,
+            "dy": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2026-04-07",
+                "v": 17.41,
+                "label": "Claude Mythos Preview (early): 17 hours"
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": -10,
+            "dy": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2018-10-01",
+                "v": 0,
+                "label": " "
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": 0,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "release_date": "2026-08-01",
+                "v": 0,
+                "label": " "
+              }
+            ],
+            "x": "release_date",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": 0,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

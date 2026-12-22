@@ -1,0 +1,146 @@
+country,continent,dates,percent_of_all
+USA,North America,56159,32.29
+United Kingdom,Europe,24639,14.16
+Canada,North America,8208,4.72
+France,Europe,7012,4.03
+Norway,Europe,6475,3.72
+Ireland,Europe,6234,3.58
+Germany,Europe,5025,2.89
+China,Asia,4333,2.49
+Spain,Europe,4267,2.45
+Australia,Australia,3624,2.08
+Greece,Europe,2115,1.22
+Italy,Europe,2075,1.19
+Turkey,Asia,2001,1.15
+South Africa,Africa,1841,1.06
+Russian Federation,Asia,1817,1.04
+Poland,Europe,1721,0.99
+Denmark,Europe,1709,0.98
+Peru,South America,1630,0.94
+Chile,South America,1615,0.93
+Finland,Europe,1474,0.85
+Japan,Asia,1433,0.82
+Sweden,Europe,1399,0.8
+Egypt,Africa,1373,0.79
+Netherlands,Europe,1296,0.75
+Brazil,South America,1126,0.65
+Syria,Asia,1106,0.64
+Hungary,Europe,1058,0.61
+Belgium,Europe,1002,0.58
+Switzerland,Europe,995,0.57
+Portugal,Europe,852,0.49
+Argentina,South America,826,0.47
+Austria,Europe,777,0.45
+Romania,Europe,735,0.42
+Iran,Asia,728,0.42
+Bulgaria,Europe,706,0.41
+Ukraine,Europe,688,0.4
+Belize,Central America,665,0.38
+Cameroon,Africa,638,0.37
+Czechia,Europe,624,0.36
+Jordan,Asia,596,0.34
+Israel,Asia,582,0.33
+Sudan,Africa,523,0.3
+Bolivia,South America,479,0.28
+Nigeria,Africa,456,0.26
+Serbia,Europe,435,0.25
+Slovenia,Europe,418,0.24
+Ecuador,South America,405,0.23
+Mali,Africa,401,0.23
+Algeria,Africa,386,0.22
+Croatia,Europe,368,0.21
+Niger,Africa,364,0.21
+Democratic Republic of the Congo,Africa,281,0.16
+Mauritania,Africa,280,0.16
+Guatemala,Central America,277,0.16
+Slovakia,Europe,263,0.15
+Congo,Africa,235,0.14
+Gabon,Africa,234,0.13
+Mexico,Central America,220,0.13
+Iraq,Asia,219,0.13
+Morocco,Africa,212,0.12
+Libya,Africa,202,0.12
+Lesotho,Africa,181,0.1
+Cyprus,Europe,177,0.1
+Ghana,Africa,172,0.1
+Colombia,South America,170,0.1
+Palestine,Asia,166,0.1
+Botswana,Africa,150,0.09
+Central African Republic,Africa,149,0.09
+Senegal,Africa,148,0.09
+Namibia,Africa,144,0.08
+Thailand,Asia,139,0.08
+Chad,Africa,138,0.08
+Georgia,Asia,138,0.08
+Oman,Asia,121,0.07
+BurkinaFaso,Africa,96,0.06
+Moldova,Europe,94,0.05
+Tunisia,Africa,91,0.05
+Armenia,Asia,89,0.05
+Bosnia and Herzegovina,Europe,89,0.05
+Mozambique,Africa,89,0.05
+Tanzania,Africa,89,0.05
+Kenya,Africa,86,0.05
+Zimbabwe,Africa,86,0.05
+Venezuela,South America,76,0.04
+Uruguay,South America,64,0.04
+IvoryCoast,Africa,63,0.04
+Gibraltar,Europe,61,0.04
+India,Asia,57,0.03
+Eswatini,Africa,54,0.03
+Honduras,Central America,50,0.03
+Benin,Africa,47,0.03
+Latvia,Europe,46,0.03
+Montenegro,Europe,44,0.03
+Turkmenistan,Asia,38,0.02
+Luxembourg,Europe,37,0.02
+Andorra,Europe,36,0.02
+Azerbaijan,Asia,36,0.02
+Kazakhstan,Asia,32,0.02
+Malta,Europe,32,0.02
+Rwanda,Africa,31,0.02
+Togo,Africa,30,0.02
+Lebanon,Asia,28,0.02
+Lithuania,Europe,28,0.02
+Equatorial Guinea,Africa,26,0.01
+North Macedonia,Europe,24,0.01
+Uganda,Africa,24,0.01
+Angola,Africa,23,0.01
+Yemen,Asia,23,0.01
+Panama,South America,22,0.01
+Albania,Europe,21,0.01
+Estonia,Europe,21,0.01
+Spain,Africa,20,0.01
+Burundi,Africa,18,0.01
+Channel Isles,Europe,18,0.01
+Pakistan,Asia,18,0.01
+Guyana,South America,16,0.01
+Saudi Arabia,Asia,16,0.01
+Liechtenstein,Europe,11,0.01
+United Arab Emirates,Asia,11,0.01
+French Guiana,South America,10,0.01
+Ethiopia,Africa,9,0.01
+Liberia,Africa,9,0.01
+Not recorded,South America,9,0.01
+Iceland,Europe,7,0.0
+Mongolia,Asia,7,0.0
+Not recorded,Africa,7,0.0
+SierraLeone,Africa,6,0.0
+Bahrain,Asia,5,0.0
+El Salvador,Central America,5,0.0
+Guinea,Africa,5,0.0
+Not recorded,Asia,4,0.0
+Kosovo,Europe,3,0.0
+North Sea,Europe,3,0.0
+Western Sahara,Africa,3,0.0
+Belarus,Europe,2,0.0
+Taiwan,Asia,2,0.0
+Gambia,Africa,1,0.0
+Paraguay,South America,1,0.0
+Portugal,Africa,1,0.0
+Qatar,Asia,1,0.0
+Somalia,Africa,1,0.0
+South Korea,Asia,1,0.0
+Suriname,South America,1,0.0
+Ukraine,Asia,1,0.0
+Uzbekistan,Asia,1,0.0

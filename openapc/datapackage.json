@@ -1,0 +1,272 @@
+{
+  "name": "openapc",
+  "title": "OpenAPC: what universities pay to publish open access",
+  "description": "What 490 universities, research institutes and funders paid, article by article, to make 274,000 papers free to read. The average fee in open access journals rose from €1,700 in 2020 to €2,600 in 2025.",
+  "image": "screenshot.png",
+  "homepage": "https://openapc.net/",
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License 1.0",
+      "path": "https://github.com/OpenAPC/openapc-de"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAPC, Bielefeld University Library",
+      "path": "https://openapc.net/"
+    }
+  ],
+  "keywords": [
+    "article processing charges data",
+    "open access costs",
+    "APC dataset",
+    "scientific publishing costs",
+    "OpenAPC",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://raw.githubusercontent.com/OpenAPC/openapc-de/master/data/apc_de.csv",
+      "path": "data/fees-by-year.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "fees-by-year",
+      "title": "Fees by year",
+      "path": "data/fees-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Articles, average and median fee and total paid each year, for open access and subscription journals.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of payment"
+          },
+          {
+            "name": "journal_type",
+            "type": "string",
+            "description": "Open access journal, or Subscription journal (which charges to free single articles)"
+          },
+          {
+            "name": "articles",
+            "type": "integer",
+            "description": "Articles paid for"
+          },
+          {
+            "name": "average_fee_eur",
+            "type": "integer",
+            "description": "Average fee per article in euros"
+          },
+          {
+            "name": "median_fee_eur",
+            "type": "integer",
+            "description": "Fee of the middle article in euros"
+          },
+          {
+            "name": "total_paid_eur",
+            "type": "integer",
+            "description": "Total paid in euros"
+          },
+          {
+            "name": "institutions",
+            "type": "integer",
+            "description": "Institutions reporting"
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "journal_type"
+        ]
+      }
+    },
+    {
+      "name": "fees-by-publisher",
+      "title": "Fees by publisher",
+      "path": "data/fees-by-publisher.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Articles and fees for each publisher and type of journal with at least 100 articles, all years together.",
+      "schema": {
+        "fields": [
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "Publisher"
+          },
+          {
+            "name": "journal_type",
+            "type": "string",
+            "description": "Open access journal, or Subscription journal"
+          },
+          {
+            "name": "articles",
+            "type": "integer",
+            "description": "Articles paid for"
+          },
+          {
+            "name": "average_fee_eur",
+            "type": "integer",
+            "description": "Average fee per article in euros"
+          },
+          {
+            "name": "median_fee_eur",
+            "type": "integer",
+            "description": "Fee of the middle article in euros"
+          },
+          {
+            "name": "total_paid_eur",
+            "type": "integer",
+            "description": "Total paid in euros"
+          }
+        ],
+        "primaryKey": [
+          "publisher",
+          "journal_type"
+        ]
+      }
+    },
+    {
+      "name": "all-payments",
+      "title": "Every payment",
+      "path": "https://raw.githubusercontent.com/OpenAPC/openapc-de/master/data/apc_de.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per article: institution, year, euros, DOI, publisher and journal. 68 MB, at the source."
+    }
+  ],
+  "views": [
+    {
+      "name": "average-fee",
+      "title": "The average fee in open access journals rose from €1,700 in 2020 to €2,600 in 2025",
+      "description": "Average paid per article, in euros, not adjusted for inflation. Black is journals that are free to read throughout. Grey is subscription journals that charge to free a single article; their average rose from €2,500 to €3,300 over the same years. 2025 is still being reported.",
+      "resourceName": "fees-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "filter": [
+          {
+            "field": "year",
+            "gte": 2014
+          },
+          {
+            "field": "year",
+            "lte": 2025
+          }
+        ],
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Average fee per article (euros)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            3600
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "average_fee_eur",
+            "stroke": "#111827",
+            "filter": {
+              "field": "journal_type",
+              "eq": "Open access journal"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "average_fee_eur",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "journal_type",
+              "eq": "Subscription journal"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2017,
+                "v": 2528,
+                "label": "Subscription journals"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2017,
+                "v": 1700,
+                "label": "Open access journals"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": 22,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 3330,
+                "label": "€3,300"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 2572,
+                "label": "€2,600"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": 20,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

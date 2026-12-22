@@ -1,0 +1,232 @@
+{
+  "name": "offshore-leaks",
+  "title": "ICIJ Offshore Leaks: 810,000 offshore companies and trusts",
+  "description": "Companies, foundations and trusts from five leaks, including the Panama and Pandora Papers, with the people and addresses linked to them. More of them were set up in 2000 than in any other year.",
+  "image": "screenshot.png",
+  "homepage": "https://offshoreleaks.icij.org/",
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License 1.0",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+      "name": "CC-BY-SA-3.0",
+      "title": "Creative Commons Attribution-ShareAlike 3.0 (database contents)",
+      "path": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "International Consortium of Investigative Journalists, Offshore Leaks Database",
+      "path": "https://offshoreleaks.icij.org/"
+    }
+  ],
+  "keywords": [
+    "panama papers dataset",
+    "pandora papers data",
+    "offshore companies",
+    "ICIJ database",
+    "tax haven data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://offshoreleaks-data.icij.org/offshoreleaks/csv/full-oldb.LATEST.zip",
+      "path": "data/companies-by-year.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "companies-by-year",
+      "title": "Companies by year set up",
+      "path": "data/companies-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Companies, foundations and trusts by the year they were set up, 1970 to 2017, in total and for each leak. Counts only.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the company was set up"
+          },
+          {
+            "name": "companies",
+            "type": "integer",
+            "description": "Companies, foundations and trusts"
+          },
+          {
+            "name": "companies_thousands",
+            "type": "number",
+            "description": "The same, in thousands"
+          },
+          {
+            "name": "bahamas_leaks",
+            "type": "integer",
+            "description": "From the Bahamas Leaks"
+          },
+          {
+            "name": "offshore_leaks",
+            "type": "integer",
+            "description": "From the original Offshore Leaks"
+          },
+          {
+            "name": "panama_papers",
+            "type": "integer",
+            "description": "From the Panama Papers"
+          },
+          {
+            "name": "pandora_papers",
+            "type": "integer",
+            "description": "From the Pandora Papers"
+          },
+          {
+            "name": "paradise_papers",
+            "type": "integer",
+            "description": "From the Paradise Papers"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "companies-by-jurisdiction",
+      "title": "Companies by jurisdiction",
+      "path": "data/companies-by-jurisdiction.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of companies registered in each place, across all leaks.",
+      "schema": {
+        "fields": [
+          {
+            "name": "jurisdiction",
+            "type": "string",
+            "description": "Place whose law the company falls under"
+          },
+          {
+            "name": "companies",
+            "type": "integer",
+            "description": "Companies, foundations and trusts"
+          },
+          {
+            "name": "percent_of_all",
+            "type": "number",
+            "description": "Share of all, in percent"
+          }
+        ],
+        "primaryKey": "jurisdiction"
+      }
+    },
+    {
+      "name": "companies-by-leak",
+      "title": "Companies by leak",
+      "path": "data/companies-by-leak.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of companies from each leak and, where given, each firm or registry the files came from.",
+      "schema": {
+        "fields": [
+          {
+            "name": "leak",
+            "type": "string",
+            "description": "Leak"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Firm or registry the files came from; blank if not given"
+          },
+          {
+            "name": "companies",
+            "type": "integer",
+            "description": "Companies, foundations and trusts"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "companies-by-year",
+      "title": "45,000 of the offshore companies in the leaks were set up in 2000, more than in any other year",
+      "description": "Offshore companies, foundations and trusts in the leaks, by the year they were set up, in thousands. Numbers climbed through the 1990s, partly because the Bahamas records start then, peaked in 2000 and nearly matched that in 2007. After 2010 one of the five leaks has no records, and after 2015 others run out, so the fall at the end is not a real one.",
+      "resourceName": "companies-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Companies set up (thousands)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            50
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "companies_thousands",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "companies_thousands",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2000,
+                "v": 45.1,
+                "label": "2000: 45,000"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2007,
+                "v": 44.0,
+                "label": "2007: 44,000"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 4,
+            "dy": -12,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

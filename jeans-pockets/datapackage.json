@@ -1,0 +1,274 @@
+{
+  "name": "jeans-pockets",
+  "title": "Jeans pockets measured: women's against men's",
+  "description": "Pocket sizes from 80 pairs of jeans, men's and women's, across 20 brands. The women's front pockets are 14 cm deep on average, the men's 23 cm.",
+  "image": "screenshot.png",
+  "homepage": "https://pudding.cool/2018/08/pockets/",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License",
+      "path": "https://github.com/the-pudding/data/blob/master/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jan Diehm and Amber Thomas, The Pudding, \"Women's Pockets are Inferior\" (2018)",
+      "path": "https://pudding.cool/2018/08/pockets/"
+    },
+    {
+      "title": "Data on GitHub",
+      "path": "https://github.com/the-pudding/data/tree/master/pockets"
+    }
+  ],
+  "keywords": [
+    "women's pockets data",
+    "pocket size dataset",
+    "jeans measurements",
+    "gender dataset",
+    "fun datasets",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://raw.githubusercontent.com/the-pudding/data/master/pockets/measurements.csv",
+      "path": "data/jeans-pockets.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "measurements",
+      "title": "Every pair measured",
+      "path": "data/jeans-pockets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "80 pairs of jeans, one row each: two men's and two women's styles from each of 20 brands. Measured in 2018.",
+      "schema": {
+        "fields": [
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand"
+          },
+          {
+            "name": "made_for",
+            "type": "string",
+            "description": "men or women"
+          },
+          {
+            "name": "style",
+            "type": "string",
+            "description": "Cut of the jeans, such as skinny or straight"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the jeans"
+          },
+          {
+            "name": "fabric",
+            "type": "string",
+            "description": "Fabric on the label"
+          },
+          {
+            "name": "price_usd",
+            "type": "number",
+            "description": "Price in US dollars"
+          },
+          {
+            "name": "front_depth_cm",
+            "type": "number",
+            "description": "Front pocket, depth on the zip side in centimetres, from the top rivet to the lowest point"
+          },
+          {
+            "name": "front_depth_side_seam_cm",
+            "type": "number",
+            "description": "Front pocket, depth on the outer side in centimetres, from the top rivet to the lowest point"
+          },
+          {
+            "name": "front_rivet_drop_cm",
+            "type": "number",
+            "description": "Front pocket, drop from the top rivet to the lower one in centimetres"
+          },
+          {
+            "name": "front_width_cm",
+            "type": "number",
+            "description": "Front pocket, greatest width in centimetres"
+          },
+          {
+            "name": "front_opening_width_cm",
+            "type": "number",
+            "description": "Front pocket, least width in centimetres"
+          },
+          {
+            "name": "back_depth_cm",
+            "type": "number",
+            "description": "Back pocket, greatest depth in centimetres"
+          },
+          {
+            "name": "back_depth_shallow_cm",
+            "type": "number",
+            "description": "Back pocket, least depth in centimetres"
+          },
+          {
+            "name": "back_opening_width_cm",
+            "type": "number",
+            "description": "Back pocket, greatest width in centimetres"
+          },
+          {
+            "name": "back_narrowest_width_cm",
+            "type": "number",
+            "description": "Back pocket, least width in centimetres"
+          },
+          {
+            "name": "has_cutout",
+            "type": "boolean",
+            "description": "True if the pocket cloth appears to have a cut-out; the source does not define this column"
+          }
+        ]
+      }
+    },
+    {
+      "name": "front-pocket-depth-by-brand",
+      "title": "Front pocket depth by brand",
+      "path": "data/front-pocket-depth-by-brand.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average front pocket depth of the two women's and two men's pairs from each brand.",
+      "schema": {
+        "fields": [
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "Brand"
+          },
+          {
+            "name": "womens_cm",
+            "type": "number",
+            "description": "Women's jeans, average depth on the zip side in centimetres"
+          },
+          {
+            "name": "mens_cm",
+            "type": "number",
+            "description": "Men's jeans, average depth on the zip side in centimetres"
+          }
+        ],
+        "primaryKey": "brand"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "pocket-depth",
+      "title": "In all 20 brands, women's front pockets are shallower than men's",
+      "description": "Average front pocket depth in each brand's jeans, measured on the zip side: two women's pairs (black) and two men's (grey). The gap is widest at Levi's and Wrangler, more than 13 cm. It is narrowest at Abercrombie, 2.5 cm.",
+      "resourceName": "front-pocket-depth-by-brand",
+      "specType": "plot",
+      "spec": {
+        "height": 560,
+        "marginLeft": 130,
+        "x": {
+          "label": "Front pocket depth (cm)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            30
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Guess",
+            "Levi's",
+            "J. Crew",
+            "Ralph Lauren",
+            "Calvin Klein",
+            "Old Navy",
+            "7 for all Mankind",
+            "Gap",
+            "Lee",
+            "Tommy Hilfiger",
+            "Lucky",
+            "Uniqlo",
+            "True Religion",
+            "Arizona",
+            "Wrangler",
+            "Buckle Black",
+            "Express",
+            "H&M",
+            "American Eagle",
+            "Abercrombie"
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "y": "brand",
+            "x1": "womens_cm",
+            "x2": "mens_cm",
+            "stroke": "#b6bcc6",
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "womens_cm",
+            "y": "brand",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 5
+          },
+          {
+            "type": "dot",
+            "x": "mens_cm",
+            "y": "brand",
+            "fill": "#8b929d",
+            "stroke": "#8b929d",
+            "r": 5
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 12.0,
+                "y": "Guess",
+                "label": "Women's"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
+            "dx": -12,
+            "dy": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 24.0,
+                "y": "Guess",
+                "label": "Men's"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "label",
+            "dx": 12,
+            "dy": 0,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

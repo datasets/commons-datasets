@@ -1,0 +1,81 @@
+brand,made_for,style,name,fabric,price_usd,front_depth_cm,front_depth_side_seam_cm,front_rivet_drop_cm,front_width_cm,front_opening_width_cm,back_depth_cm,back_depth_shallow_cm,back_opening_width_cm,back_narrowest_width_cm,has_cutout
+Arizona,women,skinny,Fave Super Skinny,"78% cotton, 20% polyester, 2% spandex",42,14.5,15,6.5,16.5,13,15,12.2,13.7,12,false
+Arizona,women,straight,Perfect Boot,"78% cotton, 20% polyester, 2% spandex",42,14.5,14,6.5,16,12.5,15.5,12.2,13,11.2,false
+Ralph Lauren,women,skinny,Modern Skinny Slimming Fit,"92% cotton, 7% poly, 1% elastane",89.5,13,13.5,6.5,14.5,12,15.5,13,13.5,12.5,false
+Ralph Lauren,women,straight,Premier Straight Slimming Fit,"92% cotton, 7% poly, 1% elastane",89.5,13,13.5,6.5,14.5,12,14.5,13,13,12.2,false
+Uniqlo,women,skinny,Skinny Fit,"87% cotton, 9% polyester, 4% spandex",39.9,13,13,5.5,14,11.5,14,12,14.2,11.7,false
+Uniqlo,women,straight,High-Rise Straight,"98% cotton, 2% spandex",39.9,15.5,12,6.5,16.5,12.5,14.5,12.5,12.5,11.5,true
+Calvin Klein,women,skinny,Midrise Skinny,"98% cotton, 2% elastane",79.5,12,12,6.5,14.5,12,16.5,13.7,13,12,false
+Calvin Klein,women,straight,Straight,"85% cotton, 13% poly, 2% elastane",69.5,14,11.2,6.5,15.5,12,15,12,14,12.5,false
+Lucky,women,skinny,Ava Mid Rise Skinny,"69% cotton, 21% polyester, 8% modal, 2% elastane",99,13,14.5,6,13.5,12.7,16,12.7,14.5,12.5,false
+Lucky,women,straight,Sweet Boot,"96% cotton, 3% other fiber, 1% elastane",79.5,15,16.5,5.5,15.5,12.2,14.5,12.7,13,11,false
+Levi's,women,skinny,711 Skinny,"60% cotton, 23% viscose, 16% polyester, 1% elastane",54.5,12.5,14,6.5,15,12,14.5,11.5,12,10.5,false
+Levi's,women,straight,Classic Bootcut,"79% cotton, 19% polyester, 2% elastane",54.5,12.2,14.5,7,17,12.7,15.5,12.5,12.5,11.5,false
+Lee,women,skinny,Riders Midrise Skinny,"55% cotton, 24% rayon, 19% polyester, 2% spandex",19.94,13.7,13,6,18.5,14.5,14.5,12.5,14,12.5,false
+Lee,women,straight,Riders Midrise Straight,"81% cotton, 17% polyester, 2% spandex",19.94,13.5,13,6.2,17,14,15,12.5,14.5,12.5,false
+7 for all Mankind,women,skinny,The Ankle Skinny,"89% cottton, 9% polyester, 2% spandex",199,13,13.5,6,15,12.5,16.5,13.7,12.5,11.5,false
+7 for all Mankind,women,straight,Bootcut,"45% rayon, 30% cotton, 25% polyester",159,14,13.5,7,15,11.5,15.5,14,12.5,12,false
+True Religion,women,skinny,Stella,"55% cotton, 31% polyester, 13% lyocell, 1% elastane",179,14,11,6.2,15,12,13,10.5,11.5,9.7,true
+True Religion,women,straight,Slim Straight,"62% cotton, 21% rayon, 15% polyester, 2% elastane",249,14.5,11.7,5.7,14,11.7,14.7,12.5,13,9.5,true
+Guess,women,skinny,Power Stretch Skinny,"56% cotton, 28% modal, 14% spandex, 2% elastane",98,11.5,11.5,6,14.5,12.5,14.7,11.5,12.5,12,false
+Guess,women,straight,Tailored Mini Boot,"51% cotton, 36% rayon, 12% polyester, 1% spandex",89,12.5,12,7.5,14,11.5,14.5,11.5,13.5,13,false
+Tommy Hilfiger,women,skinny,Greenwich Skinny,"90% cotton, 8% polyester, 2% elastane",69.5,12.5,12.5,6.5,16,12,14,11.7,13,11.5,false
+Tommy Hilfiger,women,straight,Tribeca Straight,"99% cotton, 1% elastane",69.5,15,15.5,7.5,16.7,13,15.5,13,15,12.5,false
+Express,women,skinny,Skinny Midrise,"75% cotton, 24% polyester, 1% spandex",79.9,15.7,12,6.5,16,13,16.5,12.5,14,13,false
+Express,women,straight,Barely Boot Midrise,"75% cotton, 24% polyester, 1% spandex",79.9,15.5,14.2,7,15.2,12.5,15.5,12.2,15,13,false
+H&M,women,straight,Vintage Fit High Waist,"71% cotton, 19% polyester, 9% viscose, 1% elastane",49.99,14.5,13,6.5,14,12,16,13.5,13,12,false
+H&M,women,skinny,Skinny Ankle High Waist,"78% cotton, 19% polyester, 3% elastane",9.99,19,13.5,6.5,14.5,12,15,13,12.5,12,false
+Old Navy,women,boot-cut,Original Boot Cut,"86% cotton, 13% polyester, 1% spandex",29.99,12,12.5,5.5,14.5,11.5,15,12,13.5,11,false
+Old Navy,women,skinny,Original Skinny,"86% cotton, 13% polyester, 1% spandex",29.99,14.5,12.5,6,14,12,16.5,13.5,13,12,false
+J. Crew,women,straight,Vintage Straight,"90% cotton, 8% polyester, 2% elastane",125,14,14.5,6,15.5,12.5,15,13,14.5,13,false
+J. Crew,women,skinny,"8"" Tooth Pick","88% cotton, 8% polyester, 4% elastane",110,11.5,12,5.5,15,12,14.5,12,13.5,12,false
+Gap,women,boot-cut,Perfect Boot,"87% cotton, 12% polyester, 1% spandex",69.95,14,9.5,4.5,12,11,15,12,13.5,11,false
+Gap,women,skinny,True Skinny Mid-Rise,"87% cotton, 12% polyester, 1% spandex",69.95,13,12,5,12.5,11.5,15.5,12.5,13,10.5,false
+American Eagle,women,skinny,Ne(x)t Level Stretch Skinny,"71% cotton, 21% viscose, 7% polyester, 1% spandex",39.95,19,17,6.5,14,11,15,13,12.5,10.5,false
+American Eagle,women,boot-cut,Super Stretch Kick Boot,"94% cotton, 5% polyester, 1% elastane",39.95,16,15,5.5,13.5,11,15,12.5,13,11,false
+Abercrombie,women,skinny,Simone High Rise Slim,"99% cotton, 1% elastane",88,21.5,17,5.5,15.5,12.5,16,13.5,12.5,12,false
+Abercrombie,women,straight,Simone High Rise Ankle Straight,"99% cotton, 1% elastane",78,18,12,6,18.5,12.5,16,14,14,12,false
+Wrangler,women,skinny,Born Ready Skinny Jean,"78% cotton, 18% modal, 3% poly",99,14,11.5,6.5,17,13.5,15,11.7,14.5,11.7,false
+Wrangler,women,straight,Acid Wash Fringe Hem Crop,"98% cotton, 2% spandex",99,15,12.5,7.5,15,11,16,13.5,13.2,12.5,false
+Arizona,men,skinny,Skinny Fit,"72% cotton, 19% polyester, 8% rayon, 1% spandex",50,26,20.5,7.5,17,14,17,14.7,14,13,false
+Arizona,men,boot-cut,Original Bootcut,100% cotton,50,24.5,21.5,8.75,18,13.5,16,13.5,15.2,13.5,false
+Ralph Lauren,men,slim,Varick Slim Straight,100% cotton,89.5,23,23,7.5,15.5,14.5,16,14.2,15,13.5,false
+Ralph Lauren,men,straight,Hampton Straight,100% cotton,89.5,24,24,8,17.5,14.5,17,15,15,12.5,false
+Guess,men,skinny,Skinny,"98% cotton, 2% spandex",98,22.5,16.5,7,14,12,17,14.5,14.5,12,true
+Guess,men,straight,Regular Straight,"91% cotton, 7% polyester, 2% elastane",98,25.5,17,8.7,17.5,13,16,14.5,14,11.5,true
+Calvin Klein,men,skinny,Skinny,"98% cotton, 2% spandex",89.5,22,14.5,6,15,13.5,16.5,13.5,14.2,11.5,false
+Calvin Klein,men,straight,Straight,"98% cotton, 2% elastane",69.5,21.5,20.5,6,18,13.5,17,14.5,15.5,12.5,false
+Levi's,men,skinny,510 Skinny,"99% cotton, 1% elastane",69.5,25.5,19,7.5,14.5,13,16.5,15,13,11.5,false
+Levi's,men,straight,569 Loose Straight,100% Cotton,59.5,26,17.5,9,16.5,11.5,15,12.5,13.2,11.7,false
+Uniqlo,men,skinny,Skinny Ultra Stretch,"90% cotton, 8% polyester, 2% spandex",49.9,22.5,22.5,7,15.5,13,14.5,12,13,10.5,false
+Uniqlo,men,regular,Regular,100% cotton,49.9,21.5,21.5,7.5,16,13,15,12.5,14,11.5,false
+Express,men,skinny,Super Skinny Stretch,"75% cotton, 24% polyester, 1% spandex",88,20.5,17,7,15.5,12.5,16,12.5,14,12,false
+Express,men,boot-cut,Classic Boot Stretch,"98% cotton, 2% spandex",79.9,21.5,16,7.5,16,13,16.2,13.5,13.5,12.7,false
+Lucky,men,slim,121 Slim,"98% cotton, 2% elastane",99,21,16.5,6,16.7,14.5,15.2,13,14.5,12,false
+Lucky,men,straight,363 New Vintage Straight,"98% cotton, 2% elastane",129,22.5,18,6.5,17,13.5,16.2,14.7,13,12,false
+7 for all Mankind,men,skinny,Paxtyn,"92% cotton, 6% polyester, 2% spandex",209,21,23,7.5,16.5,13.5,15.5,14,14.5,13,false
+7 for all Mankind,men,straight,The Straight,"98% cotton, 2% spandex",179,21.5,23,7,16.5,12.5,16,13,14,12.5,false
+True Religion,men,slim,Geno Slim,"98% cotton, 2% elastane",159,26.2,13.5,7.7,15.2,13.5,15,12.5,13,11,true
+True Religion,men,straight,Ricky Relaxed Straight,"98% cotton, 2% elastane",179,21,14,7,16.5,13,16,13,13.5,11,true
+J. Crew,men,skinny,484 Slim,"83% cotton, 14% polyester, 3% elastane",98,25,16,6,17,13,15,12,12.5,11.5,true
+J. Crew,men,straight,770 Straight,"83% cotton, 14% polyester, 3% elastane",98,22.5,14,6,14.5,13,15.5,13,13.5,12,true
+Old Navy,men,skinny,Skinny,"99% cotton, 1% spandex",39.99,24.5,16.5,6,15.5,14,15.5,13,13,11,false
+Old Navy,men,boot-cut,boot-cut,"99% cotton, 1% spandex",39.99,24.5,21.5,6,17,14.5,14,12,12,11,false
+Gap,men,boot-cut,Original Boot,100% cotton,59.95,23,16.7,7.2,17.5,14,15.5,13.5,14,12.5,false
+Gap,men,skinny,Skinny,"90% cotton, 8% elasterell-p, 2% spandex",69.95,22,16.5,6.5,17.5,14,15.5,13.5,13.5,11.5,false
+H&M,men,skinny,Skinny,"99% cotton, 1% elastane",39.99,20,16,7,14.5,12,16.5,13.5,13.5,12.5,false
+H&M,men,straight,Straight,100% cotton,49.99,21.5,17,7,16.5,14,16,14.5,14.5,13,false
+American Eagle,men,skinny,NE(X)T Level Flex Skinny,"65% cotton, 23% viscose, 10% polyester, 2% elastane",49.95,21,15,6,14.5,12,15,12,11.5,11,false
+American Eagle,men,straight,Straight,"85% cotton, 13% polyester, 2% elastane",49.95,22,18,6.5,16.5,12,17,14,13.5,12.5,false
+Abercrombie,men,straight,Kennan Straight,"95% cotton, 4% polyester, 1% elastane",78,22.5,15,5,16,12,16,14,13,11,false
+Abercrombie,men,slim,Langdon Slim,"95% cotton, 4% polyester, 1% elastane",78,22,15,4.5,17,12.5,17.5,14,14,12,false
+Tommy Hilfiger,men,slim,Slim,"99% cotton, 1% elastane",59.5,25,16.5,7,17,15,15,12,12.5,11.5,false
+Tommy Hilfiger,men,boot-cut,Bootcut,100% cotton,59.5,22.5,22.5,6.7,18.2,14.5,17,14,13,13,false
+Lee,men,slim,Modern Series Slim Tapered Leg,"98% cotton, 2% spandex",48,25.5,25,7,16.5,14,16.5,13.7,14,12.5,false
+Lee,men,straight,Modern Series Straight Leg,"98% cotton, 2% spandex",48,24.5,15.5,7.5,16.2,13.5,17.5,14,15,14,false
+Wrangler,men,slim,Slim Fit,"98% cotton, 2% spandex",58,27.5,19,9.2,17.5,13,17,14,13,12.5,false
+Wrangler,men,boot-cut,Regular Fit,"99% cotton, 1% spandex",48,28,15.5,9,13,12,16.7,13.5,14.5,14,false
+Buckle Black,women,boot-cut,Fit No. 76 Bootcut Mid-Rise Curvy,"92% cotton, 6% polyester, 2% spandex",89.95,15,14,7,16,13.5,14.5,13,13.5,11,false
+Buckle Black,women,skinny,Fit No. 53 Straight Mid-Rise Slim,"98% cotton, 2% elastane",92.95,14.5,13.5,6,16,13,14,12.5,14,11.5,false
+Buckle Black,men,boot-cut,Fit No. 9 Bootleg,"92% cotton, 6% polyester, 2% elastane",94.95,21,18.5,8.5,18.5,14.5,16,14,13,12.5,false
+Buckle Black,men,slim,Fit No. 3 Straight Leg Slim Fit,"53% cotton, 22% polyester, 23% rayan, 2% spandex",94.95,21,14.5,7,19,16,16,12,14,13.5,false

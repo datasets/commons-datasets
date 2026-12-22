@@ -1,0 +1,143 @@
+{
+  "name": "mozilla-common-voice",
+  "title": "Mozilla Common Voice: recorded speech in 296 languages",
+  "description": "People reading sentences aloud in 296 languages, given to the public domain to train speech recognition: 42,500 hours so far. Catalan and Pashto have more checked speech than English.",
+  "image": "screenshot.png",
+  "homepage": "https://commonvoice.mozilla.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "MPL-2.0",
+      "title": "Mozilla Public License 2.0 (the statistics file)",
+      "path": "https://www.mozilla.org/MPL/2.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mozilla Common Voice",
+      "path": "https://commonvoice.mozilla.org/"
+    },
+    {
+      "title": "Common Voice dataset statistics on GitHub",
+      "path": "https://github.com/common-voice/cv-dataset"
+    }
+  ],
+  "keywords": [
+    "speech recognition dataset",
+    "common voice dataset",
+    "voice recordings dataset",
+    "low resource languages",
+    "audio dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://raw.githubusercontent.com/common-voice/cv-dataset/main/datasets/scripted-speech/cv-corpus-28.0-2026-12-04.json",
+      "path": "data/hours-by-language.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "hours-by-language",
+      "title": "Hours of speech by language",
+      "path": "data/hours-by-language.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Hours, clips and speakers for each of the 296 languages in Common Voice Scripted Speech 28.0, with clips up to 4 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "language_code",
+            "type": "string",
+            "description": "Language code used by Common Voice"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language name in English"
+          },
+          {
+            "name": "checked_hours",
+            "type": "number",
+            "description": "Hours of recordings that other volunteers have confirmed match the text"
+          },
+          {
+            "name": "recorded_hours",
+            "type": "number",
+            "description": "All hours recorded, checked or not"
+          },
+          {
+            "name": "clips",
+            "type": "integer",
+            "description": "Recordings"
+          },
+          {
+            "name": "speakers",
+            "type": "integer",
+            "description": "Contributor accounts, counted once per language"
+          },
+          {
+            "name": "size_gb",
+            "type": "number",
+            "description": "Download size in gigabytes"
+          }
+        ],
+        "primaryKey": "language_code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "checked-hours",
+      "title": "Catalan and Pashto have more checked speech than English in Common Voice",
+      "description": "Hours of recordings confirmed by other volunteers, for the 12 languages with most, release 28.0. Catalan and Pashto have about 3,400 hours each and English 2,800. Spanish has five times as many hours recorded as checked.",
+      "resourceName": "hours-by-language",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 110,
+        "x": {
+          "label": "Checked recordings (hours)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            3800
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "checked_hours",
+            "y": "language",
+            "fill": "#111827",
+            "sort": {
+              "y": "x",
+              "reverse": true
+            }
+          }
+        ],
+        "filter": {
+          "field": "checked_hours",
+          "gte": 440
+        }
+      }
+    }
+  ]
+}

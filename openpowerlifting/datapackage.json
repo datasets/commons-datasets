@@ -1,0 +1,308 @@
+{
+  "name": "openpowerlifting",
+  "title": "OpenPowerlifting: results from 4.1 million competition entries",
+  "description": "Who lifted what at powerlifting competitions worldwide since 1964: 4.1 million entries by about a million lifters. Outside US school leagues, women have gone from one in six entries in 2010 to one in three.",
+  "image": "screenshot.png",
+  "homepage": "https://www.openpowerlifting.org/",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain (OpenPowerlifting data)",
+      "path": "https://openpowerlifting.gitlab.io/opl-csv/introduction.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenPowerlifting",
+      "path": "https://www.openpowerlifting.org/"
+    },
+    {
+      "title": "OpenPowerlifting data service",
+      "path": "https://openpowerlifting.gitlab.io/opl-csv/"
+    }
+  ],
+  "keywords": [
+    "powerlifting dataset",
+    "powerlifting data",
+    "strength standards",
+    "sports results dataset",
+    "squat bench deadlift averages",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://openpowerlifting.gitlab.io/opl-csv/files/openpowerlifting-latest.zip",
+      "path": "data/entries-by-year.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "entries-by-year",
+      "title": "Entries by year",
+      "path": "data/entries-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Competition entries each year, in total and by women, with and without US school leagues. Snapshot of the file dated 19 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the competition"
+          },
+          {
+            "name": "entries",
+            "type": "integer",
+            "description": "All entries"
+          },
+          {
+            "name": "women",
+            "type": "integer",
+            "description": "Entries by women and girls"
+          },
+          {
+            "name": "entries_outside_school_leagues",
+            "type": "integer",
+            "description": "Entries outside nine US high-school leagues"
+          },
+          {
+            "name": "women_outside_school_leagues",
+            "type": "integer",
+            "description": "Entries by women and girls outside those leagues"
+          },
+          {
+            "name": "women_percent_outside_school_leagues",
+            "type": "number",
+            "description": "Share of those entries by women, in percent"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "typical-lifts-by-body-weight",
+      "title": "Typical lifts by body weight",
+      "path": "data/typical-lifts-by-body-weight.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Middle lifter's squat, bench press and deadlift in each 10 kg band of body weight, for lifts without wraps or special suits, school leagues left out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Women or Men"
+          },
+          {
+            "name": "body_weight_from_kg",
+            "type": "integer",
+            "description": "Lower end of the body weight band in kilograms; 80 means 80 to just under 90"
+          },
+          {
+            "name": "lifters",
+            "type": "integer",
+            "description": "Lifters in the band, each counted once per band at their best"
+          },
+          {
+            "name": "median_squat_kg",
+            "type": "number",
+            "description": "Squat of the middle lifter, in kilograms"
+          },
+          {
+            "name": "median_bench_kg",
+            "type": "number",
+            "description": "Bench press of the middle lifter, in kilograms"
+          },
+          {
+            "name": "median_deadlift_kg",
+            "type": "number",
+            "description": "Deadlift of the middle lifter, in kilograms"
+          },
+          {
+            "name": "median_total_kg",
+            "type": "number",
+            "description": "Total of the middle lifter, in kilograms"
+          },
+          {
+            "name": "top_10_percent_total_kg",
+            "type": "number",
+            "description": "Total needed to be in the top tenth, in kilograms"
+          }
+        ]
+      }
+    },
+    {
+      "name": "all-results",
+      "title": "Every result",
+      "path": "https://openpowerlifting.gitlab.io/opl-csv/files/openpowerlifting-latest.zip",
+      "format": "csv",
+      "compression": "zip",
+      "description": "All 4.1 million entries with every lift, at the source. About 170 MB compressed."
+    }
+  ],
+  "views": [
+    {
+      "name": "women-share",
+      "title": "Women went from one in six powerlifting entries in 2010 to one in three in 2026",
+      "description": "Share of competition entries by women each year since 1990, in percent, leaving out US high-school leagues. It stayed between 15% and 19% from 1992 to 2012, then doubled to 33% by 2026 (to mid-December).",
+      "resourceName": "entries-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Entries by women (%)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            40
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "women_percent_outside_school_leagues",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "women_percent_outside_school_leagues",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2012,
+                "v": 16.3,
+                "label": "2012: 16%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": 22,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2026,
+                "v": 32.9,
+                "label": "2026: 33%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ],
+        "filter": {
+          "field": "year",
+          "gte": 1990
+        }
+      }
+    },
+    {
+      "name": "typical-lifts",
+      "title": "A typical competitor who weighs 80 to 90 kg lifts 535 kg in total if a man, about 330 kg if a woman",
+      "description": "Total of squat, bench press and deadlift for the middle lifter in each 10 kg band of body weight, men in black and women in grey, without wraps or special suits. The middle man of 80 to 90 kg squats 190 kg, benches 125 kg and deadlifts 220 kg.",
+      "resourceName": "typical-lifts-by-body-weight",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": "Body weight, lower end of 10 kg band (kg)",
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Total of the three lifts (kg)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            750
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "body_weight_from_kg",
+            "y": "median_total_kg",
+            "stroke": "#111827",
+            "filter": {
+              "field": "sex",
+              "eq": "Men"
+            }
+          },
+          {
+            "type": "line",
+            "x": "body_weight_from_kg",
+            "y": "median_total_kg",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "sex",
+              "eq": "Women"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "body_weight_from_kg": 110,
+                "v": 620,
+                "label": "Men"
+              }
+            ],
+            "x": "body_weight_from_kg",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "body_weight_from_kg": 110,
+                "v": 357.5,
+                "label": "Women"
+              }
+            ],
+            "x": "body_weight_from_kg",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

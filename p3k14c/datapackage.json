@@ -1,0 +1,207 @@
+{
+  "name": "p3k14c",
+  "title": "p3k14c: 174,000 radiocarbon dates from archaeology",
+  "description": "Radiocarbon dates from archaeological sites around the world, gathered and cleaned into one table. Four in five come from Europe and North America; Africa has one in twenty.",
+  "image": "screenshot.png",
+  "homepage": "https://www.p3k14c.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://github.com/people3k/p3k14c"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PEOPLE 3000 Radiocarbon Database",
+      "path": "https://www.p3k14c.org/"
+    },
+    {
+      "title": "Bird and others (2022), Scientific Data",
+      "path": "https://doi.org/10.1038/s41597-022-01118-7"
+    }
+  ],
+  "keywords": [
+    "radiocarbon dates database",
+    "archaeology dataset",
+    "C14 dates",
+    "prehistory data",
+    "p3k14c",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://raw.githubusercontent.com/people3k/p3k14c/main/inst/p3k14c_scrubbed_fuzzed.csv",
+      "path": "data/radiocarbon-dates.csv"
+    },
+    "checked": "2026-12-22",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "dates",
+      "title": "Every radiocarbon date",
+      "path": "data/radiocarbon-dates.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "173,946 dates, one row each, with lab number, age, error, country and approximate place. Fewer columns than the source. Snapshot of 22 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "lab_id",
+            "type": "string",
+            "description": "Laboratory number of the sample"
+          },
+          {
+            "name": "age_years_bp",
+            "type": "integer",
+            "description": "Radiocarbon age in years before 1950, uncalibrated"
+          },
+          {
+            "name": "error_years",
+            "type": "integer",
+            "description": "Standard error of the age (one sigma), in years"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country where the sample was found"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Continent"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude in degrees, rounded to 2 decimals; county or district centre for the USA, Canada and some Asian dates"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude in degrees, rounded to 2 decimals; county or district centre for the USA, Canada and some Asian dates"
+          },
+          {
+            "name": "place_accuracy",
+            "type": "integer",
+            "description": "How precise the source rates the location: 3 exact site, 2 within about 500 m, 1 province or county, 0 none"
+          }
+        ],
+        "primaryKey": "lab_id"
+      }
+    },
+    {
+      "name": "dates-by-continent",
+      "title": "Dates by continent",
+      "path": "data/dates-by-continent.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number and share of dates from each continent.",
+      "schema": {
+        "fields": [
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Continent"
+          },
+          {
+            "name": "dates",
+            "type": "integer",
+            "description": "Radiocarbon dates"
+          },
+          {
+            "name": "percent_of_all",
+            "type": "number",
+            "description": "Share of all dates, in percent"
+          }
+        ],
+        "primaryKey": "continent"
+      }
+    },
+    {
+      "name": "dates-by-country",
+      "title": "Dates by country",
+      "path": "data/dates-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number and share of dates from each country.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Continent"
+          },
+          {
+            "name": "dates",
+            "type": "integer",
+            "description": "Radiocarbon dates"
+          },
+          {
+            "name": "percent_of_all",
+            "type": "number",
+            "description": "Share of all dates, in percent"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "dates-by-continent",
+      "title": "Four in five of the radiocarbon dates come from Europe and North America",
+      "description": "Share of the 174,000 dates found in each continent, in percent. Europe has 43% and North America 37%. Africa, where people have lived longest, has 5%. Mexico is counted under Central America. The United Kingdom alone has more dates than Africa, South America and Australia together.",
+      "resourceName": "dates-by-continent",
+      "specType": "plot",
+      "spec": {
+        "height": 330,
+        "marginLeft": 130,
+        "x": {
+          "label": "Share of all dates (%)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            48
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_of_all",
+            "y": "continent",
+            "fill": "#111827",
+            "sort": {
+              "y": "x",
+              "reverse": true
+            }
+          },
+          {
+            "type": "text",
+            "x": "percent_of_all",
+            "y": "continent",
+            "text": "percent_of_all",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
