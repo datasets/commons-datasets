@@ -116,7 +116,7 @@
   "views": [
     {
       "name": "genera-last-seen",
-      "title": "Nearly half of animal genera were last seen just before the great extinction 252 million years ago",
+      "title": "Nearly half the animal genera around 252 million years ago are never seen again",
       "description": "Of the animal genera (groups of closely related species) already around at the start of each stage, the share whose last known fossil is from that stage, in percent. The tallest peaks include three of the great extinctions. Insects and spiders are left out. The chart starts after the Cambrian period, when the share was often higher.",
       "resourceName": "animal-genera-by-stage",
       "specType": "plot",
