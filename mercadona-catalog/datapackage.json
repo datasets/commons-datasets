@@ -38,8 +38,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-18",
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://huggingface.co/datasets/datania/mercadona-catalog (snapshots of 16 Feb and 21 Dec 2026)",
+      "path": "data/price-change-by-section.csv"
+    },
+    "checked": "2026-12-22",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -72,7 +76,89 @@
       "title": "Hugging Face dataset and weekly history",
       "path": "https://huggingface.co/datasets/datania/mercadona-catalog",
       "format": "html",
-      "description": "All files, about 29.7 MB, updated weekly on Mondays since 10 February 2026; each upload is a commit, so past weeks are available by revision. Not itself a data file."
+      "description": "All files, about 29.7 MB, updated weekly, mostly on Mondays, since 10 February 2026; past weeks are available by revision. Not itself a data file."
+    },
+    {
+      "name": "price-change-by-section",
+      "title": "Price change by section, February to December 2026",
+      "path": "data/price-change-by-section.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Products on sale in both the 16 February and 21 December 2026 snapshots, by shop section: how many cost more, less or the same per kilo, litre or unit, and the average change.",
+      "schema": {
+        "fields": [
+          {
+            "name": "section",
+            "type": "string",
+            "description": "Shop section, in English"
+          },
+          {
+            "name": "section_spanish",
+            "type": "string",
+            "description": "Shop section, as named by Mercadona"
+          },
+          {
+            "name": "products",
+            "type": "integer",
+            "description": "Products on sale in both weeks"
+          },
+          {
+            "name": "dearer",
+            "type": "integer",
+            "description": "Products that cost more per kilo, litre or unit"
+          },
+          {
+            "name": "cheaper",
+            "type": "integer",
+            "description": "Products that cost less per kilo, litre or unit"
+          },
+          {
+            "name": "unchanged",
+            "type": "integer",
+            "description": "Products that cost the same per kilo, litre or unit"
+          },
+          {
+            "name": "average_change_percent",
+            "type": "number",
+            "description": "Average change in price per kilo, litre or unit, percent, each product counting once"
+          }
+        ],
+        "primaryKey": "section"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "price-change",
+      "title": "Average prices fell in 19 of Mercadona's 26 shop sections in 2026",
+      "description": "Average change in price per kilo, litre or unit between 16 February and 21 December 2026, by shop section, for 3,600 products on sale in both weeks. More than half kept the same price, 1,000 got cheaper and 570 dearer. Hair care leads because many shades of one hair dye were cut together, and some coffee capsules were on a temporary offer.",
+      "resourceName": "price-change-by-section",
+      "specType": "plot",
+      "spec": {
+        "height": 560,
+        "marginLeft": 190,
+        "x": {
+          "label": "Average price change, February to December 2026 (%)",
+          "tickFormat": ".1f",
+          "domain": [
+            -6,
+            2
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "average_change_percent",
+            "y": "section",
+            "fill": "#111827",
+            "sort": "average_change_percent"
+          }
+        ]
+      }
     }
   ]
 }

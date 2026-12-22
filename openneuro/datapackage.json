@@ -45,8 +45,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-13",
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://openneuro.org/crn/graphql (datasets query)",
+      "path": "data/datasets.csv"
+    },
+    "checked": "2026-12-22",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -78,6 +82,118 @@
       "path": "https://docs.openneuro.org/api.html",
       "format": "html",
       "description": "GraphQL API for dataset metadata, snapshots and file listings. Not itself a data file."
+    },
+    {
+      "name": "datasets-per-year",
+      "title": "New public datasets per year",
+      "path": "data/datasets-per-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Datasets now public on OpenNeuro by the year they were published, from its API on 22 Dec 2026. One dataset has no date and is left out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year published"
+          },
+          {
+            "name": "new_datasets",
+            "type": "integer",
+            "description": "Datasets published"
+          },
+          {
+            "name": "of_which_eeg",
+            "type": "integer",
+            "description": "Of which include EEG recordings"
+          },
+          {
+            "name": "participants",
+            "type": "integer",
+            "description": "Participants in those datasets, where listed. 2026 includes 20,000 computer-generated people"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "datasets",
+      "title": "All public datasets",
+      "path": "data/datasets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per public dataset on 22 Dec 2026, 1,990 in all. The archive's own count of 1,997 still includes seven it has deleted.",
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset_id",
+            "type": "string",
+            "description": "OpenNeuro accession number"
+          },
+          {
+            "name": "published",
+            "type": "date",
+            "description": "Date made public"
+          },
+          {
+            "name": "modalities",
+            "type": "string",
+            "description": "Types of recording, separated by semicolons: mri, eeg, ieeg (inside the skull), meg, pet, nirs, mrs, motion and beh (behaviour); empty if not listed"
+          },
+          {
+            "name": "participants",
+            "type": "integer",
+            "description": "Participants in the latest version; empty if not listed. Two datasets of September 2026 hold 10,000 computer-generated people each"
+          },
+          {
+            "name": "size_gb",
+            "type": "number",
+            "description": "Size of the latest version, gigabytes; empty if not listed"
+          }
+        ],
+        "primaryKey": "dataset_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "datasets-per-year",
+      "title": "Scientists shared 436 brain imaging datasets on OpenNeuro in 2026, more than in any year before",
+      "description": "Datasets made public on OpenNeuro each year. The archive took in about 100 a year in 2018 and 2019, passed 200 in 2023 and 300 in 2025. About three in ten of the 2026 datasets include EEG recordings, against one in ten in 2019. 2026 runs to 22 December.",
+      "resourceName": "datasets-per-year",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 56,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "New public datasets",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            480
+          ]
+        },
+        "marks": [
+          {
+            "type": "barY",
+            "x": "year",
+            "y": "new_datasets",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "new_datasets",
+            "text": "new_datasets",
+            "dy": -8
+          }
+        ]
+      }
     }
   ]
 }

@@ -35,8 +35,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-18",
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://taxjustice.net/wp-content/uploads/2026/11/State-of-Tax-Justice-2026-results.xlsx",
+      "path": "data/tax-lost-by-country.csv"
+    },
+    "checked": "2026-12-22",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -61,6 +65,95 @@
       "path": "https://taxjustice.net/reports/the-state-of-tax-justice-2026/",
       "format": "html",
       "description": "The report in English, Spanish, French and Portuguese, the Excel file and the methodology notes on corporate and offshore tax abuse. Not itself a data file."
+    },
+    {
+      "name": "tax-lost-by-country",
+      "title": "Tax lost by country, 2023",
+      "path": "data/tax-lost-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Estimated tax lost by each country to multinationals' profit shifting and to undeclared offshore wealth, and the losses each causes elsewhere, for 2023 at 2025 prices. World and region totals are left out. Empty mostly means the country gains from profit shifting, has no corporate tax or causes no losses elsewhere; for a few there is no estimate.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "corporate_tax_lost_usd_m",
+            "type": "number",
+            "description": "Corporate tax lost to profit shifting, US$ million"
+          },
+          {
+            "name": "offshore_wealth_tax_lost_usd_m",
+            "type": "number",
+            "description": "Tax lost on residents' undeclared offshore wealth, US$ million"
+          },
+          {
+            "name": "total_tax_lost_usd_m",
+            "type": "number",
+            "description": "Total tax lost, US$ million"
+          },
+          {
+            "name": "total_tax_lost_usd_bn",
+            "type": "number",
+            "description": "Total tax lost, US$ billion"
+          },
+          {
+            "name": "losses_caused_elsewhere_usd_m",
+            "type": "number",
+            "description": "Tax losses the country causes in other countries, US$ million"
+          }
+        ],
+        "primaryKey": "country"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "tax-lost",
+      "title": "The US loses the most tax to profit shifting and hidden offshore wealth, about $65 billion a year",
+      "description": "Tax each country lost in 2023 to multinationals shifting profit abroad and to residents' undeclared offshore wealth, as estimated by the Tax Justice Network: the ten largest. The UK is second at $55 billion. About three quarters of the US and UK losses are corporate tax. The country figures are low-end estimates.",
+      "resourceName": "tax-lost-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 130,
+        "x": {
+          "label": "Tax lost in 2023 (US$ billion, 2025 prices)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            75
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "total_tax_lost_usd_bn",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "total_tax_lost_usd_bn"
+          },
+          {
+            "type": "text",
+            "x": "total_tax_lost_usd_bn",
+            "y": "country",
+            "text": "total_tax_lost_usd_bn",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "total_tax_lost_usd_bn",
+          "gte": 12.8
+        }
+      }
     }
   ]
 }

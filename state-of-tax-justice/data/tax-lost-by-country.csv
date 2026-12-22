@@ -1,0 +1,224 @@
+country,corporate_tax_lost_usd_m,offshore_wealth_tax_lost_usd_m,total_tax_lost_usd_m,total_tax_lost_usd_bn,losses_caused_elsewhere_usd_m
+United States,48421.7,16402.2,64823.9,64.8,14706.8
+United Kingdom,41429.6,13246.0,54675.6,54.7,19113.4
+China,37161.3,10894.5,48055.8,48.1,
+Germany,32204.0,3423.9,35627.9,35.6,
+India,33863.7,356.8,34220.5,34.2,
+France,27415.9,5442.9,32858.8,32.9,
+Brazil,15063.0,387.6,15450.7,15.5,
+Italy,12284.4,3111.6,15395.9,15.4,
+South Korea,14037.0,582.1,14619.1,14.6,
+Mexico,11705.5,1188.8,12894.3,12.9,
+Taiwan,2446.7,10160.0,12606.6,12.6,
+Russia,8812.5,2215.9,11028.4,11.0,
+Indonesia,10004.3,157.0,10161.3,10.2,
+Spain,7886.4,1999.1,9885.4,9.9,
+Australia,7816.7,1533.9,9350.7,9.4,
+Philippines,8655.6,655.6,9311.2,9.3,
+Colombia,7830.2,319.1,8149.2,8.1,
+Argentina,6387.8,252.3,6640.1,6.6,
+Poland,6099.6,521.9,6621.5,6.6,
+Vietnam,6402.9,204.4,6607.4,6.6,
+Sweden,4193.8,611.0,4804.8,4.8,
+Japan,,4315.6,4315.6,4.3,54331.1
+Ireland,,4150.0,4150.0,4.2,47486.7
+Netherlands,733.9,2858.2,3592.1,3.6,11497.6
+Chile,2806.1,610.7,3416.9,3.4,
+Portugal,2105.6,1034.5,3140.1,3.1,
+Austria,1995.9,978.8,2974.8,3.0,
+Nigeria,2574.3,194.1,2768.4,2.8,
+Türkiye,1629.4,1086.3,2715.8,2.7,
+Romania,2543.7,56.9,2600.6,2.6,
+Denmark,,2536.1,2536.1,2.5,10072.4
+Israel,1208.7,1291.5,2500.2,2.5,
+South Africa,1609.8,699.5,2309.3,2.3,2678.7
+Bangladesh,2179.5,79.1,2258.5,2.3,
+Egypt,988.3,1201.8,2190.1,2.2,
+Canada,,2147.4,2147.4,2.1,22852.0
+Morocco,1747.6,243.3,1990.9,2.0,
+Finland,1659.8,329.5,1989.3,2.0,
+Czechia,1563.4,112.0,1675.4,1.7,
+Greece,133.0,1531.4,1664.4,1.7,1919.5
+Peru,1303.3,260.3,1563.6,1.6,
+Belgium,591.6,852.2,1443.8,1.4,2617.4
+Venezuela,728.0,614.0,1342.0,1.3,
+Pakistan,1174.4,155.0,1329.3,1.3,
+Norway,834.5,455.6,1290.1,1.3,5194.1
+Thailand,,1224.8,1224.8,1.2,5269.8
+Ukraine,1098.6,119.3,1217.9,1.2,
+Kazakhstan,1068.7,57.0,1125.7,1.1,
+Jordan,138.4,957.8,1096.2,1.1,
+Iran,892.2,167.7,1059.9,1.1,
+Slovakia,1012.4,47.2,1059.6,1.1,
+DR Congo,887.7,88.4,976.1,1.0,
+Dominican Republic,828.7,125.0,953.7,1.0,
+Kenya,646.3,297.1,943.3,0.9,
+Angola,240.0,679.4,919.4,0.9,
+Algeria,843.5,54.2,897.8,0.9,
+Kuwait,843.6,0.0,843.6,0.8,
+New Zealand,569.9,219.6,789.5,0.8,
+Iraq,676.0,76.0,751.9,0.8,
+Guatemala,710.6,22.5,733.1,0.7,
+Ecuador,588.1,99.1,687.2,0.7,
+Ethiopia,639.3,42.9,682.2,0.7,
+Costa Rica,676.1,,676.1,0.7,
+Honduras,614.8,53.1,667.9,0.7,
+Sri Lanka,583.7,40.7,624.4,0.6,
+Tanzania,450.2,75.3,525.5,0.5,
+Qatar,513.3,0.0,513.3,0.5,
+Ghana,445.6,57.6,503.2,0.5,
+Serbia,443.0,46.9,490.0,0.5,
+El Salvador,396.9,71.7,468.6,0.5,
+Azerbaijan,425.1,24.3,449.4,0.4,
+Tunisia,344.3,105.0,449.3,0.4,
+Myanmar,320.7,37.4,358.1,0.4,
+Oman,357.4,0.0,357.4,0.4,
+Cambodia,330.0,18.9,348.9,0.3,
+Cameroon,310.2,26.5,336.7,0.3,
+Malaysia,9.2,326.0,335.2,0.3,7415.5
+Bulgaria,299.7,33.0,332.7,0.3,
+Zambia,221.7,110.6,332.3,0.3,
+Croatia,274.6,44.8,319.4,0.3,
+Nicaragua,256.8,49.1,305.9,0.3,
+Zimbabwe,188.2,111.7,299.9,0.3,
+Lithuania,262.6,37.0,299.6,0.3,
+Uzbekistan,286.6,12.8,299.4,0.3,
+Latvia,241.1,45.8,286.9,0.3,
+Slovenia,231.0,49.2,280.1,0.3,
+Bolivia,239.1,32.2,271.3,0.3,
+Jamaica,258.4,12.7,271.2,0.3,
+Uganda,176.5,76.5,253.0,0.3,219.9
+Estonia,207.5,43.6,251.1,0.3,
+Georgia,110.5,111.6,222.1,0.2,
+Sudan,202.8,17.7,220.5,0.2,
+Côte d'Ivoire,158.3,51.8,210.0,0.2,
+Belarus,195.0,3.2,198.2,0.2,
+Nepal,167.3,28.8,196.0,0.2,
+Cuba,183.9,6.6,190.5,0.2,
+Papua New Guinea,163.2,25.9,189.1,0.2,
+Libya,33.1,109.9,143.0,0.1,
+Namibia,122.5,20.1,142.5,0.1,
+Mozambique,68.8,70.9,139.8,0.1,218.5
+Republic of the Congo,81.0,58.5,139.4,0.1,
+Lebanon,138.2,,138.2,0.1,
+Iceland,103.9,16.3,120.1,0.1,
+Panama,110.2,,110.2,0.1,2450.4
+Senegal,81.6,28.1,109.7,0.1,
+Paraguay,52.3,54.8,107.2,0.1,
+Mauritius,107.1,,107.1,0.1,976.7
+Malawi,87.5,12.7,100.2,0.1,
+Rwanda,84.0,5.6,89.7,0.1,
+Laos,74.2,8.2,82.4,0.1,
+Botswana,42.6,36.8,79.4,0.1,
+Madagascar,59.9,15.8,75.6,0.1,
+Bosnia and Herzegovina,71.4,3.4,74.8,0.1,
+Mali,35.3,36.9,72.2,0.1,
+Mongolia,54.9,17.1,72.0,0.1,
+Brunei,70.7,0.0,70.7,0.1,
+Moldova,62.1,3.9,66.0,0.1,
+Armenia,52.3,10.6,62.9,0.1,
+Saudi Arabia,62.4,0.0,62.4,0.1,5179.9
+New Caledonia,54.8,5.0,59.8,0.1,
+Trinidad and Tobago,55.2,,55.2,0.1,69.1
+Hungary,,51.3,51.3,0.1,3944.6
+Guinea,40.4,8.6,48.9,0.0,120.7
+Djibouti,4.7,43.1,47.7,0.0,
+Tajikistan,32.0,15.4,47.3,0.0,
+Gabon,,46.6,46.6,0.0,176.0
+Chad,36.6,7.4,44.1,0.0,
+Somalia,42.6,0.6,43.2,0.0,
+Benin,38.3,3.9,42.2,0.0,
+Syria,,36.3,36.3,0.0,19.2
+North Macedonia,32.8,2.3,35.1,0.0,196.3
+Guam,31.0,,31.0,0.0,
+Afghanistan,12.0,18.6,30.7,0.0,
+Niger,27.9,2.4,30.3,0.0,
+Curaçao,29.2,,29.2,0.0,40.5
+Yemen,2.4,25.7,28.1,0.0,
+Montenegro,9.4,17.8,27.3,0.0,
+Fiji,18.9,7.6,26.5,0.0,
+Equatorial Guinea,11.3,15.0,26.2,0.0,
+Mauritania,21.5,3.4,24.9,0.0,
+Greenland,24.0,,24.0,0.0,
+Burkina Faso,15.7,8.1,23.8,0.0,
+Kyrgyzstan,16.2,7.6,23.8,0.0,
+Suriname,2.9,17.2,20.2,0.0,
+Eswatini,,16.1,16.1,0.0,88.5
+Togo,6.5,8.7,15.2,0.0,
+French Polynesia,,14.9,14.9,0.0,27.8
+Turkmenistan,13.2,1.4,14.6,0.0,
+Palestine,1.3,12.8,14.1,0.0,
+U.S. Virgin Islands,11.4,,11.4,0.0,
+Maldives,7.3,3.1,10.5,0.0,
+Seychelles,10.4,,10.4,0.0,
+Guyana,,10.4,10.4,0.0,1270.4
+Albania,6.9,2.3,9.3,0.0,
+Burundi,,8.8,8.8,0.0,
+Micronesia,8.2,0.1,8.3,0.0,
+Haiti,1.3,6.7,8.0,0.0,
+Eritrea,,7.9,7.9,0.0,
+Falkland Islands,,7.3,7.3,0.0,
+Comoros,,7.2,7.2,0.0,
+Sierra Leone,1.3,5.8,7.1,0.0,
+Central African Republic,4.3,1.3,5.6,0.0,
+Solomon Islands,,5.1,5.1,0.0,0.7
+Saint Lucia,3.9,,3.9,0.0,
+Cabo Verde,1.7,2.0,3.7,0.0,
+Gambia,,3.7,3.7,0.0,
+Sao Tome and Principe,1.3,1.2,2.5,0.0,
+Liberia,2.1,,2.1,0.0,133.9
+Kosovo,1.7,,1.7,0.0,
+South Sudan,1.0,0.3,1.3,0.0,
+Guadeloupe,1.2,,1.2,0.0,
+Guinea-Bissau,,1.1,1.1,0.0,
+Antigua and Barbuda,1.1,,1.1,0.0,
+Andorra,1.0,,1.0,0.0,
+Faroe Islands,,0.9,0.9,0.0,1.5
+Lesotho,,0.8,0.8,0.0,5.9
+Bhutan,,0.8,0.8,0.0,3.2
+Saint Helena,,0.6,0.6,0.0,
+Timor-Leste,,0.6,0.6,0.0,22.5
+San Marino,0.5,,0.5,0.0,
+North Korea,0.4,0.0,0.4,0.0,
+Sint Maarten,0.4,,0.4,0.0,
+Saint Kitts and Nevis,0.3,,0.3,0.0,
+Kiribati,,0.3,0.3,0.0,
+American Samoa,0.1,,0.1,0.0,
+Palau,,0.1,0.1,0.0,
+Tonga,,0.1,0.1,0.0,
+British Indian Ocean Territory,,,,,0.3
+Bahrain,,,,,2560.2
+Hong Kong,,,,,60854.3
+Macao,,,,,2102.3
+Singapore,,,,,68027.3
+United Arab Emirates,,,,,17987.6
+Cyprus,,,,,8167.1
+Guernsey,,,,,1128.2
+Holy See,,0.0,0.0,0.0,
+Isle of Man,,,,,1410.9
+Jersey,,,,,5171.3
+Liechtenstein,,,,,90.8
+Luxembourg,,,,,14474.1
+Malta,,,,,2311.2
+Monaco,,,,,277.7
+Switzerland,,,,,62858.1
+Anguilla,,,,,0.4
+Aruba,,,,,4.6
+Bahamas,,,,,1394.4
+Barbados,,,,,3008.8
+Belize,0.0,,0.0,0.0,
+British Virgin Islands,,,,,6549.5
+Cayman Islands,,,,,18405.1
+Puerto Rico,,,,,5803.6
+Saint Barthélemy,0.0,,0.0,0.0,
+Saint Martin,0.0,,0.0,0.0,
+Saint Vincent and the Grenadines,,,,,11.7
+Turks and Caicos Islands,,,,,
+Uruguay,,,,,911.5
+Bermuda,,,,,8906.9
+Cook Islands,0.0,,0.0,0.0,
+Marshall Islands,,,,,366.2
+Nauru,0.0,,0.0,0.0,
+Samoa,,,,,174.7
+Vanuatu,,,,,
+Wallis and Futuna,,0.0,0.0,0.0,

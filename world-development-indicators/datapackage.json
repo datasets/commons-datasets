@@ -1,7 +1,7 @@
 {
   "name": "world-development-indicators",
   "title": "World Development Indicators: the World Bank's country statistics",
-  "description": "The World Bank's main database of development statistics, from population and GDP to poverty, health, education and emissions. The November 2026 release covers about 1,500 indicators for 217 economies, yearly from 1960 to 2025.",
+  "description": "The World Bank's main database of development statistics, from population and GDP to poverty, health, education and emissions. The December 2026 release covers about 1,500 indicators for 217 economies, yearly from 1960 to 2025.",
   "image": "screenshot.png",
   "homepage": "https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators",
   "licenses": [
@@ -37,26 +37,30 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-13",
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://api.worldbank.org/v2/country/all/indicator/SH.DYN.MORT",
+      "path": "data/child-mortality-by-country.csv"
+    },
+    "checked": "2026-12-22",
     "screenshot": "screenshot.png"
   },
   "resources": [
     {
       "name": "wdi-csv",
       "title": "WDI bulk download (CSV, zipped)",
-      "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0095335/WDI_CSV_2026_11_11.zip",
+      "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0095335/WDI_CSV_2026_12_16.zip",
       "format": "zip",
       "mediatype": "application/zip",
-      "description": "Full database as CSV, release of 11 Nov 2026, 282,495,540 bytes. Contains WDICSV.csv (values, wide by year, 199 MB), WDICountry.csv, WDISeries.csv, WDIcountry-series.csv, WDIfootnote.csv and WDIseries-time.csv."
+      "description": "Full database as CSV, release of 16 Dec 2026, 283,702,710 bytes. Contains WDICSV.csv (values, wide by year, 200 MB), WDICountry.csv, WDISeries.csv, WDIcountry-series.csv, WDIfootnote.csv and WDIseries-time.csv."
     },
     {
       "name": "wdi-excel",
       "title": "WDI bulk download (Excel, zipped)",
-      "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0095336/WDI_EXCEL_2026_11_11.zip",
+      "path": "https://datacatalogfiles.worldbank.org/ddh-published/0037712/DR0095336/WDI_EXCEL_2026_12_16.zip",
       "format": "zip",
       "mediatype": "application/zip",
-      "description": "The same release as an Excel workbook, 81,879,004 bytes."
+      "description": "The same release as an Excel workbook, 82,508,253 bytes."
     },
     {
       "name": "indicators-api",
@@ -64,7 +68,7 @@
       "path": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json",
       "format": "json",
       "mediatype": "application/json",
-      "description": "Free API with no key; WDI is source 2, with 1,498 indicators listed on 13 Dec 2026. Change the indicator code to fetch another series."
+      "description": "Free API with no key; WDI is source 2, with 1,498 indicators listed on 22 Dec 2026. Change the indicator code to fetch another series."
     },
     {
       "name": "databank",
@@ -72,6 +76,125 @@
       "path": "https://databank.worldbank.org/source/world-development-indicators",
       "format": "html",
       "description": "Build custom tables, charts and maps of WDI in the browser and export them. Not itself a data file."
+    },
+    {
+      "name": "child-mortality-by-country",
+      "title": "Child mortality by country and year",
+      "path": "data/child-mortality-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One indicator from the database, as a sample: deaths of children under five per 1,000 live births (SH.DYN.MORT), 1990 to 2024, for 196 countries and 48 groups. Estimates by the UN Inter-agency Group for Child Mortality Estimation, from the API on 22 Dec 2026. The source has no figures for 21 mostly small economies, and goes back to 1960 for many countries.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter World Bank code"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or group"
+          },
+          {
+            "name": "is_group",
+            "type": "boolean",
+            "description": "True for regions, income groups and the world"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "deaths_per_1000_births",
+            "type": "number",
+            "description": "Deaths before age five per 1,000 live births"
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "child-mortality",
+      "title": "The world's child death rate has fallen 60% since 1990",
+      "description": "Children who die before their fifth birthday, per 1,000 born, worldwide: 94 in 1990, 37 in 2024. It is one of about 1,500 indicators in the database. In 2024 Nigeria had the highest rate of the 196 countries with data, at 116, and San Marino the lowest, at 1.3.",
+      "resourceName": "child-mortality-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Deaths before age five, per 1,000 births",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            100
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "deaths_per_1000_births",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "deaths_per_1000_births",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1990,
+                "v": 93.5,
+                "label": "1990: 94"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 30,
+            "dy": -8,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 37.4,
+                "label": "2024: 37"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -18,
+            "textAnchor": "end"
+          }
+        ],
+        "filter": {
+          "field": "country_code",
+          "eq": "WLD"
+        }
+      }
     }
   ]
 }

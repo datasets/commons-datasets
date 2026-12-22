@@ -1,0 +1,302 @@
+technology,atb_case,year,lcoe_usd_per_mwh,lcoe_whole_usd
+Biomass,Biopower - Dedicated,2023,180.8,181
+Biomass,Biopower - Dedicated,2024,180.1,180
+Biomass,Biopower - Dedicated,2025,179.3,179
+Biomass,Biopower - Dedicated,2026,178.6,179
+Biomass,Biopower - Dedicated,2027,178.4,178
+Biomass,Biopower - Dedicated,2028,177.9,178
+Biomass,Biopower - Dedicated,2029,177.5,178
+Biomass,Biopower - Dedicated,2030,177.1,177
+Biomass,Biopower - Dedicated,2031,176.9,177
+Biomass,Biopower - Dedicated,2032,176.7,177
+Biomass,Biopower - Dedicated,2033,176.5,176
+Biomass,Biopower - Dedicated,2034,176.4,176
+Biomass,Biopower - Dedicated,2035,176.1,176
+Biomass,Biopower - Dedicated,2036,175.7,176
+Biomass,Biopower - Dedicated,2037,175.5,176
+Biomass,Biopower - Dedicated,2038,175.3,175
+Biomass,Biopower - Dedicated,2039,175.0,175
+Biomass,Biopower - Dedicated,2040,174.8,175
+Biomass,Biopower - Dedicated,2041,174.6,175
+Biomass,Biopower - Dedicated,2042,174.4,174
+Biomass,Biopower - Dedicated,2043,174.2,174
+Biomass,Biopower - Dedicated,2044,173.9,174
+Biomass,Biopower - Dedicated,2045,173.7,174
+Biomass,Biopower - Dedicated,2046,173.4,173
+Biomass,Biopower - Dedicated,2047,173.1,173
+Biomass,Biopower - Dedicated,2048,172.9,173
+Biomass,Biopower - Dedicated,2049,172.7,173
+Biomass,Biopower - Dedicated,2050,172.3,172
+Commercial rooftop solar,Commercial PV - Class 5,2023,92.9,93
+Commercial rooftop solar,Commercial PV - Class 5,2024,82.8,83
+Commercial rooftop solar,Commercial PV - Class 5,2025,79.5,80
+Commercial rooftop solar,Commercial PV - Class 5,2026,76.1,76
+Commercial rooftop solar,Commercial PV - Class 5,2027,72.9,73
+Commercial rooftop solar,Commercial PV - Class 5,2028,69.6,70
+Commercial rooftop solar,Commercial PV - Class 5,2029,66.4,66
+Commercial rooftop solar,Commercial PV - Class 5,2030,63.3,63
+Commercial rooftop solar,Commercial PV - Class 5,2031,61.2,61
+Commercial rooftop solar,Commercial PV - Class 5,2032,59.1,59
+Commercial rooftop solar,Commercial PV - Class 5,2033,57.0,57
+Commercial rooftop solar,Commercial PV - Class 5,2034,55.0,55
+Commercial rooftop solar,Commercial PV - Class 5,2035,52.9,53
+Commercial rooftop solar,Commercial PV - Class 5,2036,50.9,51
+Commercial rooftop solar,Commercial PV - Class 5,2037,48.8,49
+Commercial rooftop solar,Commercial PV - Class 5,2038,46.8,47
+Commercial rooftop solar,Commercial PV - Class 5,2039,44.9,45
+Commercial rooftop solar,Commercial PV - Class 5,2040,42.9,43
+Commercial rooftop solar,Commercial PV - Class 5,2041,42.0,42
+Commercial rooftop solar,Commercial PV - Class 5,2042,41.0,41
+Commercial rooftop solar,Commercial PV - Class 5,2043,40.1,40
+Commercial rooftop solar,Commercial PV - Class 5,2044,39.1,39
+Commercial rooftop solar,Commercial PV - Class 5,2045,38.2,38
+Commercial rooftop solar,Commercial PV - Class 5,2046,37.3,37
+Commercial rooftop solar,Commercial PV - Class 5,2047,36.4,36
+Commercial rooftop solar,Commercial PV - Class 5,2048,35.6,36
+Commercial rooftop solar,Commercial PV - Class 5,2049,34.7,35
+Commercial rooftop solar,Commercial PV - Class 5,2050,33.9,34
+Concentrated solar,CSP - Class 2,2023,93.2,93
+Concentrated solar,CSP - Class 2,2024,89.1,89
+Concentrated solar,CSP - Class 2,2025,85.0,85
+Concentrated solar,CSP - Class 2,2026,80.9,81
+Concentrated solar,CSP - Class 2,2027,76.8,77
+Concentrated solar,CSP - Class 2,2028,72.7,73
+Concentrated solar,CSP - Class 2,2029,68.6,69
+Concentrated solar,CSP - Class 2,2030,64.5,64
+Concentrated solar,CSP - Class 2,2031,64.1,64
+Concentrated solar,CSP - Class 2,2032,63.8,64
+Concentrated solar,CSP - Class 2,2033,63.4,63
+Concentrated solar,CSP - Class 2,2034,63.0,63
+Concentrated solar,CSP - Class 2,2035,62.6,63
+Concentrated solar,CSP - Class 2,2036,62.2,62
+Concentrated solar,CSP - Class 2,2037,61.8,62
+Concentrated solar,CSP - Class 2,2038,61.4,61
+Concentrated solar,CSP - Class 2,2039,61.0,61
+Concentrated solar,CSP - Class 2,2040,60.7,61
+Concentrated solar,CSP - Class 2,2041,60.3,60
+Concentrated solar,CSP - Class 2,2042,59.9,60
+Concentrated solar,CSP - Class 2,2043,59.5,60
+Concentrated solar,CSP - Class 2,2044,59.1,59
+Concentrated solar,CSP - Class 2,2045,58.7,59
+Concentrated solar,CSP - Class 2,2046,58.3,58
+Concentrated solar,CSP - Class 2,2047,57.9,58
+Concentrated solar,CSP - Class 2,2048,57.6,58
+Concentrated solar,CSP - Class 2,2049,57.2,57
+Concentrated solar,CSP - Class 2,2050,56.8,57
+Geothermal (binary plant),Geothermal - Hydro / Binary,2023,98.4,98
+Geothermal (binary plant),Geothermal - Hydro / Binary,2024,95.8,96
+Geothermal (binary plant),Geothermal - Hydro / Binary,2025,93.6,94
+Geothermal (binary plant),Geothermal - Hydro / Binary,2026,91.5,92
+Geothermal (binary plant),Geothermal - Hydro / Binary,2027,89.7,90
+Geothermal (binary plant),Geothermal - Hydro / Binary,2028,88.0,88
+Geothermal (binary plant),Geothermal - Hydro / Binary,2029,86.4,86
+Geothermal (binary plant),Geothermal - Hydro / Binary,2030,84.9,85
+Geothermal (binary plant),Geothermal - Hydro / Binary,2031,83.5,84
+Geothermal (binary plant),Geothermal - Hydro / Binary,2032,82.2,82
+Geothermal (binary plant),Geothermal - Hydro / Binary,2033,80.9,81
+Geothermal (binary plant),Geothermal - Hydro / Binary,2034,79.7,80
+Geothermal (binary plant),Geothermal - Hydro / Binary,2035,78.6,79
+Geothermal (binary plant),Geothermal - Hydro / Binary,2036,78.3,78
+Geothermal (binary plant),Geothermal - Hydro / Binary,2037,78.0,78
+Geothermal (binary plant),Geothermal - Hydro / Binary,2038,77.7,78
+Geothermal (binary plant),Geothermal - Hydro / Binary,2039,77.4,77
+Geothermal (binary plant),Geothermal - Hydro / Binary,2040,77.1,77
+Geothermal (binary plant),Geothermal - Hydro / Binary,2041,76.8,77
+Geothermal (binary plant),Geothermal - Hydro / Binary,2042,76.5,76
+Geothermal (binary plant),Geothermal - Hydro / Binary,2043,76.3,76
+Geothermal (binary plant),Geothermal - Hydro / Binary,2044,76.0,76
+Geothermal (binary plant),Geothermal - Hydro / Binary,2045,75.7,76
+Geothermal (binary plant),Geothermal - Hydro / Binary,2046,75.4,75
+Geothermal (binary plant),Geothermal - Hydro / Binary,2047,75.1,75
+Geothermal (binary plant),Geothermal - Hydro / Binary,2048,74.9,75
+Geothermal (binary plant),Geothermal - Hydro / Binary,2049,74.6,75
+Geothermal (binary plant),Geothermal - Hydro / Binary,2050,74.3,74
+Home rooftop solar,Residential PV - Class 5,2023,142.8,143
+Home rooftop solar,Residential PV - Class 5,2024,156.5,156
+Home rooftop solar,Residential PV - Class 5,2025,151.0,151
+Home rooftop solar,Residential PV - Class 5,2026,145.5,146
+Home rooftop solar,Residential PV - Class 5,2027,140.0,140
+Home rooftop solar,Residential PV - Class 5,2028,134.5,134
+Home rooftop solar,Residential PV - Class 5,2029,129.0,129
+Home rooftop solar,Residential PV - Class 5,2030,123.6,124
+Home rooftop solar,Residential PV - Class 5,2031,120.4,120
+Home rooftop solar,Residential PV - Class 5,2032,117.3,117
+Home rooftop solar,Residential PV - Class 5,2033,114.2,114
+Home rooftop solar,Residential PV - Class 5,2034,111.1,111
+Home rooftop solar,Residential PV - Class 5,2035,108.1,108
+Home rooftop solar,Residential PV - Class 5,2036,104.9,105
+Home rooftop solar,Residential PV - Class 5,2037,101.7,102
+Home rooftop solar,Residential PV - Class 5,2038,98.6,99
+Home rooftop solar,Residential PV - Class 5,2039,95.5,96
+Home rooftop solar,Residential PV - Class 5,2040,92.3,92
+Home rooftop solar,Residential PV - Class 5,2041,90.8,91
+Home rooftop solar,Residential PV - Class 5,2042,89.3,89
+Home rooftop solar,Residential PV - Class 5,2043,87.9,88
+Home rooftop solar,Residential PV - Class 5,2044,86.4,86
+Home rooftop solar,Residential PV - Class 5,2045,84.9,85
+Home rooftop solar,Residential PV - Class 5,2046,83.4,83
+Home rooftop solar,Residential PV - Class 5,2047,82.0,82
+Home rooftop solar,Residential PV - Class 5,2048,80.5,80
+Home rooftop solar,Residential PV - Class 5,2049,79.1,79
+Home rooftop solar,Residential PV - Class 5,2050,77.6,78
+Nuclear (large reactor),Nuclear - Large,2030,89.0,89
+Nuclear (large reactor),Nuclear - Large,2031,88.5,88
+Nuclear (large reactor),Nuclear - Large,2032,88.0,88
+Nuclear (large reactor),Nuclear - Large,2033,87.5,88
+Nuclear (large reactor),Nuclear - Large,2034,87.0,87
+Nuclear (large reactor),Nuclear - Large,2035,86.5,86
+Nuclear (large reactor),Nuclear - Large,2036,85.0,85
+Nuclear (large reactor),Nuclear - Large,2037,83.5,84
+Nuclear (large reactor),Nuclear - Large,2038,82.0,82
+Nuclear (large reactor),Nuclear - Large,2039,80.5,80
+Nuclear (large reactor),Nuclear - Large,2040,79.0,79
+Nuclear (large reactor),Nuclear - Large,2041,78.0,78
+Nuclear (large reactor),Nuclear - Large,2042,77.0,77
+Nuclear (large reactor),Nuclear - Large,2043,76.0,76
+Nuclear (large reactor),Nuclear - Large,2044,75.0,75
+Nuclear (large reactor),Nuclear - Large,2045,74.0,74
+Nuclear (large reactor),Nuclear - Large,2046,73.0,73
+Nuclear (large reactor),Nuclear - Large,2047,72.0,72
+Nuclear (large reactor),Nuclear - Large,2048,71.0,71
+Nuclear (large reactor),Nuclear - Large,2049,70.0,70
+Nuclear (large reactor),Nuclear - Large,2050,69.0,69
+Offshore wind,Offshore Wind - Class 3,2023,110.3,110
+Offshore wind,Offshore Wind - Class 3,2024,106.9,107
+Offshore wind,Offshore Wind - Class 3,2025,104.3,104
+Offshore wind,Offshore Wind - Class 3,2026,102.1,102
+Offshore wind,Offshore Wind - Class 3,2027,100.4,100
+Offshore wind,Offshore Wind - Class 3,2028,93.9,94
+Offshore wind,Offshore Wind - Class 3,2029,87.6,88
+Offshore wind,Offshore Wind - Class 3,2030,81.4,81
+Offshore wind,Offshore Wind - Class 3,2031,74.8,75
+Offshore wind,Offshore Wind - Class 3,2032,68.4,68
+Offshore wind,Offshore Wind - Class 3,2033,67.3,67
+Offshore wind,Offshore Wind - Class 3,2034,66.2,66
+Offshore wind,Offshore Wind - Class 3,2035,65.3,65
+Offshore wind,Offshore Wind - Class 3,2036,64.7,65
+Offshore wind,Offshore Wind - Class 3,2037,64.2,64
+Offshore wind,Offshore Wind - Class 3,2038,63.6,64
+Offshore wind,Offshore Wind - Class 3,2039,63.1,63
+Offshore wind,Offshore Wind - Class 3,2040,62.7,63
+Offshore wind,Offshore Wind - Class 3,2041,62.3,62
+Offshore wind,Offshore Wind - Class 3,2042,61.8,62
+Offshore wind,Offshore Wind - Class 3,2043,61.5,62
+Offshore wind,Offshore Wind - Class 3,2044,61.1,61
+Offshore wind,Offshore Wind - Class 3,2045,60.7,61
+Offshore wind,Offshore Wind - Class 3,2046,60.4,60
+Offshore wind,Offshore Wind - Class 3,2047,60.1,60
+Offshore wind,Offshore Wind - Class 3,2048,59.8,60
+Offshore wind,Offshore Wind - Class 3,2049,59.5,60
+Offshore wind,Offshore Wind - Class 3,2050,59.2,59
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2023,39.6,40
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2024,38.3,38
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2025,37.0,37
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2026,35.7,36
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2027,34.5,34
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2028,33.3,33
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2029,32.1,32
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2030,30.9,31
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2031,29.7,30
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2032,28.6,29
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2033,27.4,27
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2034,26.3,26
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2035,25.2,25
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2036,24.9,25
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2037,24.6,25
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2038,24.3,24
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2039,24.0,24
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2040,23.7,24
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2041,23.4,23
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2042,23.1,23
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2043,22.9,23
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2044,22.6,23
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2045,22.3,22
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2046,22.0,22
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2047,21.7,22
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2048,21.4,21
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2049,21.1,21
+Onshore wind,Land-Based Wind - Class 4 - Technology 1,2050,20.8,21
+Small hydro at an existing dam,Hydropower - NPD 5,2023,172.9,173
+Small hydro at an existing dam,Hydropower - NPD 5,2024,172.6,173
+Small hydro at an existing dam,Hydropower - NPD 5,2025,172.3,172
+Small hydro at an existing dam,Hydropower - NPD 5,2026,171.9,172
+Small hydro at an existing dam,Hydropower - NPD 5,2027,171.6,172
+Small hydro at an existing dam,Hydropower - NPD 5,2028,171.3,171
+Small hydro at an existing dam,Hydropower - NPD 5,2029,171.0,171
+Small hydro at an existing dam,Hydropower - NPD 5,2030,170.6,171
+Small hydro at an existing dam,Hydropower - NPD 5,2031,169.8,170
+Small hydro at an existing dam,Hydropower - NPD 5,2032,169.3,169
+Small hydro at an existing dam,Hydropower - NPD 5,2033,168.6,169
+Small hydro at an existing dam,Hydropower - NPD 5,2034,167.8,168
+Small hydro at an existing dam,Hydropower - NPD 5,2035,167.3,167
+Small hydro at an existing dam,Hydropower - NPD 5,2036,166.5,166
+Small hydro at an existing dam,Hydropower - NPD 5,2037,165.8,166
+Small hydro at an existing dam,Hydropower - NPD 5,2038,165.2,165
+Small hydro at an existing dam,Hydropower - NPD 5,2039,164.5,164
+Small hydro at an existing dam,Hydropower - NPD 5,2040,163.7,164
+Small hydro at an existing dam,Hydropower - NPD 5,2041,163.6,164
+Small hydro at an existing dam,Hydropower - NPD 5,2042,163.5,164
+Small hydro at an existing dam,Hydropower - NPD 5,2043,163.3,163
+Small hydro at an existing dam,Hydropower - NPD 5,2044,163.2,163
+Small hydro at an existing dam,Hydropower - NPD 5,2045,162.8,163
+Small hydro at an existing dam,Hydropower - NPD 5,2046,162.7,163
+Small hydro at an existing dam,Hydropower - NPD 5,2047,162.6,163
+Small hydro at an existing dam,Hydropower - NPD 5,2048,162.5,162
+Small hydro at an existing dam,Hydropower - NPD 5,2049,162.3,162
+Small hydro at an existing dam,Hydropower - NPD 5,2050,162.2,162
+Solar farm,Utility PV - Class 5,2023,49.7,50
+Solar farm,Utility PV - Class 5,2024,46.6,47
+Solar farm,Utility PV - Class 5,2025,44.6,45
+Solar farm,Utility PV - Class 5,2026,42.6,43
+Solar farm,Utility PV - Class 5,2027,40.6,41
+Solar farm,Utility PV - Class 5,2028,38.7,39
+Solar farm,Utility PV - Class 5,2029,36.8,37
+Solar farm,Utility PV - Class 5,2030,34.9,35
+Solar farm,Utility PV - Class 5,2031,33.9,34
+Solar farm,Utility PV - Class 5,2032,32.8,33
+Solar farm,Utility PV - Class 5,2033,31.8,32
+Solar farm,Utility PV - Class 5,2034,30.8,31
+Solar farm,Utility PV - Class 5,2035,29.8,30
+Solar farm,Utility PV - Class 5,2036,28.8,29
+Solar farm,Utility PV - Class 5,2037,27.9,28
+Solar farm,Utility PV - Class 5,2038,26.9,27
+Solar farm,Utility PV - Class 5,2039,26.0,26
+Solar farm,Utility PV - Class 5,2040,25.1,25
+Solar farm,Utility PV - Class 5,2041,24.7,25
+Solar farm,Utility PV - Class 5,2042,24.3,24
+Solar farm,Utility PV - Class 5,2043,23.9,24
+Solar farm,Utility PV - Class 5,2044,23.5,24
+Solar farm,Utility PV - Class 5,2045,23.1,23
+Solar farm,Utility PV - Class 5,2046,22.7,23
+Solar farm,Utility PV - Class 5,2047,22.4,22
+Solar farm,Utility PV - Class 5,2048,22.0,22
+Solar farm,Utility PV - Class 5,2049,21.6,22
+Solar farm,Utility PV - Class 5,2050,21.2,21
+Solar farm with battery,PV+Storage - Class 5,2023,84.6,85
+Solar farm with battery,PV+Storage - Class 5,2024,76.7,77
+Solar farm with battery,PV+Storage - Class 5,2025,73.9,74
+Solar farm with battery,PV+Storage - Class 5,2026,71.1,71
+Solar farm with battery,PV+Storage - Class 5,2027,68.7,69
+Solar farm with battery,PV+Storage - Class 5,2028,66.3,66
+Solar farm with battery,PV+Storage - Class 5,2029,63.9,64
+Solar farm with battery,PV+Storage - Class 5,2030,61.6,62
+Solar farm with battery,PV+Storage - Class 5,2031,60.0,60
+Solar farm with battery,PV+Storage - Class 5,2032,58.4,58
+Solar farm with battery,PV+Storage - Class 5,2033,56.8,57
+Solar farm with battery,PV+Storage - Class 5,2034,55.3,55
+Solar farm with battery,PV+Storage - Class 5,2035,53.7,54
+Solar farm with battery,PV+Storage - Class 5,2036,52.5,52
+Solar farm with battery,PV+Storage - Class 5,2037,51.3,51
+Solar farm with battery,PV+Storage - Class 5,2038,50.1,50
+Solar farm with battery,PV+Storage - Class 5,2039,48.9,49
+Solar farm with battery,PV+Storage - Class 5,2040,47.7,48
+Solar farm with battery,PV+Storage - Class 5,2041,47.0,47
+Solar farm with battery,PV+Storage - Class 5,2042,46.3,46
+Solar farm with battery,PV+Storage - Class 5,2043,45.6,46
+Solar farm with battery,PV+Storage - Class 5,2044,44.9,45
+Solar farm with battery,PV+Storage - Class 5,2045,44.2,44
+Solar farm with battery,PV+Storage - Class 5,2046,43.6,44
+Solar farm with battery,PV+Storage - Class 5,2047,43.0,43
+Solar farm with battery,PV+Storage - Class 5,2048,42.4,42
+Solar farm with battery,PV+Storage - Class 5,2049,41.8,42
+Solar farm with battery,PV+Storage - Class 5,2050,41.3,41

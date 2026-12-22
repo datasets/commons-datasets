@@ -33,8 +33,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-13",
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://data.gov.lt/datasets/2056/distribution/12628/download/",
+      "path": "data/index-by-month.csv"
+    },
+    "checked": "2026-12-22",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -76,6 +80,136 @@
       "path": "https://github.com/matas-star/lt-real-estate-prices",
       "format": "html",
       "description": "Versioned repository of the normalised copy, with a Frictionless datapackage.json, provenance and checksums; its latest tagged snapshot (v2026.06) runs to June 2026, while the CSV and JSON above run to November. Not itself a data file."
+    },
+    {
+      "name": "index-by-month",
+      "title": "Flat price index by month",
+      "path": "data/index-by-month.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Repeat-sales index of flat prices, 2015 = 100, for Lithuania and its three largest cities, January 2006 to November 2026. Snapshot of 22 Dec 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "First day of the month"
+          },
+          {
+            "name": "lithuania",
+            "type": "number",
+            "description": "National index, 2015 = 100"
+          },
+          {
+            "name": "vilnius",
+            "type": "number",
+            "description": "Vilnius index, 2015 = 100"
+          },
+          {
+            "name": "kaunas",
+            "type": "number",
+            "description": "Kaunas index, 2015 = 100"
+          },
+          {
+            "name": "klaipeda",
+            "type": "number",
+            "description": "Klaipėda index, 2015 = 100"
+          }
+        ],
+        "primaryKey": "month"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "index",
+      "title": "Flat prices in Lithuania have tripled since 2015",
+      "description": "Prices of the same flats each time they are resold, with 2015 set to 100. The national index fell 44% from its June 2008 peak to February 2010, and did not get back to that peak until April 2021. In November 2026 it stood at 302, up 17% in a year and just below September's high of 305. Inflation is not taken out.",
+      "resourceName": "index-by-month",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Flat prices (2015 = 100)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            350
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "month",
+            "y": "lithuania",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "month",
+            "y": "lithuania",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2008-06-01",
+                "v": 153.2,
+                "label": "June 2008 peak: 153"
+              }
+            ],
+            "x": "month",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2010-02-01",
+                "v": 85.2,
+                "label": "February 2010: 85"
+              }
+            ],
+            "x": "month",
+            "y": "v",
+            "text": "label",
+            "dx": 6,
+            "dy": 20,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "2026-11-01",
+                "v": 301.9,
+                "label": "Nov 2026: 302"
+              }
+            ],
+            "x": "month",
+            "y": "v",
+            "text": "label",
+            "dx": -10,
+            "dy": -12,
+            "textAnchor": "end"
+          }
+        ],
+        "dateFields": [
+          "month"
+        ]
+      }
     }
   ]
 }

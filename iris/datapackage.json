@@ -98,7 +98,7 @@
         "marginLeft": 56,
         "x": {
           "label": "Petal length (cm)",
-          "tickFormat": "d",
+          "tickFormat": ".1f",
           "domain": [
             0,
             7

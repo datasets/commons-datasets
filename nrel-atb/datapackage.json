@@ -40,8 +40,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-18",
+    "cached": {
+      "date": "2026-12-22",
+      "source": "https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/parquet/2025/v2.0.0/ATBe.parquet",
+      "path": "data/lcoe-by-technology.csv"
+    },
+    "checked": "2026-12-22",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -81,6 +85,93 @@
       "path": "https://atb.nlr.gov/electricity/2025/data",
       "format": "html",
       "description": "Links to the workbook, CSV, Parquet and Tableau files, the disclaimer and the errata. Not itself a data file."
+    },
+    {
+      "name": "lcoe-by-technology",
+      "title": "Cost of electricity by technology and year",
+      "path": "data/lcoe-by-technology.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Levelized cost of electricity for new US plants, 11 technologies, to 2050, from ATB 2025 v2.0.0, in 2023 dollars: moderate scenario, costs falling through research and development only, no tax credits, 30-year recovery period, and the case the data file flags as default for each technology. Large nuclear starts in 2030. Small wind turbines, floating offshore wind and small reactors are left out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "technology",
+            "type": "string",
+            "description": "Technology, in plain words"
+          },
+          {
+            "name": "atb_case",
+            "type": "string",
+            "description": "Name of the case in the ATB"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the plant starts operating"
+          },
+          {
+            "name": "lcoe_usd_per_mwh",
+            "type": "number",
+            "description": "Levelized cost, 2023 US dollars per megawatt-hour"
+          },
+          {
+            "name": "lcoe_whole_usd",
+            "type": "integer",
+            "description": "The same, rounded to whole dollars"
+          }
+        ],
+        "primaryKey": [
+          "technology",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "lcoe-2025",
+      "title": "Onshore wind and solar farms are the cheapest of ten kinds of new US power plant, at $37 and $45",
+      "description": "Lifetime cost of electricity from a new US plant in 2025, before tax credits, in 2023 dollars per megawatt-hour. Adding a battery takes a solar farm to $74. Gas and coal are missing because the ATB doesn't work out a lifetime cost for them, and nuclear because its figures start in 2030.",
+      "resourceName": "lcoe-by-technology",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 200,
+        "x": {
+          "label": "Cost of electricity in 2025 ($ per megawatt-hour)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            200
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "lcoe_usd_per_mwh",
+            "y": "technology",
+            "fill": "#111827",
+            "sort": "lcoe_usd_per_mwh"
+          },
+          {
+            "type": "text",
+            "x": "lcoe_usd_per_mwh",
+            "y": "technology",
+            "text": "lcoe_whole_usd",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "year",
+          "eq": 2025
+        }
+      }
     }
   ]
 }
