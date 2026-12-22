@@ -1,0 +1,251 @@
+country_code,country,public_holidays,on_weekdays
+NP,Nepal,32,21
+MM,Myanmar,30,20
+VA,Vatican City,29,19
+IR,Iran,28,20
+AZ,Azerbaijan,26,20
+LK,Sri Lanka,25,18
+TH,Thailand,25,19
+AL,Albania,24,15
+CN,China,24,18
+KR,South Korea,24,15
+TW,Taiwan,24,17
+VI,U.S. Virgin Islands,23,18
+KH,Cambodia,22,19
+KP,North Korea,22,14
+BN,Brunei,21,14
+GM,Gambia,21,14
+KG,Kyrgyzstan,21,13
+PR,Puerto Rico,21,17
+RW,Rwanda,21,14
+SY,Syria,21,10
+AI,Anguilla,20,14
+PH,Philippines,20,13
+RU,Russia,20,15
+AS,American Samoa,19,14
+BD,Bangladesh,19,12
+CO,Colombia,19,16
+GU,Guam,19,16
+GY,Guyana,19,14
+KZ,Kazakhstan,19,14
+LB,Lebanon,19,11
+MP,Northern Mariana Islands,19,16
+NG,Nigeria,19,13
+XK,Kosovo,19,12
+BT,Bhutan,18,11
+CX,Christmas Island,18,12
+GE,Georgia,18,13
+ID,Indonesia,18,11
+IN,India,18,12
+MV,Maldives,18,13
+NR,Nauru,18,14
+PS,Palestine,18,11
+SM,San Marino,18,13
+TL,Timor-Leste,18,14
+ZW,Zimbabwe,18,11
+AO,Angola,17,14
+AR,Argentina,17,13
+BF,Burkina Faso,17,9
+CC,Cocos Islands,17,12
+CL,Chile,17,10
+EC,Ecuador,17,14
+GD,Grenada,17,12
+GQ,Equatorial Guinea,17,13
+JP,Japan,17,16
+LI,Liechtenstein,17,11
+PE,Peru,17,14
+RO,Romania,17,9
+SL,Sierra Leone,17,12
+TN,Tunisia,17,10
+TT,Trinidad & Tobago,17,12
+TZ,Tanzania,17,12
+VU,Vanuatu,17,11
+ZM,Zambia,17,12
+AX,Åland Islands,16,9
+BG,Bulgaria,16,12
+BI,Burundi,16,12
+BW,Botswana,16,11
+EG,Egypt,16,12
+HT,Haiti,16,9
+IQ,Iraq,16,10
+LT,Lithuania,16,9
+MN,Mongolia,16,13
+NZ,New Zealand,16,11
+PK,Pakistan,16,12
+TC,Turks & Caicos Islands,16,12
+VC,St. Vincent & Grenadines,16,11
+VG,British Virgin Islands,16,14
+CY,Cyprus,15,10
+ER,Eritrea,15,9
+FI,Finland,15,8
+GA,Gabon,15,9
+GI,Gibraltar,15,12
+GP,Guadeloupe,15,11
+HK,Hong Kong,15,12
+KI,Kiribati,15,12
+LC,St. Lucia,15,10
+LV,Latvia,15,9
+MG,Madagascar,15,6
+MU,Mauritius,15,9
+MY,Malaysia,15,9
+NA,Namibia,15,11
+NE,Niger,15,7
+NU,Niue,15,11
+OM,Oman,15,8
+SD,Sudan,15,9
+SI,Slovenia,15,6
+SR,Suriname,15,9
+US,US,15,12
+VE,Venezuela,15,11
+VN,Vietnam,15,12
+YE,Yemen,15,9
+AD,Andorra,14,9
+AF,Afghanistan,14,10
+BB,Barbados,14,10
+BH,Bahrain,14,10
+BJ,Benin,14,8
+BS,Bahamas,14,10
+BZ,Belize,14,11
+CI,Côte d’Ivoire,14,7
+CK,Cook Islands,14,10
+DZ,Algeria,14,10
+FJ,Fiji,14,9
+FO,Faroe Islands,14,10
+GH,Ghana,14,9
+GS,South Georgia & South Sandwich Islands,14,9
+HR,Croatia,14,8
+HU,Hungary,14,8
+IS,Iceland,14,9
+IT,Italy,14,7
+JO,Jordan,14,8
+KE,Kenya,14,9
+KN,St. Kitts & Nevis,14,10
+KW,Kuwait,14,9
+KY,Cayman Islands,14,12
+LY,Libya,14,8
+MA,Morocco,14,8
+MH,Marshall Islands,14,12
+MS,Montserrat,14,12
+MT,Malta,14,11
+MW,Malawi,14,11
+NF,Norfolk Island,14,10
+PF,French Polynesia,14,9
+PL,Poland,14,8
+PW,Palau,14,12
+PY,Paraguay,14,7
+SC,Seychelles,14,9
+SN,Senegal,14,8
+SS,South Sudan,14,7
+SX,Sint Maarten,14,9
+TV,Tuvalu,14,10
+UG,Uganda,14,9
+UM,U.S. Outlying Islands,14,11
+WF,Wallis & Futuna,14,10
+ZA,South Africa,14,10
+AG,Antigua & Barbuda,13,11
+AM,Armenia,13,9
+AT,Austria,13,9
+BY,Belarus,13,5
+CF,Central African Republic,13,9
+CM,Cameroon,13,8
+CZ,Czechia,13,9
+DJ,Djibouti,13,6
+DM,Dominica,13,11
+GR,Greece,13,9
+KM,Comoros,13,9
+MC,Monaco,13,10
+MD,Moldova,13,9
+MF,St. Martin,13,9
+MQ,Martinique,13,8
+PA,Panama,13,9
+PG,Papua New Guinea,13,9
+PT,Portugal,13,8
+SE,Sweden,13,5
+SK,Slovakia,13,8
+SZ,Eswatini,13,9
+TD,Chad,13,8
+TG,Togo,13,9
+TM,Turkmenistan,13,10
+TR,Türkiye,13,11
+AE,United Arab Emirates,12,8
+BE,Belgium,12,7
+BL,St. Barthélemy,12,7
+BM,Bermuda,12,10
+BO,Bolivia,12,9
+CD,Congo - Kinshasa,12,6
+CV,Cape Verde,12,8
+CW,Curaçao,12,7
+DO,Dominican Republic,12,8
+EE,Estonia,12,7
+ET,Ethiopia,12,7
+GF,French Guiana,12,8
+GN,Guinea,12,5
+IM,Isle of Man,12,10
+JM,Jamaica,12,8
+ML,Mali,12,7
+NC,New Caledonia,12,8
+RE,Réunion,12,8
+SA,Saudi Arabia,12,9
+SB,Solomon Islands,12,9
+SG,Singapore,12,8
+ST,São Tomé & Príncipe,12,10
+TJ,Tajikistan,12,7
+TO,Tonga,12,8
+UZ,Uzbekistan,12,9
+WS,Samoa,12,8
+YT,Mayotte,12,8
+AW,Aruba,11,8
+BA,Bosnia,11,6
+CU,Cuba,11,6
+EH,Western Sahara,11,7
+FK,Falkland Islands,11,8
+FM,Micronesia,11,9
+FR,France,11,7
+GG,Guernsey,11,8
+GL,Greenland,11,7
+GT,Guatemala,11,7
+GW,Guinea-Bissau,11,6
+HN,Honduras,11,8
+LR,Liberia,11,10
+LS,Lesotho,11,7
+LU,Luxembourg,11,6
+MK,North Macedonia,11,9
+NO,Norway,11,6
+PM,St. Pierre & Miquelon,11,7
+RS,Serbia,11,8
+SJ,Svalbard & Jan Mayen,11,6
+SO,Somalia,11,5
+SV,El Salvador,11,8
+TF,French Southern Territories,11,7
+AU,Australia,10,6
+BQ,Caribbean Netherlands,10,5
+BR,Brazil,10,7
+CG,Congo - Brazzaville,10,6
+DK,Denmark,10,6
+IE,Ireland,10,8
+JE,Jersey,10,8
+ME,Montenegro,10,5
+MO,Macao,10,7
+MR,Mauritania,10,5
+NI,Nicaragua,10,7
+NL,Netherlands,10,6
+CR,Costa Rica,9,4
+DE,Germany,9,5
+ES,Spain,9,7
+IL,Israel,9,5
+MZ,Mozambique,9,6
+GB,UK,8,6
+LA,Laos,8,7
+PN,Pitcairn,8,5
+QA,Qatar,8,6
+MX,Mexico,7,5
+SH,St. Helena,7,5
+CA,Canada,6,5
+TK,Tokelau,6,4
+UY,Uruguay,5,2
+AQ,Antarctica,4,3
+CH,Switzerland,4,2
+BV,Bouvet Island,0,0
+HM,Heard & McDonald Islands,0,0
+IO,British Indian Ocean Territory,0,0
+UA,Ukraine,0,0

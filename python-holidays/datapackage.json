@@ -1,7 +1,7 @@
 {
   "name": "python-holidays",
   "title": "holidays: public holidays by country, as a Python library",
-  "description": "Public holiday dates for countries, their states and provinces, and stock exchanges, from an open-source Python library with free calendar downloads. Version 0.110 (1 Dec 2026) covers 250 countries and territories and 41 financial markets.",
+  "description": "Public holiday dates for countries, their states and provinces, and stock exchanges, from an open-source Python library with free calendar downloads. Version 0.111 (15 Dec 2026) covers 250 countries and territories and 51 financial markets.",
   "image": "screenshot.png",
   "homepage": "https://holidays.readthedocs.io/en/latest/",
   "licenses": [
@@ -38,8 +38,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-09",
+    "cached": {
+      "date": "2026-12-22",
+      "source": "holidays 0.111 (PyPI), country_holidays() for 2027",
+      "path": "data/public-holidays-2027.csv"
+    },
+    "checked": "2026-12-22",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -52,10 +56,10 @@
     },
     {
       "name": "holidays-wheel",
-      "title": "holidays 0.110 Python package",
-      "path": "https://files.pythonhosted.org/packages/b8/14/5e5b204e3533d891cf753bcfa220323e336454cad5d2bf8cfe511ea776ec/holidays-0.110-py3-none-any.whl",
+      "title": "holidays 0.111 Python package",
+      "path": "https://files.pythonhosted.org/packages/4a/64/629403e1a1916d0ecb5e65ee54c60c7f585618d07148143255fe85598aaf/holidays-0.111-py3-none-any.whl",
       "format": "whl",
-      "description": "The library itself (1.9 MB wheel, Python 3.11 or later), released 1 Dec 2026. Holiday dates are computed from rules in code for any year asked; install with pip install holidays."
+      "description": "The library itself (2.1 MB wheel, Python 3.11 or later), released 15 Dec 2026. Holiday dates are computed from rules in code for any year asked; install with pip install holidays."
     },
     {
       "name": "available-countries",
@@ -63,6 +67,140 @@
       "path": "https://holidays.readthedocs.io/en/latest/#available-countries",
       "format": "html",
       "description": "Table of every supported country with its ISO code, subdivisions, holiday-name languages and extra categories, followed by the financial markets. Not itself a data file."
+    },
+    {
+      "name": "public-holidays-2027",
+      "title": "Public holidays in 2027, every country",
+      "path": "data/public-holidays-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every nationwide public holiday in 2027, worked out with holidays 0.111, plus days that are holidays in every state or province. Covers 246 countries and territories; Ukraine and three uninhabited or near-empty territories have none. A holiday moved off a weekend can appear on both days.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166 two-letter country code"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the holiday"
+          },
+          {
+            "name": "holiday",
+            "type": "string",
+            "description": "Name of the holiday, in English where the library has a translation. Many holidays set by sighting of the moon are marked \"(estimated)\", but not all"
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "date"
+        ]
+      }
+    },
+    {
+      "name": "holidays-by-country-2027",
+      "title": "Number of public holidays in 2027 by country",
+      "path": "data/holidays-by-country-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Dates that are public holidays across the whole country in 2027, and how many fall on Monday to Friday, for 250 countries and territories.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166 two-letter country code"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "public_holidays",
+            "type": "integer",
+            "description": "Dates that are nationwide public holidays"
+          },
+          {
+            "name": "on_weekdays",
+            "type": "integer",
+            "description": "Of which on Monday to Friday"
+          }
+        ],
+        "primaryKey": "country_code"
+      }
+    },
+    {
+      "name": "weekday-holidays-17-countries-2027",
+      "title": "Weekday holidays in 17 countries",
+      "path": "data/weekday-holidays-17-countries-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The countries in the chart. England is given instead of the UK, whose four parts share only six.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country"
+          },
+          {
+            "name": "weekday_holidays",
+            "type": "integer",
+            "description": "Nationwide public holidays falling on Monday to Friday in 2027"
+          }
+        ],
+        "primaryKey": "country"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "weekday-holidays",
+      "title": "Japan has 16 public holidays on weekdays in 2027, the US 12 and England eight",
+      "description": "Public holidays that fall on Monday to Friday in 2027, in a selection of 17 countries. Only days off in every state, canton or province count, so everyone in Switzerland, Australia, Canada and Spain gets more than this.",
+      "resourceName": "weekday-holidays-17-countries-2027",
+      "specType": "plot",
+      "spec": {
+        "height": 460,
+        "marginLeft": 110,
+        "x": {
+          "label": "Public holidays on weekdays in 2027",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            18
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "weekday_holidays",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "weekday_holidays"
+          },
+          {
+            "type": "text",
+            "x": "weekday_holidays",
+            "y": "country",
+            "text": "weekday_holidays",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
     }
   ]
 }
