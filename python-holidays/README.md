@@ -11,7 +11,7 @@ holidays is a free, open-source Python library that works out public holiday dat
 
 ## Getting the data
 
-- Hosted here: [every nationwide public holiday in 2027](data/public-holidays-2027.csv) and [the number by country](data/holidays-by-country-2027.csv), worked out with version 0.111.
+- Hosted here: [every national public holiday in 2027](data/public-holidays-2027.csv) and [the number by country](data/holidays-by-country-2027.csv), worked out with version 0.111.
 - Python: `pip install holidays` ([PyPI](https://pypi.org/project/holidays/), 2.1 MB wheel, Python 3.11 or later). Dates are computed from rules for any year you ask for, for example `holidays.country_holidays("US", subdiv="PR", years=2027)`.
 - Calendar files: the [Download Holiday Calendars](https://holidays.readthedocs.io/en/latest/downloads/) page gives `.ics` files by country or subdivision, market, language and category for 2015 to 2035; the bundled `holidays-ics` command-line tool makes files for other years.
 - Source: [github.com/vacanza/holidays](https://github.com/vacanza/holidays), with each release's code on its [releases page](https://github.com/vacanza/holidays/releases).
@@ -21,8 +21,8 @@ holidays is a free, open-source Python library that works out public holiday dat
 ## Caveats
 
 - The files hosted here are a snapshot taken on 22 Dec 2026. We don't maintain them: go to the source for updates and corrections.
-- The counts are not always days off work. In China, five of the 18 weekday holidays are repaid by working at a weekend; in Nepal some are for women or for certain districts only; in Iran the weekend is Friday, not Saturday and Sunday. We left these three off the chart. Ukraine shows none because the library lists no days off there under martial law.
-- The US count includes Friday 31 December 2027, taken in place of New Year's Day 2028.
+- The counts are not always days off work. In China, five of the 18 weekday holidays are repaid by working at a weekend; in Nepal some are for women or for certain districts only; in Iran the weekend is Friday, as it is Friday and Saturday in Egypt, Saudi Arabia and about 17 others. China, Nepal and Iran are off the chart for this reason. Ukraine shows none because the library lists no days off there under martial law.
+- The US count includes Friday 31 December 2027, taken in place of New Year's Day 2028. India's 12 includes one day (Ambedkar's birthday, 14 April) that press copies of the 2027 government list leave out.
 - It is a library, not a fixed table: dates come from rules written by contributors, so check them against official announcements where it matters.
 - Holidays fixed by lunar sighting or announced late, such as Eid in many countries, are computed ahead of time and usually marked "(estimated)" in their names. One-off holidays appear only after someone adds them, so keep the package up to date.
 - Coverage of subdivisions and extra categories varies widely: many countries have national holidays only.

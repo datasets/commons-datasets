@@ -74,7 +74,7 @@
       "path": "data/public-holidays-2027.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Every nationwide public holiday in 2027, worked out with holidays 0.111, plus days that are holidays in every state or province. Covers 246 countries and territories; Ukraine and three uninhabited or near-empty territories have none. A holiday moved off a weekend can appear on both days.",
+      "description": "Every national public holiday in 2027 (federal holidays in the US), worked out with holidays 0.111, plus days that are holidays in every state or province. Not every state observes all of them. Covers 246 countries and territories; Ukraine and three uninhabited or near-empty territories have none. A holiday moved off a weekend can appear on both days.",
       "schema": {
         "fields": [
           {
@@ -110,7 +110,7 @@
       "path": "data/holidays-by-country-2027.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Dates that are public holidays across the whole country in 2027, and how many fall on Monday to Friday, for 250 countries and territories.",
+      "description": "National public holidays in 2027 (federal ones in the US), and how many fall on Monday to Friday, for 250 countries and territories.",
       "schema": {
         "fields": [
           {
@@ -126,12 +126,12 @@
           {
             "name": "public_holidays",
             "type": "integer",
-            "description": "Dates that are nationwide public holidays"
+            "description": "Dates that are national public holidays"
           },
           {
             "name": "on_weekdays",
             "type": "integer",
-            "description": "Of which on Monday to Friday"
+            "description": "Of which on Monday to Friday. In about 20 countries, such as Egypt and Saudi Arabia, the weekend is not Saturday and Sunday"
           }
         ],
         "primaryKey": "country_code"
@@ -154,7 +154,7 @@
           {
             "name": "weekday_holidays",
             "type": "integer",
-            "description": "Nationwide public holidays falling on Monday to Friday in 2027"
+            "description": "National public holidays falling on Monday to Friday in 2027"
           }
         ],
         "primaryKey": "country"
@@ -165,7 +165,7 @@
     {
       "name": "weekday-holidays",
       "title": "Japan has 16 public holidays on weekdays in 2027, the US 12 and England eight",
-      "description": "Public holidays that fall on Monday to Friday in 2027, in a selection of 17 countries. Only days off in every state, canton or province count, so everyone in Switzerland, Australia, Canada and Spain gets more than this.",
+      "description": "Public holidays that fall on Monday to Friday in 2027, in a selection of 17 countries. The US figure is federal holidays and India's the central government's; not every state observes them all. Regional holidays are left out, so everyone in Switzerland, Australia, Canada and Spain gets more.",
       "resourceName": "weekday-holidays-17-countries-2027",
       "specType": "plot",
       "spec": {
