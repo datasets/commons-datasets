@@ -1,0 +1,226 @@
+location,name_in_index,tiles,gigabytes,percent_of_all
+United States,UnitedStates,2414,14.4,11.7604
+India,India,666,13.5,11.0525
+Brazil,Brazil,1152,6.1,5.0064
+Russia,Russia,2281,5.1,4.209
+Indonesia,Indonesia,601,5.0,4.075
+Japan,Japan,203,3.2,2.5976
+Germany,Germany,190,3.2,2.5836
+France,France,242,3.0,2.4817
+Pakistan,Pakistan,225,2.8,2.3077
+Nigeria,Nigeria,188,2.5,2.0498
+Mexico,Mexico,306,2.2,1.8324
+United Kingdom,UnitedKingdom,194,2.2,1.8092
+Ukraine,Ukraine,288,2.1,1.7392
+Thailand,Thailand,142,1.9,1.5851
+Vietnam,Vietnam,107,1.9,1.5644
+South Africa,SouthAfrica,320,1.9,1.5168
+Italy,Italy,158,1.8,1.5044
+Turkey,Turkey,266,1.8,1.4587
+Bangladesh,Bangladesh,53,1.7,1.4208
+Ethiopia,Ethiopia,222,1.6,1.2864
+Poland,Poland,165,1.5,1.2377
+Philippines,Philippines,144,1.3,1.0351
+Kenya,Kenya,129,1.2,0.9536
+Iran,Iran,328,1.2,0.9475
+Australia,Australia,1776,1.1,0.92
+Canada,Canada,2052,1.1,0.8768
+Romania,Romania,107,1.1,0.8644
+Egypt,Egypt,204,1.0,0.8555
+Tanzania,Tanzania,189,0.857735,0.7028
+Argentina,Argentina,663,0.854176,0.6998
+Sudan,Sudan,355,0.797007,0.653
+Uganda,Uganda,57,0.762575,0.6248
+Peru,Peru,277,0.759032,0.6219
+Algeria,Algeria,341,0.724261,0.5934
+Iraq,Iraq,107,0.72291,0.5923
+Myanmar,Myanmar,176,0.689599,0.565
+Afghanistan,Afghanistan,191,0.683201,0.5598
+Colombia,Colombia,232,0.680802,0.5578
+Saudi Arabia,KingdomofSaudiArabia,306,0.641309,0.5254
+Venezuela,Venezuela,169,0.610709,0.5004
+Sweden,Sweden,412,0.606727,0.4971
+Chile,Chile,330,0.590558,0.4839
+Greece,Greece,110,0.578673,0.4741
+Kazakhstan,Kazakhstan,877,0.576318,0.4722
+Nepal,Nepal,52,0.574544,0.4707
+Uzbekistan,Uzbekistan,125,0.569076,0.4663
+Mozambique,Mozambique,194,0.567771,0.4652
+Spain,Spain,170,0.564165,0.4622
+Belgium,Belgium,26,0.555629,0.4552
+Burkina Faso,BurkinaFaso,73,0.542787,0.4447
+Belarus,Belarus,123,0.526868,0.4317
+Malaysia,Malaysia,98,0.517348,0.4239
+Portugal,Portugal,46,0.514415,0.4215
+Netherlands,Netherlands,30,0.498311,0.4083
+Zimbabwe,Zimbabwe,93,0.474692,0.3889
+Hungary,Hungary,50,0.472937,0.3875
+Congo (DRC),CongoDRC,396,0.468912,0.3842
+Angola,Angola,253,0.462496,0.3789
+Cameroon,Cameroon,108,0.423426,0.3469
+Norway,Norway,413,0.416359,0.3411
+Malawi,Malawi,40,0.404045,0.331
+Syria,Syria,57,0.399882,0.3276
+Finland,Finland,344,0.394502,0.3232
+Ecuador,Ecuador,62,0.389585,0.3192
+Serbia,Serbia,43,0.388914,0.3186
+Austria,Austria,53,0.38596,0.3162
+Ghana,Ghana,39,0.385056,0.3155
+Yemen,RepublicofYemen,81,0.377165,0.309
+Denmark,Denmark,51,0.355636,0.2914
+Tunisia,Tunisia,61,0.354697,0.2906
+Bolivia,Bolivia,238,0.349707,0.2865
+Czechia,Czechia,41,0.332347,0.2723
+Bulgaria,Bulgaria,52,0.332067,0.2721
+Morocco,Morocco,98,0.309145,0.2533
+Zambia,Zambia,167,0.308683,0.2529
+Mali,Mali,206,0.291157,0.2386
+Cambodia,Cambodia,46,0.289737,0.2374
+Madagascar,Madagascar,140,0.2841,0.2328
+Ireland,Ireland,56,0.254274,0.2083
+Chad,Chad,266,0.2535,0.2077
+Niger,Niger,255,0.245588,0.2012
+Sri Lanka,SriLanka,11,0.240929,0.1974
+Ivory Coast,IvoryCoast,64,0.240465,0.197
+Libya,Libya,322,0.235816,0.1932
+Croatia,Croatia,46,0.234832,0.1924
+Rwanda,Rwanda,10,0.227455,0.1864
+Paraguay,Paraguay,98,0.222903,0.1826
+Cuba,Cuba,49,0.216698,0.1775
+Slovakia,Slovakia,33,0.216207,0.1771
+Moldova,Moldova,26,0.21208,0.1738
+Guatemala,Guatemala,22,0.202858,0.1662
+Switzerland,Switzerland,26,0.19764,0.1619
+Azerbaijan,Azerbaijan,41,0.190631,0.1562
+Dominican Republic,DominicanRepublic,18,0.188478,0.1544
+Bosnia and Herzegovina,BosniaandHerzegovina,29,0.183309,0.1502
+Lithuania,Lithuania,45,0.182229,0.1493
+Kyrgyzstan,Kyrgyzstan,70,0.181305,0.1485
+Benin,Benin,31,0.178941,0.1466
+Tajikistan,Tajikistan,53,0.168228,0.1378
+Democratic Republic of the Congo,DemocraticRepublicoftheCongo,112,0.167076,0.1369
+Burundi,Burundi,10,0.149632,0.1226
+Israel,Israel,15,0.146741,0.1202
+Senegal,Senegal,36,0.144166,0.1181
+Turkmenistan,Turkmenistan,115,0.134075,0.1099
+Czech Republic,CzechRepublic,47,0.131928,0.1081
+Laos,Laos,71,0.127043,0.1041
+Costa Rica,CostaRica,21,0.120482,0.0987
+Guinea,Guinea,49,0.117773,0.0965
+Puerto Rico,PuertoRico,7,0.116113,0.0951
+Togo,Togo,21,0.114666,0.0939
+Haiti,Haiti,15,0.113352,0.0929
+Jordan,Jordan,29,0.11154,0.0914
+Namibia,Namibia,193,0.111187,0.0911
+Uruguay,Uruguay,36,0.111051,0.091
+South Sudan,SouthSudan,139,0.102007,0.0836
+United Arab Emirates,UnitedArabEmirates,25,0.101894,0.0835
+Latvia,Latvia,55,0.101271,0.083
+Slovenia,Slovenia,15,0.099802,0.0818
+Georgia,Georgia,33,0.097591,0.08
+Albania,Albania,19,0.097512,0.0799
+Lebanon,Lebanon,11,0.09377,0.0768
+Botswana,Botswana,136,0.090766,0.0744
+El Salvador,ElSalvador,12,0.089197,0.0731
+Panama,Panama,30,0.088535,0.0725
+Armenia,Armenia,19,0.07928,0.065
+Central African Republic,CentralAfricanRepublic,136,0.078623,0.0644
+Mauritania,Mauritania,162,0.078412,0.0642
+Cyprus,Cyprus,9,0.074252,0.0608
+Jamaica,Jamaica,7,0.068367,0.056
+West Bank,WestBank,6,0.068168,0.0559
+Estonia,Estonia,44,0.066271,0.0543
+North Macedonia,FYROMakedonija,15,0.062792,0.0514
+Somalia,Somalia,79,0.061234,0.0502
+Nicaragua,Nicaragua,26,0.061067,0.05
+Lesotho,Lesotho,13,0.059509,0.0488
+Kosovo,Kosovo,9,0.059179,0.0485
+Honduras,Honduras,22,0.05376,0.044
+Oman,SultanateofOman,57,0.052378,0.0429
+Eswatini,Swaziland,9,0.047076,0.0386
+Qatar,StateofQatar,8,0.044192,0.0362
+Trinidad and Tobago,TrinidadandTobago,6,0.038991,0.0319
+Sierra Leone,SierraLeone,16,0.038864,0.0318
+Liberia,Liberia,26,0.035137,0.0288
+Mongolia,Mongolia,82,0.033285,0.0273
+Réunion,Reunion,4,0.02957,0.0242
+Gabon,Gabon,55,0.029039,0.0238
+Montenegro,Montenegro,10,0.028655,0.0235
+Mauritius,Mauritius,4,0.027686,0.0227
+The Gambia,TheGambia,6,0.02657,0.0218
+Gaza Strip,GazaStrip,3,0.023488,0.0192
+Eritrea,Eritrea,25,0.022912,0.0188
+Guinea-Bissau,Guinea-Bissau,14,0.022246,0.0182
+Svalbard,Svalbard,258,0.020525,0.0168
+Republic of the Congo,RepublicoftheCongo,74,0.020348,0.0167
+Bahrain,Bahrain,3,0.019749,0.0162
+Guadeloupe,Guadeloupe,3,0.019734,0.0162
+Guyana,Guyana,34,0.019348,0.0159
+Iceland,Iceland,136,0.01921,0.0157
+Suriname,Suriname,23,0.019198,0.0157
+Luxembourg,Luxembourg,4,0.016167,0.0132
+Bhutan,Bhutan,17,0.015978,0.0131
+Martinique,Martinique,3,0.015501,0.0127
+Timor-Leste,Timor-Leste,12,0.015426,0.0126
+Equatorial Guinea,EquatorialGuinea,13,0.014367,0.0118
+Singapore,Singapore,4,0.014061,0.0115
+Brunei,Brunei,6,0.011745,0.0096
+Barbados,Barbados,2,0.011534,0.0095
+Comoros,Comoros,4,0.010945,0.009
+The Bahamas,TheBahamas,34,0.010807,0.0089
+Belize,Belize,9,0.010626,0.0087
+Asia,Asia,748,0.009667,0.0079
+Malta,Malta,2,0.008808,0.0072
+Djibouti,Djibouti,11,0.008511,0.007
+Curaçao,Curacao,2,0.008179,0.0067
+Saint Lucia,SaintLucia,2,0.005662,0.0046
+French Guiana,FrenchGuiana,12,0.005602,0.0046
+Aruba,Aruba,2,0.005514,0.0045
+Maldives,Maldives,18,0.00543,0.0044
+Mayotte,Mayotte,1,0.005348,0.0044
+US Virgin Islands,USVirginIslands,4,0.004136,0.0034
+Kuwait,Kuwait,6,0.004084,0.0033
+Grenada,Grenada,1,0.00388,0.0032
+Isle of Man,IsleofMan,2,0.003775,0.0031
+St Vincent and the Grenadines,StVincentandtheGrenadines,5,0.003615,0.003
+Antigua and Barbuda,AntiguaandBarbuda,3,0.003499,0.0029
+Seychelles,Seychelles,7,0.003104,0.0025
+Faroe Islands,FaroeIslands,7,0.002962,0.0024
+São Tomé and Príncipe,SoTomandPrncipe,2,0.00294,0.0024
+Dominica,Dominica,2,0.002408,0.002
+St Kitts and Nevis,StKittsandNevis,3,0.00219,0.0018
+Cayman Islands,CaymanIslands,3,0.001932,0.0016
+Abyei,Abyei,6,0.00185,0.0015
+Golan Heights Subdistrict,GolanHeightsSubdistrict,3,0.001747,0.0014
+Liechtenstein,Liechtenstein,1,0.001468,0.0012
+Europe,Europe,441,0.001278,0.001
+Turks and Caicos Islands,TurksandCaicosIslands,5,0.001272,0.001
+Saint-Martin (French part),leSaint-Martin,1,0.001258,0.001
+Bonaire,Bonaire,2,0.001082,0.0009
+Andorra,Andorra,2,0.000878,0.0007
+San Marino,SanMarino,1,0.000859,0.0007
+St Martin,StMartin,1,0.000834,0.0007
+British Virgin Islands,BritishVirginIslands,3,0.000825,0.0007
+Golan Heights,GolanHeights,3,0.000793,0.0006
+Anguilla,Anguilla,1,0.000773,0.0006
+Saint Barthélemy,SaintBarthlemy,1,0.000628,0.0005
+Africa,Africa,219,0.000501,0.0004
+North America,NorthAmerica,186,0.000369,0.0003
+"Saint Helena, Ascension and Tristan da Cunha",SaintHelenaAscensionandTristandaCunha,3,0.000331,0.0003
+Montserrat,Montserrat,1,0.000322,0.0003
+Monaco,Monaco,1,0.000151,0.0001
+British Indian Ocean Territory,BritishIndianOceanTerritory,2,7.7e-05,0.0001
+Pa-li-chia-ssu,Pa-li-chia-ssu,4,6.5e-05,0.0001
+Papua New Guinea,PapuaNewGuinea,2,5.5e-05,0.0
+Bir Tawl,BirTawl,4,4.4e-05,0.0
+Paracel Islands,ParacelIslands,4,3.2e-05,0.0
+French-Guadeloupe,French-Guadeloupe,2,2.8e-05,0.0
+Sang,Sang,2,2.5e-05,0.0
+Oceania,Oceania,26,2.3e-05,0.0
+Kauirik,Kauirik,3,1.8e-05,0.0
+Vatican City,VaticanCity,1,1.1e-05,0.0
+Lapthal,Lapthal,4,9e-06,0.0
+Jan Mayen,JanMayen,3,6e-06,0.0
+South America,SouthAmerica,5,4e-06,0.0
+French-Martinique,French-Martinique,2,3e-06,0.0
+Western Halaib Triangle,WesternHalaibTriangle,2,1e-06,0.0

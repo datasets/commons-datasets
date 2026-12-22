@@ -1,0 +1,150 @@
+country_code,country,first_day_of_week,weekend_starts,weekend_ends
+AD,Andorra,Monday,Saturday,Sunday
+AE,United Arab Emirates,Monday,Saturday,Sunday
+AF,Afghanistan,Saturday,Thursday,Friday
+AG,Antigua & Barbuda,Sunday,Saturday,Sunday
+AI,Anguilla,Monday,Saturday,Sunday
+AL,Albania,Monday,Saturday,Sunday
+AM,Armenia,Monday,Saturday,Sunday
+AN,AN,Monday,Saturday,Sunday
+AR,Argentina,Monday,Saturday,Sunday
+AS,American Samoa,Sunday,Saturday,Sunday
+AT,Austria,Monday,Saturday,Sunday
+AU,Australia,Monday,Saturday,Sunday
+AX,Åland Islands,Monday,Saturday,Sunday
+AZ,Azerbaijan,Monday,Saturday,Sunday
+BA,Bosnia & Herzegovina,Monday,Saturday,Sunday
+BD,Bangladesh,Sunday,Saturday,Sunday
+BE,Belgium,Monday,Saturday,Sunday
+BG,Bulgaria,Monday,Saturday,Sunday
+BH,Bahrain,Saturday,Friday,Saturday
+BM,Bermuda,Monday,Saturday,Sunday
+BN,Brunei,Monday,Saturday,Sunday
+BR,Brazil,Sunday,Saturday,Sunday
+BS,Bahamas,Sunday,Saturday,Sunday
+BT,Bhutan,Sunday,Saturday,Sunday
+BW,Botswana,Sunday,Saturday,Sunday
+BY,Belarus,Monday,Saturday,Sunday
+BZ,Belize,Sunday,Saturday,Sunday
+CA,Canada,Sunday,Saturday,Sunday
+CH,Switzerland,Monday,Saturday,Sunday
+CL,Chile,Monday,Saturday,Sunday
+CM,Cameroon,Monday,Saturday,Sunday
+CN,China,Monday,Saturday,Sunday
+CO,Colombia,Sunday,Saturday,Sunday
+CR,Costa Rica,Monday,Saturday,Sunday
+CY,Cyprus,Monday,Saturday,Sunday
+CZ,Czechia,Monday,Saturday,Sunday
+DE,Germany,Monday,Saturday,Sunday
+DJ,Djibouti,Saturday,Saturday,Sunday
+DK,Denmark,Monday,Saturday,Sunday
+DM,Dominica,Sunday,Saturday,Sunday
+DO,Dominican Republic,Sunday,Saturday,Sunday
+DZ,Algeria,Saturday,Friday,Saturday
+EC,Ecuador,Monday,Saturday,Sunday
+EE,Estonia,Monday,Saturday,Sunday
+EG,Egypt,Saturday,Friday,Saturday
+ES,Spain,Monday,Saturday,Sunday
+ET,Ethiopia,Sunday,Saturday,Sunday
+FI,Finland,Monday,Saturday,Sunday
+FJ,Fiji,Monday,Saturday,Sunday
+FO,Faroe Islands,Monday,Saturday,Sunday
+FR,France,Monday,Saturday,Sunday
+GB,United Kingdom,Monday,Saturday,Sunday
+GE,Georgia,Monday,Saturday,Sunday
+GF,French Guiana,Monday,Saturday,Sunday
+GP,Guadeloupe,Monday,Saturday,Sunday
+GR,Greece,Monday,Saturday,Sunday
+GT,Guatemala,Sunday,Saturday,Sunday
+GU,Guam,Sunday,Saturday,Sunday
+HK,Hong Kong SAR China,Sunday,Saturday,Sunday
+HN,Honduras,Sunday,Saturday,Sunday
+HR,Croatia,Monday,Saturday,Sunday
+HU,Hungary,Monday,Saturday,Sunday
+ID,Indonesia,Sunday,Saturday,Sunday
+IE,Ireland,Monday,Saturday,Sunday
+IL,Israel,Sunday,Friday,Saturday
+IN,India,Sunday,Sunday,Sunday
+IQ,Iraq,Saturday,Friday,Saturday
+IR,Iran,Saturday,Friday,Friday
+IS,Iceland,Sunday,Saturday,Sunday
+IT,Italy,Monday,Saturday,Sunday
+JM,Jamaica,Sunday,Saturday,Sunday
+JO,Jordan,Saturday,Friday,Saturday
+JP,Japan,Sunday,Saturday,Sunday
+KE,Kenya,Sunday,Saturday,Sunday
+KG,Kyrgyzstan,Monday,Saturday,Sunday
+KH,Cambodia,Sunday,Saturday,Sunday
+KR,South Korea,Sunday,Saturday,Sunday
+KW,Kuwait,Saturday,Friday,Saturday
+KZ,Kazakhstan,Monday,Saturday,Sunday
+LA,Laos,Sunday,Saturday,Sunday
+LB,Lebanon,Monday,Saturday,Sunday
+LI,Liechtenstein,Monday,Saturday,Sunday
+LK,Sri Lanka,Monday,Saturday,Sunday
+LT,Lithuania,Monday,Saturday,Sunday
+LU,Luxembourg,Monday,Saturday,Sunday
+LV,Latvia,Monday,Saturday,Sunday
+LY,Libya,Saturday,Friday,Saturday
+MC,Monaco,Monday,Saturday,Sunday
+MD,Moldova,Monday,Saturday,Sunday
+ME,Montenegro,Monday,Saturday,Sunday
+MH,Marshall Islands,Sunday,Saturday,Sunday
+MK,North Macedonia,Monday,Saturday,Sunday
+MM,Myanmar (Burma),Sunday,Saturday,Sunday
+MN,Mongolia,Monday,Saturday,Sunday
+MO,Macao SAR China,Sunday,Saturday,Sunday
+MQ,Martinique,Monday,Saturday,Sunday
+MT,Malta,Sunday,Saturday,Sunday
+MV,Maldives,Friday,Saturday,Sunday
+MX,Mexico,Sunday,Saturday,Sunday
+MY,Malaysia,Monday,Saturday,Sunday
+MZ,Mozambique,Sunday,Saturday,Sunday
+NI,Nicaragua,Sunday,Saturday,Sunday
+NL,Netherlands,Monday,Saturday,Sunday
+NO,Norway,Monday,Saturday,Sunday
+NP,Nepal,Sunday,Saturday,Sunday
+NZ,New Zealand,Monday,Saturday,Sunday
+OM,Oman,Saturday,Friday,Saturday
+PA,Panama,Sunday,Saturday,Sunday
+PE,Peru,Sunday,Saturday,Sunday
+PH,Philippines,Sunday,Saturday,Sunday
+PK,Pakistan,Sunday,Saturday,Sunday
+PL,Poland,Monday,Saturday,Sunday
+PR,Puerto Rico,Sunday,Saturday,Sunday
+PT,Portugal,Sunday,Saturday,Sunday
+PY,Paraguay,Sunday,Saturday,Sunday
+QA,Qatar,Saturday,Friday,Saturday
+RE,Réunion,Monday,Saturday,Sunday
+RO,Romania,Monday,Saturday,Sunday
+RS,Serbia,Monday,Saturday,Sunday
+RU,Russia,Monday,Saturday,Sunday
+SA,Saudi Arabia,Sunday,Friday,Saturday
+SD,Sudan,Saturday,Friday,Saturday
+SE,Sweden,Monday,Saturday,Sunday
+SG,Singapore,Sunday,Saturday,Sunday
+SI,Slovenia,Monday,Saturday,Sunday
+SK,Slovakia,Monday,Saturday,Sunday
+SM,San Marino,Monday,Saturday,Sunday
+SV,El Salvador,Sunday,Saturday,Sunday
+SY,Syria,Saturday,Friday,Saturday
+TH,Thailand,Sunday,Saturday,Sunday
+TJ,Tajikistan,Monday,Saturday,Sunday
+TM,Turkmenistan,Monday,Saturday,Sunday
+TR,Türkiye,Monday,Saturday,Sunday
+TT,Trinidad & Tobago,Sunday,Saturday,Sunday
+TW,Taiwan,Sunday,Saturday,Sunday
+UA,Ukraine,Monday,Saturday,Sunday
+UM,U.S. Outlying Islands,Sunday,Saturday,Sunday
+US,United States,Sunday,Saturday,Sunday
+UY,Uruguay,Monday,Saturday,Sunday
+UZ,Uzbekistan,Monday,Saturday,Sunday
+VA,Vatican City,Monday,Saturday,Sunday
+VE,Venezuela,Sunday,Saturday,Sunday
+VI,U.S. Virgin Islands,Sunday,Saturday,Sunday
+VN,Vietnam,Monday,Saturday,Sunday
+WS,Samoa,Sunday,Saturday,Sunday
+XK,Kosovo,Monday,Saturday,Sunday
+YE,Yemen,Sunday,Friday,Saturday
+ZA,South Africa,Sunday,Saturday,Sunday
+ZW,Zimbabwe,Sunday,Saturday,Sunday

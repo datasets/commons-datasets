@@ -1,7 +1,7 @@
 {
   "name": "microsoft-building-footprints",
   "title": "Microsoft Global ML Building Footprints: building outlines worldwide from aerial imagery",
-  "description": "Building outlines detected by machine learning in Bing Maps imagery, with estimated heights for many, covering most of the world. The 12 November 2026 update holds about 1.4 billion buildings in 225 countries and territories, free under CDLA Permissive 2.0.",
+  "description": "Building outlines detected by machine learning in Bing Maps imagery, with estimated heights for many, covering most of the world but not China. The 12 November 2026 update holds about 1.4 billion buildings in 225 named places, free under CDLA Permissive 2.0.",
   "image": "screenshot.png",
   "homepage": "https://github.com/microsoft/GlobalMLBuildingFootprints",
   "licenses": [
@@ -34,8 +34,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-13",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://bfppub.blob.core.windows.net/%24web/2026-11-12/dataset-links.csv",
+      "path": "data/size-by-country.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -45,7 +49,7 @@
       "path": "https://bfppub.blob.core.windows.net/%24web/2026-11-12/dataset-links.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "One row per tile: Location (country or region), QuadKey, Url, Size, UploadDate. 30,108 tiles across 225 locations, totalling about 116 GB of gzipped line-delimited GeoJSON (files named .csv.gz). Index about 6.3 MB."
+      "description": "One row per tile: Location (country or region), QuadKey, Url, Size, UploadDate. 30,108 tiles across 225 locations, totalling about 122 GB of gzipped line-delimited GeoJSON (files named .csv.gz). Index about 6.3 MB."
     },
     {
       "name": "buildings-coverage",
@@ -69,6 +73,90 @@
       "path": "https://github.com/microsoft/GlobalMLBuildingFootprints",
       "format": "html",
       "description": "Update log, method, accuracy metrics by region, licence and example scripts. Not itself a data file."
+    },
+    {
+      "name": "size-by-country",
+      "title": "Map tiles and file size by country",
+      "path": "data/size-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of map tiles and total size of the compressed files for each of the 225 place names in the 12 November 2026 index. Spelling of names tidied.",
+      "schema": {
+        "fields": [
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Country, territory or region"
+          },
+          {
+            "name": "name_in_index",
+            "type": "string",
+            "description": "Name as written in the index"
+          },
+          {
+            "name": "tiles",
+            "type": "integer",
+            "description": "Map tiles (one file each)"
+          },
+          {
+            "name": "gigabytes",
+            "type": "number",
+            "description": "Total size of the compressed files, in gigabytes"
+          },
+          {
+            "name": "percent_of_all",
+            "type": "number",
+            "description": "Share of the total size, in percent"
+          }
+        ],
+        "primaryKey": "name_in_index"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "size-by-country",
+      "title": "The US and India take up nearly a quarter of the files in Microsoft’s building map",
+      "description": "Size of the compressed files for the 12 biggest countries, in gigabytes, out of 122 GB in all. Size is only a rough guide to how many buildings were found: detailed outlines and recorded heights take more room. China, South Korea and New Zealand are among the countries with no tiles.",
+      "resourceName": "size-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 140,
+        "x": {
+          "label": "Size of files (GB)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            15
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "gigabytes",
+            "y": "location",
+            "fill": "#111827",
+            "sort": "gigabytes"
+          },
+          {
+            "type": "text",
+            "x": "gigabytes",
+            "y": "location",
+            "text": "gigabytes",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "gigabytes",
+          "gte": 2.2
+        }
+      }
     }
   ]
 }

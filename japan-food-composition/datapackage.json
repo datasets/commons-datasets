@@ -9,12 +9,21 @@
       "name": "other-at",
       "title": "MEXT website terms (Public Data License 1.0), compatible with CC BY 4.0",
       "path": "https://www.mext.go.jp/b_menu/1351168.htm"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (flat CSV)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
   "sources": [
     {
       "title": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
       "path": "https://www.mext.go.jp/a_menu/syokuhinseibun/index.htm"
+    },
+    {
+      "title": "Flat CSV of the main table, arranged by shokuhin-seibun.cc and toukei-data.cc",
+      "path": "https://github.com/w918968-sudo/jp-food-and-prefecture-data"
     }
   ],
   "keywords": [
@@ -32,8 +41,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-13",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/w918968-sudo/jp-food-and-prefecture-data/releases/download/v2026.11/jp-food-composition-2023-8th-edition.csv",
+      "path": "data/food-composition.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -92,6 +105,379 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "One row per food, 2,538 rows and 57 columns (Japanese headings), with the March 2026 corrections applied with trace (Tr) and estimated values marked and not-measured values left as empty cells. About 0.6 MB, CC BY 4.0, release v2026.11 of github.com/w918968-sudo/jp-food-and-prefecture-data."
+    },
+    {
+      "name": "salt-in-familiar-foods",
+      "title": "Salt in 19 familiar foods",
+      "path": "data/salt-in-familiar-foods.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Grams of salt in 100 g of each food on the chart. The English names are ours.",
+      "schema": {
+        "fields": [
+          {
+            "name": "food",
+            "type": "string",
+            "description": "Food, in English"
+          },
+          {
+            "name": "food_japanese",
+            "type": "string",
+            "description": "Food name in the tables"
+          },
+          {
+            "name": "food_code",
+            "type": "string",
+            "description": "Food number in the tables"
+          },
+          {
+            "name": "salt_g_per_100g",
+            "type": "number",
+            "description": "Salt equivalent, grams per 100 g of food"
+          }
+        ],
+        "primaryKey": "food_code"
+      }
+    },
+    {
+      "name": "food-composition",
+      "title": "Main table: 2,538 foods and their nutrients",
+      "path": "data/food-composition.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The main table as one CSV, per 100 g of the edible part. Column headings and food names are in Japanese, with English in the column descriptions. Values stay as text because some are marked: Tr for trace, brackets for estimates, and an asterisk on three iodine figures explained in the report. Blank means not measured.",
+      "schema": {
+        "fields": [
+          {
+            "name": "食品群",
+            "type": "string",
+            "description": "Food group number"
+          },
+          {
+            "name": "食品番号",
+            "type": "string",
+            "description": "Food number (five digits)"
+          },
+          {
+            "name": "食品名",
+            "type": "string",
+            "description": "Food name, in Japanese"
+          },
+          {
+            "name": "廃棄率（%）",
+            "type": "string",
+            "description": "Refuse: share thrown away when preparing (%)"
+          },
+          {
+            "name": "エネルギー（kJ）",
+            "type": "string",
+            "description": "Energy (kJ)"
+          },
+          {
+            "name": "エネルギー（kcal）",
+            "type": "string",
+            "description": "Energy (kcal)"
+          },
+          {
+            "name": "水分（g）",
+            "type": "string",
+            "description": "Water (g)"
+          },
+          {
+            "name": "アミノ酸組成によるたんぱく質（g）",
+            "type": "string",
+            "description": "Protein, from amino acids (g)"
+          },
+          {
+            "name": "たんぱく質（g）",
+            "type": "string",
+            "description": "Protein, from nitrogen (g)"
+          },
+          {
+            "name": "脂肪酸のトリアシルグリセロール当量（g）",
+            "type": "string",
+            "description": "Fat, as triacylglycerol equivalents (g)"
+          },
+          {
+            "name": "コレステロール（mg）",
+            "type": "string",
+            "description": "Cholesterol (mg)"
+          },
+          {
+            "name": "脂質（g）",
+            "type": "string",
+            "description": "Fat (g)"
+          },
+          {
+            "name": "利用可能炭水化物（単糖当量）（g）",
+            "type": "string",
+            "description": "Available carbohydrate, as single sugars (g)"
+          },
+          {
+            "name": "利用可能炭水化物（質量計）（g）",
+            "type": "string",
+            "description": "Available carbohydrate, by weight (g)"
+          },
+          {
+            "name": "差引き法による利用可能炭水化物（g）",
+            "type": "string",
+            "description": "Available carbohydrate, by difference (g)"
+          },
+          {
+            "name": "食物繊維総量（g）",
+            "type": "string",
+            "description": "Dietary fibre (g)"
+          },
+          {
+            "name": "糖アルコール（g）",
+            "type": "string",
+            "description": "Sugar alcohols (g)"
+          },
+          {
+            "name": "炭水化物（g）",
+            "type": "string",
+            "description": "Carbohydrate (g)"
+          },
+          {
+            "name": "有機酸（g）",
+            "type": "string",
+            "description": "Organic acids (g)"
+          },
+          {
+            "name": "灰分（g）",
+            "type": "string",
+            "description": "Ash (g)"
+          },
+          {
+            "name": "ナトリウム（mg）",
+            "type": "string",
+            "description": "Sodium (mg)"
+          },
+          {
+            "name": "カリウム（mg）",
+            "type": "string",
+            "description": "Potassium (mg)"
+          },
+          {
+            "name": "カルシウム（mg）",
+            "type": "string",
+            "description": "Calcium (mg)"
+          },
+          {
+            "name": "マグネシウム（mg）",
+            "type": "string",
+            "description": "Magnesium (mg)"
+          },
+          {
+            "name": "リン（mg）",
+            "type": "string",
+            "description": "Phosphorus (mg)"
+          },
+          {
+            "name": "鉄（mg）",
+            "type": "string",
+            "description": "Iron (mg)"
+          },
+          {
+            "name": "亜鉛（mg）",
+            "type": "string",
+            "description": "Zinc (mg)"
+          },
+          {
+            "name": "銅（mg）",
+            "type": "string",
+            "description": "Copper (mg)"
+          },
+          {
+            "name": "マンガン（mg）",
+            "type": "string",
+            "description": "Manganese (mg)"
+          },
+          {
+            "name": "ヨウ素（µg）",
+            "type": "string",
+            "description": "Iodine (µg)"
+          },
+          {
+            "name": "セレン（µg）",
+            "type": "string",
+            "description": "Selenium (µg)"
+          },
+          {
+            "name": "クロム（µg）",
+            "type": "string",
+            "description": "Chromium (µg)"
+          },
+          {
+            "name": "モリブデン（µg）",
+            "type": "string",
+            "description": "Molybdenum (µg)"
+          },
+          {
+            "name": "レチノール（µg）",
+            "type": "string",
+            "description": "Retinol (µg)"
+          },
+          {
+            "name": "α-カロテン（µg）",
+            "type": "string",
+            "description": "Alpha-carotene (µg)"
+          },
+          {
+            "name": "β-カロテン（µg）",
+            "type": "string",
+            "description": "Beta-carotene (µg)"
+          },
+          {
+            "name": "β-クリプトキサンチン（µg）",
+            "type": "string",
+            "description": "Beta-cryptoxanthin (µg)"
+          },
+          {
+            "name": "β-カロテン当量（µg）",
+            "type": "string",
+            "description": "Beta-carotene equivalents (µg)"
+          },
+          {
+            "name": "レチノール活性当量（µg）",
+            "type": "string",
+            "description": "Vitamin A, as retinol activity equivalents (µg)"
+          },
+          {
+            "name": "ビタミンD（µg）",
+            "type": "string",
+            "description": "Vitamin D (µg)"
+          },
+          {
+            "name": "α-トコフェロール（mg）",
+            "type": "string",
+            "description": "Alpha-tocopherol, vitamin E (mg)"
+          },
+          {
+            "name": "β-トコフェロール（mg）",
+            "type": "string",
+            "description": "Beta-tocopherol (mg)"
+          },
+          {
+            "name": "γ-トコフェロール（mg）",
+            "type": "string",
+            "description": "Gamma-tocopherol (mg)"
+          },
+          {
+            "name": "δ-トコフェロール（mg）",
+            "type": "string",
+            "description": "Delta-tocopherol (mg)"
+          },
+          {
+            "name": "ビタミンK（µg）",
+            "type": "string",
+            "description": "Vitamin K (µg)"
+          },
+          {
+            "name": "ビタミンB1（mg）",
+            "type": "string",
+            "description": "Vitamin B1 (mg)"
+          },
+          {
+            "name": "ビタミンB2（mg）",
+            "type": "string",
+            "description": "Vitamin B2 (mg)"
+          },
+          {
+            "name": "ナイアシン（mg）",
+            "type": "string",
+            "description": "Niacin (mg)"
+          },
+          {
+            "name": "ナイアシン当量（mg）",
+            "type": "string",
+            "description": "Niacin equivalents (mg)"
+          },
+          {
+            "name": "ビタミンB6（mg）",
+            "type": "string",
+            "description": "Vitamin B6 (mg)"
+          },
+          {
+            "name": "ビタミンB12（µg）",
+            "type": "string",
+            "description": "Vitamin B12 (µg)"
+          },
+          {
+            "name": "葉酸（µg）",
+            "type": "string",
+            "description": "Folate (µg)"
+          },
+          {
+            "name": "パントテン酸（mg）",
+            "type": "string",
+            "description": "Pantothenic acid (mg)"
+          },
+          {
+            "name": "ビオチン（µg）",
+            "type": "string",
+            "description": "Biotin (µg)"
+          },
+          {
+            "name": "ビタミンC（mg）",
+            "type": "string",
+            "description": "Vitamin C (mg)"
+          },
+          {
+            "name": "アルコール（g）",
+            "type": "string",
+            "description": "Alcohol (g)"
+          },
+          {
+            "name": "食塩相当量（g）",
+            "type": "string",
+            "description": "Salt equivalent (g)"
+          }
+        ],
+        "primaryKey": "食品番号"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "salt",
+      "title": "Weight for weight, salted plums have more salt than soy sauce",
+      "description": "Grams of salt in 100 g of 19 foods from Japan's official food tables. Portions differ: a slice of bread weighs far more than a splash of soy sauce. We picked the foods. The plums are the traditional kind; plums in a seasoned pickle have 7.6 g.",
+      "resourceName": "salt-in-familiar-foods",
+      "specType": "plot",
+      "spec": {
+        "height": 520,
+        "marginLeft": 230,
+        "x": {
+          "label": "Salt (grams per 100 g of food)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            20
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "salt_g_per_100g",
+            "y": "food",
+            "fill": "#111827",
+            "sort": "salt_g_per_100g"
+          },
+          {
+            "type": "text",
+            "x": "salt_g_per_100g",
+            "y": "food",
+            "text": "salt_g_per_100g",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
     }
   ]
 }

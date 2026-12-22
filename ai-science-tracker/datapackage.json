@@ -1,7 +1,7 @@
 {
   "name": "ai-science-tracker",
   "title": "AI Science Tracker: a catalogue of scientific results reached with AI",
-  "description": "A source-linked catalogue of AI-assisted scientific results, from drug discovery to mathematics, recording what the AI did and how each result was tested. On 12 December 2026 it held about 5,700 results published since 2020, more than half of them in medicine.",
+  "description": "A source-linked catalogue of AI-assisted scientific results, from drug discovery to mathematics, recording what the AI did and how each result was tested. On 22 December 2026 it held about 6,000 results published since 2020, more than half of them in medicine.",
   "image": "screenshot.png",
   "homepage": "https://aisciencetracker.org/dataset.html",
   "licenses": [
@@ -38,8 +38,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-13",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/marcello-pichini/ai-science-tracker/main/data/discoveries.csv",
+      "path": "data/results-by-field-and-test.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -74,6 +78,124 @@
       "format": "json",
       "mediatype": "application/json",
       "description": "The same snapshot as JSON, about 12 MB."
+    },
+    {
+      "name": "results-by-test",
+      "title": "Results by how they were tested",
+      "path": "data/results-by-test.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 6,025 results in the catalogue on 22 December 2026, by the kind of test behind each one. The plain wording is ours.",
+      "schema": {
+        "fields": [
+          {
+            "name": "how_tested",
+            "type": "string",
+            "description": "Kind of test, in plain words"
+          },
+          {
+            "name": "test_type",
+            "type": "string",
+            "description": "The catalogue's own label"
+          },
+          {
+            "name": "results",
+            "type": "integer",
+            "description": "Results"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share of all results, in percent"
+          }
+        ],
+        "primaryKey": "test_type"
+      }
+    },
+    {
+      "name": "results-by-field-and-test",
+      "title": "Results by field, year, test and publication status",
+      "path": "data/results-by-field-and-test.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Counts of results for every combination of field, year published, kind of test and publication status.",
+      "schema": {
+        "fields": [
+          {
+            "name": "field",
+            "type": "string",
+            "description": "Field of science"
+          },
+          {
+            "name": "year_published",
+            "type": "integer",
+            "description": "Year the result was published"
+          },
+          {
+            "name": "test_type",
+            "type": "string",
+            "description": "Kind of test"
+          },
+          {
+            "name": "publication_status",
+            "type": "string",
+            "description": "Peer-reviewed paper, preprint, announcement only or not reported"
+          },
+          {
+            "name": "results",
+            "type": "integer",
+            "description": "Results"
+          }
+        ],
+        "primaryKey": [
+          "field",
+          "year_published",
+          "test_type",
+          "publication_status"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "how-tested",
+      "title": "Only 1 in 30 results in this catalogue of AI-assisted science was tested ahead of time or confirmed by others",
+      "description": "The 6,025 results in the catalogue on 22 December 2026, by how they were tested. Nearly two thirds rest on past data or a benchmark, which can include patients from another hospital. Of the 198 tested ahead of time or confirmed by others, 132 are in medicine and 32 are in mathematics, where a computer can check a proof.",
+      "resourceName": "results-by-test",
+      "specType": "plot",
+      "spec": {
+        "height": 260,
+        "marginLeft": 310,
+        "x": {
+          "label": "Results in the catalogue",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            4200
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "results",
+            "y": "how_tested",
+            "fill": "#111827",
+            "sort": "results"
+          },
+          {
+            "type": "text",
+            "x": "results",
+            "y": "how_tested",
+            "text": "results",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
     }
   ]
 }

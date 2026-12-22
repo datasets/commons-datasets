@@ -1,0 +1,225 @@
+language_code,language,plural_forms,form_names,coverage_level
+ar,Arabic,6,zero one two few many other,modern
+kw,Cornish,6,zero one two few many other,
+ars,Najdi Arabic,6,zero one two few many other,
+cy,Welsh,6,zero one two few many other,modern
+br,Breton,5,one two few many other,moderate
+ga,Irish,5,one two few many other,modern
+mt,Maltese,5,one two few many other,basic
+gv,Manx,5,one two few many other,
+sgs,Samogitian,5,one two few many other,
+be,Belarusian,4,one few many other,modern
+cs,Czech,4,one few many other,modern
+lt,Lithuanian,4,one few many other,modern
+dsb,Lower Sorbian,4,one two few other,modern
+pl,Polish,4,one few many other,modern
+ru,Russian,4,one few many other,modern
+gd,Scottish Gaelic,4,one two few other,modern
+sk,Slovak,4,one few many other,modern
+sl,Slovenian,4,one two few other,modern
+uk,Ukrainian,4,one few many other,modern
+hsb,Upper Sorbian,4,one two few other,modern
+blo,Anii,3,zero one other,moderate
+bs,Bosnian,3,one few other,modern
+ca,Catalan,3,one many other,modern
+cv,Chuvash,3,zero one other,modern
+ksh,Colognian,3,zero one other,basic
+hr,Croatian,3,one few other,modern
+pt-PT,European Portuguese,3,one many other,
+fr,French,3,one many other,modern
+gl,Galician,3,one many other,modern
+he,Hebrew,3,one two other,modern
+smn,Inari Sami,3,one two other,
+iu,Inuktitut,3,one two other,
+it,Italian,3,one many other,modern
+lld,Ladin,3,one many other,basic
+lag,Langi,3,zero one other,
+lv,Latvian,3,zero one other,modern
+smj,Lule Sami,3,one two other,
+naq,Nama,3,one two other,
+se,Northern Sami,3,one two other,
+pt,Portuguese,3,one many other,modern
+prg,Prussian,3,zero one other,basic
+ro,Romanian,3,one few other,modern
+sat,Santali,3,one two other,basic
+sr,Serbian,3,one few other,modern
+sh,Serbo-Croatian,3,one few other,
+scn,Sicilian,3,one many other,basic
+sms,Skolt Sami,3,one two other,
+sma,Southern Sami,3,one two other,
+es,Spanish,3,one many other,modern
+shi,Tachelhit,3,one few other,
+vec,Venetian,3,one many other,basic
+mo,,3,one few other,
+smi,,3,one two other,
+af,Afrikaans,2,one other,modern
+ak,Akan,2,one other,modern
+sq,Albanian,2,one other,modern
+am,Amharic,2,one other,modern
+an,Aragonese,2,one other,
+hy,Armenian,2,one other,modern
+as,Assamese,2,one other,modern
+ast,Asturian,2,one other,basic
+asa,Asu,2,one other,
+az,Azerbaijani,2,one other,modern
+bal,Baluchi,2,one other,
+bn,Bangla,2,one other,modern
+eu,Basque,2,one other,modern
+bem,Bemba,2,one other,
+bez,Bena,2,one other,
+bho,Bhojpuri,2,one other,basic
+brx,Bodo,2,one other,basic
+bg,Bulgarian,2,one other,modern
+ceb,Cebuano,2,one other,moderate
+tzm,Central Atlas Tamazight,2,one other,
+ckb,Central Kurdish,2,one other,basic
+ce,Chechen,2,one other,
+chr,Cherokee,2,one other,modern
+cgg,Chiga,2,one other,
+da,Danish,2,one other,modern
+dv,Divehi,2,one other,
+doi,Dogri,2,one other,basic
+nl,Dutch,2,one other,modern
+en,English,2,one other,modern
+eo,Esperanto,2,one other,moderate
+et,Estonian,2,one other,modern
+ee,Ewe,2,one other,basic
+fo,Faroese,2,one other,basic
+fil,Filipino,2,one other,modern
+fi,Finnish,2,one other,modern
+fur,Friulian,2,one other,
+ff,Fula,2,one other,
+lg,Ganda,2,one other,
+ka,Georgian,2,one other,modern
+de,German,2,one other,modern
+el,Greek,2,one other,modern
+gu,Gujarati,2,one other,modern
+ha,Hausa,2,one other,modern
+haw,Hawaiian,2,one other,
+hi,Hindi,2,one other,modern
+hu,Hungarian,2,one other,modern
+is,Icelandic,2,one other,modern
+io,Ido,2,one other,
+ia,Interlingua,2,one other,basic
+ie,Interlingue,2,one other,basic
+kaj,Jju,2,one other,
+kab,Kabyle,2,one other,
+kkj,Kako,2,one other,
+kl,Kalaallisut,2,one other,
+kn,Kannada,2,one other,modern
+ks,Kashmiri,2,one other,basic
+kk,Kazakh,2,one other,modern
+kok,Konkani,2,one other,modern
+ku,Kurdish,2,one other,basic
+ky,Kyrgyz,2,one other,modern
+lij,Ligurian,2,one other,basic
+ln,Lingala,2,one other,
+lb,Luxembourgish,2,one other,basic
+mk,Macedonian,2,one other,modern
+jmc,Machame,2,one other,
+mg,Malagasy,2,one other,
+ml,Malayalam,2,one other,modern
+mr,Marathi,2,one other,modern
+mas,Masai,2,one other,
+mgo,Metaʼ,2,one other,
+mn,Mongolian,2,one other,modern
+ne,Nepali,2,one other,modern
+nnh,Ngiemboon,2,one other,
+jgo,Ngomba,2,one other,
+pcm,Nigerian Pidgin,2,one other,modern
+nd,North Ndebele,2,one other,
+nso,Northern Sotho,2,one other,basic
+no,Norwegian,2,one other,modern
+nb,Norwegian Bokmål,2,one other,
+nn,Norwegian Nynorsk,2,one other,modern
+ny,Nyanja,2,one other,
+nyn,Nyankole,2,one other,
+or,Odia,2,one other,modern
+om,Oromo,2,one other,basic
+os,Ossetic,2,one other,
+pap,Papiamento,2,one other,
+ps,Pashto,2,one other,modern
+fa,Persian,2,one other,modern
+pa,Punjabi,2,one other,modern
+rm,Romansh,2,one other,moderate
+rof,Rombo,2,one other,
+rwk,Rwa,2,one other,
+ssy,Saho,2,one other,
+saq,Samburu,2,one other,
+sc,Sardinian,2,one other,basic
+seh,Sena,2,one other,
+ksb,Shambala,2,one other,
+sn,Shona,2,one other,
+sd,Sindhi,2,one other,modern
+si,Sinhala,2,one other,modern
+xog,Soga,2,one other,
+so,Somali,2,one other,modern
+nr,South Ndebele,2,one other,
+sdh,Southern Kurdish,2,one other,
+st,Southern Sotho,2,one other,basic
+sw,Swahili,2,one other,modern
+csw,Swampy Cree,2,one other,basic
+ss,Swati,2,one other,
+sv,Swedish,2,one other,modern
+gsw,Swiss German,2,one other,
+syr,Syriac,2,one other,basic
+tl,Tagalog,2,one other,
+tg,Tajik,2,one other,basic
+ta,Tamil,2,one other,modern
+te,Telugu,2,one other,modern
+teo,Teso,2,one other,
+tig,Tigre,2,one other,
+ti,Tigrinya,2,one other,moderate
+ts,Tsonga,2,one other,
+tn,Tswana,2,one other,basic
+tr,Turkish,2,one other,modern
+tk,Turkmen,2,one other,modern
+kcg,Tyap,2,one other,
+ur,Urdu,2,one other,modern
+ug,Uyghur,2,one other,basic
+uz,Uzbek,2,one other,modern
+ve,Venda,2,one other,
+vi,Vietnamese,2,one other,modern
+vo,Volapük,2,one other,
+vun,Vunjo,2,one other,
+wa,Walloon,2,one other,
+wae,Walser,2,one other,
+fy,Western Frisian,2,one other,basic
+xh,Xhosa,2,one other,moderate
+yi,Yiddish,2,one other,
+zu,Zulu,2,one other,modern
+guw,,2,one other,
+kok-Latn,,2,one other,basic
+nah,,2,one other,
+bm,Bambara,1,other,
+my,Burmese,1,other,modern
+yue,Cantonese,1,other,modern
+zh,Chinese,1,other,modern
+dz,Dzongkha,1,other,
+hnj,Hmong Njua,1,other,
+ig,Igbo,1,other,modern
+id,Indonesian,1,other,modern
+ja,Japanese,1,other,modern
+jv,Javanese,1,other,modern
+kea,Kabuverdianu,1,other,basic
+km,Khmer,1,other,modern
+ko,Korean,1,other,modern
+ses,Koyraboro Senni,1,other,
+lkt,Lakota,1,other,
+lo,Lao,1,other,modern
+jbo,Lojban,1,other,
+kde,Makonde,1,other,
+ms,Malay,1,other,modern
+nqo,N’Ko,1,other,basic
+osa,Osage,1,other,
+sg,Sango,1,other,
+ii,Sichuan Yi,1,other,basic
+su,Sundanese,1,other,basic
+th,Thai,1,other,modern
+bo,Tibetan,1,other,
+tpi,Tok Pisin,1,other,
+to,Tongan,1,other,basic
+wo,Wolof,1,other,moderate
+sah,Yakut,1,other,basic
+yo,Yoruba,1,other,modern
+jw,,1,other,

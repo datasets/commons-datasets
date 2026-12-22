@@ -1,0 +1,13 @@
+company,ticker,fiscal_year,year_ended,percent_of_revenue
+BHP (mining),BHP,2025,2025-06-30,62.6
+Rio Tinto (mining),RIO,2025,2025-12-31,57.3
+Qualcomm (chips),QCOM,2025,2025-09-28,45.9
+Applied Materials (chip machines),AMAT,2025,2025-10-26,30.1
+ASML (chip machines),ASML,2025,2025-12-31,29.1
+Estée Lauder (cosmetics),EL,2025,2025-06-30,25.5
+Intel (chips),INTC,2025,2025-12-27,24.0
+AMD (chips),AMD,2025,2025-12-27,22.4
+Tesla (cars),TSLA,2025,2025-12-31,22.1
+Nvidia (chips),NVDA,2025,2025-01-26,19.2
+Apple (phones),AAPL,2025,2025-09-27,15.5
+Starbucks (coffee),SBUX,2025,2025-09-28,8.5

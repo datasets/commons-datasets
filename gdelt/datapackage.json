@@ -36,8 +36,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-18",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://data.gdeltproject.org/normfiles/yearly.csv",
+      "path": "data/events-by-year.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -51,11 +55,11 @@
     },
     {
       "name": "gdelt-v2-masterfilelist",
-      "title": "GDELT 2.0: list of every 15-minute file since February 2015 (masterfilelist.txt)",
+      "title": "GDELT 2.0: list of every English-language 15-minute file since February 2015 (masterfilelist.txt)",
       "path": "https://data.gdeltproject.org/gdeltv2/masterfilelist.txt",
       "format": "txt",
       "mediatype": "text/plain",
-      "description": "Size, MD5 and URL of every GDELT 2.0 events, mentions and GKG file, starting 18 February 2015 23:00 UTC. 130,543,844 bytes on 18 December 2026."
+      "description": "Size, MD5 and URL of every English-language GDELT 2.0 events, mentions and GKG file, starting 18 February 2015 23:00 UTC. 130,543,844 bytes on 18 December 2026."
     },
     {
       "name": "gdelt-v1-events-index",
@@ -70,6 +74,112 @@
       "path": "https://www.gdeltproject.org/data.html",
       "format": "html",
       "description": "How to query every GDELT dataset in Google BigQuery (live tables updated every 15 minutes), the free Analysis Service, raw file downloads, and codebooks. Not itself a data file."
+    },
+    {
+      "name": "events-by-year",
+      "title": "Events recorded each year, 1979 to 2026",
+      "path": "data/events-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Events in GDELT 1.0 by the year they happened, from GDELT's own yearly totals. 2026 runs to 21 December.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "events",
+            "type": "integer",
+            "description": "Events recorded"
+          },
+          {
+            "name": "events_millions",
+            "type": "number",
+            "description": "Events recorded, in millions"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "events-by-year",
+      "title": "GDELT's yearly count of events peaked at 73 million in 2016",
+      "description": "Events coded from the news each year, in millions, in the GDELT 1.0 files. The curve shows how much news GDELT reads, not how much happened: in 1979 it found 430,000 events. That is why comparisons over time should use shares, such as protests as a percentage of all events. The 2025 figure is a little low because 18 days are almost empty.",
+      "resourceName": "events-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Events a year (millions)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            80
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "events_millions",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "events_millions",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2016,
+                "v": 73.3,
+                "label": "2016: 73 million"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 40.8,
+                "label": "2025: 41 million"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": -4,
+            "dy": 34,
+            "textAnchor": "end"
+          }
+        ],
+        "filter": {
+          "field": "year",
+          "lte": 2025
+        }
+      }
     }
   ]
 }

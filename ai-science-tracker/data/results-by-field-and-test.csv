@@ -1,0 +1,297 @@
+field,year_published,test_type,publication_status,results
+astronomy,2020,direct test,Peer-reviewed paper,2
+astronomy,2020,retrospective or benchmark,Peer-reviewed paper,2
+astronomy,2021,direct test,Peer-reviewed paper,3
+astronomy,2021,retrospective or benchmark,Peer-reviewed paper,5
+astronomy,2022,direct test,Peer-reviewed paper,5
+astronomy,2022,retrospective or benchmark,Peer-reviewed paper,1
+astronomy,2023,direct test,Announcement only,1
+astronomy,2023,direct test,Peer-reviewed paper,2
+astronomy,2023,retrospective or benchmark,Peer-reviewed paper,5
+astronomy,2024,direct test,Peer-reviewed paper,6
+astronomy,2024,retrospective or benchmark,Peer-reviewed paper,6
+astronomy,2025,direct test,Peer-reviewed paper,8
+astronomy,2025,retrospective or benchmark,Peer-reviewed paper,6
+astronomy,2026,direct test,Peer-reviewed paper,13
+astronomy,2026,direct test,Preprint,6
+astronomy,2026,retrospective or benchmark,Peer-reviewed paper,9
+astronomy,2026,retrospective or benchmark,Preprint,34
+biology,2020,direct test,Peer-reviewed paper,19
+biology,2020,direct test,Preprint,1
+biology,2020,prospective or independent check,Announcement only,2
+biology,2020,retrospective or benchmark,Peer-reviewed paper,26
+biology,2020,retrospective or benchmark,Preprint,1
+biology,2021,direct test,Peer-reviewed paper,33
+biology,2021,direct test,Preprint,1
+biology,2021,not reported,Announcement only,1
+biology,2021,retrospective or benchmark,Peer-reviewed paper,33
+biology,2021,retrospective or benchmark,Preprint,2
+biology,2022,direct test,Peer-reviewed paper,28
+biology,2022,direct test,Preprint,8
+biology,2022,not reported,Announcement only,1
+biology,2022,prospective or independent check,Peer-reviewed paper,1
+biology,2022,retrospective or benchmark,Peer-reviewed paper,38
+biology,2022,retrospective or benchmark,Preprint,1
+biology,2023,direct test,Peer-reviewed paper,47
+biology,2023,direct test,Preprint,12
+biology,2023,prospective or independent check,Peer-reviewed paper,1
+biology,2023,retrospective or benchmark,Peer-reviewed paper,25
+biology,2023,retrospective or benchmark,Preprint,2
+biology,2024,direct test,Not reported,1
+biology,2024,direct test,Peer-reviewed paper,84
+biology,2024,direct test,Preprint,10
+biology,2024,retrospective or benchmark,Peer-reviewed paper,31
+biology,2025,direct test,Announcement only,3
+biology,2025,direct test,Peer-reviewed paper,83
+biology,2025,direct test,Preprint,11
+biology,2025,not reported,Peer-reviewed paper,2
+biology,2025,retrospective or benchmark,Peer-reviewed paper,37
+biology,2025,retrospective or benchmark,Preprint,4
+biology,2026,direct test,Announcement only,4
+biology,2026,direct test,Peer-reviewed paper,149
+biology,2026,direct test,Preprint,118
+biology,2026,not reported,Announcement only,2
+biology,2026,prospective or independent check,Preprint,1
+biology,2026,retrospective or benchmark,Announcement only,2
+biology,2026,retrospective or benchmark,Peer-reviewed paper,70
+biology,2026,retrospective or benchmark,Preprint,114
+chemistry,2020,direct test,Peer-reviewed paper,6
+chemistry,2020,retrospective or benchmark,Peer-reviewed paper,4
+chemistry,2021,direct test,Peer-reviewed paper,11
+chemistry,2021,retrospective or benchmark,Peer-reviewed paper,1
+chemistry,2022,direct test,Peer-reviewed paper,10
+chemistry,2022,direct test,Preprint,1
+chemistry,2022,retrospective or benchmark,Peer-reviewed paper,7
+chemistry,2023,direct test,Peer-reviewed paper,24
+chemistry,2023,direct test,Preprint,2
+chemistry,2023,retrospective or benchmark,Peer-reviewed paper,4
+chemistry,2024,direct test,Peer-reviewed paper,46
+chemistry,2024,direct test,Preprint,5
+chemistry,2024,retrospective or benchmark,Peer-reviewed paper,2
+chemistry,2025,direct test,Peer-reviewed paper,28
+chemistry,2025,direct test,Preprint,5
+chemistry,2025,retrospective or benchmark,Peer-reviewed paper,3
+chemistry,2025,retrospective or benchmark,Preprint,1
+chemistry,2026,direct test,Peer-reviewed paper,75
+chemistry,2026,direct test,Preprint,23
+chemistry,2026,not reported,Announcement only,1
+chemistry,2026,prospective or independent check,Peer-reviewed paper,1
+chemistry,2026,retrospective or benchmark,Announcement only,1
+chemistry,2026,retrospective or benchmark,Peer-reviewed paper,6
+chemistry,2026,retrospective or benchmark,Preprint,22
+climate,2020,retrospective or benchmark,Peer-reviewed paper,9
+climate,2020,retrospective or benchmark,Preprint,1
+climate,2021,not reported,Announcement only,1
+climate,2021,retrospective or benchmark,Peer-reviewed paper,12
+climate,2022,retrospective or benchmark,Peer-reviewed paper,6
+climate,2022,retrospective or benchmark,Preprint,1
+climate,2023,direct test,Announcement only,1
+climate,2023,prospective or independent check,Peer-reviewed paper,1
+climate,2023,retrospective or benchmark,Announcement only,1
+climate,2023,retrospective or benchmark,Peer-reviewed paper,8
+climate,2023,retrospective or benchmark,Preprint,2
+climate,2024,direct test,Preprint,1
+climate,2024,retrospective or benchmark,Announcement only,1
+climate,2024,retrospective or benchmark,Peer-reviewed paper,17
+climate,2025,direct test,Peer-reviewed paper,1
+climate,2025,retrospective or benchmark,Announcement only,2
+climate,2025,retrospective or benchmark,Peer-reviewed paper,14
+climate,2025,retrospective or benchmark,Preprint,2
+climate,2026,direct test,Peer-reviewed paper,1
+climate,2026,direct test,Preprint,2
+climate,2026,prospective or independent check,Announcement only,1
+climate,2026,replication or operational use,Peer-reviewed paper,1
+climate,2026,retrospective or benchmark,Peer-reviewed paper,35
+climate,2026,retrospective or benchmark,Preprint,21
+computer science,2020,direct test,Peer-reviewed paper,2
+computer science,2020,retrospective or benchmark,Peer-reviewed paper,2
+computer science,2020,retrospective or benchmark,Preprint,1
+computer science,2021,direct test,Peer-reviewed paper,2
+computer science,2021,direct test,Preprint,1
+computer science,2021,retrospective or benchmark,Peer-reviewed paper,3
+computer science,2022,direct test,Peer-reviewed paper,1
+computer science,2022,retrospective or benchmark,Peer-reviewed paper,5
+computer science,2023,direct test,Peer-reviewed paper,1
+computer science,2023,retrospective or benchmark,Peer-reviewed paper,5
+computer science,2024,direct test,Peer-reviewed paper,4
+computer science,2024,prospective or independent check,Peer-reviewed paper,1
+computer science,2024,retrospective or benchmark,Peer-reviewed paper,5
+computer science,2024,retrospective or benchmark,Preprint,1
+computer science,2025,direct test,Peer-reviewed paper,1
+computer science,2025,prospective or independent check,Announcement only,1
+computer science,2025,retrospective or benchmark,Peer-reviewed paper,9
+computer science,2025,retrospective or benchmark,Preprint,4
+computer science,2026,direct test,Announcement only,2
+computer science,2026,direct test,Peer-reviewed paper,4
+computer science,2026,direct test,Preprint,124
+computer science,2026,prospective or independent check,Not reported,1
+computer science,2026,prospective or independent check,Peer-reviewed paper,1
+computer science,2026,prospective or independent check,Preprint,4
+computer science,2026,retrospective or benchmark,Peer-reviewed paper,12
+computer science,2026,retrospective or benchmark,Preprint,156
+humanities,2020,retrospective or benchmark,Announcement only,1
+humanities,2021,retrospective or benchmark,Peer-reviewed paper,5
+humanities,2022,direct test,Peer-reviewed paper,1
+humanities,2022,retrospective or benchmark,Peer-reviewed paper,2
+humanities,2023,direct test,Peer-reviewed paper,1
+humanities,2023,prospective or independent check,Announcement only,1
+humanities,2023,retrospective or benchmark,Peer-reviewed paper,1
+humanities,2024,direct test,Peer-reviewed paper,1
+humanities,2024,prospective or independent check,Announcement only,1
+humanities,2024,retrospective or benchmark,Peer-reviewed paper,1
+humanities,2025,direct test,Peer-reviewed paper,1
+humanities,2025,retrospective or benchmark,Peer-reviewed paper,4
+humanities,2026,direct test,Announcement only,1
+humanities,2026,direct test,Peer-reviewed paper,7
+humanities,2026,direct test,Preprint,10
+humanities,2026,prospective or independent check,Peer-reviewed paper,1
+humanities,2026,retrospective or benchmark,Peer-reviewed paper,24
+humanities,2026,retrospective or benchmark,Preprint,16
+materials,2020,direct test,Peer-reviewed paper,13
+materials,2020,direct test,Preprint,1
+materials,2020,retrospective or benchmark,Peer-reviewed paper,5
+materials,2021,direct test,Peer-reviewed paper,17
+materials,2021,direct test,Preprint,1
+materials,2021,retrospective or benchmark,Peer-reviewed paper,3
+materials,2022,direct test,Peer-reviewed paper,25
+materials,2022,direct test,Preprint,1
+materials,2022,retrospective or benchmark,Peer-reviewed paper,9
+materials,2022,retrospective or benchmark,Preprint,2
+materials,2023,direct test,Peer-reviewed paper,24
+materials,2023,direct test,Preprint,1
+materials,2023,prospective or independent check,Peer-reviewed paper,1
+materials,2023,retrospective or benchmark,Peer-reviewed paper,12
+materials,2023,retrospective or benchmark,Preprint,2
+materials,2024,direct test,Peer-reviewed paper,35
+materials,2024,direct test,Preprint,4
+materials,2024,retrospective or benchmark,Peer-reviewed paper,11
+materials,2025,direct test,Announcement only,1
+materials,2025,direct test,Peer-reviewed paper,43
+materials,2025,direct test,Preprint,3
+materials,2025,retrospective or benchmark,Peer-reviewed paper,10
+materials,2026,direct test,Announcement only,2
+materials,2026,direct test,Peer-reviewed paper,84
+materials,2026,direct test,Preprint,35
+materials,2026,retrospective or benchmark,Peer-reviewed paper,23
+materials,2026,retrospective or benchmark,Preprint,38
+mathematics,2021,direct test,Peer-reviewed paper,1
+mathematics,2021,direct test,Preprint,1
+mathematics,2022,retrospective or benchmark,Peer-reviewed paper,2
+mathematics,2023,direct test,Peer-reviewed paper,6
+mathematics,2023,direct test,Preprint,1
+mathematics,2024,direct test,Preprint,1
+mathematics,2024,prospective or independent check,Peer-reviewed paper,1
+mathematics,2024,retrospective or benchmark,Peer-reviewed paper,1
+mathematics,2024,retrospective or benchmark,Preprint,1
+mathematics,2025,direct test,Announcement only,1
+mathematics,2025,direct test,Peer-reviewed paper,2
+mathematics,2025,direct test,Preprint,1
+mathematics,2025,not reported,Preprint,1
+mathematics,2025,prospective or independent check,Announcement only,1
+mathematics,2025,retrospective or benchmark,Preprint,2
+mathematics,2026,direct test,Announcement only,2
+mathematics,2026,direct test,Peer-reviewed paper,1
+mathematics,2026,direct test,Preprint,27
+mathematics,2026,not reported,Preprint,3
+mathematics,2026,prospective or independent check,Announcement only,6
+mathematics,2026,prospective or independent check,Not reported,2
+mathematics,2026,prospective or independent check,Peer-reviewed paper,1
+mathematics,2026,prospective or independent check,Preprint,21
+mathematics,2026,retrospective or benchmark,Preprint,6
+medicine,2020,direct test,Peer-reviewed paper,17
+medicine,2020,direct test,Preprint,2
+medicine,2020,not reported,Announcement only,1
+medicine,2020,prospective or independent check,Peer-reviewed paper,11
+medicine,2020,prospective or independent check,Preprint,2
+medicine,2020,retrospective or benchmark,Peer-reviewed paper,214
+medicine,2020,retrospective or benchmark,Preprint,10
+medicine,2021,direct test,Announcement only,1
+medicine,2021,direct test,Peer-reviewed paper,40
+medicine,2021,direct test,Preprint,1
+medicine,2021,prospective or independent check,Peer-reviewed paper,14
+medicine,2021,prospective or independent check,Preprint,1
+medicine,2021,retrospective or benchmark,Peer-reviewed paper,256
+medicine,2021,retrospective or benchmark,Preprint,12
+medicine,2022,direct test,Peer-reviewed paper,42
+medicine,2022,prospective or independent check,Peer-reviewed paper,13
+medicine,2022,prospective or independent check,Preprint,2
+medicine,2022,retrospective or benchmark,Peer-reviewed paper,267
+medicine,2022,retrospective or benchmark,Preprint,9
+medicine,2023,direct test,Peer-reviewed paper,51
+medicine,2023,direct test,Preprint,1
+medicine,2023,prospective or independent check,Peer-reviewed paper,18
+medicine,2023,prospective or independent check,Preprint,1
+medicine,2023,retrospective or benchmark,Peer-reviewed paper,302
+medicine,2023,retrospective or benchmark,Preprint,6
+medicine,2024,direct test,Peer-reviewed paper,75
+medicine,2024,direct test,Preprint,2
+medicine,2024,prospective or independent check,Peer-reviewed paper,7
+medicine,2024,retrospective or benchmark,Peer-reviewed paper,320
+medicine,2024,retrospective or benchmark,Preprint,11
+medicine,2025,direct test,Peer-reviewed paper,93
+medicine,2025,direct test,Preprint,7
+medicine,2025,prospective or independent check,Peer-reviewed paper,23
+medicine,2025,retrospective or benchmark,Peer-reviewed paper,370
+medicine,2025,retrospective or benchmark,Preprint,10
+medicine,2026,direct test,Announcement only,3
+medicine,2026,direct test,Peer-reviewed paper,129
+medicine,2026,direct test,Preprint,37
+medicine,2026,not reported,Announcement only,2
+medicine,2026,not reported,Preprint,1
+medicine,2026,prospective or independent check,Peer-reviewed paper,36
+medicine,2026,prospective or independent check,Preprint,4
+medicine,2026,retrospective or benchmark,Not reported,1
+medicine,2026,retrospective or benchmark,Peer-reviewed paper,687
+medicine,2026,retrospective or benchmark,Preprint,135
+multidisciplinary,2020,retrospective or benchmark,Peer-reviewed paper,1
+multidisciplinary,2021,direct test,Peer-reviewed paper,1
+multidisciplinary,2023,retrospective or benchmark,Peer-reviewed paper,2
+multidisciplinary,2024,direct test,Peer-reviewed paper,1
+multidisciplinary,2024,retrospective or benchmark,Peer-reviewed paper,1
+multidisciplinary,2024,retrospective or benchmark,Preprint,1
+multidisciplinary,2025,direct test,Peer-reviewed paper,2
+multidisciplinary,2025,direct test,Preprint,1
+multidisciplinary,2025,prospective or independent check,Preprint,1
+multidisciplinary,2025,retrospective or benchmark,Peer-reviewed paper,1
+multidisciplinary,2026,direct test,Preprint,1
+multidisciplinary,2026,prospective or independent check,Announcement only,1
+multidisciplinary,2026,retrospective or benchmark,Peer-reviewed paper,3
+multidisciplinary,2026,retrospective or benchmark,Preprint,3
+other,2020,direct test,Peer-reviewed paper,1
+other,2021,direct test,Peer-reviewed paper,2
+other,2021,retrospective or benchmark,Peer-reviewed paper,5
+other,2021,retrospective or benchmark,Preprint,1
+other,2022,direct test,Peer-reviewed paper,2
+other,2022,retrospective or benchmark,Peer-reviewed paper,3
+other,2023,direct test,Peer-reviewed paper,1
+other,2023,retrospective or benchmark,Peer-reviewed paper,3
+other,2025,direct test,Peer-reviewed paper,1
+other,2025,retrospective or benchmark,Peer-reviewed paper,2
+other,2026,direct test,Peer-reviewed paper,5
+other,2026,direct test,Preprint,2
+other,2026,prospective or independent check,Preprint,1
+other,2026,retrospective or benchmark,Peer-reviewed paper,13
+other,2026,retrospective or benchmark,Preprint,13
+physics,2020,direct test,Peer-reviewed paper,4
+physics,2020,retrospective or benchmark,Peer-reviewed paper,5
+physics,2021,direct test,Peer-reviewed paper,2
+physics,2021,retrospective or benchmark,Peer-reviewed paper,7
+physics,2021,retrospective or benchmark,Preprint,1
+physics,2022,direct test,Peer-reviewed paper,6
+physics,2022,retrospective or benchmark,Peer-reviewed paper,5
+physics,2023,direct test,Peer-reviewed paper,9
+physics,2023,retrospective or benchmark,Peer-reviewed paper,7
+physics,2024,direct test,Peer-reviewed paper,6
+physics,2024,retrospective or benchmark,Peer-reviewed paper,17
+physics,2025,direct test,Peer-reviewed paper,9
+physics,2025,retrospective or benchmark,Peer-reviewed paper,15
+physics,2026,direct test,Announcement only,1
+physics,2026,direct test,Not reported,1
+physics,2026,direct test,Peer-reviewed paper,7
+physics,2026,direct test,Preprint,31
+physics,2026,prospective or independent check,Not reported,1
+physics,2026,prospective or independent check,Peer-reviewed paper,2
+physics,2026,prospective or independent check,Preprint,8
+physics,2026,replication or operational use,Preprint,1
+physics,2026,retrospective or benchmark,Peer-reviewed paper,35
+physics,2026,retrospective or benchmark,Preprint,39

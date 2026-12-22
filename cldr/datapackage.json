@@ -36,8 +36,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-09",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/unicode-org/cldr-json/tree/49.0.0/cldr-json",
+      "path": "data/plural-forms-by-language.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -63,6 +67,159 @@
       "path": "https://cldr.unicode.org/index/downloads",
       "format": "html",
       "description": "Download table for every release since CLDR 1.0 in December 2003, with release notes, charts, the LDML specification and GitHub tags. Not itself a data file."
+    },
+    {
+      "name": "languages-by-plural-forms",
+      "title": "Languages by number of plural forms",
+      "path": "data/languages-by-plural-forms.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many of the 224 language codes with plural rules in CLDR 49 have one, two or up to six forms. Forms used only for decimals are counted.",
+      "schema": {
+        "fields": [
+          {
+            "name": "plural_forms",
+            "type": "integer",
+            "description": "Number of plural forms"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "The same, as text"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages"
+          }
+        ],
+        "primaryKey": "plural_forms"
+      }
+    },
+    {
+      "name": "plural-forms-by-language",
+      "title": "Plural forms by language",
+      "path": "data/plural-forms-by-language.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number and names of the plural forms (as in one book, two books) for each language code with rules in CLDR 49. Forms used only for decimals are counted. Includes some languages below Basic level, regional variants, language groups and a few old codes.",
+      "schema": {
+        "fields": [
+          {
+            "name": "language_code",
+            "type": "string",
+            "description": "CLDR language code"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language in English; blank where CLDR gives no English name"
+          },
+          {
+            "name": "plural_forms",
+            "type": "integer",
+            "description": "Number of plural forms"
+          },
+          {
+            "name": "form_names",
+            "type": "string",
+            "description": "Names of the forms: zero, one, two, few, many, other"
+          },
+          {
+            "name": "coverage_level",
+            "type": "string",
+            "description": "How complete the language is in CLDR; blank where CLDR gives no level for that code"
+          }
+        ],
+        "primaryKey": "language_code"
+      }
+    },
+    {
+      "name": "week-by-country",
+      "title": "First day of the week and weekend by country",
+      "path": "data/week-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The day calendars start on and the days of the weekend, for the 149 countries and territories where CLDR gives a first day. CLDR lists a weekend for only 17 of them; the rest show its world default, Saturday and Sunday.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "first_day_of_week",
+            "type": "string",
+            "description": "Day calendars start on"
+          },
+          {
+            "name": "weekend_starts",
+            "type": "string",
+            "description": "First day of the weekend"
+          },
+          {
+            "name": "weekend_ends",
+            "type": "string",
+            "description": "Last day of the weekend"
+          }
+        ],
+        "primaryKey": "country_code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "plural-forms",
+      "title": "Most languages in CLDR have two plural forms, but Arabic and Welsh have six",
+      "description": "Languages by how many forms a word can take after a number. English has two (1 book, 2 books), Japanese one and Irish five. Russian has four, one of them only for decimals. Software has to pick the right form each time it shows a number. From the rules for 224 language codes in CLDR 49.",
+      "resourceName": "languages-by-plural-forms",
+      "specType": "plot",
+      "spec": {
+        "height": 280,
+        "marginLeft": 90,
+        "x": {
+          "label": "Languages",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            155
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "1 form",
+            "2 forms",
+            "3 forms",
+            "4 forms",
+            "5 forms",
+            "6 forms"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "languages",
+            "y": "label",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "languages",
+            "y": "label",
+            "text": "languages",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
     }
   ]
 }

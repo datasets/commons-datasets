@@ -34,8 +34,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-09",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://vincentarelbundock.github.io/Rdatasets/datasets.csv",
+      "path": "data/datasets-by-package.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -60,6 +64,90 @@
       "path": "https://github.com/vincentarelbundock/Rdatasets",
       "format": "html",
       "description": "All CSV, Parquet and documentation files, plus the R scripts that scrape packages and rebuild the site. Not itself a data file."
+    },
+    {
+      "name": "datasets-by-package",
+      "title": "Datasets by R package",
+      "path": "data/datasets-by-package.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 104 R packages in the index, with the number of datasets from each and how big they are.",
+      "schema": {
+        "fields": [
+          {
+            "name": "package",
+            "type": "string",
+            "description": "R package"
+          },
+          {
+            "name": "datasets",
+            "type": "integer",
+            "description": "Datasets from the package"
+          },
+          {
+            "name": "percent_of_all",
+            "type": "number",
+            "description": "Share of all datasets, in percent"
+          },
+          {
+            "name": "median_rows",
+            "type": "number",
+            "description": "Rows in the middle dataset"
+          },
+          {
+            "name": "largest_rows",
+            "type": "integer",
+            "description": "Rows in the largest dataset"
+          }
+        ],
+        "primaryKey": "package"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "datasets-by-package",
+      "title": "One in ten Rdatasets comes from agridat, a package of farming data",
+      "description": "Datasets from the 11 R packages with the most, out of 3,648 datasets from 104 packages. After agridat come collections made for teaching statistics (openintro, Stat2Data), econometrics (Ecdat, wooldridge) and the data behind FiveThirtyEight's news stories.",
+      "resourceName": "datasets-by-package",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 130,
+        "x": {
+          "label": "Datasets",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            430
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "datasets",
+            "y": "package",
+            "fill": "#111827",
+            "sort": "datasets"
+          },
+          {
+            "type": "text",
+            "x": "datasets",
+            "y": "package",
+            "text": "datasets",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "datasets",
+          "gte": 87
+        }
+      }
     }
   ]
 }

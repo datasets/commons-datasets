@@ -37,8 +37,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-13",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://zenodo.org/records/25126033/files/geo_revenue_lines_filtered.csv",
+      "path": "data/geo-revenue-lines.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -57,6 +61,232 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "One row per company at its latest published fiscal year: ticker, name, fiscal_year, form, accession, filed_at, total_revenue, currency, number of labels. 410 rows, 57,738 bytes."
+    },
+    {
+      "name": "china-share-selected",
+      "title": "China share of revenue, 12 well-known companies",
+      "path": "data/china-share-selected.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Share of revenue from China in the financial year that ended in 2025, for the companies on the chart. Our selection from the 77 with a China line for that year; the industries in brackets are ours.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company, with its industry"
+          },
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Stock ticker"
+          },
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "description": "Financial year, as the company counts it"
+          },
+          {
+            "name": "year_ended",
+            "type": "date",
+            "description": "Last day of the financial year"
+          },
+          {
+            "name": "percent_of_revenue",
+            "type": "number",
+            "description": "Revenue reported for China as a percentage of the total"
+          }
+        ],
+        "primaryKey": "ticker"
+      }
+    },
+    {
+      "name": "china-share-of-revenue",
+      "title": "China share of revenue, all companies and years",
+      "path": "data/china-share-of-revenue.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every revenue line labelled China, with or without Hong Kong or the rest of Greater China, for the companies that report one. Financial years 2023 to 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company name"
+          },
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Stock ticker"
+          },
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "description": "Financial year, as the company counts it"
+          },
+          {
+            "name": "year_ended",
+            "type": "date",
+            "description": "Last day of the financial year; blank where the source gives none or repeats a later year's date"
+          },
+          {
+            "name": "label_in_filing",
+            "type": "string",
+            "description": "Name of the line in the company report"
+          },
+          {
+            "name": "revenue",
+            "type": "number",
+            "description": "Revenue for that line, mostly in US dollars whatever the currency column says"
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "Currency the company reports in, which is not always the currency of the amount"
+          },
+          {
+            "name": "percent_of_revenue",
+            "type": "number",
+            "description": "Share of total revenue, in percent"
+          }
+        ]
+      }
+    },
+    {
+      "name": "geo-revenue-lines-copy",
+      "title": "All geographic and segment lines",
+      "path": "data/geo-revenue-lines.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Copy of the full table, version 1.4.0: 9,919 lines for 410 companies.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Stock ticker"
+          },
+          {
+            "name": "fiscal_year",
+            "type": "integer",
+            "description": "Financial year, as the company counts it"
+          },
+          {
+            "name": "line_type",
+            "type": "string",
+            "description": "Kind of line",
+            "constraints": {
+              "enum": [
+                "revenue",
+                "segment",
+                "long_lived_assets"
+              ]
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Name of the line as reported"
+          },
+          {
+            "name": "amount",
+            "type": "number",
+            "description": "Amount, mostly in US dollars whatever the currency column says"
+          },
+          {
+            "name": "pct",
+            "type": "number",
+            "description": "Share of the total, in percent"
+          },
+          {
+            "name": "yoy_pp",
+            "type": "number",
+            "description": "Change in share from the year before, in percentage points"
+          },
+          {
+            "name": "iso_codes",
+            "type": "string",
+            "description": "ISO country codes, where the label is a country"
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "SEC form the line comes from"
+          },
+          {
+            "name": "accession",
+            "type": "string",
+            "description": "SEC accession number of the filing"
+          },
+          {
+            "name": "filed_at",
+            "type": "date",
+            "description": "Date filed"
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "Last day of the financial year; for some earlier years the source repeats the date of the latest one"
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "Currency the company reports in, which is not always the currency of the amount"
+          },
+          {
+            "name": "page",
+            "type": "string",
+            "description": "Empty throughout"
+          },
+          {
+            "name": "cik",
+            "type": "string",
+            "description": "SEC company number"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "china-share",
+      "title": "In 2025 BHP got 63% of its sales from China, and Apple 15%",
+      "description": "Share of revenue from China in the financial year that ended in 2025, for 12 well-known companies out of the 77 that report it. Some count Hong Kong, and Apple and Rio Tinto count Taiwan too. Nvidia's year ended in January 2025; in the next one its share fell to 9%. Newer years for several companies are in the file.",
+      "resourceName": "china-share-selected",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 210,
+        "x": {
+          "label": "Share of revenue from China (%)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            70
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_of_revenue",
+            "y": "company",
+            "fill": "#111827",
+            "sort": "percent_of_revenue"
+          },
+          {
+            "type": "text",
+            "x": "percent_of_revenue",
+            "y": "company",
+            "text": "percent_of_revenue",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
     }
   ]
 }

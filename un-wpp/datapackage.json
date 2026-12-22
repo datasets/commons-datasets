@@ -6,9 +6,9 @@
   "homepage": "https://population.un.org/wpp/",
   "licenses": [
     {
-      "name": "unknown",
-      "title": "Not stated on the WPP website; see the UN terms of use",
-      "path": "https://www.un.org/en/aboutun/copyright/"
+      "name": "CC-BY-3.0-IGO",
+      "title": "Creative Commons Attribution 3.0 IGO",
+      "path": "https://creativecommons.org/licenses/by/3.0/igo/"
     }
   ],
   "sources": [
@@ -31,8 +31,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-11-29",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "path": "data/population-by-country.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -42,6 +46,211 @@
       "format": "csv",
       "compression": "gz",
       "description": "WPP 2024 demographic indicators, medium variant, all countries, 1950-2100 (about 17 MB gzipped)"
+    },
+    {
+      "name": "world-population",
+      "title": "World population by year, 1950 to 2100",
+      "path": "data/world-population.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The world's population on 1 July of each year: UN estimates to 2023, then the central (medium) projection. 2024 revision.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Whether the figure is an estimate or a projection",
+            "constraints": {
+              "enum": [
+                "estimated",
+                "projected"
+              ]
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "People on 1 July"
+          },
+          {
+            "name": "population_billions",
+            "type": "number",
+            "description": "The same, in billions"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "population-by-country",
+      "title": "Population by country and year, 1950 to 2100",
+      "path": "data/population-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Population, median age, births per woman and life expectancy for the world, six regions and 237 countries and areas. UN estimates to 2023, then the central (medium) projection. 2024 revision, with the January 2026 correction for Togo.",
+      "schema": {
+        "fields": [
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Country, area or region, as the UN names it"
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166 three-letter code; blank for the world and regions"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "World, region, or country or area",
+            "constraints": {
+              "enum": [
+                "World",
+                "Region",
+                "Country or area"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "People on 1 July"
+          },
+          {
+            "name": "median_age",
+            "type": "number",
+            "description": "Median age in years on 1 July"
+          },
+          {
+            "name": "children_per_woman",
+            "type": "number",
+            "description": "Total fertility rate: births per woman"
+          },
+          {
+            "name": "life_expectancy",
+            "type": "number",
+            "description": "Life expectancy at birth in years, both sexes"
+          }
+        ],
+        "primaryKey": [
+          "location",
+          "type",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-population",
+      "title": "The UN projects the world's population will peak at 10.3 billion in 2084",
+      "description": "People in the world on 1 July each year, in billions. The UN's figures are estimates up to 2023 and its central projection after that, from the 2024 revision. The peak is about 2 billion more than in 2026, and by 2100 the total is down only slightly, to 10.2 billion.",
+      "resourceName": "world-population",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "People (billions)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            12
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "population_billions",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 2023.5
+              }
+            ],
+            "x": "year",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "population_billions",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2023,
+                "v": 11.6,
+                "label": "Projection"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": 0,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2026,
+                "v": 8.301,
+                "label": "2026: 8.3 billion"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 10,
+            "dy": 14,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2084,
+                "v": 10.289,
+                "label": "2084: 10.3 billion"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          }
+        ]
+      }
     }
   ]
 }
