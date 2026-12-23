@@ -1,0 +1,921 @@
+hospital,age,sex,chest_pain,chest_pain_code,blood_pressure,cholesterol,high_blood_sugar,ecg,max_heart_rate,pain_on_exercise,st_depression,st_slope,vessels_seen,thallium_scan,narrowing,heart_disease
+Cleveland Clinic,63,male,No chest pain,1,145,233,true,thickened heart wall,150,false,2.3,down,0,fixed defect,0,false
+Cleveland Clinic,67,male,Typical angina,4,160,286,false,thickened heart wall,108,true,1.5,flat,3,normal,2,true
+Cleveland Clinic,67,male,Typical angina,4,120,229,false,thickened heart wall,129,true,2.6,flat,2,reversible defect,1,true
+Cleveland Clinic,37,male,Atypical angina,3,130,250,false,normal,187,false,3.5,down,0,normal,0,false
+Cleveland Clinic,41,female,Other chest pain,2,130,204,false,thickened heart wall,172,false,1.4,up,0,normal,0,false
+Cleveland Clinic,56,male,Other chest pain,2,120,236,false,normal,178,false,0.8,up,0,normal,0,false
+Cleveland Clinic,62,female,Typical angina,4,140,268,false,thickened heart wall,160,false,3.6,down,2,normal,3,true
+Cleveland Clinic,57,female,Typical angina,4,120,354,false,normal,163,true,0.6,up,0,normal,0,false
+Cleveland Clinic,63,male,Typical angina,4,130,254,false,thickened heart wall,147,false,1.4,flat,1,reversible defect,2,true
+Cleveland Clinic,53,male,Typical angina,4,140,203,true,thickened heart wall,155,true,3.1,down,0,reversible defect,1,true
+Cleveland Clinic,57,male,Typical angina,4,140,192,false,normal,148,false,0.4,flat,0,fixed defect,0,false
+Cleveland Clinic,56,female,Other chest pain,2,140,294,false,thickened heart wall,153,false,1.3,flat,0,normal,0,false
+Cleveland Clinic,56,male,Atypical angina,3,130,256,true,thickened heart wall,142,true,0.6,flat,1,fixed defect,2,true
+Cleveland Clinic,44,male,Other chest pain,2,120,263,false,normal,173,false,0.0,up,0,reversible defect,0,false
+Cleveland Clinic,52,male,Atypical angina,3,172,199,true,normal,162,false,0.5,up,0,reversible defect,0,false
+Cleveland Clinic,57,male,Atypical angina,3,150,168,false,normal,174,false,1.6,up,0,normal,0,false
+Cleveland Clinic,48,male,Other chest pain,2,110,229,false,normal,168,false,1.0,down,0,reversible defect,1,true
+Cleveland Clinic,54,male,Typical angina,4,140,239,false,normal,160,false,1.2,up,0,normal,0,false
+Cleveland Clinic,48,female,Atypical angina,3,130,275,false,normal,139,false,0.2,up,0,normal,0,false
+Cleveland Clinic,49,male,Other chest pain,2,130,266,false,normal,171,false,0.6,up,0,normal,0,false
+Cleveland Clinic,64,male,No chest pain,1,110,211,false,thickened heart wall,144,true,1.8,flat,0,normal,0,false
+Cleveland Clinic,58,female,No chest pain,1,150,283,true,thickened heart wall,162,false,1.0,up,0,normal,0,false
+Cleveland Clinic,58,male,Other chest pain,2,120,284,false,thickened heart wall,160,false,1.8,flat,0,normal,1,true
+Cleveland Clinic,58,male,Atypical angina,3,132,224,false,thickened heart wall,173,false,3.2,up,2,reversible defect,3,true
+Cleveland Clinic,60,male,Typical angina,4,130,206,false,thickened heart wall,132,true,2.4,flat,2,reversible defect,4,true
+Cleveland Clinic,50,female,Atypical angina,3,120,219,false,normal,158,false,1.6,flat,0,normal,0,false
+Cleveland Clinic,58,female,Atypical angina,3,120,340,false,normal,172,false,0.0,up,0,normal,0,false
+Cleveland Clinic,66,female,No chest pain,1,150,226,false,normal,114,false,2.6,down,0,normal,0,false
+Cleveland Clinic,43,male,Typical angina,4,150,247,false,normal,171,false,1.5,up,0,normal,0,false
+Cleveland Clinic,40,male,Typical angina,4,110,167,false,thickened heart wall,114,true,2.0,flat,0,reversible defect,3,true
+Cleveland Clinic,69,female,No chest pain,1,140,239,false,normal,151,false,1.8,up,2,normal,0,false
+Cleveland Clinic,60,male,Typical angina,4,117,230,true,normal,160,true,1.4,up,2,reversible defect,2,true
+Cleveland Clinic,64,male,Atypical angina,3,140,335,false,normal,158,false,0.0,up,0,normal,1,true
+Cleveland Clinic,59,male,Typical angina,4,135,234,false,normal,161,false,0.5,flat,0,reversible defect,0,false
+Cleveland Clinic,44,male,Atypical angina,3,130,233,false,normal,179,true,0.4,up,0,normal,0,false
+Cleveland Clinic,42,male,Typical angina,4,140,226,false,normal,178,false,0.0,up,0,normal,0,false
+Cleveland Clinic,43,male,Typical angina,4,120,177,false,thickened heart wall,120,true,2.5,flat,0,reversible defect,3,true
+Cleveland Clinic,57,male,Typical angina,4,150,276,false,thickened heart wall,112,true,0.6,flat,1,fixed defect,1,true
+Cleveland Clinic,55,male,Typical angina,4,132,353,false,normal,132,true,1.2,flat,1,reversible defect,3,true
+Cleveland Clinic,61,male,Atypical angina,3,150,243,true,normal,137,true,1.0,flat,0,normal,0,false
+Cleveland Clinic,65,female,Typical angina,4,150,225,false,thickened heart wall,114,false,1.0,flat,3,reversible defect,4,true
+Cleveland Clinic,40,male,No chest pain,1,140,199,false,normal,178,true,1.4,up,0,reversible defect,0,false
+Cleveland Clinic,71,female,Other chest pain,2,160,302,false,normal,162,false,0.4,up,2,normal,0,false
+Cleveland Clinic,59,male,Atypical angina,3,150,212,true,normal,157,false,1.6,up,0,normal,0,false
+Cleveland Clinic,61,female,Typical angina,4,130,330,false,thickened heart wall,169,false,0.0,up,0,normal,1,true
+Cleveland Clinic,58,male,Atypical angina,3,112,230,false,thickened heart wall,165,false,2.5,flat,1,reversible defect,4,true
+Cleveland Clinic,51,male,Atypical angina,3,110,175,false,normal,123,false,0.6,up,0,normal,0,false
+Cleveland Clinic,50,male,Typical angina,4,150,243,false,thickened heart wall,128,false,2.6,flat,0,reversible defect,4,true
+Cleveland Clinic,65,female,Atypical angina,3,140,417,true,thickened heart wall,157,false,0.8,up,1,normal,0,false
+Cleveland Clinic,53,male,Atypical angina,3,130,197,true,thickened heart wall,152,false,1.2,down,0,normal,0,false
+Cleveland Clinic,41,female,Other chest pain,2,105,198,false,normal,168,false,0.0,up,1,normal,0,false
+Cleveland Clinic,65,male,Typical angina,4,120,177,false,normal,140,false,0.4,up,0,reversible defect,0,false
+Cleveland Clinic,44,male,Typical angina,4,112,290,false,thickened heart wall,153,false,0.0,up,1,normal,2,true
+Cleveland Clinic,44,male,Other chest pain,2,130,219,false,thickened heart wall,188,false,0.0,up,0,normal,0,false
+Cleveland Clinic,60,male,Typical angina,4,130,253,false,normal,144,true,1.4,up,1,reversible defect,1,true
+Cleveland Clinic,54,male,Typical angina,4,124,266,false,thickened heart wall,109,true,2.2,flat,1,reversible defect,1,true
+Cleveland Clinic,50,male,Atypical angina,3,140,233,false,normal,163,false,0.6,flat,1,reversible defect,1,true
+Cleveland Clinic,41,male,Typical angina,4,110,172,false,thickened heart wall,158,false,0.0,up,0,reversible defect,1,true
+Cleveland Clinic,54,male,Atypical angina,3,125,273,false,thickened heart wall,152,false,0.5,down,1,normal,0,false
+Cleveland Clinic,51,male,No chest pain,1,125,213,false,thickened heart wall,125,true,1.4,up,1,normal,0,false
+Cleveland Clinic,51,female,Typical angina,4,130,305,false,normal,142,true,1.2,flat,0,reversible defect,2,true
+Cleveland Clinic,46,female,Atypical angina,3,142,177,false,thickened heart wall,160,true,1.4,down,0,normal,0,false
+Cleveland Clinic,58,male,Typical angina,4,128,216,false,thickened heart wall,131,true,2.2,flat,3,reversible defect,1,true
+Cleveland Clinic,54,female,Atypical angina,3,135,304,true,normal,170,false,0.0,up,0,normal,0,false
+Cleveland Clinic,54,male,Typical angina,4,120,188,false,normal,113,false,1.4,flat,1,reversible defect,2,true
+Cleveland Clinic,60,male,Typical angina,4,145,282,false,thickened heart wall,142,true,2.8,flat,2,reversible defect,2,true
+Cleveland Clinic,60,male,Atypical angina,3,140,185,false,thickened heart wall,155,false,3.0,flat,0,normal,1,true
+Cleveland Clinic,54,male,Atypical angina,3,150,232,false,thickened heart wall,165,false,1.6,up,0,reversible defect,0,false
+Cleveland Clinic,59,male,Typical angina,4,170,326,false,thickened heart wall,140,true,3.4,down,0,reversible defect,2,true
+Cleveland Clinic,46,male,Atypical angina,3,150,231,false,normal,147,false,3.6,flat,0,normal,1,true
+Cleveland Clinic,65,female,Atypical angina,3,155,269,false,normal,148,false,0.8,up,0,normal,0,false
+Cleveland Clinic,67,male,Typical angina,4,125,254,true,normal,163,false,0.2,flat,2,reversible defect,3,true
+Cleveland Clinic,62,male,Typical angina,4,120,267,false,normal,99,true,1.8,flat,2,reversible defect,1,true
+Cleveland Clinic,65,male,Typical angina,4,110,248,false,thickened heart wall,158,false,0.6,up,2,fixed defect,1,true
+Cleveland Clinic,44,male,Typical angina,4,110,197,false,thickened heart wall,177,false,0.0,up,1,normal,1,true
+Cleveland Clinic,65,female,Atypical angina,3,160,360,false,thickened heart wall,151,false,0.8,up,0,normal,0,false
+Cleveland Clinic,60,male,Typical angina,4,125,258,false,thickened heart wall,141,true,2.8,flat,1,reversible defect,1,true
+Cleveland Clinic,51,female,Atypical angina,3,140,308,false,thickened heart wall,142,false,1.5,up,1,normal,0,false
+Cleveland Clinic,48,male,Other chest pain,2,130,245,false,thickened heart wall,180,false,0.2,flat,0,normal,0,false
+Cleveland Clinic,58,male,Typical angina,4,150,270,false,thickened heart wall,111,true,0.8,up,0,reversible defect,3,true
+Cleveland Clinic,45,male,Typical angina,4,104,208,false,thickened heart wall,148,true,3.0,flat,0,normal,0,false
+Cleveland Clinic,53,female,Typical angina,4,130,264,false,thickened heart wall,143,false,0.4,flat,0,normal,0,false
+Cleveland Clinic,39,male,Atypical angina,3,140,321,false,thickened heart wall,182,false,0.0,up,0,normal,0,false
+Cleveland Clinic,68,male,Atypical angina,3,180,274,true,thickened heart wall,150,true,1.6,flat,0,reversible defect,3,true
+Cleveland Clinic,52,male,Other chest pain,2,120,325,false,normal,172,false,0.2,up,0,normal,0,false
+Cleveland Clinic,44,male,Atypical angina,3,140,235,false,thickened heart wall,180,false,0.0,up,0,normal,0,false
+Cleveland Clinic,47,male,Atypical angina,3,138,257,false,thickened heart wall,156,false,0.0,up,0,normal,0,false
+Cleveland Clinic,53,female,Atypical angina,3,128,216,false,thickened heart wall,115,false,0.0,up,0,,0,false
+Cleveland Clinic,53,female,Typical angina,4,138,234,false,thickened heart wall,160,false,0.0,up,0,normal,0,false
+Cleveland Clinic,51,female,Atypical angina,3,130,256,false,thickened heart wall,149,false,0.5,up,0,normal,0,false
+Cleveland Clinic,66,male,Typical angina,4,120,302,false,thickened heart wall,151,false,0.4,flat,0,normal,0,false
+Cleveland Clinic,62,female,Typical angina,4,160,164,false,thickened heart wall,145,false,6.2,down,3,reversible defect,3,true
+Cleveland Clinic,62,male,Atypical angina,3,130,231,false,normal,146,false,1.8,flat,3,reversible defect,0,false
+Cleveland Clinic,44,female,Atypical angina,3,108,141,false,normal,175,false,0.6,flat,0,normal,0,false
+Cleveland Clinic,63,female,Atypical angina,3,135,252,false,thickened heart wall,172,false,0.0,up,0,normal,0,false
+Cleveland Clinic,52,male,Typical angina,4,128,255,false,normal,161,true,0.0,up,1,reversible defect,1,true
+Cleveland Clinic,59,male,Typical angina,4,110,239,false,thickened heart wall,142,true,1.2,flat,1,reversible defect,2,true
+Cleveland Clinic,60,female,Typical angina,4,150,258,false,thickened heart wall,157,false,2.6,flat,2,reversible defect,3,true
+Cleveland Clinic,52,male,Other chest pain,2,134,201,false,normal,158,false,0.8,up,1,normal,0,false
+Cleveland Clinic,48,male,Typical angina,4,122,222,false,thickened heart wall,186,false,0.0,up,0,normal,0,false
+Cleveland Clinic,45,male,Typical angina,4,115,260,false,thickened heart wall,185,false,0.0,up,0,normal,0,false
+Cleveland Clinic,34,male,No chest pain,1,118,182,false,thickened heart wall,174,false,0.0,up,0,normal,0,false
+Cleveland Clinic,57,female,Typical angina,4,128,303,false,thickened heart wall,159,false,0.0,up,1,normal,0,false
+Cleveland Clinic,71,female,Atypical angina,3,110,265,true,thickened heart wall,130,false,0.0,up,1,normal,0,false
+Cleveland Clinic,49,male,Atypical angina,3,120,188,false,normal,139,false,2.0,flat,3,reversible defect,3,true
+Cleveland Clinic,54,male,Other chest pain,2,108,309,false,normal,156,false,0.0,up,0,reversible defect,0,false
+Cleveland Clinic,59,male,Typical angina,4,140,177,false,normal,162,true,0.0,up,1,reversible defect,2,true
+Cleveland Clinic,57,male,Atypical angina,3,128,229,false,thickened heart wall,150,false,0.4,flat,1,reversible defect,1,true
+Cleveland Clinic,61,male,Typical angina,4,120,260,false,normal,140,true,3.6,flat,1,reversible defect,2,true
+Cleveland Clinic,39,male,Typical angina,4,118,219,false,normal,140,false,1.2,flat,0,reversible defect,3,true
+Cleveland Clinic,61,female,Typical angina,4,145,307,false,thickened heart wall,146,true,1.0,flat,0,reversible defect,1,true
+Cleveland Clinic,56,male,Typical angina,4,125,249,true,thickened heart wall,144,true,1.2,flat,1,normal,1,true
+Cleveland Clinic,52,male,No chest pain,1,118,186,false,thickened heart wall,190,false,0.0,flat,0,fixed defect,0,false
+Cleveland Clinic,43,female,Typical angina,4,132,341,true,thickened heart wall,136,true,3.0,flat,0,reversible defect,2,true
+Cleveland Clinic,62,female,Atypical angina,3,130,263,false,normal,97,false,1.2,flat,1,reversible defect,2,true
+Cleveland Clinic,41,male,Other chest pain,2,135,203,false,normal,132,false,0.0,flat,0,fixed defect,0,false
+Cleveland Clinic,58,male,Atypical angina,3,140,211,true,thickened heart wall,165,false,0.0,up,0,normal,0,false
+Cleveland Clinic,35,female,Typical angina,4,138,183,false,normal,182,false,1.4,up,0,normal,0,false
+Cleveland Clinic,63,male,Typical angina,4,130,330,true,thickened heart wall,132,true,1.8,up,3,reversible defect,3,true
+Cleveland Clinic,65,male,Typical angina,4,135,254,false,thickened heart wall,127,false,2.8,flat,1,reversible defect,2,true
+Cleveland Clinic,48,male,Typical angina,4,130,256,true,thickened heart wall,150,true,0.0,up,2,reversible defect,3,true
+Cleveland Clinic,63,female,Typical angina,4,150,407,false,thickened heart wall,154,false,4.0,flat,3,reversible defect,4,true
+Cleveland Clinic,51,male,Atypical angina,3,100,222,false,normal,143,true,1.2,flat,0,normal,0,false
+Cleveland Clinic,55,male,Typical angina,4,140,217,false,normal,111,true,5.6,down,0,reversible defect,3,true
+Cleveland Clinic,65,male,No chest pain,1,138,282,true,thickened heart wall,174,false,1.4,flat,1,normal,1,true
+Cleveland Clinic,45,female,Other chest pain,2,130,234,false,thickened heart wall,175,false,0.6,flat,0,normal,0,false
+Cleveland Clinic,56,female,Typical angina,4,200,288,true,thickened heart wall,133,true,4.0,down,2,reversible defect,3,true
+Cleveland Clinic,54,male,Typical angina,4,110,239,false,normal,126,true,2.8,flat,1,reversible defect,3,true
+Cleveland Clinic,44,male,Other chest pain,2,120,220,false,normal,170,false,0.0,up,0,normal,0,false
+Cleveland Clinic,62,female,Typical angina,4,124,209,false,normal,163,false,0.0,up,0,normal,0,false
+Cleveland Clinic,54,male,Atypical angina,3,120,258,false,thickened heart wall,147,false,0.4,flat,0,reversible defect,0,false
+Cleveland Clinic,51,male,Atypical angina,3,94,227,false,normal,154,true,0.0,up,1,reversible defect,0,false
+Cleveland Clinic,29,male,Other chest pain,2,130,204,false,thickened heart wall,202,false,0.0,up,0,normal,0,false
+Cleveland Clinic,51,male,Typical angina,4,140,261,false,thickened heart wall,186,true,0.0,up,0,normal,0,false
+Cleveland Clinic,43,female,Atypical angina,3,122,213,false,normal,165,false,0.2,flat,0,normal,0,false
+Cleveland Clinic,55,female,Other chest pain,2,135,250,false,thickened heart wall,161,false,1.4,flat,0,normal,0,false
+Cleveland Clinic,70,male,Typical angina,4,145,174,false,normal,125,true,2.6,down,0,reversible defect,4,true
+Cleveland Clinic,62,male,Other chest pain,2,120,281,false,thickened heart wall,103,false,1.4,flat,1,reversible defect,3,true
+Cleveland Clinic,35,male,Typical angina,4,120,198,false,normal,130,true,1.6,flat,0,reversible defect,1,true
+Cleveland Clinic,51,male,Atypical angina,3,125,245,true,thickened heart wall,166,false,2.4,flat,0,normal,0,false
+Cleveland Clinic,59,male,Other chest pain,2,140,221,false,normal,164,true,0.0,up,0,normal,0,false
+Cleveland Clinic,59,male,No chest pain,1,170,288,false,thickened heart wall,159,false,0.2,flat,0,reversible defect,1,true
+Cleveland Clinic,52,male,Other chest pain,2,128,205,true,normal,184,false,0.0,up,0,normal,0,false
+Cleveland Clinic,64,male,Atypical angina,3,125,309,false,normal,131,true,1.8,flat,0,reversible defect,1,true
+Cleveland Clinic,58,male,Atypical angina,3,105,240,false,thickened heart wall,154,true,0.6,flat,0,reversible defect,0,false
+Cleveland Clinic,47,male,Atypical angina,3,108,243,false,normal,152,false,0.0,up,0,normal,1,true
+Cleveland Clinic,57,male,Typical angina,4,165,289,true,thickened heart wall,124,false,1.0,flat,3,reversible defect,4,true
+Cleveland Clinic,41,male,Atypical angina,3,112,250,false,normal,179,false,0.0,up,0,normal,0,false
+Cleveland Clinic,45,male,Other chest pain,2,128,308,false,thickened heart wall,170,false,0.0,up,0,normal,0,false
+Cleveland Clinic,60,female,Atypical angina,3,102,318,false,normal,160,false,0.0,up,1,normal,0,false
+Cleveland Clinic,52,male,No chest pain,1,152,298,true,normal,178,false,1.2,flat,0,reversible defect,0,false
+Cleveland Clinic,42,female,Typical angina,4,102,265,false,thickened heart wall,122,false,0.6,flat,0,normal,0,false
+Cleveland Clinic,67,female,Atypical angina,3,115,564,false,thickened heart wall,160,false,1.6,flat,0,reversible defect,0,false
+Cleveland Clinic,55,male,Typical angina,4,160,289,false,thickened heart wall,145,true,0.8,flat,1,reversible defect,4,true
+Cleveland Clinic,64,male,Typical angina,4,120,246,false,thickened heart wall,96,true,2.2,down,1,normal,3,true
+Cleveland Clinic,70,male,Typical angina,4,130,322,false,thickened heart wall,109,false,2.4,flat,3,normal,1,true
+Cleveland Clinic,51,male,Typical angina,4,140,299,false,normal,173,true,1.6,up,0,reversible defect,1,true
+Cleveland Clinic,58,male,Typical angina,4,125,300,false,thickened heart wall,171,false,0.0,up,2,reversible defect,1,true
+Cleveland Clinic,60,male,Typical angina,4,140,293,false,thickened heart wall,170,false,1.2,flat,2,reversible defect,2,true
+Cleveland Clinic,68,male,Atypical angina,3,118,277,false,normal,151,false,1.0,up,1,reversible defect,0,false
+Cleveland Clinic,46,male,Other chest pain,2,101,197,true,normal,156,false,0.0,up,0,reversible defect,0,false
+Cleveland Clinic,77,male,Typical angina,4,125,304,false,thickened heart wall,162,true,0.0,up,3,normal,4,true
+Cleveland Clinic,54,female,Atypical angina,3,110,214,false,normal,158,false,1.6,flat,0,normal,0,false
+Cleveland Clinic,58,female,Typical angina,4,100,248,false,thickened heart wall,122,false,1.0,flat,0,normal,0,false
+Cleveland Clinic,48,male,Atypical angina,3,124,255,true,normal,175,false,0.0,up,2,normal,0,false
+Cleveland Clinic,57,male,Typical angina,4,132,207,false,normal,168,true,0.0,up,0,reversible defect,0,false
+Cleveland Clinic,52,male,Atypical angina,3,138,223,false,normal,169,false,0.0,up,,normal,0,false
+Cleveland Clinic,54,female,Other chest pain,2,132,288,true,thickened heart wall,159,true,0.0,up,1,normal,0,false
+Cleveland Clinic,35,male,Typical angina,4,126,282,false,thickened heart wall,156,true,0.0,up,0,reversible defect,1,true
+Cleveland Clinic,45,female,Other chest pain,2,112,160,false,normal,138,false,0.0,flat,0,normal,0,false
+Cleveland Clinic,70,male,Atypical angina,3,160,269,false,normal,112,true,2.9,flat,1,reversible defect,3,true
+Cleveland Clinic,53,male,Typical angina,4,142,226,false,thickened heart wall,111,true,0.0,up,0,reversible defect,0,false
+Cleveland Clinic,59,female,Typical angina,4,174,249,false,normal,143,true,0.0,flat,0,normal,1,true
+Cleveland Clinic,62,female,Typical angina,4,140,394,false,thickened heart wall,157,false,1.2,flat,0,normal,0,false
+Cleveland Clinic,64,male,Typical angina,4,145,212,false,thickened heart wall,132,false,2.0,flat,2,fixed defect,4,true
+Cleveland Clinic,57,male,Typical angina,4,152,274,false,normal,88,true,1.2,flat,1,reversible defect,1,true
+Cleveland Clinic,52,male,Typical angina,4,108,233,true,normal,147,false,0.1,up,3,reversible defect,0,false
+Cleveland Clinic,56,male,Typical angina,4,132,184,false,thickened heart wall,105,true,2.1,flat,1,fixed defect,1,true
+Cleveland Clinic,43,male,Atypical angina,3,130,315,false,normal,162,false,1.9,up,1,normal,0,false
+Cleveland Clinic,53,male,Atypical angina,3,130,246,true,thickened heart wall,173,false,0.0,up,3,normal,0,false
+Cleveland Clinic,48,male,Typical angina,4,124,274,false,thickened heart wall,166,false,0.5,flat,0,reversible defect,3,true
+Cleveland Clinic,56,female,Typical angina,4,134,409,false,thickened heart wall,150,true,1.9,flat,2,reversible defect,2,true
+Cleveland Clinic,42,male,No chest pain,1,148,244,false,thickened heart wall,178,false,0.8,up,2,normal,0,false
+Cleveland Clinic,59,male,No chest pain,1,178,270,false,thickened heart wall,145,false,4.2,down,0,reversible defect,0,false
+Cleveland Clinic,60,female,Typical angina,4,158,305,false,thickened heart wall,161,false,0.0,up,0,normal,1,true
+Cleveland Clinic,63,female,Other chest pain,2,140,195,false,normal,179,false,0.0,up,2,normal,0,false
+Cleveland Clinic,42,male,Atypical angina,3,120,240,true,normal,194,false,0.8,down,0,reversible defect,0,false
+Cleveland Clinic,66,male,Other chest pain,2,160,246,false,normal,120,true,0.0,flat,3,fixed defect,2,true
+Cleveland Clinic,54,male,Other chest pain,2,192,283,false,thickened heart wall,195,false,0.0,up,1,reversible defect,1,true
+Cleveland Clinic,69,male,Atypical angina,3,140,254,false,thickened heart wall,146,false,2.0,flat,3,reversible defect,2,true
+Cleveland Clinic,50,male,Atypical angina,3,129,196,false,normal,163,false,0.0,up,0,normal,0,false
+Cleveland Clinic,51,male,Typical angina,4,140,298,false,normal,122,true,4.2,flat,3,reversible defect,3,true
+Cleveland Clinic,43,male,Typical angina,4,132,247,true,thickened heart wall,143,true,0.1,flat,,reversible defect,1,true
+Cleveland Clinic,62,female,Typical angina,4,138,294,true,normal,106,false,1.9,flat,3,normal,2,true
+Cleveland Clinic,68,female,Atypical angina,3,120,211,false,thickened heart wall,115,false,1.5,flat,0,normal,0,false
+Cleveland Clinic,67,male,Typical angina,4,100,299,false,thickened heart wall,125,true,0.9,flat,2,normal,3,true
+Cleveland Clinic,69,male,No chest pain,1,160,234,true,thickened heart wall,131,false,0.1,flat,1,normal,0,false
+Cleveland Clinic,45,female,Typical angina,4,138,236,false,thickened heart wall,152,true,0.2,flat,0,normal,0,false
+Cleveland Clinic,50,female,Other chest pain,2,120,244,false,normal,162,false,1.1,up,0,normal,0,false
+Cleveland Clinic,59,male,No chest pain,1,160,273,false,thickened heart wall,125,false,0.0,up,0,normal,1,true
+Cleveland Clinic,50,female,Typical angina,4,110,254,false,thickened heart wall,159,false,0.0,up,0,normal,0,false
+Cleveland Clinic,64,female,Typical angina,4,180,325,false,normal,154,true,0.0,up,0,normal,0,false
+Cleveland Clinic,57,male,Atypical angina,3,150,126,true,normal,173,false,0.2,up,1,reversible defect,0,false
+Cleveland Clinic,64,female,Atypical angina,3,140,313,false,normal,133,false,0.2,up,0,reversible defect,0,false
+Cleveland Clinic,43,male,Typical angina,4,110,211,false,normal,161,false,0.0,up,0,reversible defect,0,false
+Cleveland Clinic,45,male,Typical angina,4,142,309,false,thickened heart wall,147,true,0.0,flat,3,reversible defect,3,true
+Cleveland Clinic,58,male,Typical angina,4,128,259,false,thickened heart wall,130,true,3.0,flat,2,reversible defect,3,true
+Cleveland Clinic,50,male,Typical angina,4,144,200,false,thickened heart wall,126,true,0.9,flat,0,reversible defect,3,true
+Cleveland Clinic,55,male,Other chest pain,2,130,262,false,normal,155,false,0.0,up,0,normal,0,false
+Cleveland Clinic,62,female,Typical angina,4,150,244,false,normal,154,true,1.4,flat,0,normal,1,true
+Cleveland Clinic,37,female,Atypical angina,3,120,215,false,normal,170,false,0.0,up,0,normal,0,false
+Cleveland Clinic,38,male,No chest pain,1,120,231,false,normal,182,true,3.8,flat,0,reversible defect,4,true
+Cleveland Clinic,41,male,Atypical angina,3,130,214,false,thickened heart wall,168,false,2.0,flat,0,normal,0,false
+Cleveland Clinic,66,female,Typical angina,4,178,228,true,normal,165,true,1.0,flat,2,reversible defect,3,true
+Cleveland Clinic,52,male,Typical angina,4,112,230,false,normal,160,false,0.0,up,1,normal,1,true
+Cleveland Clinic,56,male,No chest pain,1,120,193,false,thickened heart wall,162,false,1.9,flat,0,reversible defect,0,false
+Cleveland Clinic,46,female,Other chest pain,2,105,204,false,normal,172,false,0.0,up,0,normal,0,false
+Cleveland Clinic,46,female,Typical angina,4,138,243,false,thickened heart wall,152,true,0.0,flat,0,normal,0,false
+Cleveland Clinic,64,female,Typical angina,4,130,303,false,normal,122,false,2.0,flat,2,normal,0,false
+Cleveland Clinic,59,male,Typical angina,4,138,271,false,thickened heart wall,182,false,0.0,up,0,normal,0,false
+Cleveland Clinic,41,female,Atypical angina,3,112,268,false,thickened heart wall,172,true,0.0,up,0,normal,0,false
+Cleveland Clinic,54,female,Atypical angina,3,108,267,false,thickened heart wall,167,false,0.0,up,0,normal,0,false
+Cleveland Clinic,39,female,Atypical angina,3,94,199,false,normal,179,false,0.0,up,0,normal,0,false
+Cleveland Clinic,53,male,Typical angina,4,123,282,false,normal,95,true,2.0,flat,2,reversible defect,3,true
+Cleveland Clinic,63,female,Typical angina,4,108,269,false,normal,169,true,1.8,flat,2,normal,1,true
+Cleveland Clinic,34,female,Other chest pain,2,118,210,false,normal,192,false,0.7,up,0,normal,0,false
+Cleveland Clinic,47,male,Typical angina,4,112,204,false,normal,143,false,0.1,up,0,normal,0,false
+Cleveland Clinic,67,female,Atypical angina,3,152,277,false,normal,172,false,0.0,up,1,normal,0,false
+Cleveland Clinic,54,male,Typical angina,4,110,206,false,thickened heart wall,108,true,0.0,flat,1,normal,3,true
+Cleveland Clinic,66,male,Typical angina,4,112,212,false,thickened heart wall,132,true,0.1,up,1,normal,2,true
+Cleveland Clinic,52,female,Atypical angina,3,136,196,false,thickened heart wall,169,false,0.1,flat,0,normal,0,false
+Cleveland Clinic,55,female,Typical angina,4,180,327,false,ST-T wave change,117,true,3.4,flat,0,normal,2,true
+Cleveland Clinic,49,male,Atypical angina,3,118,149,false,thickened heart wall,126,false,0.8,up,3,normal,1,true
+Cleveland Clinic,74,female,Other chest pain,2,120,269,false,thickened heart wall,121,true,0.2,up,1,normal,0,false
+Cleveland Clinic,54,female,Atypical angina,3,160,201,false,normal,163,false,0.0,up,1,normal,0,false
+Cleveland Clinic,54,male,Typical angina,4,122,286,false,thickened heart wall,116,true,3.2,flat,2,normal,3,true
+Cleveland Clinic,56,male,Typical angina,4,130,283,true,thickened heart wall,103,true,1.6,down,0,reversible defect,2,true
+Cleveland Clinic,46,male,Typical angina,4,120,249,false,thickened heart wall,144,false,0.8,up,0,reversible defect,1,true
+Cleveland Clinic,49,female,Other chest pain,2,134,271,false,normal,162,false,0.0,flat,0,normal,0,false
+Cleveland Clinic,42,male,Other chest pain,2,120,295,false,normal,162,false,0.0,up,0,normal,0,false
+Cleveland Clinic,41,male,Other chest pain,2,110,235,false,normal,153,false,0.0,up,0,normal,0,false
+Cleveland Clinic,41,female,Other chest pain,2,126,306,false,normal,163,false,0.0,up,0,normal,0,false
+Cleveland Clinic,49,female,Typical angina,4,130,269,false,normal,163,false,0.0,up,0,normal,0,false
+Cleveland Clinic,61,male,No chest pain,1,134,234,false,normal,145,false,2.6,flat,2,normal,2,true
+Cleveland Clinic,60,female,Atypical angina,3,120,178,true,normal,96,false,0.0,up,0,normal,0,false
+Cleveland Clinic,67,male,Typical angina,4,120,237,false,normal,71,false,1.0,flat,0,normal,2,true
+Cleveland Clinic,58,male,Typical angina,4,100,234,false,normal,156,false,0.1,up,1,reversible defect,2,true
+Cleveland Clinic,47,male,Typical angina,4,110,275,false,thickened heart wall,118,true,1.0,flat,1,normal,1,true
+Cleveland Clinic,52,male,Typical angina,4,125,212,false,normal,168,false,1.0,up,2,reversible defect,3,true
+Cleveland Clinic,62,male,Other chest pain,2,128,208,true,thickened heart wall,140,false,0.0,up,0,normal,0,false
+Cleveland Clinic,57,male,Typical angina,4,110,201,false,normal,126,true,1.5,flat,0,fixed defect,0,false
+Cleveland Clinic,58,male,Typical angina,4,146,218,false,normal,105,false,2.0,flat,1,reversible defect,1,true
+Cleveland Clinic,64,male,Typical angina,4,128,263,false,normal,105,true,0.2,flat,1,reversible defect,0,false
+Cleveland Clinic,51,female,Atypical angina,3,120,295,false,thickened heart wall,157,false,0.6,up,0,normal,0,false
+Cleveland Clinic,43,male,Typical angina,4,115,303,false,normal,181,false,1.2,flat,0,normal,0,false
+Cleveland Clinic,42,female,Atypical angina,3,120,209,false,normal,173,false,0.0,flat,0,normal,0,false
+Cleveland Clinic,67,female,Typical angina,4,106,223,false,normal,142,false,0.3,up,2,normal,0,false
+Cleveland Clinic,76,female,Atypical angina,3,140,197,false,ST-T wave change,116,false,1.1,flat,0,normal,0,false
+Cleveland Clinic,70,male,Other chest pain,2,156,245,false,thickened heart wall,143,false,0.0,up,0,normal,0,false
+Cleveland Clinic,57,male,Other chest pain,2,124,261,false,normal,141,false,0.3,up,0,reversible defect,1,true
+Cleveland Clinic,44,female,Atypical angina,3,118,242,false,normal,149,false,0.3,flat,1,normal,0,false
+Cleveland Clinic,58,female,Other chest pain,2,136,319,true,thickened heart wall,152,false,0.0,up,2,normal,3,true
+Cleveland Clinic,60,female,No chest pain,1,150,240,false,normal,171,false,0.9,up,0,normal,0,false
+Cleveland Clinic,44,male,Atypical angina,3,120,226,false,normal,169,false,0.0,up,0,normal,0,false
+Cleveland Clinic,61,male,Typical angina,4,138,166,false,thickened heart wall,125,true,3.6,flat,1,normal,4,true
+Cleveland Clinic,42,male,Typical angina,4,136,315,false,normal,125,true,1.8,flat,0,fixed defect,2,true
+Cleveland Clinic,52,male,Typical angina,4,128,204,true,normal,156,true,1.0,flat,0,,2,true
+Cleveland Clinic,59,male,Atypical angina,3,126,218,true,normal,134,false,2.2,flat,1,fixed defect,2,true
+Cleveland Clinic,40,male,Typical angina,4,152,223,false,normal,181,false,0.0,up,0,reversible defect,1,true
+Cleveland Clinic,42,male,Atypical angina,3,130,180,false,normal,150,false,0.0,up,0,normal,0,false
+Cleveland Clinic,61,male,Typical angina,4,140,207,false,thickened heart wall,138,true,1.9,up,1,reversible defect,1,true
+Cleveland Clinic,66,male,Typical angina,4,160,228,false,thickened heart wall,138,false,2.3,up,0,fixed defect,0,false
+Cleveland Clinic,46,male,Typical angina,4,140,311,false,normal,120,true,1.8,flat,2,reversible defect,2,true
+Cleveland Clinic,71,female,Typical angina,4,112,149,false,normal,125,false,1.6,flat,0,normal,0,false
+Cleveland Clinic,59,male,No chest pain,1,134,204,false,normal,162,false,0.8,up,2,normal,1,true
+Cleveland Clinic,64,male,No chest pain,1,170,227,false,thickened heart wall,155,false,0.6,flat,0,reversible defect,0,false
+Cleveland Clinic,66,female,Atypical angina,3,146,278,false,thickened heart wall,152,false,0.0,flat,1,normal,0,false
+Cleveland Clinic,39,female,Atypical angina,3,138,220,false,normal,152,false,0.0,flat,0,normal,0,false
+Cleveland Clinic,57,male,Other chest pain,2,154,232,false,thickened heart wall,164,false,0.0,up,1,normal,1,true
+Cleveland Clinic,58,female,Typical angina,4,130,197,false,normal,131,false,0.6,flat,0,normal,0,false
+Cleveland Clinic,57,male,Typical angina,4,110,335,false,normal,143,true,3.0,flat,1,reversible defect,2,true
+Cleveland Clinic,47,male,Atypical angina,3,130,253,false,normal,179,false,0.0,up,0,normal,0,false
+Cleveland Clinic,55,female,Typical angina,4,128,205,false,ST-T wave change,130,true,2.0,flat,1,reversible defect,3,true
+Cleveland Clinic,35,male,Other chest pain,2,122,192,false,normal,174,false,0.0,up,0,normal,0,false
+Cleveland Clinic,61,male,Typical angina,4,148,203,false,normal,161,false,0.0,up,1,reversible defect,2,true
+Cleveland Clinic,58,male,Typical angina,4,114,318,false,ST-T wave change,140,false,4.4,down,3,fixed defect,4,true
+Cleveland Clinic,58,female,Typical angina,4,170,225,true,thickened heart wall,146,true,2.8,flat,2,fixed defect,2,true
+Cleveland Clinic,58,male,Other chest pain,2,125,220,false,normal,144,false,0.4,flat,,reversible defect,0,false
+Cleveland Clinic,56,male,Other chest pain,2,130,221,false,thickened heart wall,163,false,0.0,up,0,reversible defect,0,false
+Cleveland Clinic,56,male,Other chest pain,2,120,240,false,normal,169,false,0.0,down,0,normal,0,false
+Cleveland Clinic,67,male,Atypical angina,3,152,212,false,thickened heart wall,150,false,0.8,flat,0,reversible defect,1,true
+Cleveland Clinic,55,female,Other chest pain,2,132,342,false,normal,166,false,1.2,up,0,normal,0,false
+Cleveland Clinic,44,male,Typical angina,4,120,169,false,normal,144,true,2.8,down,0,fixed defect,2,true
+Cleveland Clinic,63,male,Typical angina,4,140,187,false,thickened heart wall,144,true,4.0,up,2,reversible defect,2,true
+Cleveland Clinic,63,female,Typical angina,4,124,197,false,normal,136,true,0.0,flat,0,normal,1,true
+Cleveland Clinic,41,male,Other chest pain,2,120,157,false,normal,182,false,0.0,up,0,normal,0,false
+Cleveland Clinic,59,male,Typical angina,4,164,176,true,thickened heart wall,90,false,1.0,flat,2,fixed defect,3,true
+Cleveland Clinic,57,female,Typical angina,4,140,241,false,normal,123,true,0.2,flat,0,reversible defect,1,true
+Cleveland Clinic,45,male,No chest pain,1,110,264,false,normal,132,false,1.2,flat,0,reversible defect,1,true
+Cleveland Clinic,68,male,Typical angina,4,144,193,true,normal,141,false,3.4,flat,2,reversible defect,2,true
+Cleveland Clinic,57,male,Typical angina,4,130,131,false,normal,115,true,1.2,flat,1,reversible defect,3,true
+Cleveland Clinic,57,female,Other chest pain,2,130,236,false,thickened heart wall,174,false,0.0,flat,1,normal,1,true
+Cleveland Clinic,38,male,Atypical angina,3,138,175,false,normal,173,false,0.0,up,,normal,0,false
+Budapest,28,male,Other chest pain,2,130,132,false,thickened heart wall,185,false,0.0,,,,0,false
+Budapest,29,male,Other chest pain,2,120,243,false,normal,160,false,0.0,,,,0,false
+Budapest,29,male,Other chest pain,2,140,,false,normal,170,false,0.0,,,,0,false
+Budapest,30,female,No chest pain,1,170,237,false,ST-T wave change,170,false,0.0,,,fixed defect,0,false
+Budapest,31,female,Other chest pain,2,100,219,false,ST-T wave change,150,false,0.0,,,,0,false
+Budapest,32,female,Other chest pain,2,105,198,false,normal,165,false,0.0,,,,0,false
+Budapest,32,male,Other chest pain,2,110,225,false,normal,184,false,0.0,,,,0,false
+Budapest,32,male,Other chest pain,2,125,254,false,normal,155,false,0.0,,,,0,false
+Budapest,33,male,Atypical angina,3,120,298,false,normal,185,false,0.0,,,,0,false
+Budapest,34,female,Other chest pain,2,130,161,false,normal,190,false,0.0,,,,0,false
+Budapest,34,male,Other chest pain,2,150,214,false,ST-T wave change,168,false,0.0,,,,0,false
+Budapest,34,male,Other chest pain,2,98,220,false,normal,150,false,0.0,,,,0,false
+Budapest,35,female,No chest pain,1,120,160,false,ST-T wave change,185,false,0.0,,,,0,false
+Budapest,35,female,Typical angina,4,140,167,false,normal,150,false,0.0,,,,0,false
+Budapest,35,male,Other chest pain,2,120,308,false,thickened heart wall,180,false,0.0,,,,0,false
+Budapest,35,male,Other chest pain,2,150,264,false,normal,168,false,0.0,,,,0,false
+Budapest,36,male,Other chest pain,2,120,166,false,normal,180,false,0.0,,,,0,false
+Budapest,36,male,Atypical angina,3,112,340,false,normal,184,false,1.0,flat,,normal,0,false
+Budapest,36,male,Atypical angina,3,130,209,false,normal,178,false,0.0,,,,0,false
+Budapest,36,male,Atypical angina,3,150,160,false,normal,172,false,0.0,,,,0,false
+Budapest,37,female,Other chest pain,2,120,260,false,normal,130,false,0.0,,,,0,false
+Budapest,37,female,Atypical angina,3,130,211,false,normal,142,false,0.0,,,,0,false
+Budapest,37,female,Typical angina,4,130,173,false,ST-T wave change,184,false,0.0,,,,0,false
+Budapest,37,male,Other chest pain,2,130,283,false,ST-T wave change,98,false,0.0,,,,0,false
+Budapest,37,male,Atypical angina,3,130,194,false,normal,150,false,0.0,,,,0,false
+Budapest,37,male,Typical angina,4,120,223,false,normal,168,false,0.0,,,normal,0,false
+Budapest,37,male,Typical angina,4,130,315,false,normal,158,false,0.0,,,,0,false
+Budapest,38,female,Other chest pain,2,120,275,,normal,129,false,0.0,,,,0,false
+Budapest,38,male,Other chest pain,2,140,297,false,normal,150,false,0.0,,,,0,false
+Budapest,38,male,Atypical angina,3,145,292,false,normal,130,false,0.0,,,,0,false
+Budapest,39,female,Atypical angina,3,110,182,false,ST-T wave change,180,false,0.0,,,,0,false
+Budapest,39,male,Other chest pain,2,120,,false,ST-T wave change,146,false,2.0,up,,,0,false
+Budapest,39,male,Other chest pain,2,120,200,false,normal,160,true,1.0,flat,,,0,false
+Budapest,39,male,Other chest pain,2,120,204,false,normal,145,false,0.0,,,,0,false
+Budapest,39,male,Other chest pain,2,130,,false,normal,120,false,0.0,,,,0,false
+Budapest,39,male,Other chest pain,2,190,241,false,normal,106,false,0.0,,,,0,false
+Budapest,39,male,Atypical angina,3,120,339,false,normal,170,false,0.0,,,,0,false
+Budapest,39,male,Atypical angina,3,160,147,true,normal,160,false,0.0,,,,0,false
+Budapest,39,male,Typical angina,4,110,273,false,normal,132,false,0.0,,,,0,false
+Budapest,39,male,Typical angina,4,130,307,false,normal,140,false,0.0,,,,0,false
+Budapest,40,male,Other chest pain,2,130,275,false,normal,150,false,0.0,,,,0,false
+Budapest,40,male,Other chest pain,2,140,289,false,normal,172,false,0.0,,,,0,false
+Budapest,40,male,Atypical angina,3,130,215,false,normal,138,false,0.0,,,,0,false
+Budapest,40,male,Atypical angina,3,130,281,false,normal,167,false,0.0,,,,0,false
+Budapest,40,male,Atypical angina,3,140,,false,normal,188,false,0.0,,,,0,false
+Budapest,41,female,Other chest pain,2,110,250,false,ST-T wave change,142,false,0.0,,,,0,false
+Budapest,41,female,Other chest pain,2,125,184,false,normal,180,false,0.0,,,,0,false
+Budapest,41,female,Other chest pain,2,130,245,false,normal,150,false,0.0,,,,0,false
+Budapest,41,male,Other chest pain,2,120,291,false,ST-T wave change,160,false,0.0,,,,0,false
+Budapest,41,male,Other chest pain,2,120,295,false,normal,170,false,0.0,,,,0,false
+Budapest,41,male,Other chest pain,2,125,269,false,normal,144,false,0.0,,,,0,false
+Budapest,41,male,Typical angina,4,112,250,false,normal,142,false,0.0,,,,0,false
+Budapest,42,female,Atypical angina,3,115,211,false,ST-T wave change,137,false,0.0,,,,0,false
+Budapest,42,male,Other chest pain,2,120,196,false,normal,150,false,0.0,,,,0,false
+Budapest,42,male,Other chest pain,2,120,198,false,normal,155,false,0.0,,,,0,false
+Budapest,42,male,Other chest pain,2,150,268,false,normal,136,false,0.0,,,,0,false
+Budapest,42,male,Atypical angina,3,120,228,false,normal,152,true,1.5,flat,,,0,false
+Budapest,42,male,Atypical angina,3,160,147,false,normal,146,false,0.0,,,,0,false
+Budapest,42,male,Typical angina,4,140,358,false,normal,170,false,0.0,,,,0,false
+Budapest,43,female,No chest pain,1,100,223,false,normal,142,false,0.0,,,,0,false
+Budapest,43,female,Other chest pain,2,120,201,false,normal,165,false,0.0,,,,0,false
+Budapest,43,female,Other chest pain,2,120,215,false,ST-T wave change,175,false,0.0,,,,0,false
+Budapest,43,female,Other chest pain,2,120,249,false,ST-T wave change,176,false,0.0,,,,0,false
+Budapest,43,female,Other chest pain,2,120,266,false,normal,118,false,0.0,,,,0,false
+Budapest,43,female,Other chest pain,2,150,186,false,normal,154,false,0.0,,,,0,false
+Budapest,43,female,Atypical angina,3,150,,false,normal,175,false,0.0,,,normal,0,false
+Budapest,43,male,Other chest pain,2,142,207,false,normal,138,false,0.0,,,,0,false
+Budapest,44,female,Typical angina,4,120,218,false,ST-T wave change,115,false,0.0,,,,0,false
+Budapest,44,male,Other chest pain,2,120,184,false,normal,142,false,1.0,flat,,,0,false
+Budapest,44,male,Other chest pain,2,130,215,false,normal,135,false,0.0,,,,0,false
+Budapest,44,male,Typical angina,4,150,412,false,normal,170,false,0.0,,,,0,false
+Budapest,45,female,Other chest pain,2,130,237,false,normal,170,false,0.0,,,,0,false
+Budapest,45,female,Other chest pain,2,180,,false,normal,180,false,0.0,,,,0,false
+Budapest,45,female,Typical angina,4,132,297,false,normal,144,false,0.0,,,,0,false
+Budapest,45,male,Other chest pain,2,140,224,true,normal,122,false,0.0,,,,0,false
+Budapest,45,male,Atypical angina,3,135,,false,normal,110,false,0.0,,,,0,false
+Budapest,45,male,Typical angina,4,120,225,false,normal,140,false,0.0,,,,0,false
+Budapest,45,male,Typical angina,4,140,224,false,normal,144,false,0.0,,,,0,false
+Budapest,46,female,Typical angina,4,130,238,false,normal,90,false,0.0,,,,0,false
+Budapest,46,male,Other chest pain,2,140,275,false,normal,165,true,0.0,,,,0,false
+Budapest,46,male,Atypical angina,3,120,230,false,normal,150,false,0.0,,,,0,false
+Budapest,46,male,Atypical angina,3,150,163,,normal,116,false,0.0,,,,0,false
+Budapest,46,male,Typical angina,4,110,238,false,ST-T wave change,140,true,1.0,flat,,normal,0,false
+Budapest,46,male,Typical angina,4,110,240,false,ST-T wave change,140,false,0.0,,,normal,0,false
+Budapest,46,male,Typical angina,4,180,280,false,ST-T wave change,120,false,0.0,,,,0,false
+Budapest,47,female,Other chest pain,2,140,257,false,normal,135,false,1.0,up,,,0,false
+Budapest,47,female,Atypical angina,3,130,,false,normal,145,false,2.0,flat,,,0,false
+Budapest,47,male,No chest pain,1,110,249,false,normal,150,false,0.0,,,,0,false
+Budapest,47,male,Other chest pain,2,160,263,false,normal,174,false,0.0,,,,0,false
+Budapest,47,male,Typical angina,4,140,276,true,normal,125,true,0.0,,,,0,false
+Budapest,48,female,Other chest pain,2,,308,false,ST-T wave change,,,2.0,up,,,0,false
+Budapest,48,female,Other chest pain,2,120,,true,ST-T wave change,148,false,0.0,,,,0,false
+Budapest,48,female,Other chest pain,2,120,284,false,normal,120,false,0.0,,,,0,false
+Budapest,48,female,Atypical angina,3,120,195,false,normal,125,false,0.0,,,,0,false
+Budapest,48,female,Typical angina,4,108,163,false,normal,175,false,2.0,up,,,0,false
+Budapest,48,female,Typical angina,4,120,254,false,ST-T wave change,110,false,0.0,,,,0,false
+Budapest,48,female,Typical angina,4,150,227,false,normal,130,true,1.0,flat,,,0,false
+Budapest,48,male,Other chest pain,2,100,,false,normal,100,false,0.0,,,,0,false
+Budapest,48,male,Other chest pain,2,130,245,false,normal,160,false,0.0,,,,0,false
+Budapest,48,male,Other chest pain,2,140,238,false,normal,118,false,0.0,,,,0,false
+Budapest,48,male,Atypical angina,3,110,211,false,normal,138,false,0.0,,,fixed defect,0,false
+Budapest,49,female,Other chest pain,2,110,,false,normal,160,false,0.0,,,,0,false
+Budapest,49,female,Other chest pain,2,110,,false,normal,160,false,0.0,,,,0,false
+Budapest,49,female,Other chest pain,2,124,201,false,normal,164,false,0.0,,,,0,false
+Budapest,49,female,Atypical angina,3,130,207,false,ST-T wave change,135,false,0.0,,,,0,false
+Budapest,49,male,Other chest pain,2,100,253,false,normal,174,false,0.0,,,,0,false
+Budapest,49,male,Atypical angina,3,140,187,false,normal,172,false,0.0,,,,0,false
+Budapest,49,male,Typical angina,4,120,297,,normal,132,false,1.0,flat,,,0,false
+Budapest,49,male,Typical angina,4,140,,false,normal,130,false,0.0,,,,0,false
+Budapest,50,female,Other chest pain,2,110,202,false,normal,145,false,0.0,,,,0,false
+Budapest,50,female,Typical angina,4,120,328,false,normal,110,true,1.0,flat,,,0,false
+Budapest,50,male,Other chest pain,2,120,168,false,normal,160,false,0.0,,0,,0,false
+Budapest,50,male,Other chest pain,2,140,216,false,normal,170,false,0.0,,,normal,0,false
+Budapest,50,male,Other chest pain,2,170,209,false,ST-T wave change,116,false,0.0,,,,0,false
+Budapest,50,male,Typical angina,4,140,129,false,normal,135,false,0.0,,,,0,false
+Budapest,50,male,Typical angina,4,150,215,false,normal,140,true,0.0,,,,0,false
+Budapest,51,female,Other chest pain,2,160,194,false,normal,170,false,0.0,,,,0,false
+Budapest,51,female,Atypical angina,3,110,190,false,normal,120,false,0.0,,,,0,false
+Budapest,51,female,Atypical angina,3,130,220,false,normal,160,true,2.0,up,,,0,false
+Budapest,51,female,Atypical angina,3,150,200,false,normal,120,false,0.5,up,,,0,false
+Budapest,51,male,Other chest pain,2,125,188,false,normal,145,false,0.0,,,,0,false
+Budapest,51,male,Other chest pain,2,130,224,false,normal,150,false,0.0,,,,0,false
+Budapest,51,male,Typical angina,4,130,179,false,normal,100,false,0.0,,,reversible defect,0,false
+Budapest,52,female,Other chest pain,2,120,210,false,normal,148,false,0.0,,,,0,false
+Budapest,52,female,Other chest pain,2,140,,false,normal,140,false,0.0,,,,0,false
+Budapest,52,female,Atypical angina,3,125,272,false,normal,139,false,0.0,,,,0,false
+Budapest,52,female,Typical angina,4,130,180,false,normal,140,true,1.5,flat,,,0,false
+Budapest,52,male,Other chest pain,2,120,284,false,normal,118,false,0.0,,,,0,false
+Budapest,52,male,Other chest pain,2,140,100,false,normal,138,true,0.0,,,,0,false
+Budapest,52,male,Other chest pain,2,160,196,false,normal,165,false,0.0,,,,0,false
+Budapest,52,male,Atypical angina,3,140,259,false,ST-T wave change,170,false,0.0,,,,0,false
+Budapest,53,female,Other chest pain,2,113,468,,normal,127,false,0.0,,,,0,false
+Budapest,53,female,Other chest pain,2,140,216,false,normal,142,true,2.0,flat,,,0,false
+Budapest,53,female,Atypical angina,3,120,274,false,normal,130,false,0.0,,,,0,false
+Budapest,53,male,Other chest pain,2,120,,false,normal,132,false,0.0,,,,0,false
+Budapest,53,male,Other chest pain,2,140,320,false,normal,162,false,0.0,,,,0,false
+Budapest,53,male,Atypical angina,3,120,195,false,normal,140,false,0.0,,,,0,false
+Budapest,53,male,Typical angina,4,124,260,false,ST-T wave change,112,true,3.0,flat,,,0,false
+Budapest,53,male,Typical angina,4,130,182,false,normal,148,false,0.0,,,,0,false
+Budapest,53,male,Typical angina,4,140,243,false,normal,155,false,0.0,,,,0,false
+Budapest,54,female,Other chest pain,2,120,221,false,normal,138,false,1.0,up,,,0,false
+Budapest,54,female,Other chest pain,2,120,230,true,normal,140,false,0.0,,,,0,false
+Budapest,54,female,Other chest pain,2,120,273,false,normal,150,false,1.5,flat,,,0,false
+Budapest,54,female,Other chest pain,2,130,253,false,ST-T wave change,155,false,0.0,,,,0,false
+Budapest,54,female,Other chest pain,2,140,309,,ST-T wave change,140,false,0.0,,,,0,false
+Budapest,54,female,Other chest pain,2,150,230,false,normal,130,false,0.0,,,,0,false
+Budapest,54,female,Other chest pain,2,160,312,false,normal,130,false,0.0,,,,0,false
+Budapest,54,male,No chest pain,1,120,171,false,normal,137,false,2.0,up,,,0,false
+Budapest,54,male,Other chest pain,2,110,208,false,normal,142,false,0.0,,,,0,false
+Budapest,54,male,Other chest pain,2,120,238,false,normal,154,false,0.0,,,,0,false
+Budapest,54,male,Other chest pain,2,120,246,false,normal,110,false,0.0,,,,0,false
+Budapest,54,male,Other chest pain,2,160,195,false,ST-T wave change,130,false,1.0,up,,,0,false
+Budapest,54,male,Other chest pain,2,160,305,false,normal,175,false,0.0,,,,0,false
+Budapest,54,male,Atypical angina,3,120,217,false,normal,137,false,0.0,,,,0,false
+Budapest,54,male,Atypical angina,3,150,,false,normal,122,false,0.0,,,,0,false
+Budapest,54,male,Typical angina,4,150,365,false,ST-T wave change,134,false,1.0,up,,,0,false
+Budapest,55,female,Other chest pain,2,110,344,false,ST-T wave change,160,false,0.0,,,,0,false
+Budapest,55,female,Other chest pain,2,122,320,false,normal,155,false,0.0,,,,0,false
+Budapest,55,female,Other chest pain,2,130,394,false,thickened heart wall,150,false,0.0,,,,0,false
+Budapest,55,male,Other chest pain,2,120,256,true,normal,137,false,0.0,,,reversible defect,0,false
+Budapest,55,male,Other chest pain,2,140,196,false,normal,150,false,0.0,,,reversible defect,0,false
+Budapest,55,male,Other chest pain,2,145,326,false,normal,155,false,0.0,,,,0,false
+Budapest,55,male,Atypical angina,3,110,277,false,normal,160,false,0.0,,,,0,false
+Budapest,55,male,Atypical angina,3,120,220,false,thickened heart wall,134,false,0.0,,,,0,false
+Budapest,55,male,Typical angina,4,120,270,false,normal,140,false,0.0,,,,0,false
+Budapest,55,male,Typical angina,4,140,229,false,normal,110,true,0.5,flat,,,0,false
+Budapest,56,female,Atypical angina,3,130,219,,ST-T wave change,164,false,0.0,,,reversible defect,0,false
+Budapest,56,male,Other chest pain,2,130,184,false,normal,100,false,0.0,,,,0,false
+Budapest,56,male,Atypical angina,3,130,,false,normal,114,false,0.0,,,,0,false
+Budapest,56,male,Atypical angina,3,130,276,false,normal,128,true,1.0,up,,fixed defect,0,false
+Budapest,56,male,Typical angina,4,120,85,false,normal,140,false,0.0,,,,0,false
+Budapest,57,female,No chest pain,1,130,308,false,normal,98,false,1.0,flat,,,0,false
+Budapest,57,female,Typical angina,4,180,347,false,ST-T wave change,126,true,0.8,flat,,,0,false
+Budapest,57,male,Other chest pain,2,140,260,true,normal,140,false,0.0,,,fixed defect,0,false
+Budapest,58,male,Other chest pain,2,130,230,false,normal,150,false,0.0,,,,0,false
+Budapest,58,male,Other chest pain,2,130,251,false,normal,110,false,0.0,,,,0,false
+Budapest,58,male,Atypical angina,3,140,179,false,normal,160,false,0.0,,,,0,false
+Budapest,58,male,Typical angina,4,135,222,false,normal,100,false,0.0,,,,0,false
+Budapest,59,female,Other chest pain,2,130,188,false,normal,124,false,1.0,flat,,,0,false
+Budapest,59,male,Other chest pain,2,140,287,false,normal,150,false,0.0,,,,0,false
+Budapest,59,male,Atypical angina,3,130,318,false,normal,120,true,1.0,flat,,normal,0,false
+Budapest,59,male,Atypical angina,3,180,213,false,normal,100,false,0.0,,,,0,false
+Budapest,59,male,Typical angina,4,140,,false,normal,140,false,0.0,,0,,0,false
+Budapest,60,male,Atypical angina,3,120,246,false,thickened heart wall,135,false,0.0,,,,0,false
+Budapest,61,female,Typical angina,4,130,294,false,ST-T wave change,120,true,1.0,flat,,,0,false
+Budapest,61,male,Typical angina,4,125,292,false,ST-T wave change,115,true,0.0,,,,0,false
+Budapest,62,female,No chest pain,1,160,193,false,normal,116,false,0.0,,,,0,false
+Budapest,62,male,Other chest pain,2,140,271,false,normal,152,false,1.0,up,,,0,false
+Budapest,31,male,Typical angina,4,120,270,false,normal,153,true,1.5,flat,,,1,true
+Budapest,33,female,Typical angina,4,100,246,false,normal,150,true,1.0,flat,,,1,true
+Budapest,34,male,No chest pain,1,140,156,false,normal,180,false,0.0,,,,1,true
+Budapest,35,male,Other chest pain,2,110,257,false,normal,140,false,0.0,,,,1,true
+Budapest,36,male,Other chest pain,2,120,267,false,normal,160,false,3.0,flat,,,1,true
+Budapest,37,male,Typical angina,4,140,207,false,normal,130,true,1.5,flat,,,1,true
+Budapest,38,male,Typical angina,4,110,196,false,normal,166,false,0.0,,,,1,true
+Budapest,38,male,Typical angina,4,120,282,false,normal,170,false,0.0,,,,1,true
+Budapest,38,male,Typical angina,4,92,117,false,normal,134,true,2.5,flat,,,1,true
+Budapest,40,male,Typical angina,4,120,466,,normal,152,true,1.0,flat,,fixed defect,1,true
+Budapest,41,male,Typical angina,4,110,289,false,normal,170,false,0.0,,,fixed defect,1,true
+Budapest,41,male,Typical angina,4,120,237,,normal,138,true,1.0,flat,,,1,true
+Budapest,43,male,Typical angina,4,150,247,false,normal,130,true,2.0,flat,,,1,true
+Budapest,46,male,Typical angina,4,110,202,false,normal,150,true,0.0,,,,1,true
+Budapest,46,male,Typical angina,4,118,186,false,normal,124,false,0.0,,,reversible defect,1,true
+Budapest,46,male,Typical angina,4,120,277,false,normal,125,true,1.0,flat,,,1,true
+Budapest,47,male,Atypical angina,3,140,193,false,normal,145,true,1.0,flat,,,1,true
+Budapest,47,male,Typical angina,4,150,226,false,normal,98,true,1.5,flat,0,reversible defect,1,true
+Budapest,48,male,Typical angina,4,106,263,true,normal,110,false,0.0,,,,1,true
+Budapest,48,male,Typical angina,4,120,260,false,normal,115,false,2.0,flat,,,1,true
+Budapest,48,male,Typical angina,4,160,268,false,normal,103,true,1.0,flat,,,1,true
+Budapest,49,female,Atypical angina,3,160,180,false,normal,156,false,1.0,flat,,,1,true
+Budapest,49,male,Atypical angina,3,115,265,false,normal,175,false,0.0,,,,1,true
+Budapest,49,male,Typical angina,4,130,206,false,normal,170,false,0.0,,,,1,true
+Budapest,50,female,Atypical angina,3,140,288,false,normal,140,true,0.0,,,reversible defect,1,true
+Budapest,50,male,Typical angina,4,145,264,false,normal,150,false,0.0,,,,1,true
+Budapest,51,female,Typical angina,4,160,303,false,normal,150,true,1.0,flat,,,1,true
+Budapest,52,male,Typical angina,4,130,225,false,normal,120,true,2.0,flat,,,1,true
+Budapest,54,male,Typical angina,4,125,216,false,normal,140,false,0.0,,,,1,true
+Budapest,54,male,Typical angina,4,125,224,false,normal,122,false,2.0,flat,,,1,true
+Budapest,55,male,Typical angina,4,140,201,false,normal,130,true,3.0,flat,,,1,true
+Budapest,57,male,Other chest pain,2,140,265,false,ST-T wave change,145,true,1.0,flat,,,1,true
+Budapest,58,male,Atypical angina,3,130,213,false,ST-T wave change,140,false,0.0,,,fixed defect,1,true
+Budapest,59,female,Typical angina,4,130,338,true,ST-T wave change,130,true,1.5,flat,,,1,true
+Budapest,60,male,Typical angina,4,100,248,false,normal,125,false,1.0,flat,,,1,true
+Budapest,63,male,Typical angina,4,150,223,false,normal,115,false,0.0,,,,1,true
+Budapest,65,male,Typical angina,4,140,306,true,normal,87,true,1.5,flat,,,1,true
+Budapest,32,male,Typical angina,4,118,529,false,normal,130,false,0.0,,,,2,true
+Budapest,38,male,Typical angina,4,110,,false,normal,150,true,1.0,flat,,,2,true
+Budapest,39,male,Typical angina,4,110,280,false,normal,150,false,0.0,,,fixed defect,2,true
+Budapest,40,female,Typical angina,4,150,392,false,normal,130,false,2.0,flat,,fixed defect,2,true
+Budapest,43,male,No chest pain,1,120,291,false,ST-T wave change,155,false,0.0,,,,2,true
+Budapest,45,male,Typical angina,4,130,219,false,ST-T wave change,130,true,1.0,flat,,,2,true
+Budapest,46,male,Typical angina,4,120,231,false,normal,115,true,0.0,,,,2,true
+Budapest,46,male,Typical angina,4,130,222,false,normal,112,false,0.0,,,,2,true
+Budapest,48,male,Typical angina,4,122,275,true,ST-T wave change,150,true,2.0,down,,,2,true
+Budapest,48,male,Typical angina,4,160,193,false,normal,102,true,3.0,flat,,,2,true
+Budapest,48,male,Typical angina,4,160,329,false,normal,92,true,1.5,flat,,,2,true
+Budapest,48,male,Typical angina,4,160,355,false,normal,99,true,2.0,flat,,,2,true
+Budapest,50,male,Typical angina,4,130,233,false,normal,121,true,2.0,flat,,reversible defect,2,true
+Budapest,52,male,Typical angina,4,120,182,false,normal,150,false,0.0,,,,2,true
+Budapest,52,male,Typical angina,4,170,,false,normal,126,true,1.5,flat,,,2,true
+Budapest,53,male,Typical angina,4,120,246,false,normal,116,true,0.0,,,,2,true
+Budapest,54,male,Atypical angina,3,120,237,false,normal,150,true,1.5,,,reversible defect,2,true
+Budapest,54,male,Typical angina,4,130,242,false,normal,91,true,1.0,flat,,,2,true
+Budapest,54,male,Typical angina,4,130,603,true,normal,125,true,1.0,flat,,,2,true
+Budapest,54,male,Typical angina,4,140,,false,normal,118,true,0.0,,,,2,true
+Budapest,54,male,Typical angina,4,200,198,false,normal,142,true,2.0,flat,,,2,true
+Budapest,55,male,Typical angina,4,140,268,false,normal,128,true,1.5,flat,,,2,true
+Budapest,56,male,Typical angina,4,150,213,true,normal,125,true,1.0,flat,,,2,true
+Budapest,57,male,Typical angina,4,150,255,false,normal,92,true,3.0,flat,,,2,true
+Budapest,58,male,Atypical angina,3,160,211,true,ST-T wave change,92,false,0.0,,,,2,true
+Budapest,58,male,Typical angina,4,130,263,false,normal,140,true,2.0,flat,,,2,true
+Budapest,41,male,Typical angina,4,130,172,false,ST-T wave change,130,false,2.0,flat,,,3,true
+Budapest,43,male,Typical angina,4,120,175,false,normal,120,true,1.0,flat,,reversible defect,3,true
+Budapest,44,male,Other chest pain,2,150,288,false,normal,150,true,3.0,flat,,,3,true
+Budapest,44,male,Typical angina,4,130,290,false,normal,100,true,2.0,flat,,,3,true
+Budapest,46,male,No chest pain,1,140,272,true,normal,175,false,2.0,flat,,,3,true
+Budapest,47,female,Atypical angina,3,135,248,true,normal,170,false,0.0,,,,3,true
+Budapest,48,female,Typical angina,4,138,214,false,normal,108,true,1.5,flat,,,3,true
+Budapest,49,male,Typical angina,4,130,341,false,normal,120,true,1.0,flat,,,3,true
+Budapest,49,male,Typical angina,4,140,234,false,normal,140,true,1.0,flat,,,3,true
+Budapest,51,male,Atypical angina,3,135,160,false,normal,150,false,2.0,flat,,,3,true
+Budapest,52,male,Typical angina,4,112,342,false,ST-T wave change,96,true,1.0,flat,,,3,true
+Budapest,52,male,Typical angina,4,130,298,false,normal,110,true,1.0,flat,,,3,true
+Budapest,52,male,Typical angina,4,140,404,false,normal,124,true,2.0,flat,,,3,true
+Budapest,52,male,Typical angina,4,160,246,false,ST-T wave change,82,true,4.0,flat,,,3,true
+Budapest,53,male,Atypical angina,3,145,518,false,normal,130,false,0.0,,,,3,true
+Budapest,53,male,Typical angina,4,180,285,false,ST-T wave change,120,true,1.5,flat,,,3,true
+Budapest,54,male,Typical angina,4,140,216,false,normal,105,false,1.5,flat,,,3,true
+Budapest,55,male,No chest pain,1,140,295,false,,136,false,0.0,,,,3,true
+Budapest,55,male,Other chest pain,2,160,292,true,normal,143,true,2.0,flat,,,3,true
+Budapest,55,male,Typical angina,4,145,248,false,normal,96,true,2.0,flat,,,3,true
+Budapest,56,female,Other chest pain,2,120,279,false,normal,150,false,1.0,flat,,,3,true
+Budapest,56,male,Typical angina,4,150,230,false,ST-T wave change,124,true,1.5,flat,,,3,true
+Budapest,56,male,Typical angina,4,170,388,false,ST-T wave change,122,true,2.0,flat,,,3,true
+Budapest,58,male,Other chest pain,2,136,164,false,ST-T wave change,99,true,2.0,flat,,,3,true
+Budapest,59,male,Typical angina,4,130,,false,normal,125,false,0.0,,,,3,true
+Budapest,59,male,Typical angina,4,140,264,true,thickened heart wall,119,true,0.0,,,,3,true
+Budapest,65,male,Typical angina,4,170,263,true,normal,112,true,2.0,flat,,,3,true
+Budapest,66,male,Typical angina,4,140,,false,normal,94,true,1.0,flat,,,3,true
+Budapest,41,male,Typical angina,4,120,336,false,normal,118,true,3.0,flat,,,4,true
+Budapest,43,male,Typical angina,4,140,288,false,normal,135,true,2.0,flat,,,4,true
+Budapest,44,male,Typical angina,4,135,491,false,normal,135,false,0.0,,,,4,true
+Budapest,47,female,Typical angina,4,120,205,false,normal,98,true,2.0,flat,,fixed defect,4,true
+Budapest,47,male,Typical angina,4,160,291,false,ST-T wave change,158,true,3.0,flat,,,4,true
+Budapest,49,male,Typical angina,4,128,212,false,normal,96,true,0.0,,,,4,true
+Budapest,49,male,Typical angina,4,150,222,false,normal,122,false,2.0,flat,,,4,true
+Budapest,50,male,Typical angina,4,140,231,false,ST-T wave change,140,true,5.0,flat,,,4,true
+Budapest,50,male,Typical angina,4,140,341,false,ST-T wave change,125,true,2.5,flat,,,4,true
+Budapest,52,male,Typical angina,4,140,266,false,normal,134,true,2.0,flat,,,4,true
+Budapest,52,male,Typical angina,4,160,331,false,normal,94,true,2.5,,,,4,true
+Budapest,54,female,Atypical angina,3,130,294,false,ST-T wave change,100,true,0.0,flat,,,4,true
+Budapest,56,male,Typical angina,4,155,342,true,normal,150,true,3.0,flat,,,4,true
+Budapest,58,female,Other chest pain,2,180,393,false,normal,110,true,1.0,flat,,reversible defect,4,true
+Budapest,65,male,Typical angina,4,130,275,false,ST-T wave change,115,true,1.0,flat,,,4,true
+Zurich and Basel,32,male,No chest pain,1,95,,,normal,127,false,0.7,up,,,1,true
+Zurich and Basel,34,male,Typical angina,4,115,,,,154,false,0.2,up,,,1,true
+Zurich and Basel,35,male,Typical angina,4,,,,normal,130,true,,,,reversible defect,3,true
+Zurich and Basel,36,male,Typical angina,4,110,,,normal,125,true,1.0,flat,,fixed defect,1,true
+Zurich and Basel,38,female,Typical angina,4,105,,,normal,166,false,2.8,up,,,2,true
+Zurich and Basel,38,female,Typical angina,4,110,,false,normal,156,false,0.0,flat,,normal,1,true
+Zurich and Basel,38,male,Atypical angina,3,100,,,normal,179,false,-1.1,up,,,0,false
+Zurich and Basel,38,male,Atypical angina,3,115,,false,normal,128,true,0.0,flat,,reversible defect,1,true
+Zurich and Basel,38,male,Typical angina,4,135,,,normal,150,false,0.0,,,normal,2,true
+Zurich and Basel,38,male,Typical angina,4,150,,,normal,120,true,,,,normal,1,true
+Zurich and Basel,40,male,Typical angina,4,95,,,ST-T wave change,144,false,0.0,up,,,2,true
+Zurich and Basel,41,male,Typical angina,4,125,,,normal,176,false,1.6,up,,,2,true
+Zurich and Basel,42,male,Typical angina,4,105,,,normal,128,true,-1.5,down,,,1,true
+Zurich and Basel,42,male,Typical angina,4,145,,false,normal,99,true,0.0,flat,,,2,true
+Zurich and Basel,43,male,Typical angina,4,100,,,normal,122,false,1.5,down,,,3,true
+Zurich and Basel,43,male,Typical angina,4,115,,false,normal,145,true,2.0,flat,,reversible defect,4,true
+Zurich and Basel,43,male,Typical angina,4,140,,false,ST-T wave change,140,true,0.5,up,,reversible defect,2,true
+Zurich and Basel,45,male,Atypical angina,3,110,,,normal,138,false,-0.1,up,,,0,false
+Zurich and Basel,46,male,Typical angina,4,100,,,ST-T wave change,133,false,-2.6,flat,,,1,true
+Zurich and Basel,46,male,Typical angina,4,115,,false,normal,113,true,1.5,flat,,reversible defect,1,true
+Zurich and Basel,47,male,Atypical angina,3,110,,,normal,120,true,0.0,,,normal,1,true
+Zurich and Basel,47,male,Atypical angina,3,155,,false,normal,118,true,1.0,flat,,normal,3,true
+Zurich and Basel,47,male,Typical angina,4,110,,,ST-T wave change,149,false,2.1,up,,,2,true
+Zurich and Basel,47,male,Typical angina,4,160,,false,normal,124,true,0.0,flat,,reversible defect,1,true
+Zurich and Basel,48,male,Typical angina,4,115,,,normal,128,false,0.0,flat,,fixed defect,2,true
+Zurich and Basel,50,female,Typical angina,4,160,,,normal,110,false,0.0,,,normal,1,true
+Zurich and Basel,50,male,Typical angina,4,115,,false,normal,120,true,0.5,flat,,fixed defect,3,true
+Zurich and Basel,50,male,Typical angina,4,120,,false,ST-T wave change,156,true,0.0,up,,fixed defect,3,true
+Zurich and Basel,50,male,Typical angina,4,145,,,normal,139,true,0.7,flat,,,1,true
+Zurich and Basel,51,female,Typical angina,4,120,,,normal,127,true,1.5,up,,,2,true
+Zurich and Basel,51,male,Typical angina,4,110,,,normal,92,false,0.0,flat,,,4,true
+Zurich and Basel,51,male,Typical angina,4,120,,true,normal,104,false,0.0,flat,,normal,3,true
+Zurich and Basel,51,male,Typical angina,4,130,,,normal,170,false,-0.7,up,,,2,true
+Zurich and Basel,51,male,Typical angina,4,130,,,ST-T wave change,163,false,0.0,,,reversible defect,1,true
+Zurich and Basel,51,male,Typical angina,4,140,,false,normal,60,false,0.0,flat,,normal,2,true
+Zurich and Basel,51,male,Typical angina,4,95,,,normal,126,false,2.2,flat,,,2,true
+Zurich and Basel,52,male,Typical angina,4,130,,,normal,120,false,0.0,flat,,reversible defect,2,true
+Zurich and Basel,52,male,Typical angina,4,135,,,normal,128,true,2.0,flat,,reversible defect,2,true
+Zurich and Basel,52,male,Typical angina,4,165,,,normal,122,true,1.0,up,,reversible defect,2,true
+Zurich and Basel,52,male,Typical angina,4,95,,,normal,82,true,,,,,2,true
+Zurich and Basel,53,male,Other chest pain,2,120,,false,normal,95,false,0.0,flat,,normal,3,true
+Zurich and Basel,53,male,Other chest pain,2,130,,,ST-T wave change,120,false,0.7,down,,,0,false
+Zurich and Basel,53,male,Atypical angina,3,105,,false,normal,115,false,0.0,flat,,reversible defect,1,true
+Zurich and Basel,53,male,Atypical angina,3,160,,,thickened heart wall,122,true,0.0,,,reversible defect,1,true
+Zurich and Basel,53,male,Typical angina,4,120,,,normal,120,false,0.0,flat,,reversible defect,1,true
+Zurich and Basel,53,male,Typical angina,4,125,,,normal,120,false,1.5,up,,,4,true
+Zurich and Basel,53,male,Typical angina,4,130,,false,thickened heart wall,135,true,1.0,flat,,reversible defect,2,true
+Zurich and Basel,53,male,Typical angina,4,80,,,normal,141,true,2.0,down,,,0,false
+Zurich and Basel,54,male,Typical angina,4,120,,false,normal,155,false,0.0,flat,,reversible defect,2,true
+Zurich and Basel,54,male,Typical angina,4,130,,,normal,110,true,3.0,flat,,reversible defect,3,true
+Zurich and Basel,54,male,Typical angina,4,180,,,normal,150,false,1.5,flat,,reversible defect,1,true
+Zurich and Basel,55,male,Other chest pain,2,140,,,ST-T wave change,150,false,0.2,up,,,0,false
+Zurich and Basel,55,male,Typical angina,4,115,,,normal,155,false,0.1,flat,,,1,true
+Zurich and Basel,55,male,Typical angina,4,120,,false,ST-T wave change,92,false,0.3,up,,reversible defect,4,true
+Zurich and Basel,55,male,Typical angina,4,140,,false,normal,83,false,0.0,flat,,reversible defect,2,true
+Zurich and Basel,56,male,Atypical angina,3,120,,false,normal,97,false,0.0,flat,,reversible defect,0,false
+Zurich and Basel,56,male,Atypical angina,3,125,,,normal,98,false,-2.0,flat,,reversible defect,2,true
+Zurich and Basel,56,male,Atypical angina,3,155,,false,ST-T wave change,99,false,0.0,flat,,normal,2,true
+Zurich and Basel,56,male,Typical angina,4,115,,,ST-T wave change,82,false,-1.0,up,,,1,true
+Zurich and Basel,56,male,Typical angina,4,120,,false,ST-T wave change,100,true,-1.0,down,,reversible defect,2,true
+Zurich and Basel,56,male,Typical angina,4,120,,false,ST-T wave change,148,false,0.0,flat,,,2,true
+Zurich and Basel,56,male,Typical angina,4,125,,true,normal,103,true,1.0,flat,,reversible defect,3,true
+Zurich and Basel,56,male,Typical angina,4,140,,,normal,121,true,1.8,up,,,1,true
+Zurich and Basel,57,male,Atypical angina,3,105,,,normal,148,false,0.3,flat,,,1,true
+Zurich and Basel,57,male,Typical angina,4,110,,,ST-T wave change,131,true,1.4,up,1,,3,true
+Zurich and Basel,57,male,Typical angina,4,140,,false,normal,120,true,2.0,flat,,fixed defect,2,true
+Zurich and Basel,57,male,Typical angina,4,140,,,normal,100,true,0.0,,,fixed defect,3,true
+Zurich and Basel,57,male,Typical angina,4,160,,,normal,98,true,2.0,flat,,reversible defect,2,true
+Zurich and Basel,57,male,Typical angina,4,95,,,normal,182,false,0.7,down,,,1,true
+Zurich and Basel,58,male,Typical angina,4,115,,,normal,138,false,0.5,up,,,1,true
+Zurich and Basel,58,male,Typical angina,4,130,,false,ST-T wave change,100,true,1.0,flat,,fixed defect,4,true
+Zurich and Basel,58,male,Typical angina,4,170,,,ST-T wave change,105,true,0.0,,,normal,1,true
+Zurich and Basel,59,male,Atypical angina,3,125,,,normal,175,false,2.6,flat,,,1,true
+Zurich and Basel,59,male,Typical angina,4,110,,,normal,94,false,0.0,,,fixed defect,3,true
+Zurich and Basel,59,male,Typical angina,4,120,,false,normal,115,false,0.0,flat,,normal,2,true
+Zurich and Basel,59,male,Typical angina,4,125,,,normal,119,true,0.9,up,,,1,true
+Zurich and Basel,59,male,Typical angina,4,135,,false,normal,115,true,1.0,flat,,reversible defect,1,true
+Zurich and Basel,60,male,Atypical angina,3,115,,,normal,143,false,2.4,up,,,1,true
+Zurich and Basel,60,male,Typical angina,4,125,,,normal,110,false,0.1,up,2,,3,true
+Zurich and Basel,60,male,Typical angina,4,130,,,ST-T wave change,130,true,1.1,down,1,,1,true
+Zurich and Basel,60,male,Typical angina,4,135,,false,normal,63,true,0.5,up,,reversible defect,3,true
+Zurich and Basel,60,male,Typical angina,4,160,,false,ST-T wave change,99,true,0.5,flat,,reversible defect,3,true
+Zurich and Basel,60,male,Typical angina,4,160,,,normal,149,false,0.4,flat,,,1,true
+Zurich and Basel,61,male,Atypical angina,3,200,,,ST-T wave change,70,false,0.0,,,normal,3,true
+Zurich and Basel,61,male,Typical angina,4,105,,,normal,110,true,1.5,up,,,1,true
+Zurich and Basel,61,male,Typical angina,4,110,,,normal,113,false,1.4,flat,,,1,true
+Zurich and Basel,61,male,Typical angina,4,125,,false,normal,105,true,0.0,down,,reversible defect,3,true
+Zurich and Basel,61,male,Typical angina,4,130,,false,thickened heart wall,115,false,0.0,flat,,reversible defect,3,true
+Zurich and Basel,61,male,Typical angina,4,130,,,normal,77,false,2.5,flat,,,3,true
+Zurich and Basel,61,male,Typical angina,4,150,,false,normal,105,true,0.0,flat,,reversible defect,1,true
+Zurich and Basel,61,male,Typical angina,4,150,,false,normal,117,true,2.0,flat,,reversible defect,2,true
+Zurich and Basel,61,male,Typical angina,4,160,,true,ST-T wave change,145,false,1.0,flat,,reversible defect,2,true
+Zurich and Basel,62,female,No chest pain,1,140,,,normal,143,false,0.0,,,normal,2,true
+Zurich and Basel,62,female,Typical angina,4,120,,,ST-T wave change,123,true,1.7,down,,,1,true
+Zurich and Basel,62,male,No chest pain,1,120,,,thickened heart wall,134,false,-0.8,flat,2,,1,true
+Zurich and Basel,62,male,Atypical angina,3,160,,false,normal,72,true,0.0,flat,,normal,3,true
+Zurich and Basel,62,male,Typical angina,4,115,,,normal,128,true,2.5,down,,,2,true
+Zurich and Basel,62,male,Typical angina,4,115,,,normal,72,true,-0.5,flat,,normal,1,true
+Zurich and Basel,62,male,Typical angina,4,150,,,ST-T wave change,78,false,2.0,flat,,reversible defect,3,true
+Zurich and Basel,63,male,Typical angina,4,100,,,normal,109,false,-0.9,flat,,,1,true
+Zurich and Basel,63,male,Typical angina,4,140,,,thickened heart wall,149,false,2.0,up,,,2,true
+Zurich and Basel,63,male,Typical angina,4,150,,false,normal,86,true,2.0,flat,,,3,true
+Zurich and Basel,63,male,Typical angina,4,150,,,ST-T wave change,154,false,3.7,up,,,3,true
+Zurich and Basel,63,male,Typical angina,4,185,,false,normal,98,true,0.0,up,,reversible defect,1,true
+Zurich and Basel,64,female,Typical angina,4,200,,false,normal,140,true,1.0,flat,,normal,3,true
+Zurich and Basel,64,female,Typical angina,4,95,,,normal,145,false,1.1,down,,,1,true
+Zurich and Basel,64,male,Typical angina,4,110,,,normal,114,true,1.3,down,,,1,true
+Zurich and Basel,65,male,Typical angina,4,115,,false,normal,93,true,0.0,flat,,reversible defect,1,true
+Zurich and Basel,65,male,Typical angina,4,145,,,ST-T wave change,67,false,,,,fixed defect,3,true
+Zurich and Basel,65,male,Typical angina,4,155,,,normal,154,false,1.0,up,,,0,false
+Zurich and Basel,65,male,Typical angina,4,160,,true,ST-T wave change,122,false,,,,reversible defect,3,true
+Zurich and Basel,66,female,Typical angina,4,155,,,normal,90,false,0.0,,,reversible defect,1,true
+Zurich and Basel,66,male,Typical angina,4,150,,false,normal,108,true,2.0,flat,,reversible defect,3,true
+Zurich and Basel,67,male,No chest pain,1,145,,false,thickened heart wall,125,false,0.0,flat,,normal,2,true
+Zurich and Basel,68,male,Typical angina,4,135,,false,ST-T wave change,120,true,0.0,up,,reversible defect,3,true
+Zurich and Basel,68,male,Typical angina,4,145,,,normal,136,false,1.8,up,,,1,true
+Zurich and Basel,69,male,Typical angina,4,135,,false,normal,130,false,0.0,flat,,fixed defect,1,true
+Zurich and Basel,69,male,Typical angina,4,,,false,ST-T wave change,,,,,,reversible defect,3,true
+Zurich and Basel,70,male,Typical angina,4,115,,false,ST-T wave change,92,true,0.0,flat,,reversible defect,1,true
+Zurich and Basel,70,male,Typical angina,4,140,,true,normal,157,true,2.0,flat,,reversible defect,3,true
+Zurich and Basel,72,male,Atypical angina,3,160,,,thickened heart wall,114,false,1.6,flat,2,,0,false
+Zurich and Basel,73,female,Atypical angina,3,160,,false,ST-T wave change,121,false,0.0,up,,normal,1,true
+Zurich and Basel,74,male,Other chest pain,2,145,,,ST-T wave change,123,false,1.3,up,,,1,true
+Long Beach,63,male,Typical angina,4,140,260,false,ST-T wave change,112,true,3.0,flat,,,2,true
+Long Beach,44,male,Typical angina,4,130,209,false,ST-T wave change,127,false,0.0,,,,0,false
+Long Beach,60,male,Typical angina,4,132,218,false,ST-T wave change,140,true,1.5,down,,,2,true
+Long Beach,55,male,Typical angina,4,142,228,false,ST-T wave change,149,true,2.5,up,,,1,true
+Long Beach,66,male,Atypical angina,3,110,213,true,thickened heart wall,99,true,1.3,flat,,,0,false
+Long Beach,66,male,Atypical angina,3,120,,false,ST-T wave change,120,false,-0.5,up,,,0,false
+Long Beach,65,male,Typical angina,4,150,236,true,ST-T wave change,105,true,0.0,,,,3,true
+Long Beach,60,male,Atypical angina,3,180,,false,ST-T wave change,140,true,1.5,flat,,,0,false
+Long Beach,60,male,Atypical angina,3,120,,,normal,141,true,2.0,up,,,3,true
+Long Beach,60,male,Other chest pain,2,160,267,true,ST-T wave change,157,false,0.5,flat,,,1,true
+Long Beach,56,male,Other chest pain,2,126,166,false,ST-T wave change,140,false,0.0,,,,0,false
+Long Beach,59,male,Typical angina,4,140,,false,ST-T wave change,117,true,1.0,flat,,,1,true
+Long Beach,62,male,Typical angina,4,110,,false,normal,120,true,0.5,flat,,normal,1,true
+Long Beach,63,male,Atypical angina,3,,,false,thickened heart wall,,,,,,,1,true
+Long Beach,57,male,Typical angina,4,128,,true,ST-T wave change,148,true,1.0,flat,,,1,true
+Long Beach,62,male,Typical angina,4,120,220,false,ST-T wave change,86,false,0.0,,,,0,false
+Long Beach,63,male,Typical angina,4,170,177,false,normal,84,true,2.5,down,,,4,true
+Long Beach,46,male,Typical angina,4,110,236,false,normal,125,true,2.0,flat,,,1,true
+Long Beach,63,male,Typical angina,4,126,,false,ST-T wave change,120,false,1.5,down,,,0,false
+Long Beach,60,male,Typical angina,4,152,,false,ST-T wave change,118,true,0.0,,,reversible defect,0,false
+Long Beach,58,male,Typical angina,4,116,,false,normal,124,false,1.0,up,,,2,true
+Long Beach,64,male,Typical angina,4,120,,true,ST-T wave change,106,false,2.0,flat,,,1,true
+Long Beach,63,male,Atypical angina,3,130,,false,ST-T wave change,111,true,0.0,,,,3,true
+Long Beach,74,male,Atypical angina,3,,,false,normal,,,,,,,0,false
+Long Beach,52,male,Atypical angina,3,128,,false,ST-T wave change,180,false,3.0,up,,,2,true
+Long Beach,69,male,Typical angina,4,130,,true,ST-T wave change,129,false,1.0,flat,,fixed defect,2,true
+Long Beach,51,male,Typical angina,4,,,true,ST-T wave change,,,,,,,2,true
+Long Beach,60,male,Typical angina,4,130,186,true,ST-T wave change,140,true,0.5,flat,,,1,true
+Long Beach,56,male,Typical angina,4,120,100,false,normal,120,true,1.5,flat,0,reversible defect,1,true
+Long Beach,55,male,Atypical angina,3,,228,false,ST-T wave change,,,,,,,3,true
+Long Beach,54,male,Typical angina,4,,,false,ST-T wave change,,,,,,,3,true
+Long Beach,77,male,Typical angina,4,124,171,false,ST-T wave change,110,true,2.0,up,,,3,true
+Long Beach,63,male,Typical angina,4,160,230,true,normal,105,true,1.0,flat,,,3,true
+Long Beach,55,male,Atypical angina,3,,,false,normal,155,false,1.5,flat,,,3,true
+Long Beach,52,male,Atypical angina,3,122,,false,normal,110,true,2.0,down,,,2,true
+Long Beach,64,male,Typical angina,4,144,,false,ST-T wave change,122,true,1.0,flat,,,3,true
+Long Beach,60,male,Typical angina,4,,281,false,ST-T wave change,,,,,,,2,true
+Long Beach,60,male,Typical angina,4,120,,false,normal,133,true,2.0,up,,reversible defect,0,false
+Long Beach,58,male,Typical angina,4,,203,true,normal,,,,,,,1,true
+Long Beach,59,male,Typical angina,4,154,,false,ST-T wave change,131,true,1.5,,0,,0,false
+Long Beach,61,male,Atypical angina,3,120,,false,normal,80,true,0.0,flat,,,3,true
+Long Beach,40,male,Typical angina,4,125,,true,normal,165,false,0.0,,,reversible defect,1,true
+Long Beach,61,male,Typical angina,4,,,true,ST-T wave change,86,false,1.5,flat,,reversible defect,3,true
+Long Beach,41,male,Typical angina,4,104,,false,ST-T wave change,111,false,0.0,,,,0,false
+Long Beach,57,male,Typical angina,4,,277,true,ST-T wave change,,,,,,,4,true
+Long Beach,63,male,Typical angina,4,136,,false,normal,84,true,0.0,,,reversible defect,2,true
+Long Beach,59,male,Typical angina,4,122,233,false,normal,117,true,1.3,down,,,1,true
+Long Beach,51,male,Typical angina,4,128,,false,normal,107,false,0.0,,,,0,false
+Long Beach,59,male,Atypical angina,3,,,false,normal,128,true,2.0,down,,,2,true
+Long Beach,42,male,Atypical angina,3,134,240,,normal,160,false,0.0,,,,0,false
+Long Beach,55,male,Atypical angina,3,120,,false,ST-T wave change,125,true,2.5,flat,,reversible defect,1,true
+Long Beach,63,female,Other chest pain,2,,,false,normal,,,,,,,0,false
+Long Beach,62,male,Typical angina,4,152,153,false,ST-T wave change,97,true,1.6,up,,reversible defect,2,true
+Long Beach,56,male,Other chest pain,2,124,224,true,normal,161,false,2.0,flat,,,0,false
+Long Beach,53,male,Typical angina,4,126,,false,normal,106,false,0.0,,,,1,true
+Long Beach,68,male,Typical angina,4,138,,false,normal,130,true,3.0,flat,,,2,true
+Long Beach,53,male,Typical angina,4,154,,,ST-T wave change,140,true,1.5,flat,,,2,true
+Long Beach,60,male,Atypical angina,3,,316,true,ST-T wave change,,,,,,,3,true
+Long Beach,62,male,Other chest pain,2,,,false,normal,,,,,,,0,false
+Long Beach,59,male,Typical angina,4,178,,true,thickened heart wall,120,true,0.0,,,reversible defect,1,true
+Long Beach,51,male,Typical angina,4,,218,true,thickened heart wall,,,,,,,0,false
+Long Beach,61,male,Typical angina,4,110,,,normal,108,true,2.0,down,,,2,true
+Long Beach,57,male,Typical angina,4,130,311,,ST-T wave change,148,true,2.0,flat,,,1,true
+Long Beach,56,male,Atypical angina,3,170,,false,thickened heart wall,123,true,2.5,,,,4,true
+Long Beach,58,male,Other chest pain,2,126,,true,normal,110,true,2.0,flat,,,2,true
+Long Beach,69,male,Atypical angina,3,140,,,ST-T wave change,118,false,2.5,down,,,2,true
+Long Beach,67,male,No chest pain,1,142,270,true,normal,125,false,2.5,up,,,3,true
+Long Beach,58,male,Typical angina,4,120,,false,thickened heart wall,106,true,1.5,down,,reversible defect,1,true
+Long Beach,65,male,Typical angina,4,,,false,normal,,,,,,,1,true
+Long Beach,63,male,Other chest pain,2,,217,true,ST-T wave change,,,,,,,1,true
+Long Beach,55,male,Other chest pain,2,110,214,true,ST-T wave change,180,false,,,,,0,false
+Long Beach,57,male,Typical angina,4,140,214,false,ST-T wave change,144,true,2.0,flat,,fixed defect,2,true
+Long Beach,65,male,No chest pain,1,,252,false,normal,,,,,,,0,false
+Long Beach,54,male,Typical angina,4,136,220,false,normal,140,true,3.0,flat,,,3,true
+Long Beach,72,male,Atypical angina,3,120,214,false,normal,102,true,1.0,flat,,,3,true
+Long Beach,75,male,Typical angina,4,170,203,true,ST-T wave change,108,false,0.0,,,reversible defect,1,true
+Long Beach,49,male,No chest pain,1,130,,false,ST-T wave change,145,false,3.0,flat,,,2,true
+Long Beach,51,male,Atypical angina,3,,339,false,normal,,,,,,,3,true
+Long Beach,60,male,Typical angina,4,142,216,false,normal,110,true,2.5,flat,,,2,true
+Long Beach,64,female,Typical angina,4,142,276,false,normal,140,true,1.0,flat,,reversible defect,1,true
+Long Beach,58,male,Typical angina,4,132,458,true,normal,69,false,1.0,down,,,0,false
+Long Beach,61,male,Typical angina,4,146,241,false,normal,148,true,3.0,down,,,2,true
+Long Beach,67,male,Typical angina,4,160,384,true,ST-T wave change,130,true,0.0,flat,,,2,true
+Long Beach,62,male,Typical angina,4,135,297,false,normal,130,true,1.0,flat,,,2,true
+Long Beach,65,male,Typical angina,4,136,248,false,normal,140,true,4.0,down,,,4,true
+Long Beach,63,male,Typical angina,4,130,308,false,normal,138,true,2.0,flat,,,2,true
+Long Beach,69,male,Typical angina,4,140,208,false,ST-T wave change,140,true,2.0,,,,3,true
+Long Beach,51,male,Typical angina,4,,227,true,ST-T wave change,,,,,,,0,false
+Long Beach,62,male,Typical angina,4,158,210,true,normal,112,true,3.0,down,,,1,true
+Long Beach,55,male,Atypical angina,3,,245,true,ST-T wave change,,,,,,,1,true
+Long Beach,75,male,Typical angina,4,136,225,false,normal,112,true,3.0,flat,,,3,true
+Long Beach,40,male,Atypical angina,3,106,240,false,normal,80,true,0.0,,,reversible defect,0,false
+Long Beach,67,male,Typical angina,4,120,,true,normal,150,false,1.5,down,,,3,true
+Long Beach,58,male,Typical angina,4,110,198,false,normal,110,false,0.0,,,,1,true
+Long Beach,60,male,Typical angina,4,,195,false,normal,,,,,,,0,false
+Long Beach,63,male,Typical angina,4,160,267,true,ST-T wave change,88,true,2.0,,,,3,true
+Long Beach,35,male,Atypical angina,3,,161,false,ST-T wave change,,,,,,,0,false
+Long Beach,62,male,No chest pain,1,112,258,false,ST-T wave change,150,true,,,,,1,true
+Long Beach,43,male,Typical angina,4,122,,false,normal,120,false,0.5,up,,,1,true
+Long Beach,63,male,Atypical angina,3,130,,true,ST-T wave change,160,false,3.0,flat,,,0,false
+Long Beach,68,male,Atypical angina,3,150,195,true,normal,132,false,0.0,,,fixed defect,1,true
+Long Beach,65,male,Typical angina,4,150,235,false,normal,120,true,1.5,flat,,,3,true
+Long Beach,48,male,Atypical angina,3,102,,,ST-T wave change,110,true,1.0,down,,,1,true
+Long Beach,63,male,Typical angina,4,96,305,false,ST-T wave change,121,true,1.0,up,,,1,true
+Long Beach,64,male,Typical angina,4,130,223,false,ST-T wave change,128,false,0.5,flat,,,0,false
+Long Beach,61,male,Typical angina,4,120,282,false,ST-T wave change,135,true,4.0,down,,fixed defect,3,true
+Long Beach,50,male,Typical angina,4,144,349,false,thickened heart wall,120,true,1.0,up,,reversible defect,1,true
+Long Beach,59,male,Typical angina,4,124,,false,normal,117,true,1.0,flat,,,1,true
+Long Beach,55,male,Typical angina,4,150,160,false,ST-T wave change,150,false,0.0,,,,0,false
+Long Beach,45,male,Atypical angina,3,,236,false,normal,,,,,,,0,false
+Long Beach,65,male,Typical angina,4,,312,false,thickened heart wall,,,,,,,3,true
+Long Beach,61,male,Other chest pain,2,,283,false,normal,,,,,,,0,false
+Long Beach,49,male,Atypical angina,3,,142,false,normal,,,,,,,3,true
+Long Beach,72,male,Typical angina,4,,211,false,normal,,,,,,,1,true
+Long Beach,50,male,Typical angina,4,,218,false,normal,,,,,,,1,true
+Long Beach,64,male,Typical angina,4,,306,true,ST-T wave change,,,,,,,3,true
+Long Beach,55,male,Typical angina,4,116,186,true,ST-T wave change,102,false,0.0,,,,2,true
+Long Beach,63,male,Typical angina,4,110,252,false,ST-T wave change,140,true,2.0,flat,,,2,true
+Long Beach,59,male,Typical angina,4,125,222,false,normal,135,true,2.5,down,,,3,true
+Long Beach,56,male,Typical angina,4,,,false,thickened heart wall,,,,,,,1,true
+Long Beach,62,male,Atypical angina,3,,,true,ST-T wave change,,,,,,,2,true
+Long Beach,74,male,Typical angina,4,150,258,true,ST-T wave change,130,true,4.0,down,,,3,true
+Long Beach,54,male,Typical angina,4,130,202,true,normal,112,true,2.0,flat,,,1,true
+Long Beach,57,male,Typical angina,4,110,197,false,thickened heart wall,100,false,0.0,,,,0,false
+Long Beach,62,male,Atypical angina,3,,204,false,ST-T wave change,,,,,,,1,true
+Long Beach,76,male,Atypical angina,3,104,,false,thickened heart wall,120,false,3.5,down,,,4,true
+Long Beach,54,female,Typical angina,4,138,274,false,normal,105,true,1.5,flat,,,1,true
+Long Beach,70,male,Typical angina,4,170,192,false,ST-T wave change,129,true,3.0,down,,,2,true
+Long Beach,61,female,Other chest pain,2,140,298,true,normal,120,true,0.0,,,reversible defect,0,false
+Long Beach,48,male,Typical angina,4,,272,false,ST-T wave change,,,,,,,0,false
+Long Beach,48,male,Atypical angina,3,132,220,true,ST-T wave change,162,false,0.0,,,fixed defect,1,true
+Long Beach,61,male,No chest pain,1,142,200,true,ST-T wave change,100,false,1.5,down,,,3,true
+Long Beach,66,male,Typical angina,4,112,261,false,normal,140,false,1.5,up,,,1,true
+Long Beach,68,male,No chest pain,1,,181,true,ST-T wave change,,,,,,,0,false
+Long Beach,55,male,Typical angina,4,172,260,false,normal,73,false,2.0,,,,3,true
+Long Beach,62,male,Atypical angina,3,120,220,false,thickened heart wall,86,false,0.0,,,,0,false
+Long Beach,71,male,Atypical angina,3,,221,false,normal,,,,,,,3,true
+Long Beach,74,male,No chest pain,1,,216,true,normal,,,,,,,3,true
+Long Beach,53,male,Atypical angina,3,155,175,true,ST-T wave change,160,false,,,,fixed defect,0,false
+Long Beach,58,male,Atypical angina,3,150,219,false,ST-T wave change,118,true,0.0,,,,2,true
+Long Beach,75,male,Typical angina,4,160,310,true,normal,112,true,2.0,down,,reversible defect,0,false
+Long Beach,56,male,Atypical angina,3,,208,true,ST-T wave change,,,,,,,4,true
+Long Beach,58,male,Atypical angina,3,,232,false,ST-T wave change,,,,,,,2,true
+Long Beach,64,male,Typical angina,4,134,273,false,normal,102,true,4.0,down,,,4,true
+Long Beach,54,male,Atypical angina,3,,203,false,ST-T wave change,,,,,,,0,false
+Long Beach,54,male,Other chest pain,2,,182,false,ST-T wave change,,,,,,,0,false
+Long Beach,59,male,Typical angina,4,140,274,false,normal,154,true,2.0,flat,,,0,false
+Long Beach,55,male,Typical angina,4,,204,true,ST-T wave change,,,,,,,1,true
+Long Beach,57,male,Typical angina,4,144,270,true,ST-T wave change,160,true,2.0,flat,,,3,true
+Long Beach,61,male,Typical angina,4,,292,false,ST-T wave change,,,,,,,3,true
+Long Beach,41,male,Typical angina,4,150,171,false,normal,128,true,1.5,flat,,,0,false
+Long Beach,71,male,Typical angina,4,130,221,false,ST-T wave change,115,true,0.0,,,,3,true
+Long Beach,38,male,Typical angina,4,110,289,false,normal,105,true,1.5,down,,,1,true
+Long Beach,55,male,Typical angina,4,158,217,false,normal,110,true,2.5,flat,,,1,true
+Long Beach,56,male,Typical angina,4,128,223,false,ST-T wave change,119,true,2.0,down,,,2,true
+Long Beach,69,male,Typical angina,4,,,true,normal,,,,,,,2,true
+Long Beach,64,male,Typical angina,4,150,193,false,ST-T wave change,135,true,0.5,flat,,,2,true
+Long Beach,72,male,Typical angina,4,160,,true,thickened heart wall,130,false,1.5,,,,2,true
+Long Beach,69,male,Typical angina,4,,210,true,ST-T wave change,,,,,,,2,true
+Long Beach,56,male,Typical angina,4,,282,true,normal,,,,,,,1,true
+Long Beach,62,male,Typical angina,4,,170,false,ST-T wave change,120,true,3.0,,,,4,true
+Long Beach,67,male,Typical angina,4,,369,false,normal,,,,,,,3,true
+Long Beach,57,male,Typical angina,4,156,173,false,thickened heart wall,119,true,3.0,down,,,3,true
+Long Beach,69,male,Typical angina,4,,289,true,ST-T wave change,,,,,,,3,true
+Long Beach,51,male,Typical angina,4,,,true,thickened heart wall,,,,,,reversible defect,1,true
+Long Beach,48,male,Typical angina,4,140,,false,normal,159,true,1.5,up,,,3,true
+Long Beach,69,male,Typical angina,4,122,216,true,thickened heart wall,84,true,0.0,,,reversible defect,2,true
+Long Beach,69,male,Atypical angina,3,,271,false,thickened heart wall,,,,,,,0,false
+Long Beach,64,male,Typical angina,4,,244,true,ST-T wave change,,,,,,,2,true
+Long Beach,57,male,Other chest pain,2,180,285,true,ST-T wave change,120,false,0.8,,,,1,true
+Long Beach,53,male,Typical angina,4,124,243,false,normal,122,true,2.0,flat,,reversible defect,1,true
+Long Beach,37,male,Atypical angina,3,118,240,false,thickened heart wall,165,false,1.0,flat,,normal,0,false
+Long Beach,67,male,Typical angina,4,140,219,false,ST-T wave change,122,true,2.0,flat,,reversible defect,3,true
+Long Beach,74,male,Atypical angina,3,140,237,true,normal,94,false,0.0,,,,1,true
+Long Beach,63,male,Other chest pain,2,,165,false,ST-T wave change,,,,,,,0,false
+Long Beach,58,male,Typical angina,4,100,213,false,ST-T wave change,110,false,0.0,,,,0,false
+Long Beach,61,male,Typical angina,4,190,287,true,thickened heart wall,150,true,2.0,down,,,4,true
+Long Beach,64,male,Typical angina,4,130,258,true,thickened heart wall,130,false,0.0,,,fixed defect,2,true
+Long Beach,58,male,Typical angina,4,160,256,true,thickened heart wall,113,true,1.0,up,,,3,true
+Long Beach,60,male,Typical angina,4,130,186,true,thickened heart wall,140,true,0.5,flat,,,1,true
+Long Beach,57,male,Typical angina,4,122,264,false,thickened heart wall,100,false,0.0,,,,1,true
+Long Beach,55,male,Atypical angina,3,,,false,ST-T wave change,,,,,,,0,false
+Long Beach,55,male,Typical angina,4,120,226,false,thickened heart wall,127,true,1.7,down,,reversible defect,1,true
+Long Beach,56,male,Typical angina,4,130,203,true,normal,98,false,1.5,flat,,reversible defect,1,true
+Long Beach,57,male,Typical angina,4,130,207,false,ST-T wave change,96,true,1.0,flat,,,0,false
+Long Beach,61,male,Atypical angina,3,,284,false,normal,,,,,,,1,true
+Long Beach,61,male,Atypical angina,3,120,337,false,normal,98,true,0.0,,,,3,true
+Long Beach,58,male,Atypical angina,3,150,219,false,ST-T wave change,118,true,0.0,,,,2,true
+Long Beach,74,male,Typical angina,4,155,310,false,normal,112,true,1.5,down,,,2,true
+Long Beach,68,male,Atypical angina,3,134,254,true,normal,151,true,0.0,,,normal,0,false
+Long Beach,51,female,Typical angina,4,114,258,true,thickened heart wall,96,false,1.0,up,,,0,false
+Long Beach,62,male,Typical angina,4,160,254,true,ST-T wave change,108,true,3.0,flat,,,4,true
+Long Beach,53,male,Typical angina,4,144,300,true,ST-T wave change,128,true,1.5,flat,,,3,true
+Long Beach,62,male,Typical angina,4,158,170,false,ST-T wave change,138,true,0.0,,,,1,true
+Long Beach,46,male,Typical angina,4,134,310,false,normal,126,false,0.0,,,normal,2,true
+Long Beach,54,female,Typical angina,4,127,333,true,ST-T wave change,154,false,0.0,,,,1,true
+Long Beach,62,male,No chest pain,1,,139,false,ST-T wave change,,,,,,,0,false
+Long Beach,55,male,Typical angina,4,122,223,true,ST-T wave change,100,false,0.0,,,fixed defect,2,true
+Long Beach,58,male,Typical angina,4,,385,true,thickened heart wall,,,,,,,0,false
+Long Beach,62,male,Other chest pain,2,120,254,false,thickened heart wall,93,true,0.0,,,,1,true

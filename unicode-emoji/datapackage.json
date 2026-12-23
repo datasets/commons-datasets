@@ -166,7 +166,7 @@
       "spec": {
         "height": 400,
         "marginLeft": 55,
-        "marginRight": 110,
+        "marginRight": 30,
         "x": {
           "label": null,
           "tickFormat": "d"
@@ -197,33 +197,33 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2026,
-                "all_emojis": 3963,
+                "year": 2023,
+                "all_emojis": 3773,
                 "label": "All emojis"
               }
             ],
             "x": "year",
             "y": "all_emojis",
             "text": "label",
-            "dx": 8,
-            "dy": 0,
-            "textAnchor": "start"
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
           },
           {
             "type": "text",
             "staticData": [
               {
-                "year": 2026,
-                "without_skin_tones": 1923,
+                "year": 2023,
+                "without_skin_tones": 1898,
                 "label": "Without skin tones"
               }
             ],
             "x": "year",
             "y": "without_skin_tones",
             "text": "label",
-            "dx": 8,
-            "dy": 0,
-            "textAnchor": "start"
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
           }
         ]
       }

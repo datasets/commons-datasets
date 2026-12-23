@@ -1,0 +1,222 @@
+{
+  "name": "heart-disease",
+  "title": "Heart disease: 920 patients at five hospitals in the 1980s",
+  "description": "A classic for learning statistics and machine learning: tests and diagnosis of 920 patients. Of those with typical angina, 79% had heart disease. The original notes have the chest pain codes back to front, and we put them right.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Janosi, Steinbrunn, Pfisterer and Detrano (1989), Heart Disease, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/45/heart+disease"
+    }
+  ],
+  "keywords": [
+    "heart disease dataset",
+    "UCI heart disease",
+    "Cleveland heart disease data",
+    "medical dataset for machine learning",
+    "classification dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/45/heart+disease.zip",
+      "path": "data/patients.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "disease-by-chest-pain",
+      "title": "Heart disease by chest pain",
+      "path": "data/disease-by-chest-pain.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Patients with each kind of chest pain and how many had heart disease.",
+      "schema": {
+        "fields": [
+          {
+            "name": "chest_pain",
+            "type": "string",
+            "description": "Kind of chest pain"
+          },
+          {
+            "name": "patients",
+            "type": "integer",
+            "description": "Patients"
+          },
+          {
+            "name": "with_heart_disease",
+            "type": "integer",
+            "description": "Those with heart disease"
+          },
+          {
+            "name": "percent",
+            "type": "integer",
+            "description": "Percent with heart disease"
+          }
+        ],
+        "primaryKey": "chest_pain"
+      }
+    },
+    {
+      "name": "patients",
+      "title": "Every patient",
+      "path": "data/patients.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 920 patients, all hospitals together. Blank means not recorded.",
+      "schema": {
+        "fields": [
+          {
+            "name": "hospital",
+            "type": "string",
+            "description": "Where the patient was seen"
+          },
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "male or female"
+          },
+          {
+            "name": "chest_pain",
+            "type": "string",
+            "description": "Kind of chest pain, with the names put right"
+          },
+          {
+            "name": "chest_pain_code",
+            "type": "integer",
+            "description": "Code in the source, 1 to 4. The notes there name them the other way round"
+          },
+          {
+            "name": "blood_pressure",
+            "type": "integer",
+            "description": "Resting blood pressure, in mm Hg"
+          },
+          {
+            "name": "cholesterol",
+            "type": "integer",
+            "description": "Cholesterol, in mg/dl"
+          },
+          {
+            "name": "high_blood_sugar",
+            "type": "boolean",
+            "description": "Whether fasting blood sugar was over 120 mg/dl"
+          },
+          {
+            "name": "ecg",
+            "type": "string",
+            "description": "Resting electrocardiogram"
+          },
+          {
+            "name": "max_heart_rate",
+            "type": "integer",
+            "description": "Highest heart rate reached in the exercise test"
+          },
+          {
+            "name": "pain_on_exercise",
+            "type": "boolean",
+            "description": "Whether exercise brought on chest pain"
+          },
+          {
+            "name": "st_depression",
+            "type": "number",
+            "description": "How far exercise lowered the ST part of the heart trace, compared with rest; negative means it rose"
+          },
+          {
+            "name": "st_slope",
+            "type": "string",
+            "description": "Slope of the ST part at peak exercise"
+          },
+          {
+            "name": "vessels_seen",
+            "type": "integer",
+            "description": "Large vessels, 0 to 3, that showed up in an X-ray film"
+          },
+          {
+            "name": "thallium_scan",
+            "type": "string",
+            "description": "Result of a thallium scan of the blood flow in the heart"
+          },
+          {
+            "name": "narrowing",
+            "type": "integer",
+            "description": "Diagnosis, 0 to 4; 0 means no artery narrowed by more than half"
+          },
+          {
+            "name": "heart_disease",
+            "type": "boolean",
+            "description": "Whether the diagnosis is 1 or more"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-chest-pain",
+      "title": "79% of patients with typical angina had heart disease, against 14% of those with other chest pain",
+      "description": "Percent of 920 patients with heart disease, by the kind of chest pain they had. Typical angina is a pressing pain behind the breastbone that comes with effort and goes with rest. All had been sent to a hospital for heart tests, so this does not hold for people in general. Only 46 had no chest pain. The notes at the source name these groups the other way round; the page explains why we changed them.",
+      "resourceName": "disease-by-chest-pain",
+      "specType": "plot",
+      "spec": {
+        "height": 280,
+        "marginLeft": 130,
+        "x": {
+          "label": "Percent with heart disease",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            90
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Typical angina",
+            "Atypical angina",
+            "Other chest pain",
+            "No chest pain"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent",
+            "y": "chest_pain",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "percent",
+            "y": "chest_pain",
+            "text": "percent",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
