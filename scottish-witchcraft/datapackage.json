@@ -1,0 +1,302 @@
+{
+  "name": "scottish-witchcraft",
+  "title": "Scottish witchcraft: 3,200 people accused, 1563 to 1736",
+  "description": "3,200 people accused of witchcraft in Scotland, with where they lived and what became of them where that is known. 84% were women. Most cases came in a few short panics: nearly one in five was in 1661 or 1662.",
+  "image": "screenshot.png",
+  "homepage": "https://doi.org/10.7488/ds/100",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Goodare, Yeoman, Martin and Miller (2010), Survey of Scottish Witchcraft, 1563-1736, University of Edinburgh",
+      "path": "https://doi.org/10.7488/ds/100"
+    },
+    {
+      "title": "The Survey of Scottish Witchcraft website",
+      "path": "https://witches.hca.ed.ac.uk/"
+    }
+  ],
+  "keywords": [
+    "Scottish witchcraft dataset",
+    "witch trials data",
+    "Survey of Scottish Witchcraft",
+    "witch hunt history",
+    "Scottish history data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://datashare.ed.ac.uk/server/api/core/bitstreams/411fbe35-85c6-4f88-8a3a-4bdd4b8e8842/content",
+      "path": "data/accused.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "cases-by-year",
+      "title": "Cases by year",
+      "path": "data/cases-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Cases of witchcraft by the year they began, 1560 to 1727.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "cases",
+            "type": "integer",
+            "description": "Cases, with those where no name is known. A group of unnamed people counts as one case"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "accused-by-county",
+      "title": "Accused by county",
+      "path": "data/accused-by-county.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Named people by the county they lived in.",
+      "schema": {
+        "fields": [
+          {
+            "name": "county",
+            "type": "string",
+            "description": "County"
+          },
+          {
+            "name": "accused",
+            "type": "integer",
+            "description": "People accused"
+          }
+        ],
+        "primaryKey": "county"
+      }
+    },
+    {
+      "name": "accused",
+      "title": "Everyone whose name is known",
+      "path": "data/accused.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 3,219 people whose name is known.",
+      "schema": {
+        "fields": [
+          {
+            "name": "accused_id",
+            "type": "string",
+            "description": "Number of the person in the source"
+          },
+          {
+            "name": "first_name",
+            "type": "string",
+            "description": "First name in modern spelling"
+          },
+          {
+            "name": "last_name",
+            "type": "string",
+            "description": "Last name in modern spelling"
+          },
+          {
+            "name": "name_in_record",
+            "type": "string",
+            "description": "Name as the old record spells it"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "female or male; blank where unknown"
+          },
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age, known for 166"
+          },
+          {
+            "name": "marital_status",
+            "type": "string",
+            "description": "Marital status; blank where unknown"
+          },
+          {
+            "name": "occupation",
+            "type": "string",
+            "description": "Occupation; blank where unknown"
+          },
+          {
+            "name": "settlement",
+            "type": "string",
+            "description": "Village or farm where they lived"
+          },
+          {
+            "name": "parish",
+            "type": "string",
+            "description": "Parish where they lived"
+          },
+          {
+            "name": "county",
+            "type": "string",
+            "description": "County where they lived"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the case began or, if not known, the year it ended"
+          },
+          {
+            "name": "verdict",
+            "type": "string",
+            "description": "Verdict of the last trial with one; blank where unknown"
+          },
+          {
+            "name": "sentence",
+            "type": "string",
+            "description": "Sentence; blank where unknown"
+          },
+          {
+            "name": "executed",
+            "type": "boolean",
+            "description": "true where a record says the person was executed; blank does not mean they lived"
+          }
+        ],
+        "primaryKey": "accused_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "panics",
+      "title": "More than half of Scotland's witch cases came in just ten years",
+      "description": "Cases of witchcraft in Scotland by the year they began, 3,400 in all. A group of unnamed people counts as one. The ten worst years had 58% of them. The law against it was passed in 1563 and repealed in 1736.",
+      "resourceName": "cases-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d",
+          "domain": [
+            1558,
+            1730
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Cases a year",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            480
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "cases",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1597,
+                "cases": 121,
+                "label": "1597"
+              }
+            ],
+            "x": "year",
+            "y": "cases",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1643,
+                "cases": 129,
+                "label": "1643"
+              }
+            ],
+            "x": "year",
+            "y": "cases",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1629,
+                "cases": 192,
+                "label": "1629"
+              }
+            ],
+            "x": "year",
+            "y": "cases",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1649,
+                "cases": 440,
+                "label": "1649"
+              }
+            ],
+            "x": "year",
+            "y": "cases",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1662,
+                "cases": 375,
+                "label": "1662"
+              }
+            ],
+            "x": "year",
+            "y": "cases",
+            "text": "label",
+            "dx": 10,
+            "dy": -6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "name": "bob-ross-paintings",
+  "title": "Bob Ross: what is in the 403 paintings of The Joy of Painting",
+  "description": "Every painting on The Joy of Painting, from 1983 to 1994, and what is in it: trees, clouds, mountains, cabins and some 45 other things. Nine in ten have a tree and four in ten a mountain. Ross himself painted a person only once.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/fivethirtyeight/data/tree/master/bob-ross",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walt Hickey, FiveThirtyEight, A Statistical Analysis of the Work of Bob Ross (2014)",
+      "path": "https://github.com/fivethirtyeight/data/tree/master/bob-ross"
+    }
+  ],
+  "keywords": [
+    "Bob Ross dataset",
+    "Joy of Painting data",
+    "Bob Ross paintings list",
+    "FiveThirtyEight Bob Ross",
+    "fun datasets",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/bob-ross/elements-by-episode.csv",
+      "path": "data/paintings.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "elements",
+      "title": "How often each thing is painted",
+      "path": "data/elements.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many of the 403 paintings have each thing. The 67 rows include 16 kinds of frame and three for who painted it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "element",
+            "type": "string",
+            "description": "Thing in the painting, or guest or frame"
+          },
+          {
+            "name": "paintings",
+            "type": "integer",
+            "description": "Paintings that have it"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of all paintings"
+          }
+        ],
+        "primaryKey": "element"
+      }
+    },
+    {
+      "name": "paintings",
+      "title": "Every painting",
+      "path": "data/paintings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 403 paintings, one row each. 1 means the thing is in it and 0 that it is not.",
+      "schema": {
+        "fields": [
+          {
+            "name": "season",
+            "type": "integer",
+            "description": "Season of the show"
+          },
+          {
+            "name": "episode",
+            "type": "integer",
+            "description": "Episode in the season"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title of the painting"
+          },
+          {
+            "name": "apple_frame",
+            "type": "integer",
+            "description": "Apple frame"
+          },
+          {
+            "name": "aurora_borealis",
+            "type": "integer",
+            "description": "Aurora borealis"
+          },
+          {
+            "name": "barn",
+            "type": "integer",
+            "description": "Barn"
+          },
+          {
+            "name": "beach",
+            "type": "integer",
+            "description": "Beach"
+          },
+          {
+            "name": "boat",
+            "type": "integer",
+            "description": "Boat"
+          },
+          {
+            "name": "bridge",
+            "type": "integer",
+            "description": "Bridge"
+          },
+          {
+            "name": "building",
+            "type": "integer",
+            "description": "Building of a kind with no column of its own"
+          },
+          {
+            "name": "bushes",
+            "type": "integer",
+            "description": "Bushes"
+          },
+          {
+            "name": "cabin",
+            "type": "integer",
+            "description": "Cabin"
+          },
+          {
+            "name": "cactus",
+            "type": "integer",
+            "description": "Cactus"
+          },
+          {
+            "name": "circle_frame",
+            "type": "integer",
+            "description": "Circle frame"
+          },
+          {
+            "name": "cirrus",
+            "type": "integer",
+            "description": "Cirrus clouds"
+          },
+          {
+            "name": "cliff",
+            "type": "integer",
+            "description": "Cliff"
+          },
+          {
+            "name": "clouds",
+            "type": "integer",
+            "description": "Clouds"
+          },
+          {
+            "name": "conifer",
+            "type": "integer",
+            "description": "Conifer"
+          },
+          {
+            "name": "cumulus",
+            "type": "integer",
+            "description": "Cumulus cloud"
+          },
+          {
+            "name": "deciduous",
+            "type": "integer",
+            "description": "Leafy tree"
+          },
+          {
+            "name": "diane_andre",
+            "type": "integer",
+            "description": "Painted by Diane Andre"
+          },
+          {
+            "name": "dock",
+            "type": "integer",
+            "description": "Dock"
+          },
+          {
+            "name": "double_oval_frame",
+            "type": "integer",
+            "description": "Double oval frame"
+          },
+          {
+            "name": "farm",
+            "type": "integer",
+            "description": "Farm"
+          },
+          {
+            "name": "fence",
+            "type": "integer",
+            "description": "Fence"
+          },
+          {
+            "name": "fire",
+            "type": "integer",
+            "description": "Fire"
+          },
+          {
+            "name": "florida_frame",
+            "type": "integer",
+            "description": "Florida frame"
+          },
+          {
+            "name": "flowers",
+            "type": "integer",
+            "description": "Flowers"
+          },
+          {
+            "name": "fog",
+            "type": "integer",
+            "description": "Fog"
+          },
+          {
+            "name": "framed",
+            "type": "integer",
+            "description": "Framed"
+          },
+          {
+            "name": "grass",
+            "type": "integer",
+            "description": "Grass"
+          },
+          {
+            "name": "guest",
+            "type": "integer",
+            "description": "Painted by a guest"
+          },
+          {
+            "name": "half_circle_frame",
+            "type": "integer",
+            "description": "Half circle frame"
+          },
+          {
+            "name": "half_oval_frame",
+            "type": "integer",
+            "description": "Half oval frame"
+          },
+          {
+            "name": "hills",
+            "type": "integer",
+            "description": "Hills"
+          },
+          {
+            "name": "lake",
+            "type": "integer",
+            "description": "Lake"
+          },
+          {
+            "name": "lakes",
+            "type": "integer",
+            "description": "At least two lakes; 0 everywhere"
+          },
+          {
+            "name": "lighthouse",
+            "type": "integer",
+            "description": "Lighthouse"
+          },
+          {
+            "name": "mill",
+            "type": "integer",
+            "description": "Mill"
+          },
+          {
+            "name": "moon",
+            "type": "integer",
+            "description": "Moon"
+          },
+          {
+            "name": "mountain",
+            "type": "integer",
+            "description": "At least one mountain"
+          },
+          {
+            "name": "mountains",
+            "type": "integer",
+            "description": "At least two mountains"
+          },
+          {
+            "name": "night",
+            "type": "integer",
+            "description": "Night"
+          },
+          {
+            "name": "ocean",
+            "type": "integer",
+            "description": "Ocean"
+          },
+          {
+            "name": "oval_frame",
+            "type": "integer",
+            "description": "Oval frame"
+          },
+          {
+            "name": "palm_trees",
+            "type": "integer",
+            "description": "Palm trees"
+          },
+          {
+            "name": "path",
+            "type": "integer",
+            "description": "Path"
+          },
+          {
+            "name": "person",
+            "type": "integer",
+            "description": "Person"
+          },
+          {
+            "name": "portrait",
+            "type": "integer",
+            "description": "Portrait"
+          },
+          {
+            "name": "rectangle_3d_frame",
+            "type": "integer",
+            "description": "Rectangle 3d frame"
+          },
+          {
+            "name": "rectangular_frame",
+            "type": "integer",
+            "description": "Rectangular frame"
+          },
+          {
+            "name": "river",
+            "type": "integer",
+            "description": "River"
+          },
+          {
+            "name": "rocks",
+            "type": "integer",
+            "description": "Rocks"
+          },
+          {
+            "name": "seashell_frame",
+            "type": "integer",
+            "description": "Seashell frame"
+          },
+          {
+            "name": "snow",
+            "type": "integer",
+            "description": "Snow"
+          },
+          {
+            "name": "snowy_mountain",
+            "type": "integer",
+            "description": "Snowy mountain"
+          },
+          {
+            "name": "split_frame",
+            "type": "integer",
+            "description": "Split frame"
+          },
+          {
+            "name": "steve_ross",
+            "type": "integer",
+            "description": "Painted by Steve Ross"
+          },
+          {
+            "name": "structure",
+            "type": "integer",
+            "description": "Building, bridge or dock; the source missed some"
+          },
+          {
+            "name": "sun",
+            "type": "integer",
+            "description": "Sun"
+          },
+          {
+            "name": "tomb_frame",
+            "type": "integer",
+            "description": "Tomb frame"
+          },
+          {
+            "name": "tree",
+            "type": "integer",
+            "description": "At least one tree"
+          },
+          {
+            "name": "trees",
+            "type": "integer",
+            "description": "At least two trees"
+          },
+          {
+            "name": "triple_frame",
+            "type": "integer",
+            "description": "Triple frame"
+          },
+          {
+            "name": "waterfall",
+            "type": "integer",
+            "description": "Waterfall"
+          },
+          {
+            "name": "waves",
+            "type": "integer",
+            "description": "Waves"
+          },
+          {
+            "name": "windmill",
+            "type": "integer",
+            "description": "Windmill"
+          },
+          {
+            "name": "window_frame",
+            "type": "integer",
+            "description": "Window frame"
+          },
+          {
+            "name": "winter",
+            "type": "integer",
+            "description": "Winter"
+          },
+          {
+            "name": "wood_framed",
+            "type": "integer",
+            "description": "Wood framed"
+          }
+        ],
+        "primaryKey": [
+          "season",
+          "episode"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "most-painted",
+      "title": "Nine in ten Bob Ross paintings have a tree, and four in ten a mountain",
+      "description": "Percent of the 403 paintings on The Joy of Painting that have each of these things. It includes 22 by guests, half of them by his son Steve.",
+      "resourceName": "elements",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 150,
+        "x": {
+          "label": "Percent of paintings",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            100
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent",
+            "y": "element",
+            "fill": "#111827",
+            "sort": "percent"
+          },
+          {
+            "type": "text",
+            "x": "percent",
+            "y": "element",
+            "text": "percent",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "paintings",
+          "gte": 75
+        }
+      }
+    }
+  ]
+}

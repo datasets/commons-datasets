@@ -1,0 +1,292 @@
+{
+  "name": "california-housing",
+  "title": "California housing: 20,640 areas in the 1990 census",
+  "description": "A classic for learning machine learning: house values, incomes, rooms and people in 20,640 small areas of California in 1990. Where incomes were under $20,000 a typical home was worth $93,000. Over $80,000 it was half a million or more.",
+  "image": "screenshot.png",
+  "homepage": "https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "US Census data, public domain",
+      "path": "https://www.law.cornell.edu/uscode/text/17/105"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pace and Barry (1997), Sparse Spatial Autoregressions, Statistics and Probability Letters",
+      "path": "https://doi.org/10.1016/S0167-7152(96)00140-X"
+    },
+    {
+      "title": "scikit-learn, California Housing dataset",
+      "path": "https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset"
+    }
+  ],
+  "keywords": [
+    "California housing dataset",
+    "house price prediction data",
+    "scikit-learn housing data",
+    "regression dataset",
+    "1990 census housing",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://ndownloader.figshare.com/files/5976036",
+      "path": "data/areas.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "value-by-place",
+      "title": "Value by place",
+      "path": "data/value-by-place.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Areas grouped into squares of a tenth of a degree, for a map.",
+      "schema": {
+        "fields": [
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of the middle of the square"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of the middle of the square"
+          },
+          {
+            "name": "areas",
+            "type": "integer",
+            "description": "Areas in it"
+          },
+          {
+            "name": "median_value_usd",
+            "type": "integer",
+            "description": "Middle value of the areas, in dollars"
+          }
+        ],
+        "primaryKey": [
+          "longitude",
+          "latitude"
+        ]
+      }
+    },
+    {
+      "name": "value-by-income",
+      "title": "Value by income",
+      "path": "data/value-by-income.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Middle house value by the typical income of the area.",
+      "schema": {
+        "fields": [
+          {
+            "name": "income",
+            "type": "string",
+            "description": "Typical household income in the area"
+          },
+          {
+            "name": "areas",
+            "type": "integer",
+            "description": "Areas"
+          },
+          {
+            "name": "median_value_usd",
+            "type": "integer",
+            "description": "Middle value of the areas, in dollars"
+          }
+        ],
+        "primaryKey": "income"
+      }
+    },
+    {
+      "name": "areas",
+      "title": "Every area",
+      "path": "data/areas.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 20,640 areas, called block groups in the census.",
+      "schema": {
+        "fields": [
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "median_house_age",
+            "type": "integer",
+            "description": "Typical age of the houses, in years; 52 means 52 or more"
+          },
+          {
+            "name": "total_rooms",
+            "type": "integer",
+            "description": "Rooms in the area"
+          },
+          {
+            "name": "total_bedrooms",
+            "type": "integer",
+            "description": "Bedrooms in the area"
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People"
+          },
+          {
+            "name": "households",
+            "type": "integer",
+            "description": "Households"
+          },
+          {
+            "name": "median_income_10k_usd",
+            "type": "number",
+            "description": "Typical household income, in tens of thousands of dollars; stops at 15"
+          },
+          {
+            "name": "median_house_value_usd",
+            "type": "integer",
+            "description": "Typical house value, in dollars; 500001 means more than 500,000"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "In 1990 nearly all the areas of California with typical homes of $250,000 or more were near the coast",
+      "description": "Each dot is a square of about 10 km. Orange is where the typical house was worth $250,000 or more in the census of 1990. The typical area of the state was at $180,000.",
+      "resourceName": "value-by-place",
+      "specType": "plot",
+      "spec": {
+        "height": 680,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": "Longitude",
+          "tickFormat": "~g",
+          "domain": [
+            -130.5,
+            -108.5
+          ]
+        },
+        "y": {
+          "label": "Latitude",
+          "tickFormat": "~g",
+          "domain": [
+            32.3,
+            42.2
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#b6bcc6",
+            "r": 2.6,
+            "filter": {
+              "field": "median_value_usd",
+              "lte": 249999
+            }
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#E17C05",
+            "r": 2.6,
+            "filter": {
+              "field": "median_value_usd",
+              "gte": 250000
+            }
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "textAnchor": "end",
+            "dx": -10,
+            "staticData": [
+              {
+                "x": -122.6,
+                "y": 37.75,
+                "t": "San Francisco"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "textAnchor": "end",
+            "dx": -10,
+            "staticData": [
+              {
+                "x": -118.9,
+                "y": 33.85,
+                "t": "Los Angeles"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "textAnchor": "end",
+            "dx": -10,
+            "staticData": [
+              {
+                "x": -117.3,
+                "y": 32.75,
+                "t": "San Diego"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "textAnchor": "start",
+            "dx": 10,
+            "staticData": [
+              {
+                "x": -119.8,
+                "y": 39.05,
+                "t": "Lake Tahoe"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

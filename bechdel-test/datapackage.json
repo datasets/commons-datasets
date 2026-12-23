@@ -1,0 +1,225 @@
+{
+  "name": "bechdel-test",
+  "title": "Bechdel test: 1,794 films from 1970 to 2013",
+  "description": "Do two women in the film talk to each other about something other than a man? In 45% of these 1,794 films they do. The share doubled between the 1970s and the 2000s, and then stopped rising.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/fivethirtyeight/data/tree/master/bechdel",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walt Hickey, FiveThirtyEight, The Dollar-And-Cents Case Against Hollywood's Exclusion of Women (2014)",
+      "path": "https://github.com/fivethirtyeight/data/tree/master/bechdel"
+    }
+  ],
+  "keywords": [
+    "Bechdel test dataset",
+    "women in film data",
+    "FiveThirtyEight Bechdel",
+    "movie gender data",
+    "film budget data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/bechdel/movies.csv",
+      "path": "data/films.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "pass-by-period",
+      "title": "Share that passes, by period",
+      "path": "data/pass-by-period.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Films and the share that passes, by the years they came out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "years",
+            "type": "string",
+            "description": "Years the films came out"
+          },
+          {
+            "name": "films",
+            "type": "integer",
+            "description": "Films"
+          },
+          {
+            "name": "pass",
+            "type": "integer",
+            "description": "Films that pass"
+          },
+          {
+            "name": "percent_pass",
+            "type": "integer",
+            "description": "Percent that pass"
+          }
+        ],
+        "primaryKey": "years"
+      }
+    },
+    {
+      "name": "results",
+      "title": "Results",
+      "path": "data/results.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many films pass and why the others fail.",
+      "schema": {
+        "fields": [
+          {
+            "name": "result",
+            "type": "string",
+            "description": "Result of the test"
+          },
+          {
+            "name": "films",
+            "type": "integer",
+            "description": "Films"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of all films"
+          }
+        ],
+        "primaryKey": "result"
+      }
+    },
+    {
+      "name": "films",
+      "title": "Every film",
+      "path": "data/films.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 1,794 films.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year it came out"
+          },
+          {
+            "name": "imdb_id",
+            "type": "string",
+            "description": "Number of the film on IMDb"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title"
+          },
+          {
+            "name": "result",
+            "type": "string",
+            "description": "Result of the test"
+          },
+          {
+            "name": "passes",
+            "type": "boolean",
+            "description": "Whether it passes; doubtful ones count as a fail"
+          },
+          {
+            "name": "budget_usd",
+            "type": "integer",
+            "description": "Budget, in dollars of the time"
+          },
+          {
+            "name": "us_takings_usd",
+            "type": "integer",
+            "description": "Takings in the United States and Canada, in dollars of the time"
+          },
+          {
+            "name": "world_takings_usd",
+            "type": "integer",
+            "description": "Takings in the whole world, in dollars of the time"
+          },
+          {
+            "name": "budget_2013_usd",
+            "type": "integer",
+            "description": "Budget, in dollars of 2013"
+          },
+          {
+            "name": "us_takings_2013_usd",
+            "type": "integer",
+            "description": "Takings in the United States and Canada, in dollars of 2013"
+          },
+          {
+            "name": "world_takings_2013_usd",
+            "type": "integer",
+            "description": "Takings in the whole world, in dollars of 2013"
+          }
+        ],
+        "primaryKey": "imdb_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-period",
+      "title": "Half of films passed the Bechdel test in the early 2000s, up from a quarter in the 1970s. Then it stalled",
+      "description": "Percent of 1,794 films in which two women with names talk to each other about something other than a man, by the years they came out. The first four groups have fewer than 100 films each.",
+      "resourceName": "pass-by-period",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 100,
+        "x": {
+          "label": "Percent that pass",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            58
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "1970 to 1979",
+            "1980 to 1984",
+            "1985 to 1989",
+            "1990 to 1994",
+            "1995 to 1999",
+            "2000 to 2004",
+            "2005 to 2009",
+            "2010 to 2013"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_pass",
+            "y": "years",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "percent_pass",
+            "y": "years",
+            "text": "percent_pass",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

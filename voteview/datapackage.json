@@ -1,0 +1,244 @@
+{
+  "name": "voteview",
+  "title": "Voteview: how far apart Republicans and Democrats vote",
+  "description": "How left or right each party in the US Congress votes, for each Congress since 1879. The gap is wider now than at any time in those years, in the House and the Senate. No Republican today votes to the left of any Democrat.",
+  "image": "screenshot.png",
+  "homepage": "https://voteview.com/data",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "No licence stated; free to download, please cite",
+      "path": "https://voteview.com/data"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lewis, Poole, Rosenthal, Boche, Rudkin and Sonnet (2026), Voteview: Congressional Roll-Call Votes Database",
+      "path": "https://voteview.com/data"
+    }
+  ],
+  "keywords": [
+    "Voteview data",
+    "DW-NOMINATE scores",
+    "political polarization data",
+    "US Congress ideology",
+    "polarisation dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://voteview.com/static/data/out/members/HSall_members.csv",
+      "path": "data/gap-by-congress.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "gap-by-congress",
+      "title": "Gap by Congress",
+      "path": "data/gap-by-congress.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average position of each party and the gap between them, from the 46th Congress (1879) to the 119th (2025).",
+      "schema": {
+        "fields": [
+          {
+            "name": "chamber",
+            "type": "string",
+            "description": "House or Senate"
+          },
+          {
+            "name": "congress",
+            "type": "integer",
+            "description": "Number of the Congress"
+          },
+          {
+            "name": "starts",
+            "type": "integer",
+            "description": "Year it began"
+          },
+          {
+            "name": "democrats",
+            "type": "number",
+            "description": "Average position of Democrats, from -1 (left) to 1 (right)"
+          },
+          {
+            "name": "republicans",
+            "type": "number",
+            "description": "Average position of Republicans, from -1 (left) to 1 (right)"
+          },
+          {
+            "name": "gap",
+            "type": "number",
+            "description": "Republicans minus Democrats"
+          },
+          {
+            "name": "members_in_overlap",
+            "type": "integer",
+            "description": "Members in the overlap: Democrats to the right of the most left-wing Republican, and Republicans to the left of the most right-wing Democrat"
+          }
+        ],
+        "primaryKey": [
+          "chamber",
+          "congress"
+        ]
+      }
+    },
+    {
+      "name": "party-positions",
+      "title": "Positions of each party",
+      "path": "data/party-positions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Members, average and range for each party, chamber and Congress.",
+      "schema": {
+        "fields": [
+          {
+            "name": "chamber",
+            "type": "string",
+            "description": "House or Senate"
+          },
+          {
+            "name": "congress",
+            "type": "integer",
+            "description": "Number of the Congress"
+          },
+          {
+            "name": "starts",
+            "type": "integer",
+            "description": "Year it began"
+          },
+          {
+            "name": "party",
+            "type": "string",
+            "description": "Party"
+          },
+          {
+            "name": "members",
+            "type": "integer",
+            "description": "Members with a score"
+          },
+          {
+            "name": "average",
+            "type": "number",
+            "description": "Average position, from -1 (left) to 1 (right)"
+          },
+          {
+            "name": "least",
+            "type": "number",
+            "description": "Position of the member furthest left"
+          },
+          {
+            "name": "most",
+            "type": "number",
+            "description": "Position of the member furthest right"
+          }
+        ],
+        "primaryKey": [
+          "chamber",
+          "congress",
+          "party"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "house",
+      "title": "Republicans in the House are more than twice as far from the centre as at their low in 1967. Democrats have moved less",
+      "description": "Average position of each party in the House of Representatives, worked out from how members vote. Minus 1 is the far left and 1 the far right.",
+      "resourceName": "gap-by-congress",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Left (-) to right (+)",
+          "tickFormat": "~g",
+          "domain": [
+            -0.6,
+            0.6
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "y": "v",
+            "stroke": "#8b929d",
+            "staticData": [
+              {
+                "v": 0
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "starts",
+            "y": "republicans",
+            "stroke": "#E17C05",
+            "filter": {
+              "field": "chamber",
+              "eq": "House"
+            }
+          },
+          {
+            "type": "line",
+            "x": "starts",
+            "y": "democrats",
+            "stroke": "#111827",
+            "filter": {
+              "field": "chamber",
+              "eq": "House"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "starts": 1950,
+                "republicans": 0.28,
+                "label": "Republicans"
+              }
+            ],
+            "x": "starts",
+            "y": "republicans",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "starts": 1950,
+                "democrats": -0.27,
+                "label": "Democrats"
+              }
+            ],
+            "x": "starts",
+            "y": "democrats",
+            "text": "label",
+            "dx": 0,
+            "dy": 20,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

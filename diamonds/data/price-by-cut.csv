@@ -1,0 +1,6 @@
+cut,diamonds,average_price_usd,average_carat,one_carat_diamonds,one_carat_price_usd
+Fair,1610,4359,1.05,359,4245
+Good,4906,3929,0.85,913,5049
+Very Good,12082,3982,0.81,1537,5673
+Premium,13791,4584,0.89,1768,5397
+Ideal,21551,3458,0.7,1465,6013

@@ -1,0 +1,86 @@
+candy,chocolate,fruity,caramel,nuts,nougat,wafer,hard,bar,many_in_a_bag,sugar_rank,price_rank,percent_won
+Reese's Peanut Butter cup,true,false,false,true,false,false,false,false,false,72,65,84.2
+Reese's Miniatures,true,false,false,true,false,false,false,false,false,3,28,81.9
+Twix,true,false,true,false,false,true,false,true,false,55,91,81.6
+Kit Kat,true,false,false,false,false,true,false,true,false,31,51,76.8
+Snickers,true,false,true,true,true,false,false,true,false,55,65,76.7
+Reese's pieces,true,false,false,true,false,false,false,false,true,41,65,73.4
+Milky Way,true,false,true,false,true,false,false,true,false,60,65,73.1
+Reese's stuffed with pieces,true,false,false,true,false,false,false,false,false,99,65,72.9
+Peanut butter M&M's,true,false,false,true,false,false,false,false,true,82,65,71.5
+Nestle Butterfinger,true,false,false,true,false,false,false,true,false,60,77,70.7
+Peanut M&Ms,true,false,false,true,false,false,false,false,true,59,65,69.5
+3 Musketeers,true,false,false,false,true,false,false,true,false,60,51,67.6
+Starburst,false,true,false,false,false,false,false,false,true,15,22,67.0
+100 Grand,true,false,true,false,false,true,false,true,false,73,86,67.0
+M&M's,true,false,false,false,false,false,false,false,true,82,65,66.6
+Nestle Crunch,true,false,false,false,false,true,false,true,false,31,77,66.5
+Rolo,true,false,true,false,false,false,false,false,true,86,86,65.7
+Milky Way Simply Caramel,true,false,true,false,false,false,false,true,false,96,86,64.4
+Skittles original,false,true,false,false,false,false,false,false,true,94,22,63.1
+Hershey's Krackel,true,false,false,false,false,true,false,true,false,43,92,62.3
+Milky Way Midnight,true,false,true,false,true,false,false,true,false,73,44,60.8
+Sour Patch Kids,false,true,false,false,false,false,false,false,true,7,12,59.9
+Snickers Crisper,true,false,true,true,false,true,false,true,false,60,65,59.5
+Hershey's Special Dark,true,false,false,false,false,false,false,true,false,43,92,59.2
+Junior Mints,true,false,false,false,false,false,false,false,true,20,51,57.2
+Haribo Gold Bears,false,true,false,false,false,false,false,false,true,46,46,57.1
+Baby Ruth,true,false,true,true,true,false,false,true,false,60,77,56.9
+Hershey's Milk Chocolate,true,false,false,false,false,false,false,true,false,43,92,56.5
+Nerds,false,true,false,false,false,false,true,false,true,85,32,55.4
+Hershey's Kisses,true,false,false,false,false,false,false,false,true,13,9,55.4
+Milk Duds,true,false,true,false,false,false,false,false,true,30,51,55.1
+Skittles wildberry,false,true,false,false,false,false,false,false,true,94,22,55.1
+Swedish Fish,false,true,false,false,false,false,false,false,true,60,76,54.9
+Mr Good Bar,true,false,false,true,false,false,false,true,false,31,92,54.5
+Lifesavers big ring gummies,false,true,false,false,false,false,false,false,false,27,28,52.9
+Sour Patch Tricksters,false,true,false,false,false,false,false,false,true,7,12,52.8
+Air Heads,false,true,false,false,false,false,false,false,false,91,51,52.3
+Haribo Sour Bears,false,true,false,false,false,false,false,false,true,46,46,51.4
+Almond Joy,true,false,false,true,false,false,false,true,false,46,77,50.3
+Tootsie Roll Snack Bars,true,false,false,false,false,false,false,true,false,46,32,49.7
+Whoppers,true,false,false,false,false,true,false,false,true,87,85,49.5
+Tootsie Pop,true,true,false,false,false,false,true,false,false,60,32,49.0
+Mounds,true,false,false,false,false,false,false,true,false,31,86,47.8
+Trolli Sour Bites,false,true,false,false,false,false,false,false,true,31,26,47.2
+Gobstopper,false,true,false,false,false,false,true,false,true,91,45,46.8
+Mike & Ike,false,true,false,false,false,false,false,false,true,87,32,46.4
+Payday,false,false,false,true,true,false,false,true,false,46,77,46.3
+One quarter,false,false,false,false,false,false,false,false,false,1,51,46.1
+Smarties candy,false,true,false,false,false,false,true,false,true,27,12,46.0
+Tootsie Roll Midgies,true,false,false,false,false,false,false,false,true,17,1,45.7
+Twizzlers,false,true,false,false,false,false,false,false,false,22,12,45.5
+Welch's Fruit Snacks,false,true,false,false,false,false,false,false,true,31,31,44.4
+Fruit Chews,false,true,false,false,false,false,false,false,true,13,3,43.1
+Tootsie Roll Juniors,true,false,false,false,false,false,false,false,false,31,51,43.1
+Runts,false,true,false,false,false,false,true,false,true,87,28,42.8
+Dots,false,true,false,false,false,false,false,false,true,73,51,42.3
+Haribo Twin Snakes,false,true,false,false,false,false,false,false,true,46,46,42.2
+Werther's Original Caramel,false,false,true,false,false,false,true,false,false,19,27,41.9
+Laffy Taffy,false,true,false,false,false,false,false,false,false,22,12,41.4
+Pop Rocks,false,true,false,false,false,false,true,false,true,60,84,41.3
+Dum Dums,false,true,false,false,false,false,true,false,false,73,3,39.5
+Now & Later,false,true,false,false,false,false,false,false,true,22,32,39.4
+Fun Dip,false,true,false,false,false,false,true,false,false,73,32,39.2
+Lemonhead,false,true,false,false,false,false,true,false,false,5,10,39.1
+Warheads,false,true,false,false,false,false,true,false,false,9,12,39.0
+Charleston Chew,true,false,false,false,true,false,false,true,false,60,51,39.0
+Candy Corn,false,false,false,false,false,false,false,false,true,91,32,38.0
+Nestle Smarties,true,false,false,false,false,false,false,false,true,27,98,37.9
+Pixie Sticks,false,false,false,false,false,false,false,false,true,9,2,37.7
+Red vines,false,true,false,false,false,false,false,false,true,58,12,37.3
+Chewey Lemonhead Fruit Mix,false,true,false,false,false,false,false,false,true,73,51,36.0
+Ring pop,false,true,false,false,false,false,true,false,false,73,96,35.3
+Sixlets,true,false,false,false,false,false,false,false,true,22,8,34.7
+Strawberry bon bons,false,true,false,false,false,false,true,false,true,57,6,34.6
+Caramel Apple Pops,false,true,true,false,false,false,false,false,false,60,32,34.5
+Haribo Happy Cola,false,false,false,false,false,false,false,false,true,46,46,34.2
+Sugar Babies,false,false,true,false,false,false,false,false,true,96,77,33.4
+One dime,false,false,false,false,false,false,false,false,false,1,12,32.3
+Sugar Daddy,false,false,true,false,false,false,false,false,false,42,32,32.2
+Root Beer Barrels,false,false,false,false,false,false,true,false,true,73,7,29.7
+Jawbusters,false,true,false,false,false,false,true,false,true,9,51,28.1
+Super Bubble,false,true,false,false,false,false,false,false,false,16,12,27.3
+Chiclets,false,true,false,false,false,false,false,false,true,5,32,24.5
+Boston Baked Beans,false,false,false,true,false,false,false,false,true,31,51,23.4
+Nik L Nip,false,true,false,false,false,false,false,false,true,20,98,22.4

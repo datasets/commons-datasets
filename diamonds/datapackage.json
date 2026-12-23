@@ -1,0 +1,233 @@
+{
+  "name": "diamonds",
+  "title": "Diamonds: price, weight and quality of 54,000 stones",
+  "description": "The price of 53,940 cut diamonds with their weight, cut, colour and clarity. The best cut looks cheapest: about $3,500 on average against $4,400 for the worst. That is because the well cut ones are smaller.",
+  "image": "screenshot.png",
+  "homepage": "https://ggplot2.tidyverse.org/reference/diamonds.html",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License",
+      "path": "https://github.com/tidyverse/ggplot2/blob/main/LICENSE.md"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ggplot2, Prices of over 50,000 round cut diamonds",
+      "path": "https://ggplot2.tidyverse.org/reference/diamonds.html"
+    }
+  ],
+  "keywords": [
+    "diamonds dataset",
+    "ggplot2 diamonds",
+    "diamond prices data",
+    "R example data",
+    "carat price csv",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/tidyverse/ggplot2/main/data-raw/diamonds.csv",
+      "path": "data/diamonds-list.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "price-by-cut",
+      "title": "Price by cut",
+      "path": "data/price-by-cut.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average price for each cut, for all diamonds and for those of about one carat.",
+      "schema": {
+        "fields": [
+          {
+            "name": "cut",
+            "type": "string",
+            "description": "Quality of the cut, from Fair (worst) to Ideal (best)"
+          },
+          {
+            "name": "diamonds",
+            "type": "integer",
+            "description": "Diamonds"
+          },
+          {
+            "name": "average_price_usd",
+            "type": "integer",
+            "description": "Average price, in dollars"
+          },
+          {
+            "name": "average_carat",
+            "type": "number",
+            "description": "Average weight, in carats of 0.2 grams"
+          },
+          {
+            "name": "one_carat_diamonds",
+            "type": "integer",
+            "description": "Diamonds of 1 to 1.05 carats"
+          },
+          {
+            "name": "one_carat_price_usd",
+            "type": "integer",
+            "description": "Average price of those, in dollars"
+          }
+        ],
+        "primaryKey": "cut"
+      }
+    },
+    {
+      "name": "diamonds-list",
+      "title": "Every diamond",
+      "path": "data/diamonds-list.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 53,940 diamonds.",
+      "schema": {
+        "fields": [
+          {
+            "name": "carat",
+            "type": "number",
+            "description": "Weight, in carats of 0.2 grams"
+          },
+          {
+            "name": "cut",
+            "type": "string",
+            "description": "Quality of the cut: Fair, Good, Very Good, Premium or Ideal"
+          },
+          {
+            "name": "colour",
+            "type": "string",
+            "description": "Colour, from D (best, clear) to J (worst, yellowish)"
+          },
+          {
+            "name": "clarity",
+            "type": "string",
+            "description": "Clarity, from I1 (worst) through SI2, SI1, VS2, VS1, VVS2 and VVS1 to IF (best, no flaws)"
+          },
+          {
+            "name": "depth_percent",
+            "type": "number",
+            "description": "Height as a percent of the average of length and width"
+          },
+          {
+            "name": "table_percent",
+            "type": "number",
+            "description": "Width of the flat top as a percent of the widest point"
+          },
+          {
+            "name": "price_usd",
+            "type": "integer",
+            "description": "Price, in dollars"
+          },
+          {
+            "name": "length_mm",
+            "type": "number",
+            "description": "Length, in millimetres"
+          },
+          {
+            "name": "width_mm",
+            "type": "number",
+            "description": "Width, in millimetres"
+          },
+          {
+            "name": "height_mm",
+            "type": "number",
+            "description": "Height, in millimetres"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "price-by-cut-chart",
+      "title": "The best cut diamonds look the cheapest, but at one carat they cost 40% more than the worst",
+      "description": "Average price by quality of the cut, from worst to best. Grey is all diamonds. Orange is only those of 1 to 1.05 carats, so of the same weight. Well cut diamonds in this list are smaller, which pulls their average down. Part of the 40% is better colour and clarity: with those matched too it is about 25%.",
+      "resourceName": "price-by-cut",
+      "specType": "plot",
+      "spec": {
+        "height": 320,
+        "marginLeft": 80,
+        "marginRight": 30,
+        "x": {
+          "label": "Average price (dollars)",
+          "tickFormat": ",d",
+          "domain": [
+            3000,
+            6300
+          ],
+          "grid": true
+        },
+        "y": {
+          "label": null,
+          "domain": [
+            "Fair",
+            "Good",
+            "Very Good",
+            "Premium",
+            "Ideal"
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "average_price_usd",
+            "y": "cut",
+            "fill": "#8b929d",
+            "r": 7
+          },
+          {
+            "type": "dot",
+            "x": "one_carat_price_usd",
+            "y": "cut",
+            "fill": "#E17C05",
+            "r": 7
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "dx": 12,
+            "textAnchor": "start",
+            "staticData": [
+              {
+                "x": 3458,
+                "y": "Ideal",
+                "t": "All diamonds"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "dx": -12,
+            "textAnchor": "end",
+            "staticData": [
+              {
+                "x": 6013,
+                "y": "Ideal",
+                "t": "One carat"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

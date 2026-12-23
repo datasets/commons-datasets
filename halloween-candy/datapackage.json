@@ -1,0 +1,243 @@
+{
+  "name": "halloween-candy",
+  "title": "Halloween candy: which of 85 sweets people like best",
+  "description": "People were shown two American sweets at a time and picked one, about 269,000 times. Reese's Peanut Butter Cup came first and won 84% of its match-ups. All of the top 12 have chocolate.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/fivethirtyeight/data/tree/master/candy-power-ranking",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walt Hickey, FiveThirtyEight, The Ultimate Halloween Candy Power Ranking (2017)",
+      "path": "https://github.com/fivethirtyeight/data/tree/master/candy-power-ranking"
+    }
+  ],
+  "keywords": [
+    "candy dataset",
+    "Halloween candy ranking",
+    "FiveThirtyEight candy",
+    "best candy data",
+    "fun datasets",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/candy-power-ranking/candy-data.csv",
+      "path": "data/candies.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "won-by-feature",
+      "title": "Match-ups won by feature",
+      "path": "data/won-by-feature.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average share of match-ups won by sweets with and without each feature.",
+      "schema": {
+        "fields": [
+          {
+            "name": "feature",
+            "type": "string",
+            "description": "Feature of the sweet"
+          },
+          {
+            "name": "candies",
+            "type": "integer",
+            "description": "Sweets that have it"
+          },
+          {
+            "name": "percent_won_with",
+            "type": "number",
+            "description": "Average percent of match-ups won by sweets that have it"
+          },
+          {
+            "name": "percent_won_without",
+            "type": "number",
+            "description": "Average percent of match-ups won by sweets that do not"
+          }
+        ],
+        "primaryKey": "feature"
+      }
+    },
+    {
+      "name": "candies",
+      "title": "Every sweet",
+      "path": "data/candies.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 85 sweets, best first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "candy",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "chocolate",
+            "type": "boolean",
+            "description": "Has chocolate"
+          },
+          {
+            "name": "fruity",
+            "type": "boolean",
+            "description": "Tastes of fruit"
+          },
+          {
+            "name": "caramel",
+            "type": "boolean",
+            "description": "Has caramel"
+          },
+          {
+            "name": "nuts",
+            "type": "boolean",
+            "description": "Has peanuts, peanut butter or almonds"
+          },
+          {
+            "name": "nougat",
+            "type": "boolean",
+            "description": "Has nougat"
+          },
+          {
+            "name": "wafer",
+            "type": "boolean",
+            "description": "Has a wafer, crisped rice or biscuit"
+          },
+          {
+            "name": "hard",
+            "type": "boolean",
+            "description": "Is hard candy"
+          },
+          {
+            "name": "bar",
+            "type": "boolean",
+            "description": "Is a bar"
+          },
+          {
+            "name": "many_in_a_bag",
+            "type": "boolean",
+            "description": "Comes as many in a bag or box"
+          },
+          {
+            "name": "sugar_rank",
+            "type": "integer",
+            "description": "Percentile for sugar: the higher, the more"
+          },
+          {
+            "name": "price_rank",
+            "type": "integer",
+            "description": "Percentile for price of a piece: the higher, the dearer"
+          },
+          {
+            "name": "percent_won",
+            "type": "number",
+            "description": "Percent of match-ups won"
+          }
+        ],
+        "primaryKey": "candy"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "with-without",
+      "title": "Sweets with chocolate win 61% of the time, those without 42%",
+      "description": "Average share of match-ups won by sweets that have each feature (orange) and by those that do not (grey), in an online vote on 85 American sweets.",
+      "resourceName": "won-by-feature",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 140,
+        "marginRight": 30,
+        "x": {
+          "label": "Percent of match-ups won",
+          "tickFormat": "d",
+          "domain": [
+            36,
+            70
+          ],
+          "grid": true
+        },
+        "y": {
+          "label": null,
+          "domain": [
+            "Wafer or crisped rice",
+            "Nuts or peanut butter",
+            "Bar",
+            "Chocolate",
+            "Nougat",
+            "Caramel",
+            "Many in a bag",
+            "Fruit flavour",
+            "Hard candy"
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "percent_won_without",
+            "y": "feature",
+            "fill": "#8b929d",
+            "r": 6
+          },
+          {
+            "type": "dot",
+            "x": "percent_won_with",
+            "y": "feature",
+            "fill": "#E17C05",
+            "r": 6
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "dx": -11,
+            "textAnchor": "end",
+            "staticData": [
+              {
+                "x": 66.2,
+                "y": "Wafer or crisped rice",
+                "t": "With"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "dx": -11,
+            "textAnchor": "end",
+            "staticData": [
+              {
+                "x": 48.9,
+                "y": "Wafer or crisped rice",
+                "t": "Without"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
