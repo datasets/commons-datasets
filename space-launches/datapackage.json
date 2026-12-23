@@ -1,0 +1,266 @@
+{
+  "name": "space-launches",
+  "title": "Space launches: every attempt to reach orbit since 1957",
+  "description": "All 7,464 rocket launches meant for orbit or deep space, from Sputnik to 21 December 2026, with rocket, country, site and result. There were 329 in 2025, more than twice the most in any year of the Cold War.",
+  "image": "screenshot.png",
+  "homepage": "https://planet4589.org/space/gcat/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jonathan McDowell, General Catalog of Artificial Space Objects (GCAT)",
+      "path": "https://planet4589.org/space/gcat/"
+    }
+  ],
+  "keywords": [
+    "space launch dataset",
+    "rocket launches by year",
+    "orbital launches data",
+    "SpaceX launches",
+    "GCAT Jonathan McDowell",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+      "path": "data/launches.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "launches-by-year",
+      "title": "Launches by year",
+      "path": "data/launches-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Launches meant for orbit or deep space, by year. 2026 is up to 21 December.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "launches",
+            "type": "integer",
+            "description": "Launches"
+          },
+          {
+            "name": "failures",
+            "type": "integer",
+            "description": "Those that failed"
+          },
+          {
+            "name": "spacex",
+            "type": "integer",
+            "description": "Those by SpaceX"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "launches-by-country",
+      "title": "Launches by country",
+      "path": "data/launches-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Launches by year and country.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the organisation that launched it"
+          },
+          {
+            "name": "launches",
+            "type": "integer",
+            "description": "Launches"
+          }
+        ]
+      }
+    },
+    {
+      "name": "launches",
+      "title": "Every launch",
+      "path": "data/launches.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 7,464 launches.",
+      "schema": {
+        "fields": [
+          {
+            "name": "launch_id",
+            "type": "string",
+            "description": "Number of the launch in the catalogue; see the result column for success or failure"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date, in universal time"
+          },
+          {
+            "name": "rocket",
+            "type": "string",
+            "description": "Kind of rocket"
+          },
+          {
+            "name": "flight",
+            "type": "string",
+            "description": "Number of the rocket or flight; blank where the source has none"
+          },
+          {
+            "name": "mission",
+            "type": "string",
+            "description": "Mission; blank where the source has none"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the organisation that launched it"
+          },
+          {
+            "name": "organisation",
+            "type": "string",
+            "description": "Organisation that launched it"
+          },
+          {
+            "name": "site",
+            "type": "string",
+            "description": "Launch site"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of the site"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of the site"
+          },
+          {
+            "name": "result",
+            "type": "string",
+            "description": "success or failure"
+          }
+        ],
+        "primaryKey": "launch_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-year",
+      "title": "329 rockets set off for orbit or beyond in 2025, more than twice the Cold War record of 139",
+      "description": "Launches meant to reach orbit or go further, failures included. Orange is SpaceX, which made half of those in 2025. The figures for 2026 stop on 21 December.",
+      "resourceName": "launches-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Launches a year",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            340
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "launches",
+            "stroke": "#111827"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "spacex",
+            "stroke": "#E17C05",
+            "filter": {
+              "field": "year",
+              "gte": 2006
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1967,
+                "launches": 139,
+                "label": "139 in 1967"
+              }
+            ],
+            "x": "year",
+            "y": "launches",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "launches": 329,
+                "label": "329 in 2025"
+              }
+            ],
+            "x": "year",
+            "y": "launches",
+            "text": "label",
+            "dx": -10,
+            "dy": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2014,
+                "spacex": 6,
+                "label": "SpaceX"
+              }
+            ],
+            "x": "year",
+            "y": "spacex",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}
