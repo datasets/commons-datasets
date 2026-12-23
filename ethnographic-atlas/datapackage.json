@@ -1,0 +1,160 @@
+{
+  "name": "ethnographic-atlas",
+  "title": "Ethnographic Atlas: how 1,291 societies lived",
+  "description": "Marriage, farming, inheritance, houses and rule in 1,291 societies around the world, most as described between 1850 and 1960. In eight out of ten, some or many men had several wives.",
+  "image": "screenshot.png",
+  "homepage": "https://d-place.org/",
+  "licenses": [
+    {
+      "name": "CC-BY-NC-4.0",
+      "title": "CC BY-NC 4.0 (the atlas at the source)",
+      "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "D-PLACE dataset derived from Murdock et al. 1999, Ethnographic Atlas, version 3.3",
+      "path": "https://github.com/D-PLACE/dplace-dataset-ea"
+    },
+    {
+      "title": "Kirby et al. (2016), D-PLACE: A Global Database of Cultural, Linguistic and Environmental Diversity",
+      "path": "https://doi.org/10.1371/journal.pone.0158391"
+    }
+  ],
+  "keywords": [
+    "Ethnographic Atlas",
+    "D-PLACE dataset",
+    "Murdock Ethnographic Atlas",
+    "cross-cultural data",
+    "polygamy by society",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/D-PLACE/dplace-dataset-ea/tree/v3.3/cldf",
+      "path": "data/societies-by-answer.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "societies-by-marriage",
+      "title": "Societies by marriage",
+      "path": "data/societies-by-marriage.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Societies by how many husbands and wives people had, grouped by us from the answers in the atlas. \"Many men\" joins four answers where several wives were common, and \"some men\" is what the atlas calls limited polygyny.",
+      "schema": {
+        "fields": [
+          {
+            "name": "marriage",
+            "type": "string",
+            "description": "Marriage pattern"
+          },
+          {
+            "name": "societies",
+            "type": "integer",
+            "description": "Societies"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of all societies"
+          }
+        ],
+        "primaryKey": "marriage"
+      }
+    },
+    {
+      "name": "societies-by-answer",
+      "title": "Societies by answer",
+      "path": "data/societies-by-answer.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many societies have each answer, for every question in the atlas but population size.",
+      "schema": {
+        "fields": [
+          {
+            "name": "question_id",
+            "type": "string",
+            "description": "Number of the question in D-PLACE"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Subject"
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "description": "Question"
+          },
+          {
+            "name": "answer",
+            "type": "string",
+            "description": "Answer"
+          },
+          {
+            "name": "societies",
+            "type": "integer",
+            "description": "Societies with this answer"
+          }
+        ],
+        "primaryKey": [
+          "question_id",
+          "answer"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "marriage",
+      "title": "Some or many men had several wives in 1,052 of 1,291 societies",
+      "description": "Societies in the Ethnographic Atlas by marriage pattern. Even where a man could have several wives, most men may have had one. The atlas counts societies, not people, and most descriptions are from 1850 to 1960.",
+      "resourceName": "societies-by-marriage",
+      "specType": "plot",
+      "spec": {
+        "height": 250,
+        "marginLeft": 210,
+        "x": {
+          "label": "Societies",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            660
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "societies",
+            "y": "marriage",
+            "fill": "#111827",
+            "sort": "societies"
+          },
+          {
+            "type": "text",
+            "x": "societies",
+            "y": "marriage",
+            "text": "societies",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

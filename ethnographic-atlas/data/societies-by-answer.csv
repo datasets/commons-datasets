@@ -1,0 +1,701 @@
+question_id,category,question,answer,societies
+EA001,"Subsistence, Economy",Subsistence economy: gathering,0-5%,722
+EA001,"Subsistence, Economy",Subsistence economy: gathering,6-15%,265
+EA001,"Subsistence, Economy",Subsistence economy: gathering,16-25%,118
+EA001,"Subsistence, Economy",Subsistence economy: gathering,26-35%,62
+EA001,"Subsistence, Economy",Subsistence economy: gathering,36-45%,48
+EA001,"Subsistence, Economy",Subsistence economy: gathering,46-55%,35
+EA001,"Subsistence, Economy",Subsistence economy: gathering,56-65%,31
+EA001,"Subsistence, Economy",Subsistence economy: gathering,66-75%,6
+EA001,"Subsistence, Economy",Subsistence economy: gathering,76-85%,3
+EA001,"Subsistence, Economy",Subsistence economy: gathering,Missing data,1
+EA002,"Subsistence, Economy",Subsistence economy: hunting,0-5%,395
+EA002,"Subsistence, Economy",Subsistence economy: hunting,6-15%,452
+EA002,"Subsistence, Economy",Subsistence economy: hunting,16-25%,177
+EA002,"Subsistence, Economy",Subsistence economy: hunting,26-35%,139
+EA002,"Subsistence, Economy",Subsistence economy: hunting,36-45%,68
+EA002,"Subsistence, Economy",Subsistence economy: hunting,46-55%,28
+EA002,"Subsistence, Economy",Subsistence economy: hunting,56-65%,12
+EA002,"Subsistence, Economy",Subsistence economy: hunting,66-75%,6
+EA002,"Subsistence, Economy",Subsistence economy: hunting,76-85%,10
+EA002,"Subsistence, Economy",Subsistence economy: hunting,86-100%,3
+EA002,"Subsistence, Economy",Subsistence economy: hunting,Missing data,1
+EA003,"Subsistence, Economy",Subsistence economy: fishing,0-5%,451
+EA003,"Subsistence, Economy",Subsistence economy: fishing,6-15%,341
+EA003,"Subsistence, Economy",Subsistence economy: fishing,16-25%,208
+EA003,"Subsistence, Economy",Subsistence economy: fishing,26-35%,107
+EA003,"Subsistence, Economy",Subsistence economy: fishing,36-45%,78
+EA003,"Subsistence, Economy",Subsistence economy: fishing,46-55%,61
+EA003,"Subsistence, Economy",Subsistence economy: fishing,56-65%,26
+EA003,"Subsistence, Economy",Subsistence economy: fishing,66-75%,9
+EA003,"Subsistence, Economy",Subsistence economy: fishing,76-85%,8
+EA003,"Subsistence, Economy",Subsistence economy: fishing,86-100%,1
+EA003,"Subsistence, Economy",Subsistence economy: fishing,Missing data,1
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,0-5%,434
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,6-15%,344
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,16-25%,230
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,26-35%,139
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,36-45%,57
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,46-55%,34
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,56-65%,13
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,66-75%,12
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,76-85%,15
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,86-100%,12
+EA004,"Subsistence, Economy",Subsistence economy: animal husbandry,Missing data,1
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,0-5%,257
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,6-15%,50
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,16-25%,34
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,26-35%,38
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,36-45%,93
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,46-55%,209
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,56-65%,295
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,66-75%,206
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,76-85%,87
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,86-100%,21
+EA005,"Subsistence, Economy",Subsistence economy: agriculture,Missing data,1
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Bride-wealth,657
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Bride-service,125
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Token bride-wealth,68
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Gift exchange,65
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Woman exchange,39
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Insignificant,275
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Dowry,43
+EA006,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: prevailing type,Missing data,19
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,Bride-wealth,29
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,Bride-service,123
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,Token bride-wealth,31
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,Woman exchange,19
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,Insignificant,6
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,Dowry,28
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,No alternate,1036
+EA007,"Marriage, Kinship, Wealth Transactions, Economy",Transactions at marriage: alternate type,Missing data,19
+EA008,"Marriage, Kinship",Domestic organization,"Nuclear, monogamous",111
+EA008,"Marriage, Kinship",Domestic organization,"Nuclear, limited polygyny",271
+EA008,"Marriage, Kinship",Domestic organization,Polyandrous,3
+EA008,"Marriage, Kinship",Domestic organization,"Polygyny, atypical cowives pattern",58
+EA008,"Marriage, Kinship",Domestic organization,"Polygyny, typical cowives pattern",222
+EA008,"Marriage, Kinship",Domestic organization,Minimal extended,43
+EA008,"Marriage, Kinship",Domestic organization,Small extended,321
+EA008,"Marriage, Kinship",Domestic organization,Large extended,234
+EA008,"Marriage, Kinship",Domestic organization,Missing data,28
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,Monogamous,201
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,Limited polygyny,463
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,"Polygyny, sororal cohabit",69
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,"Polygyny, sororal separate quarters",18
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,"Polygyny, non-sororal separate quarters",344
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,"Polygyny, non-sororal cohabit",158
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,Polyandrous,4
+EA009,"Marriage, Kinship",Marital composition: monogamy and polygamy,Missing data,34
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Avunculocal,27
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Ambilocal,60
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Avuncu-uxorilocal,2
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Avuncu-virilocal,7
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Matrilocal,56
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Neolocal,41
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Separate,22
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Patrilocal,561
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Uxorilocal,280
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Virilocal,211
+EA010,"Marriage, Kinship",Marital residence with kin: first years,Missing data,24
+EA011,"Marriage, Kinship",Transfer of residence at marriage: prevailing pattern,Wife to husband,969
+EA011,"Marriage, Kinship",Transfer of residence at marriage: prevailing pattern,Ambi/neo-local,150
+EA011,"Marriage, Kinship",Transfer of residence at marriage: prevailing pattern,Husband to wife,140
+EA011,"Marriage, Kinship",Transfer of residence at marriage: prevailing pattern,Separate,8
+EA011,"Marriage, Kinship",Transfer of residence at marriage: prevailing pattern,Missing data,24
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Avunculocal,54
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Ambilocal,83
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Avuncu-uxorilocal,5
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Avuncu-virilocal,11
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Matrilocal,58
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Neolocal,62
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Separate,8
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Patrilocal,638
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Uxorilocal,82
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Virilocal,266
+EA012,"Marriage, Kinship",Marital residence with kin: prevailing pattern,Missing data,24
+EA013,"Marriage, Kinship",Transfer of residence at marriage: alternate,Wife to husband,82
+EA013,"Marriage, Kinship",Transfer of residence at marriage: alternate,Ambi/neo-local,127
+EA013,"Marriage, Kinship",Transfer of residence at marriage: alternate,Husband to wife,154
+EA013,"Marriage, Kinship",Transfer of residence at marriage: alternate,Separate,1
+EA013,"Marriage, Kinship",Transfer of residence at marriage: alternate,No alternate,903
+EA013,"Marriage, Kinship",Transfer of residence at marriage: alternate,Missing data,24
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Avunculocal,74
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Ambilocal,6
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Avuncu-uxorilocal,6
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Avuncu-virilocal,3
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Matrilocal,3
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Neolocal,136
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Separate,1
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Patrilocal,10
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Uxorilocal,151
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Virilocal,84
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,No alternate,793
+EA014,"Marriage, Kinship",Marital residence with kin: alternate,Missing data,24
+EA015,"Marriage, Kinship, Community organization",Community marriage organization,Demes,83
+EA015,"Marriage, Kinship, Community organization",Community marriage organization,"Segmented, no exogamy",261
+EA015,"Marriage, Kinship, Community organization",Community marriage organization,Agamous,396
+EA015,"Marriage, Kinship, Community organization",Community marriage organization,Exogamous,117
+EA015,"Marriage, Kinship, Community organization",Community marriage organization,"Segmented, exogamy",8
+EA015,"Marriage, Kinship, Community organization",Community marriage organization,Clans,237
+EA015,"Marriage, Kinship, Community organization",Community marriage organization,Missing data,189
+EA016,"Marriage, Kinship, Community organization",Organization of clan communities,Clans,194
+EA016,"Marriage, Kinship, Community organization",Organization of clan communities,Clans with barrios,43
+EA016,"Marriage, Kinship, Community organization",Organization of clan communities,No exogamous clans,865
+EA016,"Marriage, Kinship, Community organization",Organization of clan communities,Missing data,189
+EA017,Kinship,Largest patrilineal kin group,None,593
+EA017,Kinship,Largest patrilineal kin group,Exogamy only,1
+EA017,Kinship,Largest patrilineal kin group,Lineages,170
+EA017,Kinship,Largest patrilineal kin group,Sibs,400
+EA017,Kinship,Largest patrilineal kin group,Phratries,62
+EA017,Kinship,Largest patrilineal kin group,Moieties,51
+EA017,Kinship,Largest patrilineal kin group,Missing data,14
+EA018,Kinship,Largest patrilineal exogamous group,No exogamy,708
+EA018,Kinship,Largest patrilineal exogamous group,Extended taboo,1
+EA018,Kinship,Largest patrilineal exogamous group,Lineages,221
+EA018,Kinship,Largest patrilineal exogamous group,Sibs,289
+EA018,Kinship,Largest patrilineal exogamous group,Phratries,30
+EA018,Kinship,Largest patrilineal exogamous group,Moieties,28
+EA018,Kinship,Largest patrilineal exogamous group,Missing data,14
+EA019,Kinship,Largest matrilineal kin group,None,1052
+EA019,Kinship,Largest matrilineal kin group,Exogamy only,14
+EA019,Kinship,Largest matrilineal kin group,Lineages,44
+EA019,Kinship,Largest matrilineal kin group,Sibs,120
+EA019,Kinship,Largest matrilineal kin group,Phratries,17
+EA019,Kinship,Largest matrilineal kin group,Moieties,30
+EA019,Kinship,Largest matrilineal kin group,Missing data,14
+EA020,Kinship,Largest matrilineal exogamous group,No exogamy,1063
+EA020,Kinship,Largest matrilineal exogamous group,Extended taboo,14
+EA020,Kinship,Largest matrilineal exogamous group,Lineages,68
+EA020,Kinship,Largest matrilineal exogamous group,Sibs,100
+EA020,Kinship,Largest matrilineal exogamous group,Phratries,9
+EA020,Kinship,Largest matrilineal exogamous group,Moieties,23
+EA020,Kinship,Largest matrilineal exogamous group,Missing data,14
+EA021,Kinship,Cognatic kin groups,Bilateral inferred,285
+EA021,Kinship,Cognatic kin groups,Bilateral kindreds,122
+EA021,Kinship,Cognatic kin groups,Ambilineal,4
+EA021,Kinship,Cognatic kin groups,Ramages,39
+EA021,Kinship,Cognatic kin groups,Exogamous ramages,9
+EA021,Kinship,Cognatic kin groups,Quasi-lineages,13
+EA021,Kinship,Cognatic kin groups,No cognatic kin,806
+EA021,Kinship,Cognatic kin groups,Missing data,13
+EA022,Kinship,Secondary cognatic kin group: kindreds and ramages,Kindreds,16
+EA022,Kinship,Secondary cognatic kin group: kindreds and ramages,Ramages,3
+EA022,Kinship,Secondary cognatic kin group: kindreds and ramages,No secondary groups,1259
+EA022,Kinship,Secondary cognatic kin group: kindreds and ramages,Missing data,13
+EA023,"Marriage, Kinship",Cousin marriages permitted,Cross-cousin,206
+EA023,"Marriage, Kinship",Cousin marriages permitted,Paternal only,1
+EA023,"Marriage, Kinship",Cousin marriages permitted,Maternal only,8
+EA023,"Marriage, Kinship",Cousin marriages permitted,Matrilateral cross only,44
+EA023,"Marriage, Kinship",Cousin marriages permitted,No first/second cousins,282
+EA023,"Marriage, Kinship",Cousin marriages permitted,No first cousins,277
+EA023,"Marriage, Kinship",Cousin marriages permitted,Patrilateral cross only,5
+EA023,"Marriage, Kinship",Cousin marriages permitted,Any first cousins,117
+EA023,"Marriage, Kinship",Cousin marriages permitted,Some second only,13
+EA023,"Marriage, Kinship",Cousin marriages permitted,Only second cousins,64
+EA023,"Marriage, Kinship",Cousin marriages permitted,Trilateral,25
+EA023,"Marriage, Kinship",Cousin marriages permitted,Missing data,249
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,Quadrilateral,117
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,Trilateral,25
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,Duolateral,215
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,Unilateral,49
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,Only second cousins,64
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,Some second only,13
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,No first cousins,277
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,No first/second cousins,282
+EA024,"Marriage, Kinship",Cousin marriages permitted: subtypes,Missing data,249
+EA025,"Marriage, Kinship",Cousin marriages preferred,Cross-cousin: either,81
+EA025,"Marriage, Kinship",Cousin marriages preferred,Cross-cousin: matri,44
+EA025,"Marriage, Kinship",Cousin marriages preferred,Cross-cousin: patri,13
+EA025,"Marriage, Kinship",Cousin marriages preferred,Maternal: MoBrDa,2
+EA025,"Marriage, Kinship",Cousin marriages preferred,Uni: MoBrDa,27
+EA025,"Marriage, Kinship",Cousin marriages preferred,Uni: FaSiDa,3
+EA025,"Marriage, Kinship",Cousin marriages preferred,All: FaBrDa,44
+EA025,"Marriage, Kinship",Cousin marriages preferred,All: cross,7
+EA025,"Marriage, Kinship",Cousin marriages preferred,All: matri,4
+EA025,"Marriage, Kinship",Cousin marriages preferred,Some second only,7
+EA025,"Marriage, Kinship",Cousin marriages preferred,Second cousins preferred,7
+EA025,"Marriage, Kinship",Cousin marriages preferred,Tri: bilateral,4
+EA025,"Marriage, Kinship",Cousin marriages preferred,Tri: matrilateral,1
+EA025,"Marriage, Kinship",Cousin marriages preferred,Tri: patrilateral,1
+EA025,"Marriage, Kinship",Cousin marriages preferred,None preferred,797
+EA025,"Marriage, Kinship",Cousin marriages preferred,Missing data,249
+EA026,"Marriage, Kinship",Cousin marriages preferred: subtypes,Cross-cousin,92
+EA026,"Marriage, Kinship",Cousin marriages preferred: subtypes,MoBrDa,78
+EA026,"Marriage, Kinship",Cousin marriages preferred: subtypes,FaSiDa,17
+EA026,"Marriage, Kinship",Cousin marriages preferred: subtypes,FaBrDa,44
+EA026,"Marriage, Kinship",Cousin marriages preferred: subtypes,Second cousin,14
+EA026,"Marriage, Kinship",Cousin marriages preferred: subtypes,None preferred,797
+EA026,"Marriage, Kinship",Cousin marriages preferred: subtypes,Missing data,249
+EA027,Kinship,Kin terms for cousins,Crow,58
+EA027,Kinship,Kin terms for cousins,Descriptive,81
+EA027,Kinship,Kin terms for cousins,Eskimo,110
+EA027,Kinship,Kin terms for cousins,Hawaiian,338
+EA027,Kinship,Kin terms for cousins,Iroquois,256
+EA027,Kinship,Kin terms for cousins,Omaha,79
+EA027,Kinship,Kin terms for cousins,Sudanese,15
+EA027,Kinship,Kin terms for cousins,Mixed,18
+EA027,Kinship,Kin terms for cousins,Missing data,336
+EA028,"Subsistence, Economy",Agriculture: intensity,No agriculture,241
+EA028,"Subsistence, Economy",Agriculture: intensity,Casual,43
+EA028,"Subsistence, Economy",Agriculture: intensity,Extensive/shifting,471
+EA028,"Subsistence, Economy",Agriculture: intensity,Horticulture,100
+EA028,"Subsistence, Economy",Agriculture: intensity,Intensive,207
+EA028,"Subsistence, Economy",Agriculture: intensity,Intensive irrigated,126
+EA028,"Subsistence, Economy",Agriculture: intensity,Missing data,103
+EA029,"Subsistence, Ecology",Agriculture: major crop type,No agriculture,241
+EA029,"Subsistence, Ecology",Agriculture: major crop type,Non-food,2
+EA029,"Subsistence, Ecology",Agriculture: major crop type,Vegetables,5
+EA029,"Subsistence, Ecology",Agriculture: major crop type,Tree-fruits,80
+EA029,"Subsistence, Ecology",Agriculture: major crop type,Roots/tubers,232
+EA029,"Subsistence, Ecology",Agriculture: major crop type,Cereals,619
+EA029,"Subsistence, Ecology",Agriculture: major crop type,Missing data,112
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Nomadic,81
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Seminomadic,188
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Semisedentary,97
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Impermanent,15
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Dispersed homesteads,151
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Hamlets,106
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Villages/towns,518
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Complex permanent,31
+EA030,"Community organization, Housing, Settlement",Settlement patterns,Missing data,104
+EA031,"Community organization, Population, Settlement",Mean size of local communities,<50,118
+EA031,"Community organization, Population, Settlement",Mean size of local communities,50-99,119
+EA031,"Community organization, Population, Settlement",Mean size of local communities,100-199,106
+EA031,"Community organization, Population, Settlement",Mean size of local communities,200-399,86
+EA031,"Community organization, Population, Settlement",Mean size of local communities,400-1000,61
+EA031,"Community organization, Population, Settlement",Mean size of local communities,1000-5000,17
+EA031,"Community organization, Population, Settlement",Mean size of local communities,5000-50000,38
+EA031,"Community organization, Population, Settlement",Mean size of local communities,50000+,66
+EA031,"Community organization, Population, Settlement",Mean size of local communities,Missing data,680
+EA032,Community organization,Jurisdictional hierarchy of local community,Independent families,370
+EA032,Community organization,Jurisdictional hierarchy of local community,Extended families,644
+EA032,Community organization,Jurisdictional hierarchy of local community,Clan-barrios,153
+EA032,Community organization,Jurisdictional hierarchy of local community,Missing data,124
+EA033,"Community organization, Politics",Jurisdictional hierarchy beyond local community,Acephalous,525
+EA033,"Community organization, Politics",Jurisdictional hierarchy beyond local community,One level,341
+EA033,"Community organization, Politics",Jurisdictional hierarchy beyond local community,Two levels,162
+EA033,"Community organization, Politics",Jurisdictional hierarchy beyond local community,Three levels,83
+EA033,"Community organization, Politics",Jurisdictional hierarchy beyond local community,Four levels,44
+EA033,"Community organization, Politics",Jurisdictional hierarchy beyond local community,Missing data,136
+EA034,Ritual,Religion: high gods,Absent,277
+EA034,Ritual,Religion: high gods,Otiose,258
+EA034,Ritual,Religion: high gods,"Active, but not supporting morality",42
+EA034,Ritual,Religion: high gods,"Active, supporting morality",198
+EA034,Ritual,Religion: high gods,Missing data,516
+EA035,Games,Games,No games,26
+EA035,Games,Games,Physical skill only,106
+EA035,Games,Games,Chance only,2
+EA035,Games,Games,Physical skill and chance,5
+EA035,Games,Games,Strategy only,250
+EA035,Games,Games,Strategy and physical skill,39
+EA035,Games,Games,All types,58
+EA035,Games,Games,Missing data,805
+EA036,"Ritual, Gender, Marriage",Post-partum sex taboos,No taboo,8
+EA036,"Ritual, Gender, Marriage",Post-partum sex taboos,Up to one month,74
+EA036,"Ritual, Gender, Marriage",Post-partum sex taboos,One to six months,120
+EA036,"Ritual, Gender, Marriage",Post-partum sex taboos,Six months to a year,39
+EA036,"Ritual, Gender, Marriage",Post-partum sex taboos,A year to two years,73
+EA036,"Ritual, Gender, Marriage",Post-partum sex taboos,More than two years,58
+EA036,"Ritual, Gender, Marriage",Post-partum sex taboos,Missing data,919
+EA037,"Ritual, Gender",Male genital mutilations,Absent,746
+EA037,"Ritual, Gender",Male genital mutilations,Shortly after birth,13
+EA037,"Ritual, Gender",Male genital mutilations,Infancy,29
+EA037,"Ritual, Gender",Male genital mutilations,Early childhood,24
+EA037,"Ritual, Gender",Male genital mutilations,Late childhood,72
+EA037,"Ritual, Gender",Male genital mutilations,Adolescence,117
+EA037,"Ritual, Gender",Male genital mutilations,Early adulthood,12
+EA037,"Ritual, Gender",Male genital mutilations,Maturity,5
+EA037,"Ritual, Gender",Male genital mutilations,Old age,1
+EA037,"Ritual, Gender",Male genital mutilations,"Customary, age unclear",97
+EA037,"Ritual, Gender",Male genital mutilations,Missing data,175
+EA038,"Ritual, Gender, Marriage",Segregation of adolescent boys,No segregation,454
+EA038,"Ritual, Gender, Marriage",Segregation of adolescent boys,Partial,136
+EA038,"Ritual, Gender, Marriage",Segregation of adolescent boys,Complete: outside nuclear family,38
+EA038,"Ritual, Gender, Marriage",Segregation of adolescent boys,Complete: outside kin,10
+EA038,"Ritual, Gender, Marriage",Segregation of adolescent boys,Complete: own peers,115
+EA038,"Ritual, Gender, Marriage",Segregation of adolescent boys,Missing data,538
+EA039,"Subsistence, Economy",Domestic animals: plow cultivation,Absent,1006
+EA039,"Subsistence, Economy",Domestic animals: plow cultivation,Not aboriginal but present,22
+EA039,"Subsistence, Economy",Domestic animals: plow cultivation,Present,154
+EA039,"Subsistence, Economy",Domestic animals: plow cultivation,Missing data,109
+EA040,"Subsistence, Ecology",Domestic animals: type,Absence or near absence,323
+EA040,"Subsistence, Ecology",Domestic animals: type,Pigs,113
+EA040,"Subsistence, Ecology",Domestic animals: type,Sheep/goats,180
+EA040,"Subsistence, Ecology",Domestic animals: type,Equine,69
+EA040,"Subsistence, Ecology",Domestic animals: type,Deer,13
+EA040,"Subsistence, Ecology",Domestic animals: type,Camelids,26
+EA040,"Subsistence, Ecology",Domestic animals: type,Bovine,458
+EA040,"Subsistence, Ecology",Domestic animals: type,Missing data,109
+EA041,"Subsistence, Economy",Domestic animals: milking,Absence or near absence,806
+EA041,"Subsistence, Economy",Domestic animals: milking,More than sporadically,376
+EA041,"Subsistence, Economy",Domestic animals: milking,Missing data,109
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Gathering,103
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Fishing,121
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Hunting,77
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Pastoralism,77
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Extensive agriculture,477
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Intensive agriculture,282
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Two or more sources,67
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,"Agriculture, type unknown",86
+EA042,"Subsistence, Economy",Subsistence economy: dominant activity,Missing for at least 1 activity,1
+EA043,Kinship,Descent: major type,Patrilineal,590
+EA043,Kinship,Descent: major type,Duolateral,52
+EA043,Kinship,Descent: major type,Matrilineal,160
+EA043,Kinship,Descent: major type,Quasi-lineages,12
+EA043,Kinship,Descent: major type,Ambilineal,48
+EA043,Kinship,Descent: major type,Bilateral,362
+EA043,Kinship,Descent: major type,Mixed,50
+EA043,Kinship,Descent: major type,Missing data,17
+EA044,"Labour, Gender, Economy",Sex differences: metal working,Males alone,446
+EA044,"Labour, Gender, Economy",Sex differences: metal working,"Both, males more",1
+EA044,"Labour, Gender, Economy",Sex differences: metal working,Sex irrelevant,1
+EA044,"Labour, Gender, Economy",Sex differences: metal working,"Activity present, sex diff. unspecified",5
+EA044,"Labour, Gender, Economy",Sex differences: metal working,Activity is absent,522
+EA044,"Labour, Gender, Economy",Sex differences: metal working,Missing data,316
+EA045,"Labour, Gender, Economy",Sex differences: weaving,Males alone,97
+EA045,"Labour, Gender, Economy",Sex differences: weaving,"Both, males more",5
+EA045,"Labour, Gender, Economy",Sex differences: weaving,Differentiated but equal,17
+EA045,"Labour, Gender, Economy",Sex differences: weaving,Equal participation,10
+EA045,"Labour, Gender, Economy",Sex differences: weaving,"Both, females more",7
+EA045,"Labour, Gender, Economy",Sex differences: weaving,Females alone,189
+EA045,"Labour, Gender, Economy",Sex differences: weaving,Sex irrelevant,13
+EA045,"Labour, Gender, Economy",Sex differences: weaving,"Activity present, sex diff. unspecified",60
+EA045,"Labour, Gender, Economy",Sex differences: weaving,Activity is absent,447
+EA045,"Labour, Gender, Economy",Sex differences: weaving,Missing data,446
+EA046,"Labour, Gender, Economy",Sex differences: leather working,Males alone,166
+EA046,"Labour, Gender, Economy",Sex differences: leather working,"Both, males more",7
+EA046,"Labour, Gender, Economy",Sex differences: leather working,Differentiated but equal,4
+EA046,"Labour, Gender, Economy",Sex differences: leather working,Equal participation,19
+EA046,"Labour, Gender, Economy",Sex differences: leather working,"Both, females more",18
+EA046,"Labour, Gender, Economy",Sex differences: leather working,Females alone,144
+EA046,"Labour, Gender, Economy",Sex differences: leather working,Sex irrelevant,4
+EA046,"Labour, Gender, Economy",Sex differences: leather working,"Activity present, sex diff. unspecified",106
+EA046,"Labour, Gender, Economy",Sex differences: leather working,Activity is absent,167
+EA046,"Labour, Gender, Economy",Sex differences: leather working,Missing data,656
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,Males alone,42
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,"Both, males more",4
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,Differentiated but equal,7
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,Equal participation,6
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,"Both, females more",12
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,Females alone,345
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,Sex irrelevant,8
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,"Activity present, sex diff. unspecified",131
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,Activity is absent,310
+EA047,"Labour, Gender, Economy",Sex differences: pottery making,Missing data,426
+EA048,"Labour, Gender, Economy",Sex differences: boat building,Males alone,253
+EA048,"Labour, Gender, Economy",Sex differences: boat building,"Both, males more",9
+EA048,"Labour, Gender, Economy",Sex differences: boat building,Differentiated but equal,4
+EA048,"Labour, Gender, Economy",Sex differences: boat building,Equal participation,1
+EA048,"Labour, Gender, Economy",Sex differences: boat building,Females alone,3
+EA048,"Labour, Gender, Economy",Sex differences: boat building,Sex irrelevant,1
+EA048,"Labour, Gender, Economy",Sex differences: boat building,"Activity present, sex diff. unspecified",160
+EA048,"Labour, Gender, Economy",Sex differences: boat building,Activity is absent,271
+EA048,"Labour, Gender, Economy",Sex differences: boat building,Missing data,589
+EA049,"Labour, Gender, Economy",Sex differences: house construction,Males alone,362
+EA049,"Labour, Gender, Economy",Sex differences: house construction,"Both, males more",74
+EA049,"Labour, Gender, Economy",Sex differences: house construction,Differentiated but equal,34
+EA049,"Labour, Gender, Economy",Sex differences: house construction,Equal participation,24
+EA049,"Labour, Gender, Economy",Sex differences: house construction,"Both, females more",9
+EA049,"Labour, Gender, Economy",Sex differences: house construction,Females alone,69
+EA049,"Labour, Gender, Economy",Sex differences: house construction,"Activity present, sex diff. unspecified",1
+EA049,"Labour, Gender, Economy",Sex differences: house construction,Activity is absent,3
+EA049,"Labour, Gender, Economy",Sex differences: house construction,Missing data,715
+EA050,"Labour, Gender, Economy",Sex differences: gathering,Males alone,19
+EA050,"Labour, Gender, Economy",Sex differences: gathering,"Both, males more",17
+EA050,"Labour, Gender, Economy",Sex differences: gathering,Differentiated but equal,19
+EA050,"Labour, Gender, Economy",Sex differences: gathering,Equal participation,40
+EA050,"Labour, Gender, Economy",Sex differences: gathering,"Both, females more",132
+EA050,"Labour, Gender, Economy",Sex differences: gathering,Females alone,262
+EA050,"Labour, Gender, Economy",Sex differences: gathering,"Activity present, sex diff. unspecified",4
+EA050,"Labour, Gender, Economy",Sex differences: gathering,Activity is absent,168
+EA050,"Labour, Gender, Economy",Sex differences: gathering,Missing data,630
+EA051,"Labour, Gender, Economy",Sex differences: hunting,Males alone,861
+EA051,"Labour, Gender, Economy",Sex differences: hunting,"Both, males more",14
+EA051,"Labour, Gender, Economy",Sex differences: hunting,Activity is absent,90
+EA051,"Labour, Gender, Economy",Sex differences: hunting,Missing data,326
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,Males alone,315
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,"Both, males more",207
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,Differentiated but equal,55
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,Equal participation,41
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,"Both, females more",18
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,Females alone,20
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,"Activity present, sex diff. unspecified",5
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,Activity is absent,185
+EA052,"Labour, Gender, Economy",Sex Differences: fishing,Missing data,445
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,Males alone,197
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,"Both, males more",111
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,Differentiated but equal,71
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,Equal participation,40
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,"Both, females more",23
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,Females alone,44
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,"Activity present, sex diff. unspecified",4
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,Activity is absent,320
+EA053,"Labour, Gender, Economy",Sex differences: animal husbandry,Missing data,481
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,Males alone,72
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,"Both, males more",170
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,Differentiated but equal,92
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,Equal participation,141
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,"Both, females more",228
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,Females alone,32
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,"Activity present, sex diff. unspecified",1
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,Activity is absent,241
+EA054,"Labour, Gender, Economy",Sex differences: agriculture,Missing data,314
+EA055,"Labour, Economy",Age or occupational specialization: metal working,Craft,427
+EA055,"Labour, Economy",Age or occupational specialization: metal working,Industrial,2
+EA055,"Labour, Economy",Age or occupational specialization: metal working,Most adults,24
+EA055,"Labour, Economy",Age or occupational specialization: metal working,Activity is absent,522
+EA055,"Labour, Economy",Age or occupational specialization: metal working,Missing data,316
+EA056,"Labour, Economy",Age or occupational specialization: weaving,Craft,46
+EA056,"Labour, Economy",Age or occupational specialization: weaving,Industrial,16
+EA056,"Labour, Economy",Age or occupational specialization: weaving,Most adults,337
+EA056,"Labour, Economy",Age or occupational specialization: weaving,Activity is absent,446
+EA056,"Labour, Economy",Age or occupational specialization: weaving,Missing data,446
+EA057,"Labour, Economy",Age or occupational specialization: leather working,Craft,73
+EA057,"Labour, Economy",Age or occupational specialization: leather working,Industrial,4
+EA057,"Labour, Economy",Age or occupational specialization: leather working,Most adults,392
+EA057,"Labour, Economy",Age or occupational specialization: leather working,Activity is absent,166
+EA057,"Labour, Economy",Age or occupational specialization: leather working,Missing data,656
+EA058,"Labour, Economy",Age or occupational specialization: pottery making,Senior age,2
+EA058,"Labour, Economy",Age or occupational specialization: pottery making,Craft,70
+EA058,"Labour, Economy",Age or occupational specialization: pottery making,Industrial,8
+EA058,"Labour, Economy",Age or occupational specialization: pottery making,Most adults,477
+EA058,"Labour, Economy",Age or occupational specialization: pottery making,Activity is absent,308
+EA058,"Labour, Economy",Age or occupational specialization: pottery making,Missing data,426
+EA059,"Labour, Economy",Age or occupational specialization: boat building,Craft,45
+EA059,"Labour, Economy",Age or occupational specialization: boat building,Industrial,1
+EA059,"Labour, Economy",Age or occupational specialization: boat building,Most adults,388
+EA059,"Labour, Economy",Age or occupational specialization: boat building,Activity is absent,268
+EA059,"Labour, Economy",Age or occupational specialization: boat building,Missing data,589
+EA060,"Labour, Economy",Age or occupational specialization: house construction,Craft,39
+EA060,"Labour, Economy",Age or occupational specialization: house construction,Most adults,534
+EA060,"Labour, Economy",Age or occupational specialization: house construction,Activity is absent,3
+EA060,"Labour, Economy",Age or occupational specialization: house construction,Missing data,715
+EA061,"Labour, Economy",Age or occupational specialization: gathering,Junior age,1
+EA061,"Labour, Economy",Age or occupational specialization: gathering,Most adults,493
+EA061,"Labour, Economy",Age or occupational specialization: gathering,Activity is absent,167
+EA061,"Labour, Economy",Age or occupational specialization: gathering,Missing data,630
+EA062,"Labour, Economy",Age or occupational specialization: hunting,Junior age,1
+EA062,"Labour, Economy",Age or occupational specialization: hunting,Craft,24
+EA062,"Labour, Economy",Age or occupational specialization: hunting,Most adults,848
+EA062,"Labour, Economy",Age or occupational specialization: hunting,Activity is absent,91
+EA062,"Labour, Economy",Age or occupational specialization: hunting,Missing data,327
+EA063,"Labour, Economy",Age or occupational specialization: fishing,Craft,26
+EA063,"Labour, Economy",Age or occupational specialization: fishing,Most adults,637
+EA063,"Labour, Economy",Age or occupational specialization: fishing,Activity is absent,183
+EA063,"Labour, Economy",Age or occupational specialization: fishing,Missing data,445
+EA064,"Labour, Economy",Age or occupational specialization: animal husbandry,Junior age,18
+EA064,"Labour, Economy",Age or occupational specialization: animal husbandry,Craft,5
+EA064,"Labour, Economy",Age or occupational specialization: animal husbandry,Most adults,469
+EA064,"Labour, Economy",Age or occupational specialization: animal husbandry,Activity is absent,318
+EA064,"Labour, Economy",Age or occupational specialization: animal husbandry,Missing data,481
+EA065,"Labour, Economy",Age or occupational specialization: agriculture,Craft,1
+EA065,"Labour, Economy",Age or occupational specialization: agriculture,Most adults,736
+EA065,"Labour, Economy",Age or occupational specialization: agriculture,Activity is absent,240
+EA065,"Labour, Economy",Age or occupational specialization: agriculture,Missing data,314
+EA066,"Politics, Class, Economy",Class differentiation: primary,Absence of distinctions,538
+EA066,"Politics, Class, Economy",Class differentiation: primary,Wealth distinctions,217
+EA066,"Politics, Class, Economy",Class differentiation: primary,Elite stratification,40
+EA066,"Politics, Class, Economy",Class differentiation: primary,Dual stratification,228
+EA066,"Politics, Class, Economy",Class differentiation: primary,Complex stratification,86
+EA066,"Politics, Class, Economy",Class differentiation: primary,Missing data,182
+EA067,"Politics, Class, Economy",Class differentiation: secondary features,Wealth distinctions,16
+EA067,"Politics, Class, Economy",Class differentiation: secondary features,Elite stratification,11
+EA067,"Politics, Class, Economy",Class differentiation: secondary features,Dual stratification,12
+EA067,"Politics, Class, Economy",Class differentiation: secondary features,Complex stratification,11
+EA067,"Politics, Class, Economy",Class differentiation: secondary features,No secondary type,1059
+EA067,"Politics, Class, Economy",Class differentiation: secondary features,Missing data,182
+EA068,"Politics, Class, Economy",Caste differentiation: primary,Absence of distinctions,940
+EA068,"Politics, Class, Economy",Caste differentiation: primary,Despised occupation groups,103
+EA068,"Politics, Class, Economy",Caste differentiation: primary,Ethnic stratification,33
+EA068,"Politics, Class, Economy",Caste differentiation: primary,Complex caste stratification,27
+EA068,"Politics, Class, Economy",Caste differentiation: primary,Missing data,188
+EA069,"Politics, Class, Economy",Caste differentiation: secondary features,Despised occupation groups,4
+EA069,"Politics, Class, Economy",Caste differentiation: secondary features,Ethnic stratification,3
+EA069,"Politics, Class, Economy",Caste differentiation: secondary features,No secondary type,1096
+EA069,"Politics, Class, Economy",Caste differentiation: secondary features,Missing data,188
+EA070,"Politics, Class, Economy, Labour",Slavery: type,Absence of slavery,546
+EA070,"Politics, Class, Economy, Labour",Slavery: type,"Slavery, nonhereditary",131
+EA070,"Politics, Class, Economy, Labour",Slavery: type,"Slavery, no info on heritability",217
+EA070,"Politics, Class, Economy, Labour",Slavery: type,"Slavery, hereditary",227
+EA070,"Politics, Class, Economy, Labour",Slavery: type,Missing data,170
+EA071,"Politics, Class, Economy, Labour",Slavery: timing,Slavery never practiced,535
+EA071,"Politics, Class, Economy, Labour",Slavery: timing,Past slavery,303
+EA071,"Politics, Class, Economy, Labour",Slavery: timing,Past and present slavery,282
+EA071,"Politics, Class, Economy, Labour",Slavery: timing,Missing data,171
+EA072,"Politics, Leadership",Political succession,Patrilineal heir,408
+EA072,"Politics, Leadership",Political succession,Matrilineal heir,101
+EA072,"Politics, Leadership",Political succession,Nonhered: appointed by auth.,43
+EA072,"Politics, Leadership",Political succession,Nonhered: seniority,28
+EA072,"Politics, Leadership",Political succession,Nonhered: influence,45
+EA072,"Politics, Leadership",Political succession,Nonhered: election,116
+EA072,"Politics, Leadership",Political succession,Nonhered: inf. consensus,87
+EA072,"Politics, Leadership",Political succession,Absence of office,109
+EA072,"Politics, Leadership",Political succession,Missing data,354
+EA073,"Politics, Leadership, Kinship",Political succession: hereditary succession,Son,307
+EA073,"Politics, Leadership, Kinship",Political succession: hereditary succession,Patrilineal heir,101
+EA073,"Politics, Leadership, Kinship",Political succession: hereditary succession,Sister's son,37
+EA073,"Politics, Leadership, Kinship",Political succession: hereditary succession,Matrilineal heir,64
+EA073,"Politics, Leadership, Kinship",Political succession: hereditary succession,Nonhereditary,319
+EA073,"Politics, Leadership, Kinship",Political succession: hereditary succession,Absence of office,109
+EA073,"Politics, Leadership, Kinship",Political succession: hereditary succession,Missing data,354
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),No inher. of real property,223
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),Matrilineal by sister's sons,31
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),Matrilineal by heirs,60
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),"Children, less for daughters",43
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),Children,55
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),Patrilineal by heirs,90
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),Patrilineal by sons,354
+EA074,"Property, Wealth Transactions, Economy",Inheritance rule for real property (land),Missing data,435
+EA075,"Property, Wealth Transactions, Economy",Inheritance distribution for real property (land),Equally distributed,307
+EA075,"Property, Wealth Transactions, Economy",Inheritance distribution for real property (land),Best qualified,20
+EA075,"Property, Wealth Transactions, Economy",Inheritance distribution for real property (land),Ultimogeniture,22
+EA075,"Property, Wealth Transactions, Economy",Inheritance distribution for real property (land),Primogeniture,248
+EA075,"Property, Wealth Transactions, Economy",Inheritance distribution for real property (land),No inher. of real property,223
+EA075,"Property, Wealth Transactions, Economy",Inheritance distribution for real property (land),Missing data,471
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,No inher. of mov. property,132
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,Matrilineal by sister's sons,45
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,Matrilineal by heirs,73
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,"Children, less for daughters",68
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,Children,89
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,Patrilineal by heirs,87
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,Patrilineal by sons,415
+EA076,"Property, Wealth Transactions, Economy",Inheritance rule for movable property,Missing data,382
+EA077,"Property, Wealth Transactions, Economy",Inheritance distribution for movable property,Equally distributed,444
+EA077,"Property, Wealth Transactions, Economy",Inheritance distribution for movable property,Best qualified,20
+EA077,"Property, Wealth Transactions, Economy",Inheritance distribution for movable property,Ultimogeniture,17
+EA077,"Property, Wealth Transactions, Economy",Inheritance distribution for movable property,Primogeniture,244
+EA077,"Property, Wealth Transactions, Economy",Inheritance distribution for movable property,No inher. of mov. property,130
+EA077,"Property, Wealth Transactions, Economy",Inheritance distribution for movable property,Missing data,436
+EA078,"Ritual, Gender, Marriage",Norms of premarital sexual behavior of girls,Precluded by early marriage,47
+EA078,"Ritual, Gender, Marriage",Norms of premarital sexual behavior of girls,"Prohibited, strongly sanctioned",153
+EA078,"Ritual, Gender, Marriage",Norms of premarital sexual behavior of girls,Prohibited but weakly sanctioned,121
+EA078,"Ritual, Gender, Marriage",Norms of premarital sexual behavior of girls,"Permitted, sanction if pregnancy",58
+EA078,"Ritual, Gender, Marriage",Norms of premarital sexual behavior of girls,Trial marriage,11
+EA078,"Ritual, Gender, Marriage",Norms of premarital sexual behavior of girls,"Permitted, no sanctions",208
+EA078,"Ritual, Gender, Marriage",Norms of premarital sexual behavior of girls,Missing data,693
+EA079,"Community organization, Housing",House construction: ground plan,Semicircular,6
+EA079,"Community organization, Housing",House construction: ground plan,Circular,513
+EA079,"Community organization, Housing",House construction: ground plan,Elliptical,43
+EA079,"Community organization, Housing",House construction: ground plan,Polygonal,2
+EA079,"Community organization, Housing",House construction: ground plan,Rectangular,582
+EA079,"Community organization, Housing",House construction: ground plan,Quadrangular around interior,51
+EA079,"Community organization, Housing",House construction: ground plan,Missing data,94
+EA080,"Community organization, Housing",House construction: floor level,Subterranean,86
+EA080,"Community organization, Housing",House construction: floor level,Floor level with ground,941
+EA080,"Community organization, Housing",House construction: floor level,Elevated slightly,73
+EA080,"Community organization, Housing",House construction: floor level,Raised substantially,79
+EA080,"Community organization, Housing",House construction: floor level,Missing data,112
+EA081,"Community organization, Housing, Ecology",House construction: wall material,"Stone, stucco or brick",61
+EA081,"Community organization, Housing, Ecology",House construction: wall material,"Plaster, clay or similar",143
+EA081,"Community organization, Housing, Ecology",House construction: wall material,"Wood, incl. bamboo",194
+EA081,"Community organization, Housing, Ecology",House construction: wall material,Bark,19
+EA081,"Community organization, Housing, Ecology",House construction: wall material,Hides or skins,10
+EA081,"Community organization, Housing, Ecology",House construction: wall material,Fabric,25
+EA081,"Community organization, Housing, Ecology",House construction: wall material,Mats,86
+EA081,"Community organization, Housing, Ecology",House construction: wall material,"Grass, leaves or thatch",50
+EA081,"Community organization, Housing, Ecology",House construction: wall material,"Adobe, clay or brick",185
+EA081,"Community organization, Housing, Ecology",House construction: wall material,Open walls,17
+EA081,"Community organization, Housing, Ecology",House construction: wall material,Walls not diff. from roof,292
+EA081,"Community organization, Housing, Ecology",House construction: wall material,Missing data,209
+EA082,"Community organization, Housing",House construction: shape of roof,Rounded or semi-cylindrical,38
+EA082,"Community organization, Housing",House construction: shape of roof,Hemispherical,103
+EA082,"Community organization, Housing",House construction: shape of roof,Beehive shaped,58
+EA082,"Community organization, Housing",House construction: shape of roof,Conical,353
+EA082,"Community organization, Housing",House construction: shape of roof,Semi-hemispherical,8
+EA082,"Community organization, Housing",House construction: shape of roof,One slope,15
+EA082,"Community organization, Housing",House construction: shape of roof,Flat,95
+EA082,"Community organization, Housing",House construction: shape of roof,Two slopes,377
+EA082,"Community organization, Housing",House construction: shape of roof,Four slopes,88
+EA082,"Community organization, Housing",House construction: shape of roof,Missing data,156
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Stone or slate,3
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,"Plaster, clay or similar",12
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,"Wood, incl. bamboo",59
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Bark,39
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Hides or skins,46
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Fabric,24
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Mats,44
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,"Grass, leaves or thatch",780
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Earth or turf,127
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Ice or snow,7
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Tile or fired brick,19
+EA083,"Community organization, Housing, Ecology",House construction: roofing materials,Missing data,131
+EA084,"Community organization, Housing",House construction (secondary house type): ground plan,Semicircular,7
+EA084,"Community organization, Housing",House construction (secondary house type): ground plan,Circular,145
+EA084,"Community organization, Housing",House construction (secondary house type): ground plan,Elliptical,13
+EA084,"Community organization, Housing",House construction (secondary house type): ground plan,Polygonal,1
+EA084,"Community organization, Housing",House construction (secondary house type): ground plan,Rectangular,178
+EA084,"Community organization, Housing",House construction (secondary house type): ground plan,Quadrangular around interior,9
+EA084,"Community organization, Housing",House construction (secondary house type): ground plan,Missing data,938
+EA085,"Community organization, Housing",House construction (secondary house type): floor level,Subterranean,25
+EA085,"Community organization, Housing",House construction (secondary house type): floor level,Floor level with ground,284
+EA085,"Community organization, Housing",House construction (secondary house type): floor level,Elevated slightly,21
+EA085,"Community organization, Housing",House construction (secondary house type): floor level,Raised substantially,21
+EA085,"Community organization, Housing",House construction (secondary house type): floor level,Missing data,940
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,"Stone, stucco or brick",21
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,"Plaster, clay or similar",35
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,"Wood, incl. bamboo",38
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,Bark,10
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,Hides or skins,3
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,Fabric,4
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,Mats,18
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,"Grass, leaves or thatch",21
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,"Adobe, clay or brick",46
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,Open walls,7
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,Walls not diff. from roof,124
+EA086,"Community organization, Housing, Ecology",House construction (secondary house type): wall material,Missing data,964
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Rounded or semi-cylindrical,1
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Hemispherical,29
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Beehive shaped,10
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Conical,106
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Semi-hemispherical,8
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,One slope,8
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Flat,40
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Two slopes,101
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Four slopes,29
+EA087,"Community organization, Housing",House construction (secondary house type): shape of roof,Missing data,959
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Stone or slate,1
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,"Plaster, clay or similar",1
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,"Wood, incl. bamboo",15
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Bark,33
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Hides or skins,28
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Fabric,4
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Mats,33
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,"Grass, leaves or thatch",185
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Earth or turf,37
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Tile or fired brick,9
+EA088,"Community organization, Housing, Ecology",House construction (secondary house type): roofing materials,Missing data,945
+EA090,"Politics, Leadership, Economy",Political integration,"Absence, even locally",23
+EA090,"Politics, Leadership, Economy",Political integration,Autonomous communities,131
+EA090,"Politics, Leadership, Economy",Political integration,Peace groups among communities,9
+EA090,"Politics, Leadership, Economy",Political integration,Minimal states,79
+EA090,"Politics, Leadership, Economy",Political integration,Little states,28
+EA090,"Politics, Leadership, Economy",Political integration,States,42
+EA090,"Politics, Leadership, Economy",Political integration,Dependent societies,23
+EA090,"Politics, Leadership, Economy",Political integration,Missing data,956
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Patrilineal, son",67
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Patrilineal, younger brother",9
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Patrilineal, other/unspecified",61
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Matrilineal, sister's son",8
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Matrilineal, yonger brother",8
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Matrilineal, other/unspecified",14
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Nonhered, appointed by auth.",11
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Nonhered, election",26
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Nonhered, informal",41
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),"Nonhered, council",19
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),Absence of political auth.,30
+EA094,"Politics, Leadership",Political succession: version from Murdock (1957),Missing data,997
+EA112,Ritual,Trance states,"Trance, no possession",135
+EA112,Ritual,Trance states,Possession,45
+EA112,Ritual,Trance states,T due to P only; P causes T only,67
+EA112,Ritual,Trance states,"Two T states, one due to P; P expl. T and others",93
+EA112,Ritual,Trance states,"T and P,  but T not due to P",79
+EA112,Ritual,Trance states,T due to P only; P explains T and others,85
+EA112,Ritual,Trance states,"Two T states, one due to P; P explains T only",36
+EA112,Ritual,Trance states,No trance or possession,118
+EA112,Ritual,Trance states,Missing data,633
+EA113,"Ritual, Politics",Societal rigidity,Rigid,13
+EA113,"Ritual, Politics",Societal rigidity,Flexible,19
+EA113,"Ritual, Politics",Societal rigidity,Missing data,1259
+EA201,"Marriage, Kinship",Marital residence with kin: change after first years,Different,245
+EA201,"Marriage, Kinship",Marital residence with kin: change after first years,Same,1022
+EA201,"Marriage, Kinship",Marital residence with kin: change after first years,Missing data,24
