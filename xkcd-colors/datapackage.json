@@ -126,8 +126,8 @@
   "views": [
     {
       "name": "colour-wheel",
-      "title": "949 colours that people have a name for, laid out by hue and lightness",
-      "description": "Each dot is a colour from the survey, drawn in that colour. Hue runs from red through green and blue back to red, and lighter colours are higher up. They crowd together in the oranges, yellows and browns.",
+      "title": "The colours people have names for crowd into the oranges, yellows and browns",
+      "description": "Each dot is one of the 949 colours from the survey, drawn in that colour. Hue runs from red through green and blue back to red, and lighter colours are higher up..",
       "resourceName": "colors",
       "specType": "plot",
       "spec": {

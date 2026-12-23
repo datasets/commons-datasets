@@ -172,7 +172,6 @@
       "spec": {
         "height": 400,
         "marginLeft": 60,
-        "marginRight": 130,
         "x": {
           "label": null,
           "tickFormat": "d"
@@ -239,9 +238,9 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 8,
+            "dx": -8,
             "dy": 0,
-            "textAnchor": "start"
+            "textAnchor": "end"
           },
           {
             "type": "text",
@@ -255,25 +254,25 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 8,
-            "dy": -8,
-            "textAnchor": "start"
+            "dx": -8,
+            "dy": -10,
+            "textAnchor": "end"
           },
           {
             "type": "text",
             "staticData": [
               {
-                "year": 2025,
-                "v": 298.5,
+                "year": 2010,
+                "v": 150,
                 "label": "China: 300"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 8,
-            "dy": 8,
-            "textAnchor": "start"
+            "dx": -4,
+            "dy": -4,
+            "textAnchor": "end"
           },
           {
             "type": "text",
@@ -287,9 +286,9 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": 8,
-            "dy": 0,
-            "textAnchor": "start"
+            "dx": -8,
+            "dy": -8,
+            "textAnchor": "end"
           }
         ]
       }
