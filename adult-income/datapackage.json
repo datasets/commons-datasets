@@ -1,0 +1,222 @@
+{
+  "name": "adult-income",
+  "title": "Adult income: who made over $50,000 in a 1994 survey",
+  "description": "A classic for learning machine learning: 48,842 people from an American census survey, with age, schooling, job and whether their income was over $50,000 a year. 41% made that much with a bachelor's degree, 16% with only high school.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/2/adult",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Becker and Kohavi (1996), Adult, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/2/adult"
+    }
+  ],
+  "keywords": [
+    "adult dataset",
+    "census income dataset",
+    "UCI adult",
+    "income prediction data",
+    "machine learning practice data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+      "path": "data/adults.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "income-by-education",
+      "title": "Income by education",
+      "path": "data/income-by-education.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "People and the share with an income over $50,000, by highest schooling.",
+      "schema": {
+        "fields": [
+          {
+            "name": "education",
+            "type": "string",
+            "description": "Highest schooling"
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People in the data"
+          },
+          {
+            "name": "over_50k",
+            "type": "integer",
+            "description": "Those with an income over $50,000"
+          },
+          {
+            "name": "percent_over_50k",
+            "type": "integer",
+            "description": "Percent with an income over $50,000"
+          }
+        ],
+        "primaryKey": "education"
+      }
+    },
+    {
+      "name": "adults",
+      "title": "Every person",
+      "path": "data/adults.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 48,842 people, training and test parts together. Words are those of the survey.",
+      "schema": {
+        "fields": [
+          {
+            "name": "part",
+            "type": "string",
+            "description": "train or test, the split made by the authors"
+          },
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age; the highest are grouped as 90"
+          },
+          {
+            "name": "employer",
+            "type": "string",
+            "description": "Kind of employer; blank where unknown"
+          },
+          {
+            "name": "weight",
+            "type": "integer",
+            "description": "Survey weight. Divide by 100 for roughly how many Americans this person stands for"
+          },
+          {
+            "name": "education",
+            "type": "string",
+            "description": "Highest schooling"
+          },
+          {
+            "name": "years_of_education",
+            "type": "integer",
+            "description": "Schooling as a number from 1 to 16; it is a rank and not exact years"
+          },
+          {
+            "name": "marital_status",
+            "type": "string",
+            "description": "Marital status"
+          },
+          {
+            "name": "occupation",
+            "type": "string",
+            "description": "Kind of job; blank where unknown"
+          },
+          {
+            "name": "relationship",
+            "type": "string",
+            "description": "Place in the household"
+          },
+          {
+            "name": "race",
+            "type": "string",
+            "description": "Race, in the words of the survey"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Male or Female"
+          },
+          {
+            "name": "capital_gain",
+            "type": "integer",
+            "description": "Gains from investments, in dollars; 99,999 is a cap"
+          },
+          {
+            "name": "capital_loss",
+            "type": "integer",
+            "description": "Losses from investments, in dollars"
+          },
+          {
+            "name": "hours_per_week",
+            "type": "integer",
+            "description": "Hours worked a week"
+          },
+          {
+            "name": "native_country",
+            "type": "string",
+            "description": "Country of birth; blank where unknown"
+          },
+          {
+            "name": "over_50k",
+            "type": "boolean",
+            "description": "Whether the person had an income over $50,000 a year"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-education",
+      "title": "41% of American workers with a bachelor's degree had an income over $50,000 in 1993, against 16% with only high school",
+      "description": "Share of the people in this survey sample with an income over $50,000, by highest schooling. That was worth roughly $115,000 in today's money.",
+      "resourceName": "income-by-education",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 190,
+        "x": {
+          "label": "Percent with an income over $50,000",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            82
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Below 9th grade",
+            "9th to 12th grade, no diploma",
+            "High school diploma",
+            "Some college",
+            "Associate degree",
+            "Bachelor's degree",
+            "Master's degree",
+            "Doctorate",
+            "Professional degree"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_over_50k",
+            "y": "education",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "percent_over_50k",
+            "y": "education",
+            "text": "percent_over_50k",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

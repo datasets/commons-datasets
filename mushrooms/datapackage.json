@@ -1,0 +1,262 @@
+{
+  "name": "mushrooms",
+  "title": "Mushrooms: 8,124 samples, edible or poisonous",
+  "description": "A classic for learning machine learning: 8,124 made-up samples of 23 kinds of mushroom, with cap, gills, stalk and smell, and whether you can eat them. Six of the eight smells always mean poisonous. Most samples with no smell are edible.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/73/mushroom",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mushroom (1981), UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/73/mushroom"
+    }
+  ],
+  "keywords": [
+    "mushroom dataset",
+    "UCI mushroom",
+    "edible or poisonous mushrooms",
+    "classification dataset",
+    "machine learning practice data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/73/mushroom.zip",
+      "path": "data/mushrooms.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "poisonous-by-smell",
+      "title": "Poisonous by smell",
+      "path": "data/poisonous-by-smell.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Samples with each smell, and how many are poisonous.",
+      "schema": {
+        "fields": [
+          {
+            "name": "smell",
+            "type": "string",
+            "description": "Smell"
+          },
+          {
+            "name": "samples",
+            "type": "integer",
+            "description": "Samples"
+          },
+          {
+            "name": "edible",
+            "type": "integer",
+            "description": "Edible samples"
+          },
+          {
+            "name": "poisonous",
+            "type": "integer",
+            "description": "Poisonous samples"
+          },
+          {
+            "name": "percent_poisonous",
+            "type": "integer",
+            "description": "Percent poisonous"
+          }
+        ],
+        "primaryKey": "smell"
+      }
+    },
+    {
+      "name": "samples",
+      "title": "Every sample",
+      "path": "data/mushrooms.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 8,124 samples with their 22 features, written out in words.",
+      "schema": {
+        "fields": [
+          {
+            "name": "edible",
+            "type": "boolean",
+            "description": "Whether it can be eaten; false covers poisonous, unknown and not recommended"
+          },
+          {
+            "name": "cap_shape",
+            "type": "string",
+            "description": "Cap shape"
+          },
+          {
+            "name": "cap_surface",
+            "type": "string",
+            "description": "Cap surface"
+          },
+          {
+            "name": "cap_color",
+            "type": "string",
+            "description": "Cap colour"
+          },
+          {
+            "name": "bruises",
+            "type": "boolean",
+            "description": "Whether it bruises"
+          },
+          {
+            "name": "odor",
+            "type": "string",
+            "description": "Smell"
+          },
+          {
+            "name": "gill_attachment",
+            "type": "string",
+            "description": "Gill attachment"
+          },
+          {
+            "name": "gill_spacing",
+            "type": "string",
+            "description": "Gill spacing"
+          },
+          {
+            "name": "gill_size",
+            "type": "string",
+            "description": "Gill size"
+          },
+          {
+            "name": "gill_color",
+            "type": "string",
+            "description": "Gill colour"
+          },
+          {
+            "name": "stalk_shape",
+            "type": "string",
+            "description": "Stalk shape"
+          },
+          {
+            "name": "stalk_root",
+            "type": "string",
+            "description": "Shape of the root; blank where not given"
+          },
+          {
+            "name": "stalk_surface_above_ring",
+            "type": "string",
+            "description": "Stalk surface above ring"
+          },
+          {
+            "name": "stalk_surface_below_ring",
+            "type": "string",
+            "description": "Stalk surface below ring"
+          },
+          {
+            "name": "stalk_color_above_ring",
+            "type": "string",
+            "description": "Stalk colour above ring"
+          },
+          {
+            "name": "stalk_color_below_ring",
+            "type": "string",
+            "description": "Stalk colour below ring"
+          },
+          {
+            "name": "veil_type",
+            "type": "string",
+            "description": "Veil type"
+          },
+          {
+            "name": "veil_color",
+            "type": "string",
+            "description": "Veil colour"
+          },
+          {
+            "name": "ring_number",
+            "type": "string",
+            "description": "Ring number"
+          },
+          {
+            "name": "ring_type",
+            "type": "string",
+            "description": "Ring type"
+          },
+          {
+            "name": "spore_print_color",
+            "type": "string",
+            "description": "Colour of the spores"
+          },
+          {
+            "name": "population",
+            "type": "string",
+            "description": "How they grow together"
+          },
+          {
+            "name": "habitat",
+            "type": "string",
+            "description": "Where it grows"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-smell",
+      "title": "Six of the eight smells always mean poisonous, and 3% of samples with no smell are poisonous too",
+      "description": "Percent of samples that are poisonous, by smell. These are made-up samples of 23 kinds, for learning only. Never use them to decide whether to eat a mushroom.",
+      "resourceName": "poisonous-by-smell",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 90,
+        "x": {
+          "label": "Percent poisonous",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            110
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Foul",
+            "Fishy",
+            "Spicy",
+            "Pungent",
+            "Creosote",
+            "Musty",
+            "No smell",
+            "Almond",
+            "Anise"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_poisonous",
+            "y": "smell",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "percent_poisonous",
+            "y": "smell",
+            "text": "percent_poisonous",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

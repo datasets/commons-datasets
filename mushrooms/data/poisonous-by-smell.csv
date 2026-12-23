@@ -1,0 +1,10 @@
+smell,samples,edible,poisonous,percent_poisonous
+Foul,2160,0,2160,100
+Fishy,576,0,576,100
+Spicy,576,0,576,100
+Pungent,256,0,256,100
+Creosote,192,0,192,100
+Musty,36,0,36,100
+No smell,3528,3408,120,3
+Almond,400,400,0,0
+Anise,400,400,0,0

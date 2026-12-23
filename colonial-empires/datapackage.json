@@ -1,0 +1,277 @@
+{
+  "name": "colonial-empires",
+  "title": "European colonies: which empire ruled which country, 1462 to 1984",
+  "description": "The years that 127 of today's countries were colonies, and which of eight European empires ruled them. In 1914 it was 94 countries, 54 of them wholly or partly under Britain.",
+  "image": "screenshot.png",
+  "homepage": "https://ourworldindata.org/grapher/number-of-european-overseas-colonies",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Becker (2023), Colonial Dates Dataset (COLDAT) 3.0",
+      "path": "https://doi.org/10.7910/DVN/T9SDEW"
+    },
+    {
+      "title": "Our World in Data, Number of European overseas colonies",
+      "path": "https://ourworldindata.org/grapher/number-of-european-overseas-colonies"
+    }
+  ],
+  "keywords": [
+    "colonialism dataset",
+    "COLDAT",
+    "European colonies by year",
+    "British Empire data",
+    "decolonisation dates",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://ourworldindata.org/grapher/european-overseas-colonies-and-their-colonizers.csv",
+      "path": "data/colonial-periods.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "colonies-by-year",
+      "title": "Colonies by year",
+      "path": "data/colonies-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many of today's countries each empire ruled each year, in whole or in part.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "belgium",
+            "type": "integer",
+            "description": "Countries under Belgium"
+          },
+          {
+            "name": "france",
+            "type": "integer",
+            "description": "Countries under France"
+          },
+          {
+            "name": "germany",
+            "type": "integer",
+            "description": "Countries under Germany"
+          },
+          {
+            "name": "italy",
+            "type": "integer",
+            "description": "Countries under Italy"
+          },
+          {
+            "name": "netherlands",
+            "type": "integer",
+            "description": "Countries under the Netherlands"
+          },
+          {
+            "name": "portugal",
+            "type": "integer",
+            "description": "Countries under Portugal"
+          },
+          {
+            "name": "spain",
+            "type": "integer",
+            "description": "Countries under Spain"
+          },
+          {
+            "name": "united_kingdom",
+            "type": "integer",
+            "description": "Countries under Britain"
+          },
+          {
+            "name": "countries_colonised",
+            "type": "integer",
+            "description": "Countries under any of the eight, each counted once"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "colonial-periods",
+      "title": "Every colonial period",
+      "path": "data/colonial-periods.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Each stretch of years in which a country was under the same empire.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Today's country"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter country code"
+          },
+          {
+            "name": "empire",
+            "type": "string",
+            "description": "Empire, or \"More than one\" where two or more ruled at the same time"
+          },
+          {
+            "name": "from_year",
+            "type": "integer",
+            "description": "First year"
+          },
+          {
+            "name": "to_year",
+            "type": "integer",
+            "description": "Last year"
+          },
+          {
+            "name": "years",
+            "type": "integer",
+            "description": "Number of years"
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "from_year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "empires",
+      "title": "In 1914 European empires ruled 94 of today's countries, 54 of them wholly or partly under Britain",
+      "description": "How many of today's countries were colonies each year. The grey area is all eight empires together, and the lines are the three largest. Spain lost most of its colonies in the Americas in the 1810s and 1820s. Most others became independent between 1945 and 1980.",
+      "resourceName": "colonies-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Today's countries under colonial rule",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            105
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "countries_colonised",
+            "fill": "#111827",
+            "fillOpacity": 0.1,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "spain",
+            "stroke": "#E17C05"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "france",
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "united_kingdom",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1914,
+                "countries_colonised": 94,
+                "label": "94 in all"
+              }
+            ],
+            "x": "year",
+            "y": "countries_colonised",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1700,
+                "spain": 22,
+                "label": "Spain"
+              }
+            ],
+            "x": "year",
+            "y": "spain",
+            "text": "label",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1880,
+                "united_kingdom": 28,
+                "label": "Britain"
+              }
+            ],
+            "x": "year",
+            "y": "united_kingdom",
+            "text": "label",
+            "dx": -12,
+            "dy": -6,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1938,
+                "france": 26,
+                "label": "France"
+              }
+            ],
+            "x": "year",
+            "y": "france",
+            "text": "label",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

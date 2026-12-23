@@ -1,0 +1,339 @@
+{
+  "name": "student-performance",
+  "title": "Student performance: grades and home lives of Portuguese pupils",
+  "description": "Grades of pupils at two Portuguese secondary schools, with what they said about family, study, free time and drinking. Those who drank most at weekends averaged 10.6 out of 20 in Portuguese, those who drank least 12.4.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/320/student+performance",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cortez (2008), Student Performance, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/320/student+performance"
+    }
+  ],
+  "keywords": [
+    "student performance dataset",
+    "UCI student performance",
+    "student grades data",
+    "education data Portugal",
+    "student alcohol consumption data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/320/student+performance.zip",
+      "path": "data/pupils.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "grade-by-weekend-drinking",
+      "title": "Grade by weekend drinking",
+      "path": "data/grade-by-weekend-drinking.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average final grade in Portuguese by how much pupils said they drank at weekends.",
+      "schema": {
+        "fields": [
+          {
+            "name": "how_much",
+            "type": "string",
+            "description": "How much the pupil said they drank at weekends, from 1 to 5"
+          },
+          {
+            "name": "pupils",
+            "type": "integer",
+            "description": "Pupils"
+          },
+          {
+            "name": "average_final_grade",
+            "type": "number",
+            "description": "Average final grade, out of 20"
+          }
+        ],
+        "primaryKey": "how_much"
+      }
+    },
+    {
+      "name": "grade-by-past-failures",
+      "title": "Grade by past failures",
+      "path": "data/grade-by-past-failures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average final grade by the number of classes failed before.",
+      "schema": {
+        "fields": [
+          {
+            "name": "subject",
+            "type": "string",
+            "description": "Portuguese or maths"
+          },
+          {
+            "name": "past_failures",
+            "type": "integer",
+            "description": "Classes failed before; 3 most likely means 3 or more"
+          },
+          {
+            "name": "pupils",
+            "type": "integer",
+            "description": "Pupils"
+          },
+          {
+            "name": "average_final_grade",
+            "type": "number",
+            "description": "Average final grade, out of 20"
+          }
+        ],
+        "primaryKey": [
+          "subject",
+          "past_failures"
+        ]
+      }
+    },
+    {
+      "name": "pupils",
+      "title": "Every pupil",
+      "path": "data/pupils.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "649 pupils in Portuguese and 395 in maths, in one table. Most of those in maths are in both.",
+      "schema": {
+        "fields": [
+          {
+            "name": "subject",
+            "type": "string",
+            "description": "Portuguese or maths"
+          },
+          {
+            "name": "school",
+            "type": "string",
+            "description": "School"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "female or male"
+          },
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age"
+          },
+          {
+            "name": "home_area",
+            "type": "string",
+            "description": "town or country"
+          },
+          {
+            "name": "family_size",
+            "type": "string",
+            "description": "up to 3 or more than 3"
+          },
+          {
+            "name": "parents_together",
+            "type": "boolean",
+            "description": "Whether the parents live together"
+          },
+          {
+            "name": "mother_education",
+            "type": "integer",
+            "description": "Mother's education: 0 none, 1 primary, 2 up to 9th grade, 3 secondary, 4 higher"
+          },
+          {
+            "name": "father_education",
+            "type": "integer",
+            "description": "Father's education, on the same scale"
+          },
+          {
+            "name": "mother_job",
+            "type": "string",
+            "description": "Mother's job"
+          },
+          {
+            "name": "father_job",
+            "type": "string",
+            "description": "Father's job"
+          },
+          {
+            "name": "why_this_school",
+            "type": "string",
+            "description": "Main reason for choosing the school"
+          },
+          {
+            "name": "guardian",
+            "type": "string",
+            "description": "Guardian"
+          },
+          {
+            "name": "travel_time",
+            "type": "integer",
+            "description": "Time to school: 1 under 15 minutes, 2 up to 30, 3 up to an hour, 4 more"
+          },
+          {
+            "name": "study_time",
+            "type": "integer",
+            "description": "Study a week: 1 under 2 hours, 2 up to 5, 3 up to 10, 4 more"
+          },
+          {
+            "name": "past_failures",
+            "type": "integer",
+            "description": "Classes failed before; 3 most likely means 3 or more"
+          },
+          {
+            "name": "school_support",
+            "type": "boolean",
+            "description": "Extra support from the school"
+          },
+          {
+            "name": "family_support",
+            "type": "boolean",
+            "description": "Help from the family"
+          },
+          {
+            "name": "paid_classes",
+            "type": "boolean",
+            "description": "Paid extra classes in the subject"
+          },
+          {
+            "name": "activities",
+            "type": "boolean",
+            "description": "Activities outside class"
+          },
+          {
+            "name": "nursery",
+            "type": "boolean",
+            "description": "Went to nursery school"
+          },
+          {
+            "name": "wants_university",
+            "type": "boolean",
+            "description": "Wants to go on to higher education"
+          },
+          {
+            "name": "internet_at_home",
+            "type": "boolean",
+            "description": "Internet at home"
+          },
+          {
+            "name": "in_a_relationship",
+            "type": "boolean",
+            "description": "In a relationship"
+          },
+          {
+            "name": "family_relations",
+            "type": "integer",
+            "description": "Family relations, from 1 very bad to 5 excellent"
+          },
+          {
+            "name": "free_time",
+            "type": "integer",
+            "description": "Free time, from 1 very low to 5 very high"
+          },
+          {
+            "name": "going_out",
+            "type": "integer",
+            "description": "Going out with friends, from 1 very low to 5 very high"
+          },
+          {
+            "name": "weekday_drinking",
+            "type": "integer",
+            "description": "Drinking on weekdays, from 1 very low to 5 very high"
+          },
+          {
+            "name": "weekend_drinking",
+            "type": "integer",
+            "description": "Drinking at weekends, from 1 very low to 5 very high"
+          },
+          {
+            "name": "health",
+            "type": "integer",
+            "description": "Health, from 1 very bad to 5 very good"
+          },
+          {
+            "name": "absences",
+            "type": "integer",
+            "description": "Times absent"
+          },
+          {
+            "name": "grade_1",
+            "type": "integer",
+            "description": "Grade in the first period, out of 20"
+          },
+          {
+            "name": "grade_2",
+            "type": "integer",
+            "description": "Grade in the second period, out of 20"
+          },
+          {
+            "name": "final_grade",
+            "type": "integer",
+            "description": "Final grade, out of 20"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "drinking",
+      "title": "Pupils who drank most at weekends averaged 10.6 out of 20 in Portuguese, against 12.4 for those who drank least",
+      "description": "Average final grade of 649 pupils at two schools, by how much they said they drank at weekends. This does not show that drink lowers grades: 38 of the 45 heaviest drinkers were boys, and the seven girls did better than average.",
+      "resourceName": "grade-by-weekend-drinking",
+      "specType": "plot",
+      "spec": {
+        "height": 300,
+        "marginLeft": 100,
+        "x": {
+          "label": "Average final grade (out of 20)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            20
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "1 (very low)",
+            "2 (low)",
+            "3 (middle)",
+            "4 (high)",
+            "5 (very high)"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "average_final_grade",
+            "y": "how_much",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "average_final_grade",
+            "y": "how_much",
+            "text": "average_final_grade",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
