@@ -1,0 +1,332 @@
+{
+  "name": "stack-overflow-survey",
+  "title": "Stack Overflow survey: what programmers use, 2018 to 2026",
+  "description": "Eight in ten programmers in the Stack Overflow survey used AI tools in 2026, up from four in ten in 2023. Python went from 39% to 59% since 2018. Use of each programming language and of AI tools, by year.",
+  "image": "screenshot.png",
+  "homepage": "https://survey.stackoverflow.co/",
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License 1.0",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stack Overflow, Annual Developer Survey",
+      "path": "https://survey.stackoverflow.co/"
+    },
+    {
+      "title": "The answers of every year on GitHub",
+      "path": "https://github.com/StackExchange/Survey"
+    }
+  ],
+  "keywords": [
+    "Stack Overflow Developer Survey",
+    "most used programming languages",
+    "AI use by developers",
+    "programming language popularity",
+    "developer survey data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/StackExchange/Survey/tree/main/packages/archive",
+      "path": "data/languages.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "ai-use",
+      "title": "Use of AI tools",
+      "path": "data/ai-use.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "People who use AI tools in their work, by year.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the survey"
+          },
+          {
+            "name": "people_asked",
+            "type": "integer",
+            "description": "People who answered the question"
+          },
+          {
+            "name": "use_ai",
+            "type": "integer",
+            "description": "Those who use AI tools"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent who use AI tools"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "languages",
+      "title": "Use of each language",
+      "path": "data/languages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "People who used each language in the past year, by year.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the survey"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language, nearly always as the survey names it that year"
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People who used it"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of those who answered on languages"
+          },
+          {
+            "name": "year_start",
+            "type": "date",
+            "description": "First day of the year, for charts"
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "language"
+        ]
+      }
+    },
+    {
+      "name": "people",
+      "title": "People in the survey",
+      "path": "data/people.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Size of the survey by year.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the survey"
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People in the file"
+          },
+          {
+            "name": "answered_on_languages",
+            "type": "integer",
+            "description": "People who named at least one language they used"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "languages",
+      "title": "Python went from 39% of programmers in 2018 to 59% in 2026, and TypeScript from 17% to 44%",
+      "description": "Percent of people in the survey who used the language in the past year, of those who named at least one.",
+      "resourceName": "languages",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "dateFields": [
+          "year_start"
+        ],
+        "x": {
+          "label": null,
+          "tickFormat": "%Y"
+        },
+        "y": {
+          "grid": true,
+          "label": "Percent who used it",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            76
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year_start",
+            "y": "percent",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "language",
+              "eq": "JavaScript"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year_start",
+            "y": "percent",
+            "stroke": "#E17C05",
+            "filter": {
+              "field": "language",
+              "eq": "Python"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year_start",
+            "y": "percent",
+            "stroke": "#111827",
+            "filter": {
+              "field": "language",
+              "eq": "TypeScript"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year_start",
+            "y": "percent",
+            "stroke": "#b6bcc6",
+            "filter": {
+              "field": "language",
+              "eq": "Java"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year_start": "2022-01-01",
+                "percent": 65.4,
+                "label": "JavaScript"
+              }
+            ],
+            "x": "year_start",
+            "y": "percent",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year_start": "2021-01-01",
+                "percent": 48.3,
+                "label": "Python"
+              }
+            ],
+            "x": "year_start",
+            "y": "percent",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year_start": "2024-01-01",
+                "percent": 38.7,
+                "label": "TypeScript"
+              }
+            ],
+            "x": "year_start",
+            "y": "percent",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year_start": "2019-01-01",
+                "percent": 41,
+                "label": "Java"
+              }
+            ],
+            "x": "year_start",
+            "y": "percent",
+            "text": "label",
+            "dx": 0,
+            "dy": 16,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai",
+      "title": "Eight in ten programmers used AI tools in 2026, up from four in ten in 2023",
+      "description": "Percent of those who answered who use AI tools in their work. People in the survey only. The question changed in 2025 and again in 2026.",
+      "resourceName": "ai-use",
+      "specType": "plot",
+      "spec": {
+        "height": 220,
+        "marginLeft": 60,
+        "x": {
+          "label": "Percent who use AI tools",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            95
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            2023,
+            2024,
+            2025,
+            2026
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent",
+            "y": "year",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "percent",
+            "y": "year",
+            "text": "percent",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

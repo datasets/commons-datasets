@@ -1,0 +1,210 @@
+{
+  "name": "oscar-nominations",
+  "title": "Oscar nominations: every film and person since 1927",
+  "description": "All 12,000 Oscar nominations and awards since the first ones, for films of 1927 to 2025. Three films have won 11: Ben-Hur, Titanic and the last Lord of the Rings. Sinners has the most nominations, with 16.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/DLu/oscar_data",
+  "licenses": [
+    {
+      "name": "BSD-2-Clause",
+      "title": "BSD 2-Clause",
+      "path": "LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "David V. Lu, oscar_data",
+      "path": "https://github.com/DLu/oscar_data"
+    },
+    {
+      "title": "Academy of Motion Picture Arts and Sciences, Academy Awards Database",
+      "path": "https://awardsdatabase.oscars.org/"
+    }
+  ],
+  "keywords": [
+    "Oscar nominations dataset",
+    "Academy Awards data",
+    "Oscar winners list",
+    "most Oscars won by a film",
+    "film awards data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/DLu/oscar_data/main/oscars.csv",
+      "path": "data/nominations.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "films",
+      "title": "Nominations and wins by film",
+      "path": "data/films.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Nominations and wins of each film, most wins first. Honorary and technical awards are left out. A nomination for several films counts for each.",
+      "schema": {
+        "fields": [
+          {
+            "name": "film",
+            "type": "string",
+            "description": "Film"
+          },
+          {
+            "name": "film_year",
+            "type": "string",
+            "description": "Year of the awards it was first nominated for"
+          },
+          {
+            "name": "nominations",
+            "type": "integer",
+            "description": "Nominations, wins included"
+          },
+          {
+            "name": "wins",
+            "type": "integer",
+            "description": "Oscars won"
+          },
+          {
+            "name": "film_imdb_id",
+            "type": "string",
+            "description": "Number of the film at IMDb"
+          }
+        ],
+        "primaryKey": "film_imdb_id"
+      }
+    },
+    {
+      "name": "nominations",
+      "title": "Every nomination",
+      "path": "data/nominations.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every nomination and award, honorary and technical ones included.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ceremony",
+            "type": "integer",
+            "description": "Number of the ceremony, 1 to 98"
+          },
+          {
+            "name": "film_year",
+            "type": "string",
+            "description": "Year of the films honoured"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group of awards, such as Acting or Music"
+          },
+          {
+            "name": "award",
+            "type": "string",
+            "description": "Name of the award, the same over the years"
+          },
+          {
+            "name": "award_name_then",
+            "type": "string",
+            "description": "Name of the award that year"
+          },
+          {
+            "name": "film",
+            "type": "string",
+            "description": "Film; a semicolon between several"
+          },
+          {
+            "name": "film_imdb_id",
+            "type": "string",
+            "description": "Number at IMDb"
+          },
+          {
+            "name": "nominee",
+            "type": "string",
+            "description": "Who was nominated, as the Academy wrote it"
+          },
+          {
+            "name": "people",
+            "type": "string",
+            "description": "Names alone; a semicolon between several"
+          },
+          {
+            "name": "people_imdb_id",
+            "type": "string",
+            "description": "Numbers at IMDb; a question mark where not known"
+          },
+          {
+            "name": "won",
+            "type": "boolean",
+            "description": "Whether it won"
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "Role or song"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Note from the Academy"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "films",
+      "title": "Three films have won 11 Oscars, and none has won more",
+      "description": "Films with 9 or more Oscars, honorary awards left out. Films of 1927 to 2025.",
+      "resourceName": "films",
+      "specType": "plot",
+      "spec": {
+        "height": 300,
+        "marginLeft": 290,
+        "x": {
+          "label": "Oscars won",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            12
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "wins",
+            "y": "film",
+            "fill": "#111827",
+            "sort": "wins"
+          },
+          {
+            "type": "text",
+            "x": "wins",
+            "y": "film",
+            "text": "wins",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "wins",
+          "gte": 9
+        }
+      }
+    }
+  ]
+}

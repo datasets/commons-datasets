@@ -1,0 +1,228 @@
+{
+  "name": "pisa-scores",
+  "title": "PISA scores: how 15-year-olds do in school, by country",
+  "description": "Finland's 15-year-olds scored 80 points lower in mathematics in 2025 than in 2006, and the OECD average fell by 27. Average PISA scores in mathematics, reading and science for 96 countries and places since 2000.",
+  "image": "screenshot.png",
+  "homepage": "https://ourworldindata.org/grapher/average-performance-of-15-year-olds-in-mathematics-reading-and-science",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OECD, Programme for International Student Assessment (PISA)",
+      "path": "https://www.oecd.org/en/about/programmes/pisa.html"
+    },
+    {
+      "title": "Our World in Data, which put the results of all years together",
+      "path": "https://ourworldindata.org/grapher/average-performance-of-15-year-olds-in-mathematics-reading-and-science"
+    }
+  ],
+  "keywords": [
+    "PISA scores by country",
+    "PISA 2025 results",
+    "PISA dataset",
+    "education quality by country",
+    "maths scores by country",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://ourworldindata.org/grapher/average-performance-of-15-year-olds-in-mathematics-reading-and-science.csv?csvType=full",
+      "path": "data/scores.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "scores",
+      "title": "PISA scores",
+      "path": "data/scores.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average score by place and year. Averages of the OECD countries and of all places in the test are given too, the second only to 2022.",
+      "schema": {
+        "fields": [
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Country, part of a country, or average"
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Three-letter country code, OWID_KOS for Kosovo; blank for averages"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the test"
+          },
+          {
+            "name": "mathematics",
+            "type": "number",
+            "description": "Average score in mathematics"
+          },
+          {
+            "name": "reading",
+            "type": "number",
+            "description": "Average score in reading"
+          },
+          {
+            "name": "science",
+            "type": "number",
+            "description": "Average score in science"
+          }
+        ],
+        "primaryKey": [
+          "place",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "mathematics",
+      "title": "Finland's maths score has fallen by 80 points since 2006, and the OECD average by 27",
+      "description": "Average PISA score of 15-year-olds in mathematics, 2003 to 2025. The scale starts at 440, not zero. The OECD is a club of mostly rich countries.",
+      "resourceName": "scores",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Score in mathematics",
+          "tickFormat": "d",
+          "domain": [
+            440,
+            590
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "mathematics",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "place",
+              "eq": "Singapore"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "mathematics",
+            "stroke": "#b6bcc6",
+            "filter": {
+              "field": "place",
+              "eq": "Estonia"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "mathematics",
+            "stroke": "#111827",
+            "filter": {
+              "field": "place",
+              "eq": "OECD countries"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "mathematics",
+            "stroke": "#E17C05",
+            "filter": {
+              "field": "place",
+              "eq": "Finland"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2015,
+                "mathematics": 564.2,
+                "label": "Singapore"
+              }
+            ],
+            "x": "year",
+            "y": "mathematics",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2018,
+                "mathematics": 523.4,
+                "label": "Estonia"
+              }
+            ],
+            "x": "year",
+            "y": "mathematics",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2006,
+                "mathematics": 548.4,
+                "label": "Finland"
+              }
+            ],
+            "x": "year",
+            "y": "mathematics",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2009,
+                "mathematics": 491.7,
+                "label": "OECD average"
+              }
+            ],
+            "x": "year",
+            "y": "mathematics",
+            "text": "label",
+            "dx": 0,
+            "dy": 16,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

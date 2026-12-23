@@ -1,0 +1,5251 @@
+film,film_year,nominations,wins,film_imdb_id
+Titanic,1997,14,11,tt0120338
+Ben-Hur,1959,12,11,tt0052618
+The Lord of the Rings: The Return of the King,2003,11,11,tt0167260
+West Side Story,1961,11,10,tt0055614
+The English Patient,1996,12,9,tt0116209
+Gigi,1958,9,9,tt0051658
+The Last Emperor,1987,9,9,tt0093389
+From Here to Eternity,1953,13,8,tt0045793
+Gone with the Wind,1939,13,8,tt0031381
+My Fair Lady,1964,12,8,tt0058385
+On the Waterfront,1954,12,8,tt0047296
+Amadeus,1984,11,8,tt0086879
+Gandhi,1982,11,8,tt0083987
+Cabaret,1972,10,8,tt0068327
+Slumdog Millionaire,2008,10,8,tt1010048
+Oppenheimer,2023,13,7,tt15398776
+Shakespeare in Love,1998,13,7,tt0138097
+Dances With Wolves,1990,12,7,tt0099348
+Schindler's List,1993,12,7,tt0108052
+Everything Everywhere All at Once,2022,11,7,tt6710474
+Out of Africa,1985,11,7,tt0089755
+Going My Way,1944,10,7,tt0036872
+Gravity,2013,10,7,tt1454468
+Lawrence of Arabia,1962,10,7,tt0056172
+Patton,1970,10,7,tt0066206
+The Sting,1973,10,7,tt0070735
+The Best Years of Our Lives,1946,8,7,tt0036868
+The Bridge on the River Kwai,1957,8,7,tt0050212
+All about Eve,1950,14,6,tt0042192
+La La Land,2016,14,6,tt3783958
+Chicago,2002,13,6,tt0299658
+Forrest Gump,1994,13,6,tt0109830
+One Battle after Another,2025,13,6,tt30144839
+Mrs. Miniver,1942,12,6,tt0035093
+The Godfather Part II,1974,11,6,tt0071562
+Dune,2021,10,6,tt1160419
+Mad Max: Fury Road,2015,10,6,tt1392190
+Star Wars,1977,10,6,tt0076759
+A Place in the Sun,1951,9,6,tt0043924
+The Hurt Locker,2009,9,6,tt0887912
+A Man for All Seasons,1966,8,6,tt0060665
+An American in Paris,1951,8,6,tt0043278
+Mary Poppins,1964,13,5,tt0058331
+Who's Afraid of Virginia Woolf?,1966,13,5,tt0061184
+Gladiator,2000,12,5,tt0172495
+Hugo,2011,11,5,tt0970179
+Oliver!,1968,11,5,tt0063385
+Saving Private Ryan,1998,11,5,tt0120815
+Terms of Endearment,1983,11,5,tt0086425
+The Aviator,2004,11,5,tt0338751
+Braveheart,1995,10,5,tt0112573
+Doctor Zhivago,1965,10,5,tt0059113
+How Green Was My Valley,1941,10,5,tt0033729
+The Apartment,1960,10,5,tt0053604
+The Artist,2011,10,5,tt1655442
+The Sound of Music,1965,10,5,tt0059742
+Wilson,1944,10,5,tt0037465
+Kramer vs. Kramer,1979,9,5,tt0079417
+One Flew over the Cuckoo's Nest,1975,9,5,tt0073486
+The Deer Hunter,1978,9,5,tt0077416
+The King and I,1956,9,5,tt0049408
+American Beauty,1999,8,5,tt0169547
+Around the World in 80 Days,1956,8,5,tt0048960
+The French Connection,1971,8,5,tt0067116
+In the Heat of the Night,1967,7,5,tt0061811
+The Silence of the Lambs,1991,7,5,tt0102926
+Anora,2024,6,5,tt28607951
+The Bad and the Beautiful,1952,6,5,tt0044391
+It Happened One Night,1934,5,5,tt0025316
+Sinners,2025,16,4,tt31193180
+The Lord of the Rings: The Fellowship of the Ring,2001,13,4,tt0120737
+The Shape of Water,2017,13,4,tt5580390
+A Streetcar Named Desire,1951,12,4,tt0044081
+The King's Speech,2010,12,4,tt1504320
+The Song of Bernadette,1943,12,4,tt0036377
+Life of Pi,2012,11,4,tt0454876
+Poor Things,2023,11,4,tt14230458
+"Crouching Tiger, Hidden Dragon",2000,10,4,tt0190332
+Network,1976,10,4,tt0074958
+Sayonara,1957,10,4,tt0050933
+Tom Jones,1963,10,4,tt0057590
+All Quiet on the Western Front,2022,9,4,tt1016150
+All That Jazz,1979,9,4,tt0078754
+Birdman or (The Unexpected Virtue of Ignorance),2014,9,4,tt2562232
+Cleopatra,1963,9,4,tt0056937
+Driving Miss Daisy,1989,9,4,tt0097239
+E.T. The Extra-Terrestrial,1982,9,4,tt0083866
+The Grand Budapest Hotel,2014,9,4,tt2278388
+Unforgiven,1992,9,4,tt0105695
+A Beautiful Mind,2001,8,4,tt0268978
+All the President's Men,1976,8,4,tt0074119
+Inception,2010,8,4,tt1375666
+Marty,1955,8,4,tt0048356
+No Country for Old Men,2007,8,4,tt0477348
+Platoon,1986,8,4,tt0091763
+Raiders of the Lost Ark,1981,8,4,tt0082971
+Rain Man,1988,8,4,tt0095953
+The Heiress,1949,8,4,tt0041452
+The Right Stuff,1983,8,4,tt0086197
+Anthony Adverse,1936,7,4,tt0027300
+Barry Lyndon,1975,7,4,tt0072684
+Butch Cassidy and the Sundance Kid,1969,7,4,tt0064115
+Chariots of Fire,1981,7,4,tt0082158
+Hamlet,1948,7,4,tt0040416
+High Noon,1952,7,4,tt0044706
+Million Dollar Baby,2004,7,4,tt0405159
+The Lost Weekend,1945,7,4,tt0037884
+Fanny & Alexander,1983,6,4,tt0083922
+Ordinary People,1980,6,4,tt0081283
+Parasite,2019,6,4,tt6751668
+Spartacus,1960,6,4,tt0054331
+Terminator 2: Judgment Day,1991,6,4,tt0103064
+The Informer,1935,6,4,tt0026529
+Annie Hall,1977,5,4,tt0075686
+Bohemian Rhapsody,2018,5,4,tt1727824
+The Departed,2006,5,4,tt0407887
+Traffic,2000,5,4,tt0181865
+The Matrix,1999,4,4,tt0133093
+The Curious Case of Benjamin Button,2008,13,3,tt0421715
+Reds,1981,12,3,tt0082979
+The Revenant,2015,12,3,tt1663202
+Julia,1977,11,3,tt0076245
+Sunset Blvd.,1950,11,3,tt0043014
+The Godfather,1972,11,3,tt0068646
+1917,2019,10,3,tt8579674
+On Golden Pond,1981,10,3,tt0082846
+Rocky,1976,10,3,tt0075148
+Roma,2018,10,3,tt6155172
+Roman Holiday,1953,10,3,tt0046250
+The Brutalist,2024,10,3,tt8999762
+The Life of Emile Zola,1937,10,3,tt0029146
+12 Years a Slave,2013,9,3,tt2024544
+Avatar,2009,9,3,tt0499549
+Frankenstein,2025,9,3,tt1312221
+Howards End,1992,9,3,tt0104454
+A Room with a View,1986,8,3,tt0091867
+Brokeback Mountain,2005,8,3,tt0388795
+Casablanca,1943,8,3,tt0034583
+Coming Home,1978,8,3,tt0077362
+Dunkirk,2017,8,3,tt5013056
+Fiddler on the Roof,1971,8,3,tt0067093
+Gentleman's Agreement,1947,8,3,tt0039416
+How the West Was Won,1963,8,3,tt0056085
+Les Misérables,2012,8,3,tt1707386
+Love Is a Many-Splendored Thing,1955,8,3,tt0048316
+Moonlight,2016,8,3,tt4975722
+The Diary of Anne Frank,1959,8,3,tt0052738
+The Piano,1993,8,3,tt0107822
+The Rose Tattoo,1955,8,3,tt0048563
+The Social Network,2010,8,3,tt1285016
+The Towering Inferno,1974,8,3,tt0072308
+To Kill a Mockingbird,1962,8,3,tt0056592
+Yankee Doodle Dandy,1942,8,3,tt0035575
+All the King's Men,1949,7,3,tt0041113
+Argo,2012,7,3,tt1024648
+Black Panther,2018,7,3,tt1825683
+Cimarron,1930/31,7,3,tt0021746
+Dangerous Liaisons,1988,7,3,tt0094947
+Dick Tracy,1990,7,3,tt0099422
+Hannah and Her Sisters,1986,7,3,tt0091167
+"Hello, Dolly!",1969,7,3,tt0064418
+Hud,1963,7,3,tt0057163
+Life Is Beautiful,1998,7,3,tt0118799
+Midnight Cowboy,1969,7,3,tt0064665
+The Great Ziegfeld,1936,7,3,tt0027698
+The Killing Fields,1984,7,3,tt0087553
+The Lion in Winter,1968,7,3,tt0063227
+The Pianist,2002,7,3,tt0253474
+Zorba the Greek,1964,7,3,tt0057831
+Crash,2005,6,3,tt0375679
+Dallas Buyers Club,2013,6,3,tt0790636
+Memoirs of a Geisha,2005,6,3,tt0397535
+Moonstruck,1987,6,3,tt0093565
+Nomadland,2020,6,3,tt9770150
+Pan's Labyrinth,2006,6,3,tt0457430
+Tess,1980,6,3,tt0080009
+Who Framed Roger Rabbit,1988,6,3,tt0096438
+7th Heaven,1927/28,5,3,tt0018379
+Camelot,1967,5,3,tt0061439
+Darling,1965,5,3,tt0059084
+Elmer Gantry,1960,5,3,tt0053793
+Glory,1989,5,3,tt0097441
+Green Book,2018,5,3,tt6966692
+Whiplash,2014,5,3,tt2582802
+Bram Stoker's Dracula,1992,4,3,tt0103874
+Cavalcade,1932/33,4,3,tt0023876
+Jaws,1975,4,3,tt0073195
+King Kong,2005,4,3,tt0360717
+Miracle on 34th Street,1947,4,3,tt0039628
+Sunrise,1927/28,4,3,tt0018455
+The Adventures of Robin Hood,1938,4,3,tt0029843
+The Story of Louis Pasteur,1936,4,3,tt0028313
+The Thief of Bagdad,1940,4,3,tt0033152
+The Treasure of the Sierra Madre,1948,4,3,tt0040897
+CODA,2021,3,3,tt10366460
+Grand Prix,1966,3,3,tt0060472
+Jurassic Park,1993,3,3,tt0107290
+The Bourne Ultimatum,2007,3,3,tt0440963
+Emilia Pérez,2024,13,2,tt20221436
+Lincoln,2012,12,2,tt0443272
+A Passage to India,1984,11,2,tt0087892
+Joker,2019,11,2,tt7286456
+Judgment at Nuremberg,1961,11,2,tt0055031
+Rebecca,1940,11,2,tt0032976
+Sergeant York,1941,11,2,tt0034167
+Bonnie and Clyde,1967,10,2,tt0061418
+Bugsy,1991,10,2,tt0101516
+Guess Who's Coming to Dinner,1967,10,2,tt0061735
+Mank,2020,10,2,tt10618286
+Master and Commander: The Far Side of the World,2003,10,2,tt0311113
+Once upon a Time...in Hollywood,2019,10,2,tt7131622
+The Exorcist,1973,10,2,tt0070047
+Wicked,2024,10,2,tt1262426
+Apollo 13,1995,9,2,tt0112384
+Doctor Dolittle,1967,9,2,tt0061584
+Good Will Hunting,1997,9,2,tt0119217
+L.A. Confidential,1997,9,2,tt0119488
+The Defiant Ones,1958,9,2,tt0051525
+The Hustler,1961,9,2,tt0054997
+Apocalypse Now,1979,8,2,tt0078788
+Born on the Fourth of July,1989,8,2,tt0096969
+Dreamgirls,2006,8,2,tt0443489
+JFK,1991,8,2,tt0102138
+Milk,2008,8,2,tt1013753
+Moulin Rouge,2001,8,2,tt0203009
+Raging Bull,1980,8,2,tt0081398
+Ship of Fools,1965,8,2,tt0059712
+The Dark Knight,2008,8,2,tt0468569
+The Last Picture Show,1971,8,2,tt0067328
+There Will Be Blood,2007,8,2,tt0469494
+Witness,1985,8,2,tt0090329
+Aliens,1986,7,2,tt0090605
+As Good as It Gets,1997,7,2,tt0119822
+Fargo,1996,7,2,tt0116282
+Gaslight,1944,7,2,tt0036855
+Here Comes Mr. Jordan,1941,7,2,tt0033712
+Joan of Arc,1948,7,2,tt0040491
+Lost Horizon,1937,7,2,tt0029162
+Moulin Rouge,1952,7,2,tt0044926
+Places in the Heart,1984,7,2,tt0087921
+Separate Tables,1958,7,2,tt0052182
+Stagecoach,1939,7,2,tt0031971
+The Cider House Rules,1999,7,2,tt0124315
+The Country Girl,1954,7,2,tt0046874
+The Fighter,2010,7,2,tt0964517
+The Grapes of Wrath,1940,7,2,tt0032551
+The Quiet Man,1952,7,2,tt0045061
+The Yearling,1946,7,2,tt0039111
+"Three Billboards outside Ebbing, Missouri",2017,7,2,tt5027774
+You Can't Take It with You,1938,7,2,tt0030993
+An Officer and a Gentleman,1982,6,2,tt0084434
+Battleground,1949,6,2,tt0041163
+Beauty and the Beast,1991,6,2,tt0101414
+Bound for Glory,1976,6,2,tt0074235
+Darkest Hour,2017,6,2,tt4555426
+Fame,1980,6,2,tt0080716
+Frida,2002,6,2,tt0120679
+Hacksaw Ridge,2016,6,2,tt2119532
+In Old Chicago,1937,6,2,tt0029047
+Judas and the Black Messiah,2020,6,2,tt9784798
+Manchester by the Sea,2016,6,2,tt4034228
+Midnight Express,1978,6,2,tt0077928
+Mystic River,2003,6,2,tt0327056
+Nicholas and Alexandra,1971,6,2,tt0067483
+One Night of Love,1934,6,2,tt0025601
+Picnic,1955,6,2,tt0048491
+Precious: Based on the Novel 'Push' by Sapphire,2009,6,2,tt0929632
+Ray,2004,6,2,tt0350258
+Room at the Top,1959,6,2,tt0053226
+Sound of Metal,2020,6,2,tt5363618
+Spotlight,2015,6,2,tt1895587
+The Father,2020,6,2,tt10272386
+The Jolson Story,1946,6,2,tt0038661
+The Lord of the Rings: The Two Towers,2002,6,2,tt0167261
+The Philadelphia Story,1940,6,2,tt0032904
+The Way We Were,1973,6,2,tt0070903
+The Wizard of Oz,1939,6,2,tt0032138
+Aladdin,1992,5,2,tt0103639
+Anna and the King of Siam,1946,5,2,tt0038303
+Blade Runner 2049,2017,5,2,tt1856101
+Boys Town,1938,5,2,tt0029942
+Breakfast at Tiffany's,1961,5,2,tt0054698
+Django Unchained,2012,5,2,tt1853728
+Dune: Part Two,2024,5,2,tt15239678
+Fantastic Voyage,1966,5,2,tt0060397
+Federico Fellini's 8-1/2,1963,5,2,tt0056801
+Ghost,1990,5,2,tt0099653
+Great Expectations,1947,5,2,tt0038574
+Jezebel,1938,5,2,tt0030287
+Ma Rainey's Black Bottom,2020,5,2,tt10514222
+My Left Foot,1989,5,2,tt0097937
+National Velvet,1945,5,2,tt0037120
+Philadelphia,1993,5,2,tt0107818
+Samson and Delilah,1950,5,2,tt0041838
+Skyfall,2012,5,2,tt1074638
+Tender Mercies,1983,5,2,tt0086423
+The Good Earth,1937,5,2,tt0028944
+The Greatest Show on Earth,1952,5,2,tt0044672
+The Longest Day,1962,5,2,tt0056197
+The Miracle Worker,1962,5,2,tt0056241
+The Red Shoes,1948,5,2,tt0040725
+The Robe,1953,5,2,tt0046247
+The Zone of Interest,2023,5,2,tt7160372
+Toy Story 3,2010,5,2,tt0435761
+Up,2009,5,2,tt1049413
+Z,1969,5,2,tt0065234
+A Double Life,1947,4,2,tt0039335
+A Farewell to Arms,1932/33,4,2,tt0022879
+A Man and a Woman,1966,4,2,tt0061138
+A Midsummer Night's Dream,1935,4,2,tt0026714
+All Quiet on the Western Front,1929/30,4,2,tt0020629
+Arthur,1981,4,2,tt0082031
+Black Hawk Down,2001,4,2,tt0265086
+Ford v Ferrari,2019,4,2,tt1950186
+Little Miss Sunshine,2006,4,2,tt0449059
+Norma Rae,1979,4,2,tt0079638
+Oklahoma!,1955,4,2,tt0048445
+Phantom of the Opera,1943,4,2,tt0036261
+Romeo and Juliet,1968,4,2,tt0063518
+Ryan's Daughter,1970,4,2,tt0066319
+The Big House,1929/30,4,2,tt0020686
+The Champ,1931/32,4,2,tt0021730
+The Incredibles,2004,4,2,tt0317705
+The Lion King,1994,4,2,tt0110357
+Topsy-Turvy,1999,4,2,tt0151568
+Twelve O'Clock High,1949,4,2,tt0041996
+"20,000 Leagues under the Sea",1954,3,2,tt0046672
+A Letter to Three Wives,1949,3,2,tt0041587
+Alice in Wonderland,2010,3,2,tt1014759
+Bad Girl,1931/32,3,2,tt0021635
+Crazy Heart,2009,3,2,tt1263670
+King Solomon's Mines,1950,3,2,tt0042646
+La Vie en Rose,2007,3,2,tt0450188
+Melvin and Howard,1980,3,2,tt0081150
+Somebody Up There Likes Me,1956,3,2,tt0049778
+Soul,2020,3,2,tt2948372
+Speed,1994,3,2,tt0111257
+The Little Mermaid,1989,3,2,tt0097757
+The Naked City,1948,3,2,tt0040636
+The Whale,2022,3,2,tt13833688
+Three Coins in the Fountain,1954,3,2,tt0047580
+An Inconvenient Truth,2006,2,2,tt0497116
+Black Narcissus,1947,2,2,tt0039192
+Born Free,1966,2,2,tt0060182
+Coco,2017,2,2,tt2380307
+Cocoon,1985,2,2,tt0088933
+Ed Wood,1994,2,2,tt0109707
+Frozen,2013,2,2,tt2294629
+Gate of Hell,1954,2,2,tt0045935
+KPop Demon Hunters,2025,2,2,tt14205554
+Pinocchio,1940,2,2,tt0032910
+Pocahontas,1995,2,2,tt0114148
+Restoration,1995,2,2,tt0114272
+Sentinels of Silence,1971,2,2,tt0067733
+The Eyes of Tammy Faye,2021,2,2,tt9115530
+The Great Gatsby,1974,2,2,tt0071577
+The Great Gatsby,2013,2,2,tt1343092
+The Iron Lady,2011,2,2,tt1007029
+The Usual Suspects,1995,2,2,tt0114814
+Wings,1927/28,2,2,tt0018578
+Becket,1964,12,1,tt0057877
+Johnny Belinda,1948,12,1,tt0040495
+The Power of the Dog,2021,12,1,tt10293406
+Chinatown,1974,11,1,tt0071315
+Mr. Smith Goes to Washington,1939,11,1,tt0031679
+The Pride of the Yankees,1942,11,1,tt0035211
+Airport,1970,10,1,tt0065377
+Anne of the Thousand Days,1969,10,1,tt0064030
+Giant,1956,10,1,tt0049261
+The Favourite,2018,10,1,tt5083738
+Tootsie,1982,10,1,tt0084805
+Citizen Kane,1941,9,1,tt0033467
+For Whom the Bell Tolls,1943,9,1,tt0035896
+Heaven Can Wait,1978,9,1,tt0077663
+Sentimental Value,2025,9,1,tt27714581
+Since You Went Away,1944,9,1,tt0037280
+The Hours,2002,9,1,tt0274558
+"They Shoot Horses, Don't They?",1969,9,1,tt0065088
+A Star Is Born,2018,8,1,tt1517451
+Arrival,2016,8,1,tt2543164
+Barbie,2023,8,1,tt1517268
+Close Encounters of the Third Kind,1977,8,1,tt0075860
+Conclave,2024,8,1,tt20215234
+Funny Girl,1968,8,1,tt0062994
+Hamnet,2025,8,1,tt14905854
+Inglourious Basterds,2009,8,1,tt0361748
+Mutiny on the Bounty,1935,8,1,tt0026752
+Prizzi's Honor,1985,8,1,tt0089841
+Silver Linings Playbook,2012,8,1,tt1045658
+The Bells of St. Mary's,1945,8,1,tt0037536
+The Imitation Game,2014,8,1,tt2084970
+The Poseidon Adventure,1972,8,1,tt0069113
+Vice,2018,8,1,tt6266538
+Wuthering Heights,1939,8,1,tt0032145
+A Star Is Born,1937,7,1,tt0029606
+Atonement,2007,7,1,tt0783233
+Babe,1995,7,1,tt0112431
+Babel,2006,7,1,tt0449467
+Belfast,2021,7,1,tt12789558
+Bullets over Broadway,1994,7,1,tt0109348
+Coal Miner's Daughter,1980,7,1,tt0080549
+Cold Mountain,2003,7,1,tt0159365
+Dodsworth,1936,7,1,tt0027532
+Elizabeth,1998,7,1,tt0127536
+Finding Neverland,2004,7,1,tt0308644
+"Goodbye, Mr. Chips",1939,7,1,tt0031385
+Gosford Park,2001,7,1,tt0280707
+Love Story,1970,7,1,tt0066011
+Michael Clayton,2007,7,1,tt0465538
+Mississippi Burning,1988,7,1,tt0095647
+Pulp Fiction,1994,7,1,tt0110912
+Sense and Sensibility,1995,7,1,tt0114388
+Shine,1996,7,1,tt0117631
+Sons and Lovers,1960,7,1,tt0054326
+The Alamo,1960,7,1,tt0053580
+The Fugitive,1993,7,1,tt0106977
+The Graduate,1967,7,1,tt0061722
+The Guns of Navarone,1961,7,1,tt0054953
+The Lives of a Bengal Lancer,1935,7,1,tt0026643
+The Mission,1986,7,1,tt0091530
+The Ten Commandments,1956,7,1,tt0049833
+Thoroughly Modern Millie,1967,7,1,tt0062362
+Victor/Victoria,1982,7,1,tt0084865
+West Side Story,2021,7,1,tt3581652
+Alexander's Ragtime Band,1938,6,1,tt0029852
+American Sniper,2014,6,1,tt2179136
+BlacKkKlansman,2018,6,1,tt7349662
+Boyhood,2014,6,1,tt1065073
+Bridge of Spies,2015,6,1,tt3682448
+Champion,1949,6,1,tt0041239
+Dog Day Afternoon,1975,6,1,tt0072890
+Good Fellas,1990,6,1,tt0099685
+I Want to Live!,1958,6,1,tt0051758
+"It's a Mad, Mad, Mad, Mad World",1963,6,1,tt0057193
+Jojo Rabbit,2019,6,1,tt2584384
+King Richard,2021,6,1,tt9620288
+Lili,1953,6,1,tt0046000
+Little Women,2019,6,1,tt3281548
+Love Me or Leave Me,1955,6,1,tt0048317
+Marriage Story,2019,6,1,tt7653254
+Meredith Willson's The Music Man,1962,6,1,tt0056262
+Mildred Pierce,1945,6,1,tt0037913
+Minari,2020,6,1,tt10633456
+Murder on the Orient Express,1974,6,1,tt0071877
+Phantom Thread,2017,6,1,tt5776858
+Road to Perdition,2002,6,1,tt0257044
+Sabrina,1954,6,1,tt0047437
+San Francisco,1936,6,1,tt0028216
+Shane,1953,6,1,tt0046303
+Some Like It Hot,1959,6,1,tt0053291
+Spellbound,1945,6,1,tt0038109
+The Awful Truth,1937,6,1,tt0028597
+The Crying Game,1992,6,1,tt0104036
+The High and the Mighty,1954,6,1,tt0047086
+The More the Merrier,1943,6,1,tt0036172
+The Queen,2006,6,1,tt0436697
+The Rains Came,1939,6,1,tt0031835
+The Snake Pit,1948,6,1,tt0040806
+Thelma & Louise,1991,6,1,tt0103074
+Top Gun: Maverick,2022,6,1,tt1745960
+WALL-E,2008,6,1,tt0910970
+Working Girl,1988,6,1,tt0096463
+A Patch of Blue,1965,5,1,tt0059573
+A Touch of Class,1973,5,1,tt0070819
+American Fiction,2023,5,1,tt23561236
+Amour,2012,5,1,tt1602620
+Anatomy of a Fall,2023,5,1,tt17009710
+Anchors Aweigh,1945,5,1,tt0037514
+Bedknobs and Broomsticks,1971,5,1,tt0066817
+Black Panther: Wakanda Forever,2022,5,1,tt9114286
+Black Swan,2010,5,1,tt0947798
+Born Yesterday,1950,5,1,tt0042276
+Breaking Away,1979,5,1,tt0078902
+Capote,2005,5,1,tt0379725
+Cat Ballou,1965,5,1,tt0059017
+Children of a Lesser God,1986,5,1,tt0090830
+Cleopatra,1934,5,1,tt0024991
+Cover Girl,1944,5,1,tt0036723
+Cries and Whispers,1973,5,1,tt0069467
+Cyrano de Bergerac,1990,5,1,tt0099334
+Days of Wine and Roses,1962,5,1,tt0055895
+Erin Brockovich,2000,5,1,tt0195685
+Evita,1996,5,1,tt0116250
+Her,2013,5,1,tt1798709
+In Old Arizona,1928/29,5,1,tt0020018
+Interstellar,2014,5,1,tt0816692
+Jerry Maguire,1996,5,1,tt0116695
+Julius Caesar,1953,5,1,tt0045943
+Kitty Foyle,1940,5,1,tt0032671
+Laura,1944,5,1,tt0037008
+Lilies of the Field,1963,5,1,tt0057251
+M*A*S*H,1970,5,1,tt0066026
+Mr. Deeds Goes to Town,1936,5,1,tt0027996
+Nashville,1975,5,1,tt0073440
+Never on Sunday,1960,5,1,tt0054198
+North West Mounted Police,1940,5,1,tt0032850
+One Hundred Men and a Girl,1937,5,1,tt0029347
+Pillow Talk,1959,5,1,tt0053172
+Promising Young Woman,2020,5,1,tt9620292
+Ratatouille,2007,5,1,tt0382932
+Seven Brides for Seven Brothers,1954,5,1,tt0047472
+Sideways,2004,5,1,tt0375063
+Sophie's Choice,1982,5,1,tt0084707
+The Age of Innocence,1993,5,1,tt0106226
+The Big Short,2015,5,1,tt1596363
+The Bishop's Wife,1947,5,1,tt0039190
+The Descendants,2011,5,1,tt1033575
+The Facts of Life,1960,5,1,tt0053810
+The Fisher King,1991,5,1,tt0101889
+The Gay Divorcee,1934,5,1,tt0025164
+The Girl with the Dragon Tattoo,2011,5,1,tt1568346
+The Goodbye Girl,1977,5,1,tt0076095
+The Great Race,1965,5,1,tt0059243
+The Holdovers,2023,5,1,tt14849194
+The Human Comedy,1943,5,1,tt0036022
+The Patriot,1928/29,5,1,tt0019257
+The Postman (Il Postino),1995,5,1,tt0110877
+The Reader,2008,5,1,tt0976051
+The Substance,2024,5,1,tt17526714
+The Theory of Everything,2014,5,1,tt2980516
+Tora! Tora! Tora!,1970,5,1,tt0066473
+Viva Zapata!,1952,5,1,tt0045296
+Walk the Line,2005,5,1,tt0358273
+What Ever Happened to Baby Jane?,1962,5,1,tt0056687
+With a Song in My Heart,1952,5,1,tt0045333
+Yentl,1983,5,1,tt0086619
+Zero Dark Thirty,2012,5,1,tt1790885
+2001: A Space Odyssey,1968,4,1,tt0062622
+A Star Is Born,1976,4,1,tt0075265
+A Thousand Clowns,1965,4,1,tt0059798
+Adaptation,2002,4,1,tt0268126
+Air Force,1943,4,1,tt0035616
+Almost Famous,2000,4,1,tt0181875
+America America,1963,4,1,tt0056825
+Anna Karenina,2012,4,1,tt1781769
+Annie Get Your Gun,1950,4,1,tt0042200
+"Arise, My Love",1940,4,1,tt0032220
+Avatar: The Way of Water,2022,4,1,tt1630029
+Back to the Future,1985,4,1,tt0088763
+Blossoms in the Dust,1941,4,1,tt0033407
+Call Me by Your Name,2017,4,1,tt5726616
+Captains Courageous,1937,4,1,tt0028691
+Cool Hand Luke,1967,4,1,tt0061512
+Day for Night,1973,4,1,tt0070460
+Days of Heaven,1978,4,1,tt0077405
+Dead Man Walking,1995,4,1,tt0112818
+Dead Poets Society,1989,4,1,tt0097165
+Drive My Car,2021,4,1,tt14039582
+Earthquake,1974,4,1,tt0071455
+East of Eden,1955,4,1,tt0048028
+F1,2025,4,1,tt16311594
+Fences,2016,4,1,tt2671706
+Finding Nemo,2003,4,1,tt0266543
+First Man,2018,4,1,tt1213641
+Flashdance,1983,4,1,tt0085549
+Get Out,2017,4,1,tt5052448
+Green Dolphin Street,1947,4,1,tt0039437
+I'll Cry Tomorrow,1955,4,1,tt0048191
+Juno,2007,4,1,tt0467406
+Kiss of the Spider Woman,1985,4,1,tt0089424
+La Dolce Vita,1961,4,1,tt0053779
+Leave Her to Heaven,1945,4,1,tt0037865
+Leaving Las Vegas,1995,4,1,tt0113627
+Lemony Snicket's A Series of Unfortunate Events,2004,4,1,tt0339291
+Letters from Iwo Jima,2006,4,1,tt0498380
+Lost in Translation,2003,4,1,tt0335266
+Lust for Life,1956,4,1,tt0049456
+Midnight in Paris,2011,4,1,tt1605783
+Missing,1982,4,1,tt0084335
+"Monsters, Inc.",2001,4,1,tt0198781
+None but the Lonely Heart,1944,4,1,tt0037135
+Paper Moon,1973,4,1,tt0070510
+Pearl Harbor,2001,4,1,tt0213149
+Pirates of the Caribbean: Dead Man's Chest,2006,4,1,tt0383574
+Porgy and Bess,1959,4,1,tt0053182
+Pygmalion,1938,4,1,tt0030637
+Ran,1985,4,1,tt0089881
+Room,2015,4,1,tt3170832
+Scent of a Woman,1992,4,1,tt0105323
+Shampoo,1975,4,1,tt0073692
+Skippy,1930/31,4,1,tt0022397
+Star Trek,2009,4,1,tt0796366
+Summer of '42,1971,4,1,tt0067803
+That Hamilton Woman,1941,4,1,tt0034272
+The Abyss,1989,4,1,tt0096754
+The Accidental Tourist,1988,4,1,tt0094606
+The African Queen,1951,4,1,tt0043265
+The Color of Money,1986,4,1,tt0090863
+The Constant Gardener,2005,4,1,tt0387131
+The Danish Girl,2015,4,1,tt0810819
+The Dirty Dozen,1967,4,1,tt0061578
+The Divorcee,1929/30,4,1,tt0020827
+The Fortune Cookie,1966,4,1,tt0060424
+The Full Monty,1997,4,1,tt0119164
+The Help,2011,4,1,tt1454029
+The Madness of King George,1994,4,1,tt0110428
+The Night of the Iguana,1964,4,1,tt0058404
+The Razor's Edge,1946,4,1,tt0038873
+The Search,1948,4,1,tt0040765
+The Sunshine Boys,1975,4,1,tt0073766
+The Untouchables,1987,4,1,tt0094226
+The Wonderful World of the Brothers Grimm,1962,4,1,tt0056700
+This above All,1942,4,1,tt0035431
+Top Gun,1986,4,1,tt0092099
+Travels with My Aunt,1972,4,1,tt0069404
+Viva Villa!,1934,4,1,tt0025948
+Watch on the Rhine,1943,4,1,tt0036515
+Women in Love,1970,4,1,tt0066579
+Wonder Man,1945,4,1,tt0038260
+A Fish Called Wanda,1988,3,1,tt0095159
+A Free Soul,1930/31,3,1,tt0021885
+A River Runs through It,1992,3,1,tt0105265
+Alice Doesn't Live Here Anymore,1974,3,1,tt0071115
+Amarcord,1974,3,1,tt0071129
+Blue Jasmine,2013,3,1,tt2334873
+Body and Soul,1947,3,1,tt0039204
+Bombshell,2019,3,1,tt6394270
+Broadway Melody of 1936,1935,3,1,tt0026144
+Butterflies Are Free,1972,3,1,tt0068326
+Calamity Jane,1953,3,1,tt0045591
+California Suite,1978,3,1,tt0077289
+"Come Back, Little Sheba",1952,3,1,tt0044509
+Disraeli,1929/30,3,1,tt0019823
+Divorce--Italian Style,1962,3,1,tt0055913
+Dr. Jekyll and Mr. Hyde,1931/32,3,1,tt0022835
+Dr. Seuss' How the Grinch Stole Christmas,2000,3,1,tt0170016
+Encanto,2021,3,1,tt2953050
+Exodus,1960,3,1,tt0053804
+Father Goose,1964,3,1,tt0058092
+Gods and Monsters,1998,3,1,tt0120684
+Henry V,1989,3,1,tt0097499
+Holiday Inn,1942,3,1,tt0034862
+I'm Still Here,2024,3,1,tt14961016
+"I, Tonya",2017,3,1,tt5580036
+If Beale Street Could Talk,2018,3,1,tt7125860
+Indiana Jones and the Last Crusade,1989,3,1,tt0097576
+Interrupted Melody,1955,3,1,tt0048210
+Iris,2001,3,1,tt0280778
+Irma La Douce,1963,3,1,tt0057187
+Legends of the Fall,1994,3,1,tt0110322
+Les Girls,1957,3,1,tt0050631
+Little Women,1932/33,3,1,tt0024264
+Lovers and Other Strangers,1970,3,1,tt0066016
+Marooned,1969,3,1,tt0064639
+Men in Black,1997,3,1,tt0119654
+Mister Roberts,1955,3,1,tt0048380
+Mother Wore Tights,1947,3,1,tt0039634
+No Time to Die,2021,3,1,tt2382320
+"Now, Voyager",1942,3,1,tt0035140
+Reap the Wild Wind,1942,3,1,tt0035244
+Reversal of Fortune,1990,3,1,tt0100486
+Save the Tiger,1973,3,1,tt0070640
+Shanghai Express,1931/32,3,1,tt0023458
+Sleepy Hollow,1999,3,1,tt0162661
+South Pacific,1958,3,1,tt0052225
+Spider-Man 2,2004,3,1,tt0316654
+Stalag 17,1953,3,1,tt0046359
+Street Angel,1927/28,3,1,tt0019429
+Strike Up the Band,1940,3,1,tt0033110
+Sundays and Cybele,1962,3,1,tt0055910
+Suspicion,1941,3,1,tt0034248
+Sweeney Todd The Demon Barber of Fleet Street,2007,3,1,tt0408236
+Sweet Bird of Youth,1962,3,1,tt0056541
+The Black Swan,1942,3,1,tt0034522
+The Brave One,1956,3,1,tt0049030
+The Broadway Melody,1928/29,3,1,tt0019729
+The Buddy Holly Story,1978,3,1,tt0077280
+The Charge of the Light Brigade,1936,3,1,tt0027438
+"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",2005,3,1,tt0363771
+The Cowboy and the Lady,1938,3,1,tt0030018
+The Dark Angel,1935,3,1,tt0026264
+The Divine Lady,1928/29,3,1,tt0019824
+The Empire Strikes Back,1980,3,1,tt0080684
+The Glenn Miller Story,1954,3,1,tt0047030
+The Great Caruso,1951,3,1,tt0043599
+The Great Waltz,1938,3,1,tt0030202
+The Hateful Eight,2015,3,1,tt3460252
+The Hunt for Red October,1990,3,1,tt0099810
+The Hurricane,1937,3,1,tt0029030
+The Invaders,1942,3,1,tt0033627
+The Old Man and the Sea,1958,3,1,tt0052027
+The Paper Chase,1973,3,1,tt0070509
+The Picture of Dorian Gray,1945,3,1,tt0037988
+The Third Man,1950,3,1,tt0041959
+The War of the Worlds,1953,3,1,tt0046534
+The Westerner,1940,3,1,tt0033253
+The Young Victoria,2009,3,1,tt0962736
+This Is the Army,1943,3,1,tt0036430
+To Catch a Thief,1955,3,1,tt0048728
+Wonder Boys,2000,3,1,tt0185014
+Woodstock,1970,3,1,tt0066580
+Written on the Wind,1956,3,1,tt0049966
+'Round Midnight,1986,2,1,tt0090557
+A Damsel in Distress,1937,2,1,tt0028757
+A Little Night Music,1977,2,1,tt0076319
+A Little Romance,1979,2,1,tt0079477
+A Place to Stand,1967,2,1,tt0062131
+A Real Pain,2024,2,1,tt21823606
+A Separation,2011,2,1,tt1832382
+A Tree Grows in Brooklyn,1945,2,1,tt0038190
+Affliction,1998,2,1,tt0118564
+Alien,1979,2,1,tt0078748
+All That Money Can Buy,1941,2,1,tt0033532
+Anastasia,1956,2,1,tt0048947
+Another Round,2020,2,1,tt10288566
+Avatar: Fire and Ash,2025,2,1,tt1757678
+Being There,1979,2,1,tt0078841
+Blood and Sand,1941,2,1,tt0033405
+Boys Don't Cry,1999,2,1,tt0171804
+Breaking the Sound Barrier,1952,2,1,tt0044446
+Broken Lance,1954,2,1,tt0046808
+Bullitt,1968,2,1,tt0062765
+Butterfield 8,1960,2,1,tt0053622
+Call Me Madam,1953,2,1,tt0045592
+Come and Get It,1936,2,1,tt0027459
+Cromwell,1970,2,1,tt0065593
+Cruella,2021,2,1,tt3228774
+Destination Moon,1950,2,1,tt0042393
+Dumbo,1941,2,1,tt0033563
+Elizabeth: The Golden Age,2007,2,1,tt0414055
+Emma,1996,2,1,tt0116191
+Eternal Sunshine of the Spotless Mind,2004,2,1,tt0338013
+Ex Machina,2015,2,1,tt0470752
+Fantastic Beasts and Where to Find Them,2016,2,1,tt3183660
+Fellini's Casanova,1976,2,1,tt0074291
+Flow,2024,2,1,tt4772188
+Forbidden Games,1952,2,1,tt0043686
+Gold Diggers of 1935,1935,2,1,tt0026421
+Harry and Tonto,1974,2,1,tt0071598
+Harvey,1950,2,1,tt0042546
+"Hello, Frisco, Hello",1943,2,1,tt0035982
+Here Comes the Groom,1951,2,1,tt0043633
+Hustle & Flow,2005,2,1,tt0410097
+Ida,2014,2,1,tt2718492
+Independence Day,1996,2,1,tt0116629
+Indiana Jones and the Temple of Doom,1984,2,1,tt0087469
+Indochine,1992,2,1,tt0104507
+Inside Out,2015,2,1,tt2096673
+Investigation of a Citizen above Suspicion,1970,2,1,tt0065889
+Judy,2019,2,1,tt7549996
+Klute,1971,2,1,tt0067309
+La Strada,1956,2,1,tt0047528
+Little Women,1949,2,1,tt0041594
+Mighty Aphrodite,1995,2,1,tt0113819
+Monster's Ball,2001,2,1,tt0285742
+My Gal Sal,1942,2,1,tt0035103
+Naughty Marietta,1935,2,1,tt0026768
+Neighbours,1952,2,1,tt0044958
+Pelle the Conqueror,1988,2,1,tt0093713
+Pollock,2000,2,1,tt0183659
+Portrait of Jennie,1948,2,1,tt0040705
+Rashomon,1951,2,1,tt0042876
+Rosemary's Baby,1968,2,1,tt0063522
+Selma,2014,2,1,tt1020072
+Shaft,1971,2,1,tt0067741
+Shrek,2001,2,1,tt0126029
+Sling Blade,1996,2,1,tt0117666
+Song of the South,1947,2,1,tt0038969
+Splendor in the Grass,1961,2,1,tt0055471
+State Fair,1945,2,1,tt0038116
+Swing Time,1936,2,1,tt0028333
+Syriana,2005,2,1,tt0365737
+Talk to Her,2002,2,1,tt0287467
+Tenet,2020,2,1,tt6723592
+The Adventures of Don Juan,1949,2,1,tt0040076
+The Barbarian Invasions,2003,2,1,tt0338135
+The Barefoot Contessa,1954,2,1,tt0046754
+The Big Country,1958,2,1,tt0051411
+The Blind Side,2009,2,1,tt0878804
+The Bridges at Toko-Ri,1955,2,1,tt0046806
+The Candidate,1972,2,1,tt0068334
+The Discreet Charm of the Bourgeoisie,1972,2,1,tt0068361
+The Duchess,2008,2,1,tt0864761
+The Face of Lincoln,1955,2,1,tt0048049
+The Farmer's Daughter,1947,2,1,tt0039370
+The Garden of the Finzi Continis,1971,2,1,tt0065777
+The Golden Compass,2007,2,1,tt0385752
+The Harvey Girls,1946,2,1,tt0038589
+The Hospital,1971,2,1,tt0067217
+The Last Command,1927/28,2,1,tt0019071
+The Lavender Hill Mob,1952,2,1,tt0044829
+The Magic Machines,1969,2,1,tt0064623
+The Motorcycle Diaries,2004,2,1,tt0318462
+The Official Story,1985,2,1,tt0089276
+The Omen,1976,2,1,tt0075005
+The Prime of Miss Jean Brodie,1969,2,1,tt0064840
+The Prince of Egypt,1998,2,1,tt0120794
+The Private Life of Henry VIII,1932/33,2,1,tt0024473
+The Producers,1968,2,1,tt0063462
+The Sea Inside,2004,2,1,tt0369702
+The Shop on Main Street,1965,2,1,tt0059527
+The Solid Gold Cadillac,1956,2,1,tt0049777
+The Subject Was Roses,1968,2,1,tt0063654
+The Thomas Crown Affair,1968,2,1,tt0063688
+The Trip to Bountiful,1985,2,1,tt0090203
+The Virgin Spring,1960,2,1,tt0053976
+Thirty Seconds over Tokyo,1944,2,1,tt0037366
+Through a Glass Darkly,1961,2,1,tt0055499
+Titanic,1953,2,1,tt0046435
+To Each His Own,1946,2,1,tt0039040
+Toy Story 4,2019,2,1,tt1979376
+Training Day,2001,2,1,tt0139654
+True Grit,1969,2,1,tt0065126
+U-571,2000,2,1,tt0141926
+Waikiki Wedding,1937,2,1,tt0029742
+War and Peace,1968,2,1,tt0063794
+What Dreams May Come,1998,2,1,tt0120889
+When Worlds Collide,1951,2,1,tt0044207
+White Nights,1985,2,1,tt0090319
+White Wilderness,1958,2,1,tt0052389
+Woman of the Year,1942,2,1,tt0035567
+Women Talking,2022,2,1,tt13669038
+20 Days in Mariupol,2023,1,1,tt24082438
+20 Feet from Stardom,2013,1,1,tt2396566
+8 Mile,2002,1,1,tt0298203
+A Boy and His Dog,1946,1,1,tt0038379
+A Chance to Live,1949,1,1,tt0041240
+A Christmas Carol,1972,1,1,tt0068373
+A Close Shave,1995,1,1,tt0112691
+A Fantastic Woman,2017,1,1,tt5639354
+A Funny Thing Happened on the Way to the Forum,1966,1,1,tt0060438
+A Girl in the River: The Price of Forgiveness,2015,1,1,tt5144072
+A Greek Tragedy,1986,1,1,tt0091152
+A Hole in the Head,1959,1,1,tt0052896
+A Note of Triumph: The Golden Age of Norman Corwin,2005,1,1,tt0491795
+A Shocking Accident,1982,1,1,tt0084672
+A Story of Healing,1997,1,1,tt0141858
+A Time Out of War,1954,1,1,tt0047587
+A Time for Justice,1994,1,1,tt0111436
+A Year toward Tomorrow,1966,1,1,tt0061205
+Albert Schweitzer,1957,1,1,tt0050109
+All about My Mother,1999,1,1,tt0185125
+All the Empty Rooms,2025,1,1,tt37798645
+Ama Girls,1958,1,1,tt0051339
+American Dream,1990,1,1,tt0099028
+American Factory,2019,1,1,tt9351980
+Amphibious Fighters,1943,1,1,tt0035634
+Amy,2015,1,1,tt2870648
+An American Werewolf in London,1981,1,1,tt0082010
+An Irish Goodbye,2022,1,1,tt14625872
+An Occurrence at Owl Creek Bridge,1963,1,1,tt0056300
+Angel and Big Joe,1975,1,1,tt0072646
+Anna & Bella,1985,1,1,tt0088725
+Anne Frank Remembered,1995,1,1,tt0112373
+Antonia's Line,1995,1,1,tt0112379
+Aquatic House-Party,1949,1,1,tt0041130
+Arthur Rubinstein - The Love of Life,1969,1,1,tt0064043
+Artie Shaw: Time Is All You've Got,1986,1,1,tt0088740
+Babette's Feast,1987,1,1,tt0092603
+Balance,1989,1,1,tt0096880
+Bao,2018,1,1,tt8075496
+Batman,1989,1,1,tt0096895
+Bear Country,1953,1,1,tt0045545
+Bear Story,2015,1,1,tt3829254
+Beetlejuice,1988,1,1,tt0094721
+Beginners,2011,1,1,tt1532503
+Belle Epoque,1993,1,1,tt0103791
+Benjy,1951,1,1,tt0043334
+Best Boy,1979,1,1,tt0078850
+Beyond the Line of Duty,1942,1,1,tt0034511
+Big Hero 6,2014,1,1,tt2245084
+Big Mama,2000,1,1,tt0280353
+Bird,1988,1,1,tt0094747
+Birds Anonymous,1957,1,1,tt0050194
+Black Fox,1962,1,1,tt0055801
+Black Orpheus,1959,1,1,tt0053146
+Black Rider (Schwarzfahrer),1993,1,1,tt0108056
+Black and White in Color,1976,1,1,tt0074972
+Blithe Spirit,1946,1,1,tt0038363
+Blood on the Sun,1945,1,1,tt0037547
+Blue Sky,1994,1,1,tt0109306
+Board and Care,1979,1,1,tt0078885
+Bob's Birthday,1994,1,1,tt0106446
+Bored of Education,1936,1,1,tt0027385
+Born into Brothels,2004,1,1,tt0388789
+Bowling for Columbine,2002,1,1,tt0310793
+Boys and Girls,1983,1,1,tt0083688
+Brave,2012,1,1,tt1217209
+Breathing Lessons: The Life and Work of Mark O'Brien,1996,1,1,tt0115753
+Broken Rainbow,1985,1,1,tt0088857
+Bunny,1998,1,1,tt0179011
+Burnt by the Sun,1994,1,1,tt0111579
+Busy Little Bears,1939,1,1,tt0031128
+Cactus Flower,1969,1,1,tt0064117
+"Captain Carey, U.S.A.",1950,1,1,tt0042310
+Casals Conducts: 1964,1964,1,1,tt0057922
+Chagall,1963,1,1,tt0056920
+Character,1997,1,1,tt0119448
+Charade,1984,1,1,tt0087040
+Charly,1968,1,1,tt0062794
+Chernobyl Heart,2003,1,1,tt0396959
+Churchill's Island,1941,1,1,tt0033466
+Cinema Paradiso,1989,1,1,tt0095765
+CitizenFour,2014,1,1,tt4044364
+City Slickers,1991,1,1,tt0101587
+City of Wax,1934,1,1,tt0024986
+Climbing the Matterhorn,1947,1,1,tt0039267
+Close Harmony,1981,1,1,tt0082187
+Closed Mondays,1974,1,1,tt0071337
+Closely Watched Trains,1967,1,1,tt0060802
+Colette,2020,1,1,tt11643154
+Common Threads: Stories from the Quilt,1989,1,1,tt0097099
+Coquette,1928/29,1,1,tt0019788
+Crac,1981,1,1,tt0082209
+Crash Dive,1943,1,1,tt0035763
+Crashing the Water Barrier,1956,1,1,tt0049102
+Creature Comforts,1990,1,1,tt0099317
+Crisis Hotline: Veterans Press 1,2014,1,1,tt3449252
+Curfew,2012,1,1,tt2088735
+Cyrano de Bergerac,1950,1,1,tt0042367
+Czechoslovakia 1968,1969,1,1,tt0064200
+Dangerous,1935,1,1,tt0026261
+Dangerous Moves,1984,1,1,tt0087144
+Day of the Painter,1960,1,1,tt0053753
+Daybreak in Udi,1949,1,1,tt0041283
+Days of Waiting,1990,1,1,tt0099372
+"Deadly Deception: General Electric, Nuclear Weapons and Our Environment",1991,1,1,tt0101683
+Dear Basketball,2017,1,1,tt6794476
+Dear Diary,1996,1,1,tt0116058
+Death Becomes Her,1992,1,1,tt0104070
+Death on the Nile,1978,1,1,tt0077413
+December 7th,1943,1,1,tt0035790
+Declaration of Independence,1938,1,1,tt0030046
+Defending Our Lives,1993,1,1,tt0106694
+Departures,2008,1,1,tt1069238
+Der Fuehrer's Face,1942,1,1,tt0035794
+Dersu Uzala,1975,1,1,tt0071411
+Desert Victory,1943,1,1,tt0035796
+Design for Death,1947,1,1,tt0040285
+Designing Woman,1957,1,1,tt0050306
+Dirty Dancing,1987,1,1,tt0092890
+Don't,1974,1,1,tt0071430
+Down and Out in America,1986,1,1,tt0090965
+Dylan Thomas,1962,1,1,tt0055943
+Easter Parade,1948,1,1,tt0040308
+Educating Peter,1992,1,1,tt0104167
+Election Night (Valgaften),1998,1,1,tt0189179
+Ersatz (The Substitute),1961,1,1,tt0054854
+Eskimo,1934,1,1,tt0023990
+Every Child,1979,1,1,tt0079126
+Facing Your Danger,1946,1,1,tt0038515
+Father and Daughter,2000,1,1,tt0279079
+Feast,2014,1,1,tt3689498
+Ferdinand the Bull,1938,1,1,tt0030128
+First Steps,1947,1,1,tt0039384
+Flamenco at 5:15,1983,1,1,tt0085548
+Flowers and Trees,1931/32,1,1,tt0022899
+Folies Bergere,1935,1,1,tt0026373
+For Scent-Imental Reasons,1949,1,1,tt0041380
+For the Birds,2001,1,1,tt0248808
+Frank Film,1973,1,1,tt0070071
+Franz Kafka's It's a Wonderful Life,1994,1,1,tt0106961
+Free Solo,2018,1,1,tt7775622
+Freeheld,2007,1,1,tt0914369
+Frenchman's Creek,1945,1,1,tt0036840
+From Mao to Mozart: Isaac Stern in China,1980,1,1,tt0080762
+Genocide,1981,1,1,tt0082443
+Gerald McBoing-Boing,1950,1,1,tt0043581
+Geri's Game,1997,1,1,tt0131409
+Get Out Your Handkerchiefs,1978,1,1,tt0078122
+"Girl, Interrupted",1999,1,1,tt0172493
+Giuseppina,1960,1,1,tt0053866
+Give Me Liberty,1936,1,1,tt0027678
+Glass,1959,1,1,tt0052852
+God of Love,2010,1,1,tt1631323
+Godzilla Minus One,2023,1,1,tt23289160
+Goldfinger,1964,1,1,tt0058150
+Good-bye Miss Turlock,1947,1,1,tt0039432
+Grand Canyon,1958,1,1,tt0051677
+Grand Hotel,1931/32,1,1,tt0022958
+Grandad of Races,1950,1,1,tt0042518
+Gravity Is My Enemy,1977,1,1,tt0076105
+Great,1975,1,1,tt0073068
+Guillermo del Toro's Pinocchio,2022,1,1,tt1488589
+Hair Love,2019,1,1,tt7129636
+Happy Feet,2006,1,1,tt0366548
+"Harlan County, U.S.A.",1976,1,1,tt0074605
+Harry and the Hendersons,1987,1,1,tt0093148
+Harvie Krumpet,2003,1,1,tt0382734
+He Makes Me Feel Like Dancin',1983,1,1,tt0085655
+Hearts and Minds,1974,1,1,tt0071604
+Heaven Is a Traffic Jam on the 405,2017,1,1,tt5095260
+Heavenly Music,1943,1,1,tt0035981
+Helen Keller in Her Story,1955,1,1,tt0048157
+Helium,2013,1,1,tt3346410
+Herb Alpert and the Tijuana Brass Double Feature,1966,1,1,tt0060503
+Heureux Anniversaire (Happy Anniversary),1962,1,1,tt0056066
+Hitler Lives?,1945,1,1,tt0037783
+Hotel Terminus: The Life and Times of Klaus Barbie,1988,1,1,tt0095341
+How to Sleep,1935,1,1,tt0026497
+I Am a Promise: The Children of Stanton Elementary School,1993,1,1,tt0107177
+I Wanted Wings,1941,1,1,tt0033741
+I Won't Play,1944,1,1,tt0036939
+I'll Find a Way,1977,1,1,tt0076173
+I'm Not a Robot,2024,1,1,tt19837932
+Icarus,2017,1,1,tt6333060
+If Anything Happens I Love You,2020,1,1,tt11768948
+If You Love This Planet,1982,1,1,tt0084118
+In Beaver Valley,1950,1,1,tt0042592
+In a Better World,2010,1,1,tt1340107
+In the Region of Ice,1976,1,1,tt0074675
+In the Shadow of the Cypress,2024,1,1,tt28768883
+In the Shadow of the Stars,1991,1,1,tt0102114
+Innerspace,1987,1,1,tt0093260
+Inocente,2012,1,1,tt2123210
+Inside Job,2010,1,1,tt1645089
+Interviews with My Lai Veterans,1970,1,1,tt0065894
+Into the Arms of Strangers: Stories of the Kindertransport,2000,1,1,tt0248912
+Is It Always Right to Be Right?,1970,1,1,tt0065901
+It's Tough to Be a Bird,1969,1,1,tt0064504
+Jacques-Yves Cousteau's World without Sun,1964,1,1,tt0058364
+Johann Mouse,1952,1,1,tt0045937
+Johnny Eager,1942,1,1,tt0033774
+Journey into Self,1968,1,1,tt0063160
+Journey of Hope,1990,1,1,tt0100470
+Just Another Missing Kid,1982,1,1,tt0169446
+Karl Hess: Toward Liberty,1980,1,1,tt0080987
+Kentucky,1938,1,1,tt0030317
+Key Largo,1948,1,1,tt0040506
+King Gimp,1999,1,1,tt0239528
+King of Jazz,1929/30,1,1,tt0021025
+Knighty Knight Bugs,1958,1,1,tt0051825
+Kokoda Front Line!,1942,1,1,tt0034951
+Kolya,1996,1,1,tt0116790
+Kon-Tiki,1951,1,1,tt0042650
+Krakatoa,1932/33,1,1,tt0024231
+La Cucaracha,1934,1,1,tt0025019
+La Maison en Petits Cubes,2008,1,1,tt1361566
+Lady Be Good,1941,1,1,tt0033803
+Le Ciel et la Boue (Sky Above and Mud Beneath),1961,1,1,tt0053714
+Le Mozart des Pickpockets (The Mozart of Pickpockets),2007,1,1,tt0820971
+Learning to Skateboard in a Warzone (If You're a Girl),2019,1,1,tt10397932
+Leisure,1976,1,1,tt0074787
+Lend a Paw,1941,1,1,tt0033824
+Let It Be,1970,1,1,tt0065976
+Lieberman in Love,1995,1,1,tt0113653
+Light in the Window: The Art of Vermeer,1952,1,1,tt0044836
+Limelight,1972,1,1,tt0044837
+Logorama,2009,1,1,tt1563725
+Madame Rosa,1977,1,1,tt0076348
+Main Street on the March!,1941,1,1,tt0033866
+Man on Wire,2008,1,1,tt1155592
+Manhattan Melodrama,1934,1,1,tt0025464
+Manipulation,1991,1,1,tt0102392
+March of the Penguins,2005,1,1,tt0428803
+Marie Antoinette,2006,1,1,tt0422720
+Marie-Louise,1945,1,1,tt0037899
+Marjoe,1972,1,1,tt0068924
+Mask,1985,1,1,tt0089560
+Maya Lin: A Strong Clear Vision,1994,1,1,tt0110480
+Mediterraneo,1991,1,1,tt0102426
+Men against the Arctic,1955,1,1,tt0048369
+Mephisto,1981,1,1,tt0082736
+Mighty Joe Young,1949,1,1,tt0041650
+Mighty Times: The Children's March,2004,1,1,tt0443587
+Min and Bill,1930/31,1,1,tt0021148
+Misery,1990,1,1,tt0100157
+Mister Magoo's Puddle Jumper,1956,1,1,tt0049510
+Molly's Pilgrim,1985,1,1,tt0089612
+Mona Lisa Descending a Staircase,1992,1,1,tt0104908
+Monster,2003,1,1,tt0340855
+Moonbird,1959,1,1,tt0053080
+Morning Glory,1932/33,1,1,tt0024353
+Moscow Does Not Believe in Tears,1980,1,1,tt0079579
+Moscow Strikes Back,1942,1,1,tt0035085
+Mouse Trouble,1944,1,1,tt0037090
+Mr. Hublot,2013,1,1,tt3043542
+Mr. Nobody against Putin,2025,1,1,tt34965515
+Mrs. Doubtfire,1993,1,1,tt0107614
+Munro,1960,1,1,tt0054100
+Murder on a Sunday Morning,2001,1,1,tt0307197
+Music by Prudence,2009,1,1,tt1543539
+My Cousin Vinny,1992,1,1,tt0104952
+My Mother Dreams the Satan's Disciples in New York,1999,1,1,tt0177023
+My Octopus Teacher,2020,1,1,tt12888462
+My Uncle,1958,1,1,tt0050706
+Nature's Half Acre,1951,1,1,tt0043839
+Navalny,2022,1,1,tt17041964
+Neptune's Daughter,1949,1,1,tt0041687
+Nine from Little Rock,1964,1,1,tt0058410
+No Man's Land,2001,1,1,tt0283509
+No Other Land,2024,1,1,tt30953759
+Norman Rockwell's World...An American Dream,1972,1,1,tt0069020
+Nowhere in Africa,2002,1,1,tt0161860
+Number Our Days,1976,1,1,tt0074987
+O.J.: Made in America,2016,1,1,tt5275892
+Of Pups and Puzzles,1941,1,1,tt0033969
+Omnibus,1992,1,1,tt0105051
+On the Town,1949,1,1,tt0041716
+Once,2007,1,1,tt0907657
+One Day in September,1999,1,1,tt0230591
+One Survivor Remembers,1995,1,1,tt0114044
+One Way Passage,1932/33,1,1,tt0023305
+One-Eyed Men Are Kings,1974,1,1,tt0071943
+Panic in the Streets,1950,1,1,tt0042832
+Papa's Delicate Condition,1963,1,1,tt0057400
+Paperman,2012,1,1,tt2388725
+Paul Robeson: Tribute to an Artist,1979,1,1,tt0079704
+Penny Wisdom,1937,1,1,tt0029385
+Period. End of Sentence.,2018,1,1,tt6939026
+Peter & the Wolf,2007,1,1,tt0863136
+Piper,2016,1,1,tt5613056
+Plymouth Adventure,1952,1,1,tt0045039
+Precious Images,1986,1,1,tt0091787
+Prelude to War,1942,1,1,tt0035209
+Pride and Prejudice,1940,1,1,tt0032943
+Princess O'Rourke,1943,1,1,tt0036277
+Princeton: A Search for Answers,1973,1,1,tt0070561
+Project Hope,1961,1,1,tt0055333
+Purple Rain,1984,1,1,tt0087957
+Quest,1996,1,1,tt0117419
+Quest for Fire,1982,1,1,tt0082484
+Quicker 'N a Wink,1940,1,1,tt0032960
+Quiero Ser (I want to be...),2000,1,1,tt0216131
+Quiet Please!,1945,1,1,tt0038011
+RRR,2022,1,1,tt8178634
+Rango,2011,1,1,tt1192628
+Ray's Male Heterosexual Dance Hall,1987,1,1,tt0093826
+Robert Frost: A Lover's Quarrel with the World,1963,1,1,tt0057459
+Robert Kennedy Remembered,1968,1,1,tt0063514
+Rocketman,2019,1,1,tt2066051
+Ryan,2004,1,1,tt0414469
+"Samurai, The Legend of Musashi",1955,1,1,tt0047444
+Saving Face,2011,1,1,tt2140371
+Scared Straight!,1978,1,1,tt0078205
+Seal Island,1948,1,1,tt0040763
+Searching for Sugar Man,2012,1,1,tt2125608
+Seawards the Great Ships,1961,1,1,tt0055420
+Seeds of Destiny,1946,1,1,tt0038919
+Serengeti Shall Not Die,1959,1,1,tt0053268
+Session Man,1991,1,1,tt0108086
+Seven Days to Noon,1951,1,1,tt0042949
+She Wore a Yellow Ribbon,1949,1,1,tt0041866
+Sing,2016,1,1,tt4571288
+Six Shooter,2005,1,1,tt0425458
+Skin,2018,1,1,tt7332306
+Smile Pinki,2008,1,1,tt1360065
+So Much for So Little,1949,1,1,tt0041891
+So This Is Harris,1932/33,1,1,tt0024580
+Son of Saul,2015,1,1,tt3808342
+Song without End (The Story of Franz Liszt),1960,1,1,tt0054324
+Sons of Liberty,1939,1,1,tt0031953
+Speaking of Animals and Their Families,1942,1,1,tt0035366
+Special Delivery,1978,1,1,tt0206312
+Spectre,2015,1,1,tt2379713
+Speedy Gonzales,1955,1,1,tt0048649
+Spider-Man: Into the Spider-Verse,2018,1,1,tt4633694
+Spielzeugland (Toyland),2008,1,1,tt1280548
+Spirited Away,2002,1,1,tt0245429
+Stairway to Light,1945,1,1,tt0038114
+Star in the Night,1945,1,1,tt0038115
+Still Alice,2014,1,1,tt3316960
+Strangers No More,2010,1,1,tt1754549
+Stutterer,2015,1,1,tt4817576
+Suicide Squad,2016,1,1,tt1386697
+"Summer of Soul (...Or, When the Revolution Could Not Be Televised)",2021,1,1,tt11422728
+Sundae in New York,1983,1,1,tt0086388
+Survival City,1955,1,1,tt0048677
+Symphony of a City,1948,1,1,tt0039648
+Tabu,1930/31,1,1,tt0022458
+Tango,1982,1,1,tt0084764
+Tarzan,1999,1,1,tt0120855
+Taxi to the Dark Side,2007,1,1,tt0854678
+"Teddy, the Rough Rider",1940,1,1,tt0033138
+Teenage Father,1978,1,1,tt0078372
+Tempest,1927/28,1,1,tt0019451
+Thank God It's Friday,1978,1,1,tt0078382
+That Mothers Might Live,1938,1,1,tt0030855
+The Accused,1988,1,1,tt0094608
+"The Adventures of Priscilla, Queen of the Desert",1994,1,1,tt0109045
+The Alaskan Eskimo,1953,1,1,tt0045485
+The Anderson Platoon,1967,1,1,tt0062244
+The Appointments of Dennis Jennings,1988,1,1,tt0094670
+The Assault,1986,1,1,tt0090576
+The Bachelor and the Bobby-Soxer,1947,1,1,tt0039169
+The Battle of Midway,1942,1,1,tt0034498
+The Bespoke Overcoat,1956,1,1,tt0049000
+The Big Broadcast of 1938,1938,1,1,tt0029912
+The Blood of Yingzhou District,2006,1,1,tt0859595
+The Bolero,1973,1,1,tt0069812
+The Box,1967,1,1,tt0061421
+The Boy and the Heron,2023,1,1,tt6587046
+"The Boy, the Mole, the Fox and the Horse",2022,1,1,tt22667880
+The Bridge of San Luis Rey,1928/29,1,1,tt0019722
+The Cat Concerto,1946,1,1,tt0039251
+The Chicken (Le Poulet),1965,1,1,tt0059613
+The ChubbChubbs!,2002,1,1,tt0331218
+The Counterfeiters,2007,1,1,tt0813547
+The Country Cousin,1936,1,1,tt0027468
+The Cove,2009,1,1,tt1313104
+The Critic,1963,1,1,tt0056965
+The Crunch Bird,1971,1,1,tt0066959
+The Danish Poet,2006,1,1,tt0933357
+The Dawn Patrol,1930/31,1,1,tt0020815
+The Dollar Bottom,1980,1,1,tt0080643
+The Dot and the Line,1965,1,1,tt0059122
+The Dove,1927/28,1,1,tt0017822
+The Eleanor Roosevelt Story,1965,1,1,tt0059145
+The Elephant Whisperers,2022,1,1,tt23628262
+The End of the Game,1975,1,1,tt0072939
+The Enemy Below,1957,1,1,tt0050356
+The Fantastic Flying Books of Mr. Morris Lessmore,2011,1,1,tt1778342
+The Fighting Lady,1944,1,1,tt0036823
+The Flight of the Gossamer Condor,1978,1,1,tt0077564
+The Fly,1980,1,1,tt0081040
+The Fly,1986,1,1,tt0091064
+The Fog of War,2003,1,1,tt0317910
+The Ghost and the Darkness,1996,1,1,tt0116409
+The Girl Who Cried Pearls,2025,1,1,tt36956820
+The Golden Fish,1959,1,1,tt0052855
+The Great American Cowboy,1973,1,1,tt0070135
+The Great Beauty,2013,1,1,tt2358891
+The Great Lie,1941,1,1,tt0033677
+The Great McGinty,1940,1,1,tt0032554
+The Hellstrom Chronicle,1971,1,1,tt0067197
+The Hole,1962,1,1,tt0056075
+The Horse with the Flying Tail,1960,1,1,tt0054993
+The House on 92nd Street,1945,1,1,tt0037795
+The Johnstown Flood,1989,1,1,tt0097628
+The Joker Is Wild,1957,1,1,tt0050569
+The Jungle Book,2016,1,1,tt3040964
+The Lady in Number 6: Music Saved My Life,2013,1,1,tt2924484
+The Last Days,1998,1,1,tt0174852
+The Last King of Scotland,2006,1,1,tt0455590
+The Last Repair Shop,2023,1,1,tt29118186
+The Last of the Mohicans,1992,1,1,tt0104691
+The Little Orphan,1948,1,1,tt0041592
+The Lives of Others,2006,1,1,tt0405094
+The Living Desert,1953,1,1,tt0046008
+The Long Goodbye,2021,1,1,tt11924384
+The Long Way Home,1997,1,1,tt0119561
+The Lost Thing,2010,1,1,tt1669698
+The Lunch Date,1990,1,1,tt0100076
+The Man Who Knew Too Much,1956,1,1,tt0049470
+The Man Who Planted Trees,1987,1,1,tt0093488
+The Man Who Skied down Everest,1975,1,1,tt0073340
+The Merry Widow,1934,1,1,tt0025493
+The Merry Wives of Windsor Overture,1953,1,1,tt0046154
+The Milagro Beanfield War,1988,1,1,tt0095638
+The Milky Way,1940,1,1,tt0032794
+The Moon and the Son: An Imagined Conversation,2005,1,1,tt0449619
+The Muppets,2011,1,1,tt1204342
+The Music Box,1931/32,1,1,tt0023251
+The Neighbors' Window,2019,1,1,tt8163822
+The New Tenants,2009,1,1,tt1520428
+The Nights of Cabiria,1957,1,1,tt0050783
+The Nutty Professor,1996,1,1,tt0117218
+The Old Man and the Sea,1999,1,1,tt0207639
+The Old Mill,1937,1,1,tt0029339
+The Only Girl in the Orchestra,2024,1,1,tt29497240
+The Paleface,1948,1,1,tt0040679
+The Panama Deception,1992,1,1,tt0105089
+The Personals: Improvisations on Romance in the Golden Years,1998,1,1,tt0176018
+The Phone Call,2014,1,1,tt3071532
+The Pink Phink,1964,1,1,tt0058472
+The Private Life of the Gannets,1937,1,1,tt0029443
+The Public Pays,1936,1,1,tt0028146
+The Queen of Basketball,2021,1,1,tt14513236
+The Red Balloon,1956,1,1,tt0048980
+The Red Violin,1999,1,1,tt0120802
+The Redwoods,1967,1,1,tt0062184
+The Resurrection of Broncho Billy,1970,1,1,tt0066294
+The Salesman,2016,1,1,tt5186714
+The Sand Castle,1977,1,1,tt0075847
+The Sandpiper,1965,1,1,tt0059674
+The Scoundrel,1935,1,1,tt0026970
+The Sea around Us,1952,1,1,tt0044009
+The Secret Land,1948,1,1,tt0040767
+The Secret in Their Eyes,2009,1,1,tt1305806
+The Seventh Veil,1946,1,1,tt0038924
+The Shore,2011,1,1,tt2201259
+The Silent Child,2017,1,1,tt6186970
+The Silent World,1956,1,1,tt0049518
+The Sin of Madelon Claudet,1931/32,1,1,tt0022386
+The Singers,2025,1,1,tt33508491
+The Stone Carvers,1984,1,1,tt0088177
+The Stratton Story,1949,1,1,tt0041928
+The Ten-Year Lunch: The Wit and Legend of the Algonquin Round Table,1987,1,1,tt0094119
+The Three Faces of Eve,1957,1,1,tt0051077
+The Three Little Pigs,1932/33,1,1,tt0024660
+The Time Machine,1960,1,1,tt0054387
+The Times of Harvey Milk,1984,1,1,tt0088275
+The Tin Drum,1979,1,1,tt0078875
+The Titan: Story of Michelangelo,1950,1,1,tt0043050
+The Tortoise and the Hare,1934,1,1,tt0027126
+The True Glory,1945,1,1,tt0038192
+The True Story of the Civil War,1956,1,1,tt0049885
+The Two Mouseketeers,1951,1,1,tt0044157
+The Ugly Duckling,1939,1,1,tt0032071
+The V.I.P.s,1963,1,1,tt0057634
+The Vanishing Prairie,1954,1,1,tt0047642
+The Walls of Malapaga,1950,1,1,tt0040137
+The War Game,1966,1,1,tt0059894
+The Way of All Flesh,1927/28,1,1,tt0019553
+The Wetback Hound,1957,1,1,tt0051187
+The White Helmets,2016,1,1,tt6073176
+The Windshield Wiper,2021,1,1,tt9464038
+The Wolfman,2010,1,1,tt0780653
+The Woman in Red,1984,1,1,tt0088414
+The Wonderful Story of Henry Sugar,2023,1,1,tt16968450
+The Wrong Trousers,1993,1,1,tt0108598
+The Year of Living Dangerously,1983,1,1,tt0086617
+This Charming Man (Der Er En Yndig Mand),2002,1,1,tt0340071
+This Land Is Mine,1943,1,1,tt0036431
+This Mechanical Age,1954,1,1,tt0047578
+This Tiny World,1972,1,1,tt0069373
+Thoth,2001,1,1,tt0299178
+Three Orphan Kittens,1935,1,1,tt0027100
+Thunderball,1965,1,1,tt0059800
+Thursday's Children,1954,1,1,tt0047585
+Tin Pan Alley,1940,1,1,tt0033167
+Tin Toy,1988,1,1,tt0096273
+To Be Alive!,1965,1,1,tt0059814
+"Toot, Whistle, Plunk and Boom",1953,1,1,tt0046442
+Topkapi,1964,1,1,tt0058672
+Torture Money,1937,1,1,tt0029684
+Toward Independence,1948,1,1,tt0040893
+Transatlantic,1931/32,1,1,tt0022500
+Trevor,1994,1,1,tt0111486
+Tsotsi,2005,1,1,tt0468565
+Tweetie Pie,1947,1,1,tt0039923
+Twin Towers,2002,1,1,tt0344503
+Two Arabian Knights,1927/28,1,1,tt0018515
+Two Distant Strangers,2020,1,1,tt13472984
+Two People Exchanging Saliva,2025,1,1,tt33365259
+Two Soldiers,2003,1,1,tt0304858
+Two Women,1961,1,1,tt0054749
+Undefeated,2011,1,1,tt1860355
+Underworld,1927/28,1,1,tt0018526
+Up,1984,1,1,tt0088332
+Vacation from Marriage,1946,1,1,tt0037980
+Van Gogh,1949,1,1,tt0040930
+Vicky Cristina Barcelona,2008,1,1,tt0497465
+Violet,1981,1,1,tt0083293
+Visas and Virtue,1997,1,1,tt0141963
+Volver a Empezar ('To Begin Again'),1982,1,1,tt0084874
+WAR IS OVER! Inspired by the Music of John & Yoko,2023,1,1,tt29795707
+Wall Street,1987,1,1,tt0094291
+Wallace & Gromit in The Curse of the Were-Rabbit,2005,1,1,tt0312004
+Wasp,2004,1,1,tt0388534
+Water Birds,1952,1,1,tt0045314
+Weapons,2025,1,1,tt26581740
+West Bank Story,2006,1,1,tt0438575
+When Magoo Flew,1954,1,1,tt0047672
+When Tomorrow Comes,1939,1,1,tt0032124
+When We Were Kings,1996,1,1,tt0118147
+White Shadows in the South Seas,1928/29,1,1,tt0019574
+Who Are the DeBolts? And Where Did They Get Nineteen Kids?,1977,1,1,tt0076918
+Who's Who in Animal Land,1944,1,1,tt0037463
+Why Korea?,1950,1,1,tt0043135
+Why Man Creates,1968,1,1,tt0063804
+Wild Wings,1966,1,1,tt0061192
+Wings over Mt. Everest,1935,1,1,tt0024777
+Winnie the Pooh and the Blustery Day,1968,1,1,tt0063819
+With Byrd at the South Pole,1929/30,1,1,tt0020594
+With the Marines at Tarawa,1944,1,1,tt0037468
+Witness to War: Dr. Charlie Clements,1985,1,1,tt0090330
+"Women--for America, for the World",1986,1,1,tt0092235
+Work Experience,1989,1,1,tt0098677
+World of Kids,1951,1,1,tt0044218
+Wrestling Swordfish,1931/32,1,1,tt0023711
+Yankee Doodle Mouse,1943,1,1,tt0036547
+"Yesterday, Today and Tomorrow",1964,1,1,tt0057171
+You Don't Have to Die,1988,1,1,tt0096484
+You Light Up My Life,1977,1,1,tt0076941
+Young at Heart,1987,1,1,tt0094363
+Zootopia,2016,1,1,tt2948356
+the accountant,2001,1,1,tt0222675
+tom thumb,1958,1,1,tt0052427
+The Color Purple,1985,11,0,tt0088939
+The Turning Point,1977,11,0,tt0076843
+American Hustle,2013,10,0,tt1800241
+Gangs of New York,2002,10,0,tt0217505
+Killers of the Flower Moon,2023,10,0,tt5537002
+The Irishman,2019,10,0,tt1302006
+True Grit,2010,10,0,tt1403865
+Marty Supreme,2025,9,0,tt32916440
+Peyton Place,1957,9,0,tt0050839
+The Banshees of Inisherin,2022,9,0,tt11813216
+The Little Foxes,1941,9,0,tt0033836
+A Complete Unknown,2024,8,0,tt11563598
+Elvis,2022,8,0,tt3704428
+Quo Vadis,1951,8,0,tt0043949
+Ragtime,1981,8,0,tt0082970
+The Elephant Man,1980,8,0,tt0080678
+The Nun's Story,1959,8,0,tt0053131
+The Remains of the Day,1993,8,0,tt0107943
+The Sand Pebbles,1966,8,0,tt0060934
+Anatomy of a Murder,1959,7,0,tt0052561
+Broadcast News,1987,7,0,tt0092699
+Come to the Stable,1949,7,0,tt0041257
+Double Indemnity,1944,7,0,tt0036775
+Hawaii,1966,7,0,tt0060491
+"Hush...Hush, Sweet Charlotte",1964,7,0,tt0058213
+In the Name of the Father,1993,7,0,tt0107207
+Madame Curie,1943,7,0,tt0036126
+Maestro,2023,7,0,tt5535276
+Mutiny on the Bounty,1962,7,0,tt0056264
+Pepe,1960,7,0,tt0054172
+Random Harvest,1942,7,0,tt0035238
+Seabiscuit,2003,7,0,tt0329575
+Star!,1968,7,0,tt0063642
+The Caine Mutiny,1954,7,0,tt0046816
+The Fabelmans,2022,7,0,tt14208870
+"The Godfather, Part III",1990,7,0,tt0099674
+The Insider,1999,7,0,tt0140352
+The Letter,1940,7,0,tt0032701
+The Martian,2015,7,0,tt3659388
+The Prince of Tides,1991,7,0,tt0102713
+The Shawshank Redemption,1994,7,0,tt0111161
+The Talk of the Town,1942,7,0,tt0035417
+The Thin Red Line,1998,7,0,tt0120863
+127 Hours,2010,6,0,tt1542344
+A Song to Remember,1945,6,0,tt0038104
+A Star Is Born,1954,6,0,tt0047522
+Auntie Mame,1958,6,0,tt0051383
+Captain Phillips,2013,6,0,tt1535109
+Carol,2015,6,0,tt2402927
+Cat on a Hot Tin Roof,1958,6,0,tt0051459
+Das Boot,1982,6,0,tt0082096
+Empire of the Sun,1987,6,0,tt0092965
+Fatal Attraction,1987,6,0,tt0093010
+Foreign Correspondent,1940,6,0,tt0032484
+Friendly Persuasion,1956,6,0,tt0049233
+"Good Night, and Good Luck.",2005,6,0,tt0433383
+Hans Christian Andersen,1952,6,0,tt0044685
+Hold Back the Dawn,1941,6,0,tt0033722
+Lenny,1974,6,0,tt0071746
+Lion,2016,6,0,tt3741834
+Love Affair,1939,6,0,tt0031593
+Moneyball,2011,6,0,tt1210166
+My Man Godfrey,1936,6,0,tt0028010
+Nebraska,2013,6,0,tt1821549
+Our Town,1940,6,0,tt0032881
+The Cardinal,1963,6,0,tt0056907
+The Long Voyage Home,1940,6,0,tt0032728
+The Love Parade,1929/30,6,0,tt0020112
+The North Star,1943,6,0,tt0036217
+The Sixth Sense,1999,6,0,tt0167404
+The Trial of the Chicago 7,2020,6,0,tt1070874
+The Unsinkable Molly Brown,1964,6,0,tt0058708
+Tár,2022,6,0,tt14444726
+Up in the Air,2009,6,0,tt1193138
+War Horse,2011,6,0,tt1568911
+Witness for the Prosecution,1957,6,0,tt0051201
+2010,1984,5,0,tt0086837
+Alfie,1966,5,0,tt0060086
+American Graffiti,1973,5,0,tt0069704
+Amélie,2001,5,0,tt0211915
+Atlantic City,1981,5,0,tt0080388
+Blood Diamond,2006,5,0,tt0450259
+Captain Blood,1935,5,0,tt0026174
+Chocolat,2000,5,0,tt0241303
+Crossfire,1947,5,0,tt0039286
+David and Bathsheba,1951,5,0,tt0043455
+Death of a Salesman,1951,5,0,tt0043458
+Doubt,2008,5,0,tt0918927
+Fanny,1961,5,0,tt0054866
+Flower Drum Song,1961,5,0,tt0054885
+Four Daughters,1938,5,0,tt0030149
+Foxcatcher,2014,5,0,tt1100089
+Frost/Nixon,2008,5,0,tt0870111
+Funny Lady,1975,5,0,tt0073026
+Gorillas in the Mist,1988,5,0,tt0095243
+Hook,1991,5,0,tt0102057
+Hope and Glory,1987,5,0,tt0093209
+I Remember Mama,1948,5,0,tt0040458
+In the Bedroom,2001,5,0,tt0247425
+Interiors,1978,5,0,tt0077742
+It's a Wonderful Life,1946,5,0,tt0038650
+Lady Bird,2017,5,0,tt4925292
+Lady Sings the Blues,1972,5,0,tt0068828
+Love with the Proper Stranger,1963,5,0,tt0057263
+"Mary, Queen of Scots",1971,5,0,tt0067402
+Merrily We Live,1938,5,0,tt0030442
+Munich,2005,5,0,tt0408306
+Of Mice and Men,1939,5,0,tt0031742
+Pirates of the Caribbean: The Curse of the Black Pearl,2003,5,0,tt0325980
+Secrets & Lies,1996,5,0,tt0117589
+Silkwood,1983,5,0,tt0086312
+Some Came Running,1958,5,0,tt0052218
+Star Wars: The Force Awakens,2015,5,0,tt2488496
+The Agony and the Ecstasy,1965,5,0,tt0058886
+The Children's Hour,1961,5,0,tt0054743
+The Dresser,1983,5,0,tt0085461
+The Emigrants,1971,5,0,tt0067919
+The French Lieutenant's Woman,1981,5,0,tt0082416
+The Great Dictator,1940,5,0,tt0032553
+The Greatest Story Ever Told,1965,5,0,tt0059245
+The Private Lives of Elizabeth and Essex,1939,5,0,tt0031826
+The Sundowners,1960,5,0,tt0054353
+The Talented Mr. Ripley,1999,5,0,tt0134119
+The Umbrellas of Cherbourg,1964,5,0,tt0058450
+The Verdict,1982,5,0,tt0084855
+The Wolf of Wall Street,2013,5,0,tt0993846
+A Clockwork Orange,1971,4,0,tt0066921
+A Few Good Men,1992,4,0,tt0104257
+Algiers,1938,4,0,tt0029855
+Amistad,1997,4,0,tt0118607
+An Affair to Remember,1957,4,0,tt0050105
+Arabian Nights,1942,4,0,tt0034465
+Armageddon,1998,4,0,tt0120591
+Arrowsmith,1931/32,4,0,tt0021622
+Avalon,1990,4,0,tt0099073
+Baby Doll,1956,4,0,tt0048973
+Ball of Fire,1941,4,0,tt0033373
+Beasts of the Southern Wild,2012,4,0,tt2125435
+Birdman of Alcatraz,1962,4,0,tt0055798
+Blackboard Jungle,1955,4,0,tt0047885
+Bob & Carol & Ted & Alice,1969,4,0,tt0064100
+Bugonia,2025,4,0,tt12300742
+City of God,2003,4,0,tt0317248
+Cross Creek,1983,4,0,tt0085380
+Dead End,1937,4,0,tt0028773
+Detective Story,1951,4,0,tt0043465
+Die Hard,1988,4,0,tt0095016
+District 9,2009,4,0,tt1136608
+Don't Look Up,2021,4,0,tt11286314
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,1964,4,0,tt0057012
+Executive Suite,1954,4,0,tt0046963
+Far from Heaven,2002,4,0,tt0297884
+Five Easy Pieces,1970,4,0,tt0065724
+Funny Face,1957,4,0,tt0050419
+G. I. Joe,1945,4,0,tt0038120
+Georgy Girl,1966,4,0,tt0060453
+Guys and Dolls,1955,4,0,tt0048140
+Hamlet,1996,4,0,tt0116477
+Hell or High Water,2016,4,0,tt2582782
+Henry V,1946,4,0,tt0036910
+If I Were King,1938,4,0,tt0030265
+In Cold Blood,1967,4,0,tt0061809
+Inherit the Wind,1960,4,0,tt0053946
+Jungle Book,1942,4,0,tt0034928
+Kismet,1944,4,0,tt0036984
+Kotch,1971,4,0,tt0067314
+Kundun,1997,4,0,tt0119485
+Lady for a Day,1932/33,4,0,tt0024240
+Les Miserables,1935,4,0,tt0026725
+Life with Father,1947,4,0,tt0039566
+Love Letters,1945,4,0,tt0037885
+Mad about Music,1938,4,0,tt0030395
+Marie Antoinette,1938,4,0,tt0030418
+Mary Poppins Returns,2018,4,0,tt5028340
+Meet Me in St. Louis,1944,4,0,tt0037059
+Morocco,1930/31,4,0,tt0021156
+Mr. Turner,2014,4,0,tt2473794
+Mudbound,2017,4,0,tt2396589
+My Cousin Rachel,1952,4,0,tt0044937
+News of the World,2020,4,0,tt6878306
+Nightmare Alley,2021,4,0,tt7740496
+Nine,2009,4,0,tt0875034
+Ninotchka,1939,4,0,tt0031725
+Nixon,1995,4,0,tt0113987
+Nosferatu,2024,4,0,tt5040012
+Notes on a Scandal,2006,4,0,tt0465551
+Othello,1965,4,0,tt0059555
+Pal Joey,1957,4,0,tt0050815
+Philomena,2013,4,0,tt2431286
+Pride & Prejudice,2005,4,0,tt0414387
+Psycho,1960,4,0,tt0054215
+Quiz Show,1994,4,0,tt0110932
+"Rachel, Rachel",1968,4,0,tt0063483
+Raintree County,1957,4,0,tt0050882
+Rear Window,1954,4,0,tt0047396
+Return of the Jedi,1983,4,0,tt0086190
+Romeo and Juliet,1936,4,0,tt0028203
+"Same Time, Next Year",1978,4,0,tt0078199
+Sands of Iwo Jima,1949,4,0,tt0041841
+Scrooge,1970,4,0,tt0066344
+Seven Beauties,1976,4,0,tt0075040
+Sleuth,1972,4,0,tt0069281
+So Proudly We Hail!,1943,4,0,tt0036367
+Sounder,1972,4,0,tt0069303
+Spring Parade,1940,4,0,tt0033095
+Stage Door,1937,4,0,tt0029604
+Star Trek IV: The Voyage Home,1986,4,0,tt0092007
+Star Wars: The Last Jedi,2017,4,0,tt2527336
+Sudden Fear,1952,4,0,tt0045205
+Summer and Smoke,1961,4,0,tt0055489
+Sunday Bloody Sunday,1971,4,0,tt0067805
+Sunrise at Campobello,1960,4,0,tt0054354
+Taxi Driver,1976,4,0,tt0075314
+The Adventures of Baron Munchausen,1989,4,0,tt0096764
+The Affairs of Cellini,1934,4,0,tt0024816
+The Asphalt Jungle,1950,4,0,tt0042208
+The Bad Seed,1956,4,0,tt0048977
+The China Syndrome,1979,4,0,tt0078966
+The Citadel,1938,4,0,tt0029995
+The Diving Bell and the Butterfly,2007,4,0,tt0401383
+The Eddy Duchin Story,1956,4,0,tt0049170
+The Fabulous Baker Boys,1989,4,0,tt0097322
+The Five Pennies,1959,4,0,tt0052809
+The Green Mile,1999,4,0,tt0120689
+The Grifters,1990,4,0,tt0099703
+The Keys of the Kingdom,1945,4,0,tt0036983
+The Kids Are All Right,2010,4,0,tt0842926
+The Killers,1946,4,0,tt0038669
+The Last Samurai,2003,4,0,tt0325710
+The Magnificent Ambersons,1942,4,0,tt0035015
+The Man Who Would Be King,1975,4,0,tt0073341
+The Natural,1984,4,0,tt0087781
+The River,1984,4,0,tt0088007
+The Rose,1979,4,0,tt0079826
+The Russians Are Coming The Russians Are Coming,1966,4,0,tt0060921
+The Sea Hawk,1940,4,0,tt0033028
+The Secret Agent,2025,4,0,tt27847051
+The Thin Man,1934,4,0,tt0025878
+The Wings of the Dove,1997,4,0,tt0120520
+The Wiz,1978,4,0,tt0078504
+Top Hat,1935,4,0,tt0027125
+Train Dreams,2025,4,0,tt29768334
+Wake Island,1942,4,0,tt0035530
+Winter's Bone,2010,4,0,tt1399683
+12 Angry Men,1957,3,0,tt0050083
+1941,1979,3,0,tt0078723
+A Certain Smile,1958,3,0,tt0051466
+A Chorus Line,1985,3,0,tt0088915
+A Soldier's Story,1984,3,0,tt0088146
+Absence of Malice,1981,3,0,tt0081974
+Agnes of God,1985,3,0,tt0088683
+Albert Nobbs,2011,3,0,tt1602098
+Alibi,1928/29,3,0,tt0019630
+"All This, and Heaven Too",1940,3,0,tt0032194
+An Education,2009,3,0,tt1174732
+An Unmarried Woman,1978,3,0,tt0078444
+Angels with Dirty Faces,1938,3,0,tt0029870
+Anna Christie,1929/30,3,0,tt0020641
+Apocalypto,2006,3,0,tt0472043
+Army Girl,1938,3,0,tt0029880
+Awakenings,1990,3,0,tt0099077
+Baby Driver,2017,3,0,tt3890160
+Babylon,2022,3,0,tt10640346
+Backdraft,1991,3,0,tt0101393
+Bad Day at Black Rock,1955,3,0,tt0047849
+Bambi,1942,3,0,tt0034492
+Barton Fink,1991,3,0,tt0101410
+Batman Forever,1995,3,0,tt0112462
+Being John Malkovich,1999,3,0,tt0120601
+Being the Ricardos,2021,3,0,tt4995540
+Billy Elliot,2000,3,0,tt0249462
+Blazing Saddles,1974,3,0,tt0071230
+Boogie Nights,1997,3,0,tt0118749
+Brazil,1944,3,0,tt0036670
+Brief Encounter,1946,3,0,tt0037558
+Brigadoon,1954,3,0,tt0046807
+Broken Arrow,1950,3,0,tt0042286
+Brooklyn,2015,3,0,tt2381111
+Caged,1950,3,0,tt0042296
+Can You Ever Forgive Me?,2018,3,0,tt4595882
+"Captain Newman, M.D.",1963,3,0,tt0056903
+Career,1959,3,0,tt0052673
+Carefree,1938,3,0,tt0029971
+Casanova Brown,1944,3,0,tt0036699
+Changeling,2008,3,0,tt0824747
+Chaplin,1992,3,0,tt0103939
+Children of Men,2006,3,0,tt0206634
+Cinderella,1950,3,0,tt0042332
+Cinderella Liberty,1973,3,0,tt0069883
+Cinderella Man,2005,3,0,tt0352248
+Cliffhanger,1993,3,0,tt0106582
+Cold War,2018,3,0,tt6543652
+"Cousin, Cousine",1976,3,0,tt0072826
+Crimes and Misdemeanors,1989,3,0,tt0097123
+Crimes of the Heart,1986,3,0,tt0090886
+Crimson Tide,1995,3,0,tt0112740
+Cry Freedom,1987,3,0,tt0092804
+Daddy Long Legs,1955,3,0,tt0047969
+Dark Victory,1939,3,0,tt0031210
+Darling Lili,1970,3,0,tt0065611
+David Copperfield,1935,3,0,tt0026266
+Deliverance,1972,3,0,tt0068473
+Down Argentine Way,1940,3,0,tt0032410
+Dr. Jekyll and Mr. Hyde,1941,3,0,tt0033553
+Educating Rita,1983,3,0,tt0085478
+El Cid,1961,3,0,tt0054847
+Enchanted,2007,3,0,tt0461770
+Enchanted April,1992,3,0,tt0101811
+"Enemies, A Love Story",1989,3,0,tt0097276
+Equus,1977,3,0,tt0075995
+Faces,1968,3,0,tt0062952
+Father of the Bride,1950,3,0,tt0042451
+Field of Dreams,1989,3,0,tt0097351
+First Love,1939,3,0,tt0031311
+Five Graves to Cairo,1943,3,0,tt0035884
+Flee,2021,3,0,tt8430054
+Flying Tigers,1942,3,0,tt0034742
+"Gaily, Gaily",1969,3,0,tt0064357
+Gambit,1966,3,0,tt0060445
+Girl with a Pearl Earring,2003,3,0,tt0335119
+"Greystoke: The Legend of Tarzan, Lord of the Apes",1984,3,0,tt0087365
+Gypsy,1962,3,0,tt0056048
+Harry Potter and the Deathly Hallows Part 2,2011,3,0,tt1201607
+Harry Potter and the Sorcerer's Stone,2001,3,0,tt0241527
+Heaven Can Wait,1943,3,0,tt0035979
+Hidden Figures,2016,3,0,tt4846340
+Hollywood Canteen,1944,3,0,tt0036922
+Hotel Rwanda,2004,3,0,tt0395169
+House of Sand and Fog,2003,3,0,tt0315983
+I Am a Fugitive from a Chain Gang,1932/33,3,0,tt0023042
+I Never Sang for My Father,1970,3,0,tt0065872
+Imitation of Life,1934,3,0,tt0025301
+In America,2003,3,0,tt0298845
+In the Line of Fire,1993,3,0,tt0107206
+Inside Daisy Clover,1965,3,0,tt0059314
+Into the Woods,2014,3,0,tt2180411
+Ivanhoe,1952,3,0,tt0044760
+Jackie,2016,3,0,tt1619029
+Jolson Sings Again,1949,3,0,tt0041530
+Journey to the Center of the Earth,1959,3,0,tt0052948
+Kings Row,1942,3,0,tt0034946
+La Cage aux Folles,1979,3,0,tt0077288
+Lady in the Dark,1944,3,0,tt0037000
+Licorice Pizza,2021,3,0,tt11271038
+Lifeboat,1944,3,0,tt0037017
+Little Children,2006,3,0,tt0404203
+Little Women,1994,3,0,tt0110367
+Magnolia,1999,3,0,tt0175880
+Man of Conquest,1939,3,0,tt0031620
+My Favorite Wife,1940,3,0,tt0029284
+Napoleon,2023,3,0,tt13287846
+North by Northwest,1959,3,0,tt0053125
+"Objective, Burma!",1945,3,0,tt0037954
+One Night in Miami...,2020,3,0,tt10612922
+Only When I Laugh,1981,3,0,tt0082853
+Peggy Sue Got Married,1986,3,0,tt0091738
+Pennies from Heaven,1981,3,0,tt0082894
+Pinky,1949,3,0,tt0041746
+Pleasantville,1998,3,0,tt0120789
+Pocketful of Miracles,1961,3,0,tt0055312
+Poltergeist,1982,3,0,tt0084516
+Private Benjamin,1980,3,0,tt0081375
+Quills,2000,3,0,tt0180073
+Rebel without a Cause,1955,3,0,tt0048545
+Red,1994,3,0,tt0111495
+Revolutionary Road,2008,3,0,tt0959337
+Runaway Train,1985,3,0,tt0089941
+Sahara,1943,3,0,tt0036323
+Saludos Amigos,1943,3,0,tt0036326
+Sicario,2015,3,0,tt3397884
+Sing Sing,2024,3,0,tt28479262
+Song of the Open Road,1944,3,0,tt0037297
+Souls at Sea,1937,3,0,tt0029593
+Star Trek - The Motion Picture,1979,3,0,tt0079945
+Star Wars Episode I: The Phantom Menace,1999,3,0,tt0120915
+Star Wars: The Rise of Skywalker,2019,3,0,tt2527338
+"Suddenly, Last Summer",1959,3,0,tt0053318
+Suez,1938,3,0,tt0030811
+Sun Valley Serenade,1941,3,0,tt0034241
+Sundown,1941,3,0,tt0034242
+Superman,1978,3,0,tt0078346
+Sweet Charity,1969,3,0,tt0065054
+"Take a Letter, Darling",1942,3,0,tt0035413
+Test Pilot,1938,3,0,tt0030848
+That Touch of Mink,1962,3,0,tt0056575
+The Absent Minded Professor,1961,3,0,tt0054594
+The Adventures of Mark Twain,1944,3,0,tt0036582
+The Ballad of Buster Scruggs,2018,3,0,tt6412452
+The Band Wagon,1953,3,0,tt0045537
+The Batman,2022,3,0,tt1877830
+The Battle of Algiers,1966,3,0,tt0058946
+The Big Chill,1983,3,0,tt0085244
+The Big Fisherman,1959,3,0,tt0052627
+The Boys from Brazil,1978,3,0,tt0077269
+The Chocolate Soldier,1941,3,0,tt0033464
+The Collector,1965,3,0,tt0059043
+The Conversation,1974,3,0,tt0071360
+The Front Page,1930/31,3,0,tt0021890
+The General Died at Dawn,1936,3,0,tt0027664
+The Gospel According to St. Matthew,1966,3,0,tt0058715
+The Great Victor Herbert,1939,3,0,tt0031393
+The Hindenburg,1975,3,0,tt0073113
+The Hobbit: An Unexpected Journey,2012,3,0,tt0903624
+The Hobbit: The Desolation of Smaug,2013,3,0,tt1170358
+The Last Detail,1973,3,0,tt0070290
+The Lost Daughter,2021,3,0,tt9100054
+The Maltese Falcon,1941,3,0,tt0033870
+The Man with the Golden Arm,1955,3,0,tt0048347
+The Master,2012,3,0,tt1560747
+The Moon Is Blue,1953,3,0,tt0046094
+The Passion of the Christ,2004,3,0,tt0335345
+The Patriot,2000,3,0,tt0187393
+The Phantom of the Opera,2004,3,0,tt0293508
+The Pied Piper,1942,3,0,tt0035189
+The Player,1992,3,0,tt0105151
+The Polar Express,2004,3,0,tt0338348
+The Princess and the Frog,2009,3,0,tt0780521
+The Professionals,1966,3,0,tt0060862
+The Southerner,1945,3,0,tt0038107
+The Spy Who Loved Me,1977,3,0,tt0076752
+The Stunt Man,1980,3,0,tt0081568
+The Tragedy of Macbeth,2021,3,0,tt10095582
+The Tree of Life,2011,3,0,tt0478304
+The Truman Show,1998,3,0,tt0120382
+The Two Popes,2019,3,0,tt8404614
+The Wild Robot,2024,3,0,tt29623480
+The Young Lions,1958,3,0,tt0052415
+The Young Philadelphians,1959,3,0,tt0053462
+The Young in Heart,1938,3,0,tt0031002
+There's No Business Like Show Business,1954,3,0,tt0047574
+Thousands Cheer,1943,3,0,tt0036432
+Three Smart Girls,1936,3,0,tt0028373
+Tinker Tailor Soldier Spy,2011,3,0,tt1340800
+Tom Sawyer,1973,3,0,tt0070814
+Toy Story,1995,3,0,tt0114709
+Transformers,2007,3,0,tt0418279
+Transformers: Dark of the Moon,2011,3,0,tt1399103
+Triangle of Sadness,2022,3,0,tt7322224
+Tucker The Man and His Dream,1988,3,0,tt0096316
+Unbroken,2014,3,0,tt1809398
+Vera Drake,2004,3,0,tt0383694
+Voyage of the Damned,1976,3,0,tt0075406
+War and Peace,1956,3,0,tt0049934
+War of the Worlds,2005,3,0,tt0407304
+WarGames,1983,3,0,tt0086567
+Wild Is the Wind,1957,3,0,tt0051193
+You Were Never Lovelier,1942,3,0,tt0035583
+Young Winston,1972,3,0,tt0069528
+...And Justice for All,1979,2,0,tt0078718
+10,1979,2,0,tt0078721
+12 Monkeys,1995,2,0,tt0114746
+21 Grams,2003,2,0,tt0315733
+3:10 to Yuma,2007,2,0,tt0381849
+42nd Street,1932/33,2,0,tt0024034
+55 Days at Peking,1963,2,0,tt0056800
+A Civil Action,1998,2,0,tt0120633
+A Foreign Affair,1948,2,0,tt0040367
+A Hard Day's Night,1964,2,0,tt0058182
+A History of Violence,2005,2,0,tt0399146
+A Little Princess,1995,2,0,tt0113670
+A Man Called Ove,2016,2,0,tt4080728
+A Medal for Benny,1945,2,0,tt0037906
+A New Kind of Love,1963,2,0,tt0057360
+A Serious Man,2009,2,0,tt1019452
+A Simple Plan,1998,2,0,tt0120324
+A Special Day,1977,2,0,tt0076085
+A Tale of Two Cities,1936,2,0,tt0027075
+A Thousand and One Nights,1945,2,0,tt0038165
+A Very Long Engagement,2004,2,0,tt0344510
+A Woman under the Influence,1974,2,0,tt0072417
+A.I. Artificial Intelligence,2001,2,0,tt0212720
+Abe Lincoln in Illinois,1940,2,0,tt0032181
+About Schmidt,2002,2,0,tt0257360
+Above and Beyond,1953,2,0,tt0044324
+Address Unknown,1944,2,0,tt0036581
+Air Force One,1997,2,0,tt0118571
+Airport '77,1977,2,0,tt0075648
+Ali,2001,2,0,tt0248667
+Alice Adams,1935,2,0,tt0026056
+All-American Co-Ed,1941,2,0,tt0033323
+Aloma of the South Seas,1941,2,0,tt0033331
+Altered States,1980,2,0,tt0080360
+American Gangster,2007,2,0,tt0765429
+Anastasia,1997,2,0,tt0118617
+Anna and the King,1999,2,0,tt0166485
+Annie,1982,2,0,tt0083564
+Arizona,1940,2,0,tt0032221
+"Au Revoir Les Enfants (Goodbye, Children)",1987,2,0,tt0092593
+August: Osage County,2013,2,0,tt1322269
+Autumn Sonata,1978,2,0,tt0077711
+Away from Her,2007,2,0,tt0491747
+Babes in Arms,1939,2,0,tt0031066
+Babes in Toyland,1961,2,0,tt0054649
+Basic Instinct,1992,2,0,tt0103772
+Batman Returns,1992,2,0,tt0103776
+Beau Geste,1939,2,0,tt0031088
+Beauty and the Beast,2017,2,0,tt2771200
+"Bell, Book and Candle",1958,2,0,tt0051406
+Belle of the Yukon,1945,2,0,tt0036636
+Big,1988,2,0,tt0094737
+Bite the Bullet,1975,2,0,tt0072705
+Bitter Sweet,1940,2,0,tt0032256
+Biutiful,2010,2,0,tt1164999
+Black Rain,1989,2,0,tt0096933
+Blade Runner,1982,2,0,tt0083658
+Blockade,1938,2,0,tt0029924
+Blow-Up,1966,2,0,tt0060176
+Blue Moon,2025,2,0,tt32536315
+Blue Skies,1946,2,0,tt0038370
+Bon Voyage!,1962,2,0,tt0055807
+Boom Town,1940,2,0,tt0032273
+Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan,2020,2,0,tt13143964
+Born to Dance,1936,2,0,tt0027387
+Boyz N the Hood,1991,2,0,tt0101507
+Brazil,1985,2,0,tt0088846
+Bridesmaids,2011,2,0,tt1478338
+Bright Victory,1951,2,0,tt0043361
+Broadway Danny Rose,1984,2,0,tt0087003
+Buck Privates,1941,2,0,tt0033436
+Bulldog Drummond,1929/30,2,0,tt0019735
+Bye Bye Birdie,1963,2,0,tt0056891
+Camille Claudel,1989,2,0,tt0094828
+Can't Help Singing,1945,2,0,tt0036692
+Can-Can,1960,2,0,tt0053690
+Cape Fear,1991,2,0,tt0101540
+Captains of the Clouds,1942,2,0,tt0034578
+Carmen Jones,1954,2,0,tt0046828
+Carrie,1952,2,0,tt0044486
+Carrie,1976,2,0,tt0074285
+Cars,2006,2,0,tt0317219
+Cast Away,2000,2,0,tt0162222
+Catch Me If You Can,2002,2,0,tt0264464
+Centennial Summer,1946,2,0,tt0038406
+Central Station,1998,2,0,tt0140888
+Cimarron,1960,2,0,tt0053715
+Clear and Present Danger,1994,2,0,tt0109444
+Closer,2004,2,0,tt0376541
+Collateral,2004,2,0,tt0369339
+Collective,2020,2,0,tt10706602
+Coming to America,1988,2,0,tt0094898
+Con Air,1997,2,0,tt0118880
+Conquest,1937,2,0,tt0028739
+David and Lisa,1962,2,0,tt0055892
+Decision before Dawn,1951,2,0,tt0043459
+Deepwater Horizon,2016,2,0,tt1860357
+Desiree,1954,2,0,tt0046903
+Despicable Me 2,2013,2,0,tt1690953
+Devil Take Us,1952,2,0,tt0044548
+Dive Bomber,1941,2,0,tt0033537
+Do the Right Thing,1989,2,0,tt0097216
+Dragon Seed,1944,2,0,tt0036777
+Dragonslayer,1981,2,0,tt0082288
+Drums along the Mohawk,1939,2,0,tt0031252
+Duel in the Sun,1946,2,0,tt0038499
+Easy Rider,1969,2,0,tt0064276
+Emma,2020,2,0,tt9214832
+Extremely Loud & Incredibly Close,2011,2,0,tt0477302
+Face to Face,1976,2,0,tt0074147
+Fantastic Mr. Fox,2009,2,0,tt0432283
+Farewell My Concubine,1993,2,0,tt0106332
+Finian's Rainbow,1968,2,0,tt0062974
+Five Fingers,1952,2,0,tt0044314
+Flags of Our Fathers,2006,2,0,tt0418689
+Flame of Barbary Coast,1945,2,0,tt0037702
+Flight,2012,2,0,tt1907668
+Flirtation Walk,1934,2,0,tt0025124
+Florence Foster Jenkins,2016,2,0,tt4136084
+Flying with Music,1942,2,0,tt0034743
+Footloose,1984,2,0,tt0087277
+Four Weddings and a Funeral,1994,2,0,tt0109831
+Frances,1982,2,0,tt0083967
+Freud,1962,2,0,tt0055998
+Fried Green Tomatoes,1991,2,0,tt0101921
+Frozen River,2008,2,0,tt0978759
+Genevieve,1954,2,0,tt0045808
+Ghostbusters,1984,2,0,tt0087332
+Ghosts of Mississippi,1996,2,0,tt0116410
+"Goodbye, Mr. Chips",1969,2,0,tt0064382
+Guardians of the Galaxy,2014,2,0,tt2015381
+Gulliver's Travels,1939,2,0,tt0031397
+Gunfight at the O.K. Corral,1957,2,0,tt0050468
+Hamlet,1990,2,0,tt0099726
+Hangmen Also Die,1943,2,0,tt0035966
+Harriet,2019,2,0,tt4648786
+Harry Potter and the Deathly Hallows Part 1,2010,2,0,tt0926084
+Harry Potter and the Prisoner of Azkaban,2004,2,0,tt0304141
+"Heaven Knows, Mr. Allison",1957,2,0,tt0050490
+High Society,1956,2,0,tt0049314
+Higher and Higher,1944,2,0,tt0036919
+Hilary and Jackie,1998,2,0,tt0150915
+Hillbilly Elegy,2020,2,0,tt6772802
+Hit Parade of 1941,1940,2,0,tt0032600
+Hit Parade of 1943,1943,2,0,tt0035727
+Hoffa,1992,2,0,tt0104427
+Holiday,1930/31,2,0,tt0020985
+Home Alone,1990,2,0,tt0099785
+Hondo,1953,2,0,tt0045883
+Honeyland,2019,2,0,tt8991268
+Hoosiers,1986,2,0,tt0091217
+Houseboat,1958,2,0,tt0051745
+How to Train Your Dragon,2010,2,0,tt0892769
+Husbands and Wives,1992,2,0,tt0104466
+Ice Station Zebra,1968,2,0,tt0063121
+Imitation of Life,1959,2,0,tt0052918
+In Old Oklahoma,1943,2,0,tt0036038
+In Which We Serve,1943,2,0,tt0034891
+Inherent Vice,2014,2,0,tt1791528
+Inside Llewyn Davis,2013,2,0,tt2042568
+Intermezzo,1939,2,0,tt0031491
+Interview with the Vampire,1994,2,0,tt0110148
+Into the Wild,2007,2,0,tt0758758
+Invictus,2009,2,0,tt1057500
+Iron Man,2008,2,0,tt0371746
+Ironweed,1987,2,0,tt0093277
+Is Paris Burning?,1966,2,0,tt0060814
+Isle of Dogs,2018,2,0,tt5104604
+It Happened Tomorrow,1944,2,0,tt0036962
+It Was Just an Accident,2025,2,0,tt36491653
+It's Always Fair Weather,1955,2,0,tt0048216
+Jet Carrier,1954,2,0,tt0047131
+Jonathan Livingston Seagull,1973,2,0,tt0070248
+Journey into Spring,1958,2,0,tt0051802
+Juarez,1939,2,0,tt0031516
+Julie,1956,2,0,tt0049388
+Juliet of the Spirits,1966,2,0,tt0059229
+Kagemusha (The Shadow Warrior),1980,2,0,tt0080979
+King Kong,1976,2,0,tt0074751
+King Rat,1965,2,0,tt0059358
+Kiss of Death,1947,2,0,tt0039536
+Knights of the Round Table,1953,2,0,tt0045966
+Kubo and the Two Strings,2016,2,0,tt4302938
+La Ronde,1951,2,0,tt0042906
+La Traviata,1982,2,0,tt0084821
+Ladies in Retirement,1941,2,0,tt0033802
+"Lady, Let's Dance",1944,2,0,tt0037002
+Ladyhawke,1985,2,0,tt0089457
+Last Tango in Paris,1973,2,0,tt0070849
+Little Dorrit,1988,2,0,tt0095530
+Little Shop of Horrors,1986,2,0,tt0091419
+Living,2022,2,0,tt9051908
+Lloyds of London,1936,2,0,tt0027902
+Logan's Run,1976,2,0,tt0074812
+Lone Survivor,2013,2,0,tt1091191
+Looking for Mr. Goodbar,1977,2,0,tt0076327
+Lorenzo's Oil,1992,2,0,tt0104756
+Louisiana Purchase,1941,2,0,tt0033851
+Madame X,1928/29,2,0,tt0020126
+Malcolm X,1992,2,0,tt0104797
+Malèna,2000,2,0,tt0213847
+Manhattan,1979,2,0,tt0079522
+Marriage Italian Style,1964,2,0,tt0058335
+Martin Luther,1953,2,0,tt0046051
+Mary Queen of Scots,2018,2,0,tt2328900
+Maytime,1937,2,0,tt0029222
+Memento,2001,2,0,tt0209144
+Michael Collins,1996,2,0,tt0117039
+Minstrel Man,1944,2,0,tt0037076
+Mission: Impossible - Dead Reckoning Part One,2023,2,0,tt9603212
+Mister Buddwing,1966,2,0,tt0059453
+Moana,2016,2,0,tt3521164
+Mogambo,1953,2,0,tt0046085
+Morgan!,1966,2,0,tt0060714
+Morituri,1965,2,0,tt0059470
+Mourning Becomes Electra,1947,2,0,tt0039636
+Mr. Skeffington,1944,2,0,tt0037094
+Mrs. Brown,1997,2,0,tt0119280
+Mrs. Henderson Presents,2005,2,0,tt0413015
+Mrs. Parkington,1944,2,0,tt0037096
+Mulan,2020,2,0,tt4566758
+Murphy's Romance,1985,2,0,tt0089643
+Music of the Heart,1999,2,0,tt0166943
+My Foolish Heart,1949,2,0,tt0041672
+My Life as a Dog,1987,2,0,tt0089606
+My Night at Maud's,1969,2,0,tt0064612
+My Week with Marilyn,2011,2,0,tt1655420
+Navajo,1952,2,0,tt0044955
+Never Look Away,2018,2,0,tt5311542
+Nickel Boys,2024,2,0,tt23055660
+Night Must Fall,1937,2,0,tt0029310
+Nobody's Fool,1994,2,0,tt0110684
+North Country,2005,2,0,tt0395972
+Notorious,1946,2,0,tt0038787
+Nyad,2023,2,0,tt5302918
+"O Brother, Where Art Thou?",2000,2,0,tt0190590
+On the Beach,1959,2,0,tt0053137
+On the Riviera,1951,2,0,tt0043882
+One Million B.C.,1940,2,0,tt0032871
+One of Our Aircraft Is Missing,1942,2,0,tt0035153
+Only Angels Have Wings,1939,2,0,tt0031762
+Orlando,1993,2,0,tt0107756
+Our Dancing Daughters,1928/29,2,0,tt0019237
+Out of Sight,1998,2,0,tt0120780
+Pain and Glory,2019,2,0,tt8291806
+Parallel Mothers,2021,2,0,tt12618926
+Parenthood,1989,2,0,tt0098067
+Passengers,2016,2,0,tt1355644
+Passion Fish,1992,2,0,tt0105107
+Past Lives,2023,2,0,tt13238346
+Pete 'n' Tillie,1972,2,0,tt0069080
+Pete's Dragon,1977,2,0,tt0076538
+Pinocchio,2020,2,0,tt8333746
+Pirates of the Caribbean: At World's End,2007,2,0,tt0449088
+Planet of the Apes,1968,2,0,tt0063442
+Postcards from the Edge,1990,2,0,tt0100395
+Primary Colors,1998,2,0,tt0119942
+Prince of Foxes,1949,2,0,tt0041767
+Queen Bee,1955,2,0,tt0048527
+RBG,2018,2,0,tt7689964
+Radio Days,1987,2,0,tt0093818
+Rambling Rose,1991,2,0,tt0102753
+Red River,1948,2,0,tt0040724
+Resurrection,1980,2,0,tt0081414
+"Reuben, Reuben",1983,2,0,tt0084591
+Rhapsody in Blue,1945,2,0,tt0038026
+Richard III,1995,2,0,tt0114279
+Road to Morocco,1942,2,0,tt0035262
+Robin and the 7 Hoods,1964,2,0,tt0058529
+RoboCop,1987,2,0,tt0093870
+Rogue One: A Star Wars Story,2016,2,0,tt3748528
+Romance,1929/30,2,0,tt0021310
+Romance on the High Seas,1948,2,0,tt0040745
+Running on Empty,1988,2,0,tt0096018
+Sabrina,1995,2,0,tt0114319
+Sadie Thompson,1927/28,2,0,tt0019344
+Salvador,1986,2,0,tt0091886
+San Antonio,1945,2,0,tt0038048
+Scent of a Woman,1975,2,0,tt0072037
+Second Chorus,1940,2,0,tt0033029
+Serpico,1973,2,0,tt0070666
+Seven Days in May,1964,2,0,tt0058576
+Shadow of the Vampire,2000,2,0,tt0189998
+Shadowlands,1993,2,0,tt0108101
+Sherlock Holmes,2009,2,0,tt0988045
+Shirley Valentine,1989,2,0,tt0098319
+Show Boat,1951,2,0,tt0044030
+Shrek 2,2004,2,0,tt0298148
+Silver Queen,1942,2,0,tt0035335
+Silverado,1985,2,0,tt0090022
+Singin' in the Rain,1952,2,0,tt0045152
+Sirāt,2025,2,0,tt32298285
+Sleepless in Seattle,1993,2,0,tt0108160
+Smash-Up--The Story of a Woman,1947,2,0,tt0039840
+Snow White and the Huntsman,2012,2,0,tt1735898
+Society of the Snow,2023,2,0,tt16277242
+Something to Shout About,1943,2,0,tt0036375
+Sometimes a Great Notion,1971,2,0,tt0067774
+Spider-Man,2002,2,0,tt0145487
+Stage Door Canteen,1943,2,0,tt0036384
+Star Spangled Rhythm,1943,2,0,tt0035379
+Star Trek VI The Undiscovered Country,1991,2,0,tt0102975
+Starting Over,1979,2,0,tt0079948
+State Fair,1932/33,2,0,tt0024610
+Stella Dallas,1937,2,0,tt0029608
+Steve Jobs,2015,2,0,tt2080374
+"Summer Wishes, Winter Dreams",1973,2,0,tt0070748
+Summertime,1955,2,0,tt0048673
+Susan Slept Here,1954,2,0,tt0047550
+Svengali,1930/31,2,0,tt0022454
+Sweet and Lowdown,1999,2,0,tt0158371
+Sweethearts,1938,2,0,tt0030817
+Tales of Hoffmann,1951,2,0,tt0044103
+Tchaikovsky,1971,2,0,tt0065127
+Teacher's Pet,1958,2,0,tt0052278
+Teenage Rebel,1956,2,0,tt0049831
+That Certain Age,1938,2,0,tt0030854
+That Obscure Object of Desire,1977,2,0,tt0075824
+The Americanization of Emily,1964,2,0,tt0057840
+The Andromeda Strain,1971,2,0,tt0066769
+The Apprentice,2024,2,0,tt8368368
+The Assassination of Jesse James by the Coward Robert Ford,2007,2,0,tt0443680
+The Barretts of Wimpole Street,1934,2,0,tt0024865
+The Battle of Gettysburg,1955,2,0,tt0047862
+The Best of Everything,1959,2,0,tt0052619
+The Big Sky,1952,2,0,tt0044419
+The Black Hole,1979,2,0,tt0078869
+The Black Stallion,1979,2,0,tt0078872
+The Blue Bird,1940,2,0,tt0032264
+The Blue Veil,1951,2,0,tt0043350
+The Bodyguard,1992,2,0,tt0103855
+The Bold and the Brave,1956,2,0,tt0049022
+The Bostonians,1984,2,0,tt0086992
+The Boys from Syracuse,1940,2,0,tt0032276
+The Chorus (Les Choristes),2004,2,0,tt0372824
+The Competition,1980,2,0,tt0080556
+The Contender,2000,2,0,tt0208874
+The Corn Is Green,1945,2,0,tt0037614
+The Cotton Club,1984,2,0,tt0087089
+The Creator,2023,2,0,tt11858890
+The Crowd,1927/28,2,0,tt0018806
+The Crucible,1996,2,0,tt0115988
+The Dark Command,1940,2,0,tt0032383
+The Dark Wave,1956,2,0,tt0049124
+The Day of the Dolphin,1973,2,0,tt0069946
+The Day of the Locust,1975,2,0,tt0072848
+The Dead,1987,2,0,tt0092843
+The Devil Wears Prada,2006,2,0,tt0458352
+The Devil and Miss Jones,1941,2,0,tt0033533
+The Emperor Waltz,1948,2,0,tt0040317
+The End of the Affair,1999,2,0,tt0172396
+The Fallen Idol,1949,2,0,tt0040338
+The Firm,1993,2,0,tt0106918
+The Flame and the Arrow,1950,2,0,tt0042464
+The Flight of the Phoenix,1965,2,0,tt0059183
+The Four Days of Naples,1962,2,0,tt0056389
+The Frogmen,1951,2,0,tt0043565
+The Garden of Allah,1936,2,0,tt0027657
+The Gold Rush,1942,2,0,tt0015864
+The Goldwyn Follies,1938,2,0,tt0030194
+The Gorgeous Hussy,1936,2,0,tt0027690
+The Grandmaster,2013,2,0,tt1462900
+The Great Santini,1980,2,0,tt0079239
+The Great White Hope,1970,2,0,tt0065797
+The Green Years,1946,2,0,tt0038578
+The Guardsman,1931/32,2,0,tt0021931
+The Happy Ending,1969,2,0,tt0064405
+The Heart Is a Lonely Hunter,1968,2,0,tt0063050
+The Heartbreak Kid,1972,2,0,tt0068687
+The Howards of Virginia,1940,2,0,tt0032612
+The Hunchback of Notre Dame,1939,2,0,tt0031455
+The Imaginarium of Doctor Parnassus,2009,2,0,tt1054606
+The Incredible Sarah,1976,2,0,tt0074678
+The Last Angry Man,1959,2,0,tt0052990
+The Last Station,2009,2,0,tt0824758
+The Little Prince,1974,2,0,tt0071762
+The Lone Ranger,2013,2,0,tt1210819
+The Magnificent Seven,1956,2,0,tt0047478
+The Magnificent Yankee,1950,2,0,tt0042702
+The Manchurian Candidate,1962,2,0,tt0056218
+The Mask of Zorro,1998,2,0,tt0120746
+The Merry Widow,1952,2,0,tt0044900
+The Messenger,2009,2,0,tt0790712
+The Mirror Has Two Faces,1996,2,0,tt0117057
+The Muppet Movie,1979,2,0,tt0079588
+The Odd Couple,1968,2,0,tt0063374
+The Oscar,1966,2,0,tt0060801
+The Parent Trap,1961,2,0,tt0055277
+The People vs. Larry Flynt,1996,2,0,tt0117318
+The Perfect Storm,2000,2,0,tt0177971
+The Portrait of a Lady,1996,2,0,tt0117364
+The Post,2017,2,0,tt6294822
+The President's Lady,1953,2,0,tt0046204
+The Prestige,2006,2,0,tt0482571
+The Princess and the Pirate,1944,2,0,tt0037193
+The Prisoner of Zenda,1937,2,0,tt0029442
+The Proud and Profane,1956,2,0,tt0049640
+The Quiet One,1948,2,0,tt0040717
+The Rainmaker,1956,2,0,tt0049653
+The Reivers,1969,2,0,tt0064886
+The Savages,2007,2,0,tt0775529
+The Secret of Santa Vittoria,1969,2,0,tt0064952
+The Seven-per-cent Solution,1976,2,0,tt0075194
+The Shanghai Gesture,1942,2,0,tt0034175
+The Shoes of the Fisherman,1968,2,0,tt0063599
+The Silver Chalice,1954,2,0,tt0047494
+The Sky's the Limit,1943,2,0,tt0036363
+The Slender Thread,1965,2,0,tt0059729
+The Slipper and the Rose--The Story of Cinderella,1977,2,0,tt0075232
+The Snows of Kilimanjaro,1952,2,0,tt0045162
+The Spy Who Came In from the Cold,1965,2,0,tt0059749
+The Sterile Cuckoo,1969,2,0,tt0065037
+The Sweet Hereafter,1997,2,0,tt0120255
+The Taming of the Shrew,1967,2,0,tt0061407
+The Three Caballeros,1945,2,0,tt0038166
+The Triplets of Belleville,2003,2,0,tt0286244
+The Unbearable Lightness of Being,1988,2,0,tt0096332
+The Valiant,1928/29,2,0,tt0020543
+The Valley of Decision,1945,2,0,tt0038213
+The Well,1951,2,0,tt0044202
+The White Parade,1934,2,0,tt0025986
+The White Ribbon,2009,2,0,tt1149362
+The Wild Bunch,1969,2,0,tt0065214
+The Wind and the Lion,1975,2,0,tt0073906
+The Witches of Eastwick,1987,2,0,tt0094332
+The World According to Garp,1982,2,0,tt0084917
+The Worst Person in the World,2021,2,0,tt10370710
+The Wrestler,2008,2,0,tt1125849
+Theodora Goes Wild,1936,2,0,tt0028355
+They Were Expendable,1945,2,0,tt0038160
+This Sporting Life,1963,2,0,tt0057578
+Tom & Viv,1994,2,0,tt0111454
+Tommy,1975,2,0,tt0073812
+Tonight and Every Night,1945,2,0,tt0038178
+Topper,1937,2,0,tt0029682
+Topper Returns,1941,2,0,tt0034303
+Total Recall,1990,2,0,tt0100802
+Toys,1992,2,0,tt0105629
+Transamerica,2005,2,0,tt0407265
+Tron,1982,2,0,tt0084827
+Twilight of Honor,1963,2,0,tt0057609
+Twister,1996,2,0,tt0117998
+Two for the Seesaw,1962,2,0,tt0056626
+Under Siege,1992,2,0,tt0105690
+Under the Volcano,1984,2,0,tt0088322
+United 93,2006,2,0,tt0475276
+Up in Arms,1944,2,0,tt0037420
+Vertigo,1958,2,0,tt0052357
+Victoria & Abdul,2017,2,0,tt5816682
+Vivacious Lady,1938,2,0,tt0030944
+Voice in the Wind,1944,2,0,tt0037438
+Wag the Dog,1997,2,0,tt0120885
+Walter Wanger's Vogues of 1938,1937,2,0,tt0029737
+Wanted,2008,2,0,tt0493464
+Waterloo Bridge,1940,2,0,tt0033238
+What a Way to Go!,1964,2,0,tt0058743
+What's Love Got to Do with It,1993,2,0,tt0108551
+When My Baby Smiles at Me,1948,2,0,tt0040962
+Why Girls Leave Home,1945,2,0,tt0038249
+Wild,2014,2,0,tt2305051
+Willow,1988,2,0,tt0096446
+Winterset,1936,2,0,tt0028511
+Woman in the Dunes,1964,2,0,tt0058625
+You Can Count on Me,2000,2,0,tt0203230
+You'll Never Get Rich,1941,2,0,tt0034409
+Young Bess,1953,2,0,tt0046564
+Young Frankenstein,1974,2,0,tt0072431
+Zelig,1983,2,0,tt0086637
+"tick, tick...BOOM!",2021,2,0,tt8721424
+"$1,000 a Minute",1935,1,0,tt0026027
+'38',1986,1,0,tt0090554
+'Crocodile' Dundee,1986,1,0,tt0090555
+(A) Torzija [(A) Torsion],2003,1,0,tt0350476
+102 Dalmatians,2000,1,0,tt0211181
+12,2007,1,0,tt0488478
+12:01 PM,1990,1,0,tt0098962
+13 Hours: The Secret Soldiers of Benghazi,2016,1,0,tt4172430
+13th,2016,1,0,tt5895028
+140 Days under the World,1964,1,0,tt0057806
+1776,1972,1,0,tt0068156
+1848,1949,1,0,tt0041079
+20th Century Women,2016,1,0,tt4385888
+24-Hour Alert,1955,1,0,tt0047791
+3 Misses,1999,1,0,tt0239206
+3rd Ave. El,1955,1,0,tt0047792
+4 Little Girls,1997,1,0,tt0118540
+4.1 Miles,2016,1,0,tt6279726
+45 Years,2015,1,0,tt3544082
+5 Broken Cameras,2012,1,0,tt2125423
+7 Faces of Dr. Lao,1964,1,0,tt0057812
+7:35 in the Morning (7:35 de la Mañana),2004,1,0,tt0406501
+89mm od Europy (89mm from Europe),1994,1,0,tt0109023
+9,2005,1,0,tt0443424
+A Beautiful Day in the Neighborhood,2019,1,0,tt3224458
+A Better Life,2011,1,0,tt1554091
+A Boy Named Charlie Brown,1970,1,0,tt0064107
+A Bug's Life,1998,1,0,tt0120623
+A Cage of Nightingales,1947,1,0,tt0039234
+A Cat in Paris,2011,1,0,tt1673702
+A Chairy Tale,1957,1,0,tt0050534
+A Chef in Love,1996,1,0,tt0117050
+A City Called Copenhagen,1960,1,0,tt0053685
+A City Decides,1956,1,0,tt0049081
+A Concerto Is a Conversation,2020,1,0,tt13793326
+A Cry in the Dark,1988,1,0,tt0094924
+A Day at the Races,1937,1,0,tt0028772
+A Day in the Life of Bonnie Consolo,1975,1,0,tt0072847
+A Different Approach,1978,1,0,tt0077434
+A Different Man,2024,1,0,tt21097228
+A Dry White Season,1989,1,0,tt0097243
+A Farewell to Arms,1957,1,0,tt0050379
+A Few Notes on Our Food Problem,1968,1,0,tt0062968
+A Friend of Dorothy,2025,1,0,tt35489516
+A Gathering of Eagles,1963,1,0,tt0057090
+A Grand Day Out,1990,1,0,tt0104361
+A Great Day in Harlem,1994,1,0,tt0109934
+A Gun in His Hand,1945,1,0,tt0037758
+A Guy Named Joe,1944,1,0,tt0035959
+A Handful of Dust,1988,1,0,tt0095274
+A Hatful of Rain,1957,1,0,tt0050487
+A House Is Not a Home,1964,1,0,tt0058209
+A House Made of Splinters,2022,1,0,tt16377920
+A Jury of Her Peers,1980,1,0,tt0080974
+A King's Story,1967,1,0,tt0059359
+A Lien,2024,1,0,tt27655666
+A Little Vicious,1991,1,0,tt0102320
+A Long Way from Nowhere,1970,1,0,tt0065998
+A Love Song for Latasha,2020,1,0,tt8993180
+A Majority of One,1961,1,0,tt0055124
+A Man Called Peter,1955,1,0,tt0048337
+A Man Thing (Meska Sprawa),2001,1,0,tt0304394
+A Matter of Loaf and Death,2009,1,0,tt1118511
+A Mighty Wind,2003,1,0,tt0310281
+A Morning Stroll,2011,1,0,tt1964446
+A Night at The Garden,2018,1,0,tt7535612
+A Night at the Movies,1937,1,0,tt0029311
+A Place in the Land,1998,1,0,tt0189009
+A Place in the Sun,1960,1,0,tt0054186
+A Place in the World,1992,1,0,tt0104774
+A Place to Live,1941,1,0,tt1847530
+A Portrait of Giselle,1982,1,0,tt0084524
+A Preferred List,1932/33,1,0,tt0024467
+A Prophet,2009,1,0,tt1235166
+A Queen Is Crowned,1953,1,0,tt0046222
+A Quiet Place,2018,1,0,tt6644200
+A Rage to Live,1965,1,0,tt0059630
+A Royal Affair,2012,1,0,tt1276419
+A Shaun the Sheep Movie: Farmageddon,2020,1,0,tt6193408
+A Ship Comes In,1927/28,1,0,tt0018389
+A Ship Is Born,1942,1,0,tt0035321
+A Simple Story,1979,1,0,tt0075975
+A Single Life,2014,1,0,tt3838700
+A Single Man,2009,1,0,tt1315981
+A Sister,2019,1,0,tt8767544
+A Soccer Story (Uma Historia de Futebol),2000,1,0,tt0207112
+A Space to Grow,1968,1,0,tt0063632
+A Sport Is Born,1960,1,0,tt0054335
+A Stitch for Time,1987,1,0,tt0094042
+A Stolen Life,1946,1,0,tt0038984
+A Time for Burning,1967,1,0,tt0062372
+A Time to Love and a Time to Die,1958,1,0,tt0052296
+A Voice Is Born: The Story of Niklos Gafni,1947,1,0,tt0039968
+A War,2015,1,0,tt3830162
+A Way Out of the Wilderness,1968,1,0,tt0063796
+A Wild Hare,1940,1,0,tt0033260
+A Woman of Affairs,1928/29,1,0,tt0019591
+A Yank in the R.A.F.,1941,1,0,tt0034405
+Abacus: Small Enough to Jail,2017,1,0,tt5952382
+About a Boy,2002,1,0,tt0276751
+Across the Universe,2007,1,0,tt0445922
+Action in the North Atlantic,1943,1,0,tt0035608
+Ad Astra,2019,1,0,tt2935510
+Adam,1992,1,0,tt0101270
+Adam Clayton Powell,1989,1,0,tt0096761
+Adam and Dog,2012,1,0,tt2162565
+Adam's Rib,1950,1,0,tt0041090
+Addams Family Values,1993,1,0,tt0106220
+Adolescence,1966,1,0,tt0060069
+Adventure in the Bronx,1941,1,0,tt0033316
+Adventures in Perception,1971,1,0,tt0066748
+Adventures of Robinson Crusoe,1954,1,0,tt0044386
+Affair in Trinidad,1952,1,0,tt0044331
+Affairs of the Art,2021,1,0,tt14293560
+"Africa, Prelude to Victory",1942,1,0,tt0034434
+After the Axe,1982,1,0,tt0083525
+After the Thin Man,1936,1,0,tt0027260
+After the Wedding,2006,1,0,tt0457655
+Afterglow,1997,1,0,tt0118566
+Aftersun,2022,1,0,tt19770238
+Against All Odds,1984,1,0,tt0086859
+Against Wind and Tide: A Cuban Odyssey,1981,1,0,tt0081988
+Agatha,1979,1,0,tt0078736
+Agee,1980,1,0,tt0080337
+"Agueda Martinez: Our People, Our Country",1977,1,0,tt0075645
+Ajami,2009,1,0,tt1077262
+Ala Kachuu - Take and Run,2021,1,0,tt7914938
+Alaska Wilderness Lake,1971,1,0,tt0066753
+Alaska: Spirit of the Wild,1997,1,0,tt0130445
+Ali Baba Goes to Town,1937,1,0,tt0028566
+Alice,1990,1,0,tt0099012
+Alice in Wonderland,1951,1,0,tt0043274
+Alice's Restaurant,1969,1,0,tt0064002
+Alien 3,1992,1,0,tt0103644
+Alien: Romulus,2024,1,0,tt18412256
+Alive in the Deep,1941,1,0,tt0033322
+All Is Lost,2013,1,0,tt2017038
+All Nothing,1980,1,0,tt0080351
+All Out for 'V',1942,1,0,tt0034448
+All That Breathes,2022,1,0,tt16377862
+All Things Fair,1995,1,0,tt0113720
+All the Beauty and the Bloodshed,2022,1,0,tt21374850
+All the Brothers Were Valiant,1953,1,0,tt0045494
+All the King's Horses,1935,1,0,tt0024823
+All the Money in the World,2017,1,0,tt5294550
+Allied,2016,1,0,tt3640424
+Alone Yet Not Alone,2013,1,0,tt1986769
+Along the Rainbow Trail,1945,1,0,tt0037510
+Alsino and the Condor,1982,1,0,tt0083543
+Alvorada (Brazil's Changing Face),1962,1,0,tt0055742
+Always a New Beginning,1973,1,0,tt0069699
+Always in My Heart,1942,1,0,tt0034454
+Amazon,1997,1,0,tt0140803
+Amazon Diary,1989,1,0,tt0096798
+American History X,1998,1,0,tt0120586
+American Shoeshine,1976,1,0,tt0074134
+American Splendor,2003,1,0,tt0305206
+American Symphony,2023,1,0,tt28865980
+Americas in Transition,1981,1,0,tt0082012
+Amores Perros,2000,1,0,tt0245712
+An American Dream,1966,1,0,tt0060099
+An American Tail,1986,1,0,tt0090633
+An Encounter with Faces,1978,1,0,tt0077502
+An Essay on Matisse,1996,1,0,tt0116234
+An Impression of John Steinbeck: Writer,1969,1,0,tt0064477
+An Ostrich Told Me the World Is Fake and I Think I Believe It,2022,1,0,tt20115114
+And Now My Love,1975,1,0,tt0072307
+And to Think I Saw It on Mulberry Street,1944,1,0,tt0036601
+Angela's Ashes,1999,1,0,tt0145653
+Angels and Insects,1996,1,0,tt0112365
+Angels over Broadway,1940,1,0,tt0032209
+Angry Harvest,1985,1,0,tt0088811
+Animal Behaviour,2018,1,0,tt8615478
+Animal Kingdom,2010,1,0,tt1313092
+Anna,1987,1,0,tt0092569
+Annie Was a Wonder,1948,1,0,tt0040101
+Anomalisa,2015,1,0,tt2401878
+Anonymous,2011,1,0,tt1521197
+Another Year,2010,1,0,tt1431181
+Antarctic Crossing,1958,1,0,tt0051366
+Antonia: A Portrait of the Woman,1974,1,0,tt0071151
+Anuja,2024,1,0,tt27654431
+Ape and Super-Ape,1972,1,0,tt0068275
+Appointment for Love,1941,1,0,tt0033348
+April Love,1957,1,0,tt0050135
+Aquamania,1961,1,0,tt0054634
+Aquel No Era Yo (That Wasn't Me),2013,1,0,tt2372213
+Arco,2025,1,0,tt14883538
+"Argentina, 1985",2022,1,0,tt15301048
+Armed Only with a Camera: The Life and Death of Brent Renaud,2025,1,0,tt35515733
+Arms and the Man,1958,1,0,tt0051712
+Army Champions,1941,1,0,tt0033354
+Art Is...,1971,1,0,tt0066786
+Arthur and Lillie,1975,1,0,tt0072659
+Artists and Models,1937,1,0,tt0028587
+Artists and Orphans: A True Drama,2001,1,0,tt0289073
+Arturo Toscanini,1944,1,0,tt0036023
+As It Is in Heaven,2004,1,0,tt0382330
+Asad,2012,1,0,tt2136747
+Ascension,2021,1,0,tt14505430
+Asylum,2003,1,0,tt0363445
+At Eternity's Gate,2018,1,0,tt6938828
+At Night,2007,1,0,tt1117985
+At the Edge of Conquest: The Journey of Chief Wai-Wai,1992,1,0,tt0103728
+Athletes of the Saddle,1952,1,0,tt0044381
+Atomic Power,1946,1,0,tt0038312
+Attica,2021,1,0,tt12482898
+Audible,2021,1,0,tt12771540
+Audioscopiks,1935,1,0,tt0026086
+Auf der Strecke (On the Line),2008,1,0,tt1219675
+August Rush,2007,1,0,tt0426931
+Ausreisser (The Runaway),2005,1,0,tt0452139
+Austin Powers: The Spy Who Shagged Me,1999,1,0,tt0145660
+Australia,2008,1,0,tt0455824
+Autism Is a World,2004,1,0,tt0443434
+Automania 2000,1963,1,0,tt0056841
+Avant Que De Tout Perdre (Just before Losing Everything),2013,1,0,tt2689992
+Ave Maria,2015,1,0,tt4419794
+Avengers: Endgame,2019,1,0,tt4154796
+Avengers: Infinity War,2018,1,0,tt4154756
+Aya,2014,1,0,tt2326094
+Ayn Rand: A Sense of Life,1997,1,0,tt0118662
+B. F.'s Daughter,1948,1,0,tt0040141
+Babe: Pig in the City,1998,1,0,tt0120595
+Babes on Broadway,1942,1,0,tt0034485
+Bachelor Mother,1939,1,0,tt0031067
+Bachelor in Paradise,1961,1,0,tt0054652
+Back Street,1941,1,0,tt0033365
+Back Street,1961,1,0,tt0054653
+Back to the Future Part II,1989,1,0,tt0096874
+Background,1973,1,0,tt0069757
+Badgered,2005,1,0,tt0455912
+Bagdad Cafe,1988,1,0,tt0095801
+Balalaika,1939,1,0,tt0031074
+Ballad of a Soldier,1961,1,0,tt0052600
+Ballet Robotique,1982,1,0,tt0083615
+Ballon Vole (Play Ball!),1961,1,0,tt0054658
+Balseros,2003,1,0,tt0321376
+Balzac,1951,1,0,tt0043316
+Bang the Drum Slowly,1973,1,0,tt0069765
+Banjo on My Knee,1936,1,0,tt0027331
+Banning,1967,1,0,tt0061383
+Baptism of Fire,1943,1,0,tt0035662
+Barbary Coast,1935,1,0,tt0026097
+"Bardo, False Chronicle of a Handful of Truths",2022,1,0,tt14176542
+Barefoot in the Park,1967,1,0,tt0061385
+Barney's Version,2010,1,0,tt1423894
+Batman Begins,2005,1,0,tt0372784
+Battle Cry,1955,1,0,tt0047860
+Battle of Berlin,1973,1,0,tt0069769
+Beach Red,1967,1,0,tt0061389
+Beaches,1988,1,0,tt0094715
+Beaufort,2007,1,0,tt0758732
+Beautiful Men,2024,1,0,tt30835281
+Beauty and the Beach,1941,1,0,tt0033381
+Beauty and the Bull,1954,1,0,tt0046760
+Because You're Mine,1952,1,0,tt0044402
+Becky Sharp,1935,1,0,tt0026104
+Beep Prepared,1961,1,0,tt0054674
+Beethoven's 2nd,1993,1,0,tt0106375
+Before Midnight,2013,1,0,tt2209418
+Before Night Falls,2000,1,0,tt0247196
+Before Sunset,2004,1,0,tt0381681
+Before the Mountain Was Moved,1969,1,0,tt0064076
+Before the Rain,1994,1,0,tt0110882
+Begin Again,2014,1,0,tt1980929
+Behind the News,1940,1,0,tt0032246
+Being Julia,2004,1,0,tt0340012
+Bells Are Ringing,1960,1,0,tt0053645
+Beloved,1998,1,0,tt0120603
+Ben,1972,1,0,tt0068264
+Ben and Me,1953,1,0,tt0045550
+Ben's Mill,1982,1,0,tt0083638
+Beneath the 12-Mile Reef,1953,1,0,tt0045551
+Benji,1974,1,0,tt0071206
+Berkeley Square,1932/33,1,0,tt0023794
+Berkeley in the Sixties,1990,1,0,tt0099121
+Best Friends,1982,1,0,tt0083641
+Bestia,2021,1,0,tt14825950
+Betrayal,1983,1,0,tt0085234
+Better Days,2020,1,0,tt9586294
+Better Man,2024,1,0,tt14260836
+Betty Blue,1986,1,0,tt0090563
+Between Heaven and Hell,1956,1,0,tt0049004
+Between the Tides,1959,1,0,tt0052621
+Beverly Hills Cop,1984,1,0,tt0086960
+Beverly Hills Cop II,1987,1,0,tt0092644
+Beyond Imagining: Margaret Anderson and the 'Little Review',1992,1,0,tt0103803
+Beyond Silence,1960,1,0,tt0053649
+Beyond Silence,1997,1,0,tt0116692
+Beyond the Forest,1949,1,0,tt0041172
+Beyond the Lights,2014,1,0,tt3125324
+Beyond the Walls,1984,1,0,tt0087699
+Bicentennial Man,1999,1,0,tt0182789
+Big Broadcast of 1936,1935,1,0,tt0026113
+Big City Blues,1962,1,0,tt0055792
+Big Fish,2003,1,0,tt0319061
+Billy Budd,1962,1,0,tt0055796
+Billy Rose's Jumbo,1962,1,0,tt0055797
+Billy the Kid,1941,1,0,tt0033389
+Binta and the Great Idea (Binta Y La Gran Idea),2006,1,0,tt0442001
+Birch Street Gym,1991,1,0,tt0101456
+Birdnesters of Thailand (aka 'Shadow Hunters'),1991,1,0,tt0101457
+"Birds Do It, Bees Do It",1975,1,0,tt0072703
+Birth of the Blues,1941,1,0,tt0033396
+Birthday Boy,2004,1,0,tt0435933
+Bismarck Convoy Smashed,1943,1,0,tt0436120
+Bitter Rice,1950,1,0,tt0040737
+Black Box Diaries,2024,1,0,tt30227076
+Black Fury,1935,1,0,tt0026121
+Black Legion,1937,1,0,tt0027367
+Black Sheep,2018,1,0,tt7440094
+Blackfly,1991,1,0,tt0101468
+Blackwood,1976,1,0,tt0074215
+Blake,1969,1,0,tt0064094
+Blaze,1989,1,0,tt0096943
+Blaze Busters,1950,1,0,tt0042259
+Bless the Beasts & Children,1971,1,0,tt0068286
+Blind Vaysha,2016,1,0,tt5559726
+Blindscape,1993,1,0,tt0106428
+Blitz Wolf,1942,1,0,tt0034524
+Block-Heads,1938,1,0,tt0029923
+Blonde,2022,1,0,tt1655389
+Blood Ties: The Life and Work of Sally Mann,1993,1,0,tt0106431
+Blood on the Land,1965,1,0,tt0057892
+Bloodbrothers,1978,1,0,tt0078878
+Blue Grass Gentlemen,1944,1,0,tt0036652
+Blue Thunder,1983,1,0,tt0085255
+Blue Valentine,2010,1,0,tt1120985
+Blue Velvet,1986,1,0,tt0090756
+Blues Highway,1994,1,0,tt0109308
+Blues in the Night,1941,1,0,tt0033409
+Bobi Wine: The People's President,2023,1,0,tt21376900
+Body Team 12,2015,1,0,tt4430002
+Bolt,2008,1,0,tt0397892
+Bombalera,1944,1,0,tt0036658
+Bombardier,1943,1,0,tt0035689
+Bomber,1941,1,0,tt0033423
+Boogaloo and Graham,2014,1,0,tt3612232
+Boogie Woogie Bugle Boy of Company B,1941,1,0,tt0033424
+Boomerang!,1947,1,0,tt0039208
+Borat Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan,2006,1,0,tt0443453
+Border,2018,1,0,tt5501104
+Borrowed Time,2016,1,0,tt4874696
+Bosom Friends,1934,1,0,tt0024909
+Boundin',2003,1,0,tt0395479
+Boxballet,2021,1,0,tt14825972
+Boy and the World,2015,1,0,tt3183630
+Boy on a Dolphin,1957,1,0,tt0050208
+Brave Little Tailor,1938,1,0,tt0029943
+Bravery in the Field,1979,1,0,tt0078900
+"Bread, Love and Dreams",1954,1,0,tt0046159
+Breaker Morant,1980,1,0,tt0080310
+Breaking the Habit,1964,1,0,tt0057898
+Breaking the Ice,1938,1,0,tt0029945
+Breaking the Language Barrier,1961,1,0,tt0054699
+Breaking the Waves,1996,1,0,tt0115751
+Breakthrough,2019,1,0,tt7083526
+Brewster's Millions,1945,1,0,tt0037557
+Bride of Frankenstein,1935,1,0,tt0026138
+Bridge of Time,1952,1,0,tt0044447
+Bridget Jones's Diary,2001,1,0,tt0243155
+Bright Star,2009,1,0,tt0810784
+Broadway Hostess,1935,1,0,tt0026143
+Bronx Cheers,1990,1,0,tt0099182
+Brooklyn Bridge,1981,1,0,tt0082106
+"Brooklyn, U.S.A.",1947,1,0,tt0039221
+Brooms,1995,1,0,tt0112584
+"Bror, Min Bror (Teis and Nico)",1999,1,0,tt0191850
+Brother Bear,2003,1,0,tt0328880
+Brother Sun Sister Moon,1973,1,0,tt0069824
+Brotherhood,2019,1,0,tt8906678
+Brubaker,1980,1,0,tt0080474
+Buena Vista Social Club,1999,1,0,tt0186508
+Bugsy Malone,1976,1,0,tt0074256
+Building Bombs,1990,1,0,tt0099185
+Building a Building,1932/33,1,0,tt0023854
+Bull Durham,1988,1,0,tt0094812
+Bullfighter and the Lady,1951,1,0,tt0043363
+Bullhead,2011,1,0,tt1821593
+Bulworth,1998,1,0,tt0118798
+Burma VJ,2009,1,0,tt1333634
+Burning Down Tomorrow,1990,1,0,tt0099191
+Burrow,2020,1,0,tt13167288
+Bus Stop,1956,1,0,tt0049038
+Buster,1988,1,0,tt0094819
+Butch and Sundance: The Early Days,1979,1,0,tt0078919
+Butcher's Stain,2025,1,0,tt39232815
+Butter Lamp (La Lampe Au Beurre De Yak),2014,1,0,tt2922078
+Butterfly,2025,1,0,tt30970587
+Buzkashi Boys,2012,1,0,tt2133304
+By Courier,2000,1,0,tt0278378
+Cabin in the Sky,1943,1,0,tt0035703
+Cadillac Dreams,1988,1,0,tt0094825
+Caesar and Cleopatra,1946,1,0,tt0038390
+Cain and Mabel,1936,1,0,tt0027413
+Calgary Stampede,1948,1,0,tt0040200
+Camera Thrills,1935,1,0,tt0026167
+Camila,1984,1,0,tt0087027
+Camille,1937,1,0,tt0028683
+Canary Row,1949,1,0,tt0042304
+Canhead,1996,1,0,tt0115817
+Canyon Passage,1946,1,0,tt0038395
+Capernaum,2018,1,0,tt8267604
+Captain America: The Winter Soldier,2014,1,0,tt1843866
+Captain Caution,1940,1,0,tt0032304
+Captain Eddie,1945,1,0,tt0037575
+Captain Fantastic,2016,1,0,tt3553976
+Captain Fury,1939,1,0,tt0031137
+Captain Kidd,1945,1,0,tt0037576
+Captain from Castile,1947,1,0,tt0039243
+Capturing the Friedmans,2003,1,0,tt0342172
+Caravan,1999,1,0,tt0210727
+Caravans,1978,1,0,tt0077296
+Carmen,1983,1,0,tt0085297
+Carnal Knowledge,1971,1,0,tt0066892
+Cartel Land,2015,1,0,tt4126304
+Casanova '70,1965,1,0,tt0059015
+Casbah,1948,1,0,tt0040214
+Cashback,2005,1,0,tt0409799
+Casino,1995,1,0,tt0112641
+Casino Royale,1967,1,0,tt0061452
+Cats' Play,1974,1,0,tt0068891
+Causeway,2022,1,0,tt10192406
+Cavalcade of Dance with Veloz and Yolanda,1943,1,0,tt0035724
+CaveDigger,2013,1,0,tt2516860
+Champagne for Two,1947,1,0,tt0039258
+Champions Carry On,1943,1,0,tt0035725
+Chances Are,1989,1,0,tt0097044
+Chang,1927/28,1,0,tt0017743
+Changing Our Minds: The Story of Dr. Evelyn Hooker,1992,1,0,tt0103938
+Chapter Two,1979,1,0,tt0078952
+Charade,1963,1,0,tt0056923
+Chariots of the Gods,1970,1,0,tt0065702
+Charlie Wilson's War,2007,1,0,tt0472062
+Charlie and the Chocolate Factory,2005,1,0,tt0367594
+Chase of Death,1949,1,0,tt0041242
+Chasing Ice,2012,1,0,tt1579361
+"Chau, beyond the Lines",2015,1,0,tt4084844
+Cheers for Miss Bishop,1941,1,0,tt0033459
+Cheyenne Autumn,1964,1,0,tt0057940
+Chicks in White Satin,1993,1,0,tt0106555
+Chico & Rita,2011,1,0,tt1235830
+"Children No More: \""Were and Are Gone\""",2025,1,0,tt38691874
+Children Underground,2001,1,0,tt0264476
+Children Without,1964,1,0,tt0057945
+Children at Work (Paisti Ag Obair),1973,1,0,tt0070500
+Children of Darkness,1983,1,0,tt0085329
+Children of Fate,1993,1,0,tt0106556
+Children of Heaven,1998,1,0,tt0118849
+Children of Mars,1943,1,0,tt0035734
+Children of Nature,1991,1,0,tt0101526
+Children of Paradise,1946,1,0,tt0037674
+Chile: Hasta Cuando?,1986,1,0,tt0090831
+Chimps: So Like Us,1990,1,0,tt0099257
+China's Unnatural Disaster: The Tears of Sichuan Province,2009,1,0,tt1430809
+Chip An' Dale,1947,1,0,tt0039263
+Chitty Chitty Bang Bang,1968,1,0,tt0062803
+Chopin's Musical Moments,1946,1,0,tt0038413
+Christ among the Primitives,1953,1,0,tt0045625
+Christmas Cracker,1964,1,0,tt0055849
+Christmas Holiday,1944,1,0,tt0036711
+Christmas under Fire,1941,1,0,tt0033465
+Christo's Valley Curtain,1973,1,0,tt0069877
+Christopher Crumpet,1953,1,0,tt0045626
+Christopher Robin,2018,1,0,tt4575576
+Cinderella,2015,1,0,tt1661199
+Cinderella Horse,1948,1,0,tt0040233
+City Out of Wilderness,1974,1,0,tt0071332
+City of Gold,1957,1,0,tt0050255
+Claude Lanzmann: Spectres of the Shoah,2015,1,0,tt4815426
+Claudelle Inglish,1961,1,0,tt0054752
+Claudine,1974,1,0,tt0071334
+Clay or The Origin of Species,1965,1,0,tt0059041
+Click,2006,1,0,tt0389860
+Climb,1974,1,0,tt0071335
+Clockmaker,1973,1,0,tt0069891
+Close,2022,1,0,tt9660502
+Close to Eden,1992,1,0,tt0103176
+Coco before Chanel,2009,1,0,tt1035736
+Code Gray: Ethical Dilemmas in Nursing,1984,1,0,tt0087067
+College Queen,1946,1,0,tt0038421
+Colonel Redl,1985,1,0,tt0089716
+Colors Straight Up,1997,1,0,tt0126249
+Combat Report,1942,1,0,tt0034608
+Come Blow Your Horn,1963,1,0,tt0056940
+Come Fill the Cup,1951,1,0,tt0043424
+Come See Me in the Good Light,2025,1,0,tt34966013
+Comes a Horseman,1978,1,0,tt0077360
+Coming 2 America,2021,1,0,tt6802400
+Commandos Strike at Dawn,1943,1,0,tt0035746
+Complaints of a Dutiful Daughter,1994,1,0,tt0109465
+Comrade X,1940,1,0,tt0032349
+Condemned,1929/30,1,0,tt0019785
+Coney Island,1943,1,0,tt0035749
+Confidence,1980,1,0,tt0078868
+Conquer by the Clock,1942,1,0,tt0034610
+Conquest of Light,1975,1,0,tt0072816
+Contact,1992,1,0,tt0104007
+Contact,1997,1,0,tt0118884
+Copy Shop,2001,1,0,tt0182014
+Coraline,2009,1,0,tt0327597
+Corpus Christi,2019,1,0,tt8649186
+Corvette K-225,1943,1,0,tt0035757
+Cosmic Voyage,1996,1,0,tt0115952
+Country,1984,1,0,tt0087091
+Country Strong,2010,1,0,tt1555064
+Coup de Torchon ('Clean Slate'),1982,1,0,tt0082206
+Couples and Robbers,1981,1,0,tt0082207
+Course Completed,1987,1,0,tt0092584
+Cow Dog,1956,1,0,tt0049099
+Cowboy,1958,1,0,tt0051496
+Cowboy,1966,1,0,tt0060259
+Crack USA: County under Siege,1989,1,0,tt0097120
+Cradle of Genius,1961,1,0,tt0054767
+Crazy Mixed Up Pup,1954,1,0,tt0047959
+Crazylegs,1953,1,0,tt0045656
+Creed,2015,1,0,tt3076658
+Crip Camp,2020,1,0,tt8923484
+Cruise Control,1992,1,0,tt0104032
+Culture,1998,1,0,tt0188533
+Curse of the Golden Flower,2006,1,0,tt0473444
+Curtain Call,2000,1,0,tt0280580
+Cutie and the Boxer,2013,1,0,tt2355540
+Cutting through Rocks,2025,1,0,tt10196414
+Cyrano,2021,1,0,tt12889404
+D-Day Remembered,1994,1,0,tt0094416
+Da 5 Bloods,2020,1,0,tt9777644
+Dad,1989,1,0,tt0097142
+Dae,1979,1,0,tt0079022
+Daens,1992,1,0,tt0104046
+Daisy Miller,1974,1,0,tt0071385
+Damage,1992,1,0,tt0104237
+Damn Yankees,1958,1,0,tt0051516
+Dance Lexie Dance,1997,1,0,tt0140934
+Dancemaker,1998,1,0,tt0175550
+Dancer in the Dark,2000,1,0,tt0168629
+Dancing Pirate,1936,1,0,tt0027496
+Danger under the Sea,1951,1,0,tt0043447
+Dark Eyes,1987,1,0,tt0093664
+Darwin's Nightmare,2005,1,0,tt0424024
+Das Rad,2002,1,0,tt0330801
+Daughter from Danang,2002,1,0,tt0303281
+Daughter of the Bride,1997,1,0,tt0129918
+Dave,1993,1,0,tt0106673
+Dawn Flight,1975,1,0,tt0072846
+Dawn of the Planet of the Apes,2014,1,0,tt2103281
+Day & Night,2010,1,0,tt1620446
+Day One,2015,1,0,tt4122886
+Day of Battle,1943,1,0,tt0185261
+Daylight,1996,1,0,tt0116040
+Days of Glory,1944,1,0,tt0036748
+Days of Glory (Indigènes),2006,1,0,tt0444182
+Days of Thunder,1990,1,0,tt0099371
+Dcera (Daughter),2019,1,0,tt10923134
+"De Tripas, Corazon",1996,1,0,tt0116044
+DeKalb Elementary,2017,1,0,tt5926890
+Dear Heart,1964,1,0,tt0057999
+Dear John,1965,1,0,tt0058281
+Dear Rosie,1990,1,0,tt0099382
+Death by Numbers,2024,1,0,tt33385063
+Death in Venice,1971,1,0,tt0067445
+Death of a Shadow (Dood van een Schaduw),2012,1,0,tt2312702
+Death on the Job,1991,1,0,tt0101693
+Debonair Dancers,1986,1,0,tt0090921
+Deconstructing Harry,1997,1,0,tt0118954
+Dedalo,1976,1,0,tt0074386
+Deep South,1937,1,0,tt0028777
+Deep Waters,1948,1,0,tt0040281
+Defiance,2008,1,0,tt1034303
+Deliver Us from Evil,2006,1,0,tt0814075
+Desert Killer,1952,1,0,tt0044539
+Desert Wonderland,1942,1,0,tt0034644
+Desire under the Elms,1958,1,0,tt0051534
+Desperate Journey,1942,1,0,tt0034646
+Destination Tokyo,1943,1,0,tt0035799
+Destino,2003,1,0,tt0377770
+Detainment,2018,1,0,tt6813264
+Detouring America,1939,1,0,tt0031227
+Diamonds Are Forever,1971,1,0,tt0066995
+Diane Warren: Relentless,2025,1,0,tt14588692
+Diary of a Mad Housewife,1970,1,0,tt0065636
+Die Rote Jacke (The Red Jacket),2003,1,0,tt0323844
+Dillinger,1945,1,0,tt0037644
+Dimanche/Sunday,2011,1,0,tt1895334
+Diner,1982,1,0,tt0083833
+Dirty Pretty Things,2003,1,0,tt0301199
+Dirty Wars,2013,1,0,tt2532528
+Dive-Hi Champs,1946,1,0,tt0038483
+Divided We Fall,2000,1,0,tt0234288
+Divorce American Style,1967,1,0,tt0061581
+Do Not Split,2020,1,0,tt11512676
+Doctor De Soto,1984,1,0,tt0087156
+Doctor Strange,2016,1,0,tt1211837
+Dodes'ka-Den,1971,1,0,tt0065649
+"Dog, Cat and Canary",1944,1,0,tt0036764
+Dogtooth,2010,1,0,tt1379182
+Doing Time: Life inside the Big House,1991,1,0,tt0101749
+Dolphins,2000,1,0,tt0263278
+Don Juan DeMarco,1995,1,0,tt0112883
+Don't Mess with Bill,1980,1,0,tt0080647
+Don't Talk,1942,1,0,tt0034666
+Don't Tell,2005,1,0,tt0443446
+Donald in Mathmagic Land,1959,1,0,tt0052751
+Donald's Crime,1945,1,0,tt0037657
+Donnie Brasco,1997,1,0,tt0119008
+Double Feature,1984,1,0,tt0088090
+Double or Nothing,1936,1,0,tt0342147
+Doubletalk,1975,1,0,tt0072900
+Down on the Farm,1941,1,0,tt0033552
+Down on the Waterfront,1993,1,0,tt0106766
+Downfall,2004,1,0,tt0363163
+Dr. Cyclops,1940,1,0,tt0032412
+Dr. Ehrlich's Magic Bullet,1940,1,0,tt0032413
+Dr. Jekyll and Mr. Mouse,1947,1,0,tt0039338
+Drag,1928/29,1,0,tt0019833
+Dragonheart,1996,1,0,tt0116136
+Dream Doll,1979,1,0,tt0079079
+Dream Wife,1953,1,0,tt0045706
+Drive,2011,1,0,tt0780504
+Drunk Driving,1939,1,0,tt0031253
+Duke of Groove,1995,1,0,tt0112910
+Dummy Ache,1936,1,0,tt0027556
+Dune,1984,1,0,tt0087182
+Duo,1968,1,0,tt0063417
+Dust of Life,1995,1,0,tt0110880
+Dynamite,1928/29,1,0,tt0019843
+EO,2022,1,0,tt19652910
+Earl Carroll Vanities,1945,1,0,tt0037664
+East Lynne,1930/31,1,0,tt0021826
+East-West,1999,1,0,tt0181530
+Eastern Promises,2007,1,0,tt0765443
+Eat Drink Man Woman,1994,1,0,tt0111797
+"Edison, the Man",1940,1,0,tt0032432
+Edith+Eddie,2017,1,0,tt6519356
+Educated Fish,1937,1,0,tt0028819
+Edward Scissorhands,1990,1,0,tt0099487
+"Edward, My Son",1949,1,0,tt0041329
+Eight Minutes to Midnight: A Portrait of Dr. Helen Caldicott,1981,1,0,tt0082312
+El Amor Brujo,1967,1,0,tt0061350
+El Conde,2023,1,0,tt21113540
+El Crimen del Padre Amaro,2002,1,0,tt0313196
+El Norte,1984,1,0,tt0085482
+El Salvador: Another Vietnam,1981,1,0,tt0082315
+Election,1999,1,0,tt0126886
+Electra,1962,1,0,tt0055950
+Elemental,2023,1,0,tt15789038
+Elio,2025,1,0,tt4900148
+Elle,2016,1,0,tt3716530
+Elling,2001,1,0,tt0279064
+Elton John: Never Too Late,2024,1,0,tt20316978
+Embrace of the Serpent,2015,1,0,tt4285496
+Emma,1931/32,1,0,tt0022854
+Empire of Light,2022,1,0,tt14402146
+Employees Only,1958,1,0,tt0051578
+Encounters at the End of the World,2008,1,0,tt1093824
+End Game,2018,1,0,tt7879350
+Endless Love,1981,1,0,tt0082329
+Ennemis Intérieurs,2016,1,0,tt5467670
+Enron: The Smartest Guys in the Room,2005,1,0,tt1016268
+Entre Nous,1983,1,0,tt0085370
+Eraser,1996,1,0,tt0116213
+Ernest & Celestine,2013,1,0,tt1816518
+Ernst & Lyset,1996,1,0,tt0116214
+Escape Me Never,1935,1,0,tt0026320
+Esposados,1996,1,0,tt0116233
+Eternally Yours,1939,1,0,tt0031282
+Europa Europa,1991,1,0,tt0099776
+Eurovision Song Contest: The Story of Fire Saga,2020,1,0,tt8580274
+Every Day's a Holiday,1937,1,0,tt0028843
+Everybody Famous!,2000,1,0,tt0209037
+Everything Will Be Okay (Alles Wird Gut),2015,1,0,tt4324518
+Everything in This Country Must,2004,1,0,tt0443499
+Evil,2003,1,0,tt0338309
+Evolution,1971,1,0,tt0067073
+Excalibur,1981,1,0,tt0082348
+Exit,1986,1,0,tt0091021
+Exit through the Gift Shop,2010,1,0,tt1587707
+Experiment Perilous,1945,1,0,tt0036807
+Exploratorium,1974,1,0,tt0071480
+Extremis,2016,1,0,tt5538078
+Eyes of the Navy,1940,1,0,tt0032449
+Eyes on the Prize: America's Civil Rights Years/Bridge to Freedom 1965,1987,1,0,tt0092999
+Eyewitness,1999,1,0,tt0239379
+Face/Off,1997,1,0,tt0119094
+Faces Places,2017,1,0,tt5598102
+Facing Fear,2013,1,0,tt2776636
+Fait D'Hiver,2002,1,0,tt0281850
+Fall Line,1980,1,0,tt0080713
+Family Gathering,1988,1,0,tt3294916
+Famous Fred,1997,1,0,tt0141005
+Far from the Madding Crowd,1967,1,0,tt0061648
+"Farewell, My Lovely",1975,1,0,tt0072973
+Farinelli: Il Castrato,1994,1,0,tt0109771
+Fat City,1972,1,0,tt0068575
+Fate Is the Hunter,1964,1,0,tt0058091
+Fauve,2018,1,0,tt7467476
+Fearless,1993,1,0,tt0106881
+Feeling Through,2020,1,0,tt9280166
+Fellini Satyricon,1970,1,0,tt0064940
+Feral,2013,1,0,tt2499022
+Ferdinand,2017,1,0,tt3411444
+Ferry Tales,2003,1,0,tt0363607
+Festival,1967,1,0,tt0061658
+Fiddlefest--Roberta Tzavaras and Her East Harlem Violin Program,1995,1,0,tt0117669
+Fiesta,1947,1,0,tt0039377
+Fifty Percent Grey,2001,1,0,tt0303336
+Fifty Shades of Grey,2015,1,0,tt2322441
+Fight Club,1999,1,0,tt0137523
+Fight of the Wild Stallions,1947,1,0,tt0039379
+Fighting for Our Lives,1975,1,0,tt0072982
+Finding Vivian Maier,2014,1,0,tt2714900
+"Fine Food, Fine Pastries, Open 6 to 9",1989,1,0,tt0097356
+Fire at Sea,2016,1,0,tt3652526
+Fire of Love,2022,1,0,tt16227014
+Fires of Kuwait,1992,1,0,tt0104275
+First Contact,1983,1,0,tt0085544
+First Edition,1977,1,0,tt0076032
+First Love,1970,1,0,tt0065703
+First Reformed,2018,1,0,tt6053438
+First Winter,1981,1,0,tt0082383
+Fish Fry,1944,1,0,tt0036829
+Five Star Final,1931/32,1,0,tt0021873
+Five Times Five,1939,1,0,tt0031316
+Flamin' Hot,2023,1,0,tt8105234
+Flat Top,1952,1,0,tt0044621
+Flatliners,1990,1,0,tt0099582
+Flight Command,1941,1,0,tt0032477
+Flight for Freedom,1943,1,0,tt0035888
+Floating Free,1977,1,0,tt0076036
+Fly Away Home,1996,1,0,tt0116329
+Flying Down to Rio,1934,1,0,tt0024025
+Follow the Boys,1944,1,0,tt0036832
+"Food, Inc.",2009,1,0,tt1286537
+Foothold on Antarctica,1957,1,0,tt0050403
+Footnote,2011,1,0,tt1445520
+For All Mankind,1989,1,0,tt0097372
+For Better or for Worse,1993,1,0,tt0106939
+For God and Country,1943,1,0,tt0145781
+For Love of Ivy,1968,1,0,tt0062985
+For Me and My Gal,1942,1,0,tt0034746
+For Sama,2019,1,0,tt9617456
+For Your Eyes Only,1981,1,0,tt0082398
+For the Boys,1991,1,0,tt0101902
+Forbidden Passage,1941,1,0,tt0033618
+Forbidden Planet,1956,1,0,tt0049223
+Forever Activists: Stories from the Veterans of the Abraham Lincoln Brigade,1990,1,0,tt0099598
+Forever Amber,1947,1,0,tt0039391
+Forevergreen,2025,1,0,tt36454323
+Fortress of Peace,1965,1,0,tt0059194
+Forty Boys and a Song,1941,1,0,tt0033626
+Foul Play,1978,1,0,tt0077578
+Four Daughters,2023,1,0,tt27502426
+Four Days in November,1964,1,0,tt0059197
+Four Days in September,1997,1,0,tt0119815
+Four Devils,1928/29,1,0,tt0018907
+Four Feathers,1939,1,0,tt0031334
+Four Good Days,2021,1,0,tt10344522
+Four Stones for Kanemitsu,1973,1,0,tt0070069
+Fourteen Hours,1951,1,0,tt0043560
+Frances Steloff: Memoirs of a Bookseller,1987,1,0,tt0093047
+Frankenweenie,2012,1,0,tt1142977
+Free Guy,2021,1,0,tt6264654
+Freedom on My Mind,1994,1,0,tt0109839
+French Roast,2009,1,0,tt1323520
+Fresh Guacamole,2012,1,0,tt2309977
+Friendly Enemies,1942,1,0,tt0034757
+Frog Story,1972,1,0,tt0068614
+From A to Z-Z-Z-Z,1953,1,0,tt0047001
+From Generation to Generation,1959,1,0,tt0052827
+Front Line,1980,1,0,tt0080763
+Frozen II,2019,1,0,tt4520988
+Full Metal Jacket,1987,1,0,tt0093058
+Fury,1936,1,0,tt0027652
+G-Men,1935,1,0,tt0026393
+G. I. Honeymoon,1945,1,0,tt0037725
+Gaby - A True Story,1987,1,0,tt0093067
+Gadgets Galore,1955,1,0,tt0048106
+Gagarin,1995,1,0,tt0113138
+Gang Cops,1988,1,0,tt0095197
+Garden Party,2017,1,0,tt6426140
+Gasland,2010,1,0,tt1558250
+Gates of Paris,1957,1,0,tt0050850
+Gattaca,1997,1,0,tt0119177
+General Della Rovere,1961,1,0,tt0053856
+General Spanky,1936,1,0,tt0027665
+Generation on the Wind,1979,1,0,tt0079201
+Genghis Blues,1999,1,0,tt0187859
+Genius Loci,2020,1,0,tt11884670
+George Grosz' Interregnum,1960,1,0,tt0053858
+George Washington Slept Here,1942,1,0,tt0034780
+George and Rosemary,1987,1,0,tt0093084
+Georgia,1995,1,0,tt0113158
+Gerald McBoing-Boing on Planet Moo,1956,1,0,tt0049258
+Geronimo: An American Legend,1993,1,0,tt0107004
+Gervaise,1956,1,0,tt0049259
+Get a Horse!,2013,1,0,tt2980764
+Ghost World,2001,1,0,tt0162346
+Gigot,1962,1,0,tt0056017
+Girls' School,1938,1,0,tt0030184
+"Give 'em Hell, Harry!",1975,1,0,tt0073053
+Give Up Yer Aul Sins,2001,1,0,tt0308317
+Give Us the Earth,1947,1,0,tt0039425
+Gladiator II,2024,1,0,tt9218128
+Glass Onion: A Knives Out Mystery,2022,1,0,tt11564570
+Glen Campbell...I'll Be Me,2014,1,0,tt2049586
+Glengarry Glen Ross,1992,1,0,tt0104348
+Gloria,1980,1,0,tt0080798
+Glorious Betsy,1927/28,1,0,tt0018945
+Go for Broke!,1951,1,0,tt0043590
+Go into Your Dance,1935,1,0,tt0026418
+God Is the Bigger Elvis,2011,1,0,tt2210633
+God Sleeps in Rwanda,2005,1,0,tt0480247
+Gods of Metal,1982,1,0,tt0084009
+Going Places,1938,1,0,tt0030190
+Going the Distance,1979,1,0,tt0079220
+Going to Blazes,1948,1,0,tt0040393
+Gold,1974,1,0,tt0071566
+Gold Diggers of 1933,1932/33,1,0,tt0024069
+Gold Diggers of 1937,1936,1,0,tt0027686
+Golda,2023,1,0,tt14454876
+Golden Boy,1939,1,0,tt0031377
+Golden Girl,1951,1,0,tt0043592
+Golden Horses,1946,1,0,tt0038569
+Goliath II,1960,1,0,tt0053875
+Gone Baby Gone,2007,1,0,tt0452623
+Gone Girl,2014,1,0,tt2267998
+Gone Nutty,2003,1,0,tt0342965
+Good Morning,1971,1,0,tt0067152
+"Good Morning, Vietnam",1987,1,0,tt0093105
+Good News,1947,1,0,tt0039431
+Good Scouts,1938,1,0,tt0030196
+Good Will to Men,1955,1,0,tt0048131
+"Goodbye, Columbus",1969,1,0,tt0064381
+Goodie-Two-Shoes,1983,1,0,tt0085613
+Goodnight Miss Ann,1978,1,0,tt0077624
+Gopher Broke,2004,1,0,tt0438064
+Graffiti,1985,1,0,tt0089225
+Grand Canyon,1991,1,0,tt0101969
+Grand Illusion,1938,1,0,tt0028950
+Grandma Moses,1950,1,0,tt0042520
+Granny O'Grimm's Sleeping Beauty,2009,1,0,tt1382454
+Grasshoppers (Cavallette),1990,1,0,tt0099696
+Grease,1978,1,0,tt0077631
+Green Card,1990,1,0,tt0099699
+Green Grass of Wyoming,1948,1,0,tt0040402
+Greetings Bait!,1943,1,0,tt0035954
+Gregor's Greatest Invention,2001,1,0,tt0304107
+Greyhound,2020,1,0,tt6048922
+Guard Dog,2004,1,0,tt0430159
+Guardians of the Galaxy Vol. 2,2017,1,0,tt3896198
+Guardians of the Galaxy Vol. 3,2023,1,0,tt6791350
+Guest Wife,1945,1,0,tt0037756
+Guest in the House,1945,1,0,tt0036886
+Gullah Tales,1988,1,0,tt0095261
+Gunga Din,1939,1,0,tt0031398
+Hail the Conquering Hero,1944,1,0,tt0036891
+"Hail, Caesar!",2016,1,0,tt0475290
+"Hale County This Morning, This Evening",2018,1,0,tt6634646
+Half Nelson,2006,1,0,tt0468489
+Half a House,1976,1,0,tt0074601
+Hallelujah,1929/30,1,0,tt0019959
+Hank Aaron: Chasing the Dream,1995,1,0,tt0113254
+Hanussen,1988,1,0,tt0095276
+Happy New Year,1987,1,0,tt0093145
+Happy-Go-Lucky,2008,1,0,tt1045670
+Hardwood,2004,1,0,tt0443531
+Harlem Nights,1989,1,0,tt0097481
+Harp of Burma,1956,1,0,tt0049012
+Harry Potter and the Goblet of Fire,2005,1,0,tt0330373
+Harry Potter and the Half-Blood Prince,2009,1,0,tt0417741
+Harry and the Butler,1961,1,0,tt0054965
+Harvest,1967,1,0,tt0061750
+Hatari!,1962,1,0,tt0056059
+Hatch Up Your Troubles,1949,1,0,tt0041446
+Haulout,2022,1,0,tt17162620
+Havana,1990,1,0,tt0099747
+Head over Heels,2012,1,0,tt2391009
+Heart Like a Wheel,1983,1,0,tt0085656
+Heart to Heart,1948,1,0,tt0040428
+Heartbeeps,1981,1,0,tt0082507
+Heartbreak Ridge,1955,1,0,tt0048151
+Heartbreak Ridge,1986,1,0,tt0091187
+Heaven's Gate,1981,1,0,tt0080855
+Heavenly Creatures,1994,1,0,tt0110005
+Hedd Wyn,1993,1,0,tt0104403
+Hedda,1975,1,0,tt0073098
+Helicopter Canada,1966,1,0,tt0060498
+Hell and Back Again,2011,1,0,tt1748043
+Hell and High Water,1954,1,0,tt0047073
+Hell's Angels,1929/30,1,0,tt0020960
+Hellboy II: The Golden Army,2008,1,0,tt0411477
+Hellfire: A Journey from Hiroshima,1987,1,0,tt0093173
+Hellzapoppin',1942,1,0,tt0033704
+Helmer & Son,2006,1,0,tt0955271
+Help! My Snowman's Burning Down,1964,1,0,tt0058189
+Henry,2012,1,0,tt2004244
+Henry & June,1990,1,0,tt0099762
+"Henry Browne, Farmer",1942,1,0,tt0034843
+Hercules,1997,1,0,tt0119282
+Here Come the Waves,1945,1,0,tt0036912
+Here Comes the Navy,1934,1,0,tt0025238
+Hereafter,2010,1,0,tt1212419
+Hero,2002,1,0,tt0299977
+Heroin(e),2017,1,0,tt7389366
+Herring Hunt,1953,1,0,tt0045858
+Hers to Hold,1943,1,0,tt0035993
+Hester Street,1975,1,0,tt0073107
+Hi Diddle Diddle,1943,1,0,tt0035996
+Hiawatha's Rabbit Hunt,1941,1,0,tt0033715
+Hide-Out,1934,1,0,tt0025251
+High Grass Circus,1977,1,0,tt0076142
+High Note,1960,1,0,tt0053909
+High Schools,1984,1,0,tt0087409
+High Society,1956,1,0,tt0048166
+High Stakes in the East,1942,1,0,tt0034852
+High Time,1960,1,0,tt0053912
+High over the Borders,1942,1,0,tt0034851
+"Hiroshima, Mon Amour",1960,1,0,tt0052893
+His Butler's Sister,1944,1,0,tt0036001
+Hiss and Yell,1946,1,0,tt0038602
+History of the World in Three Minutes Flat,1980,1,0,tt0080879
+Hitchcock,2012,1,0,tt0975645
+Hitchhike to Happiness,1945,1,0,tt0037782
+Hitting a New High,1937,1,0,tt0029006
+Hoa-Binh,1970,1,0,tt0065838
+Holiday,1938,1,0,tt0030241
+Holiday Land,1934,1,0,tt0025260
+Holiday Romance,1998,1,0,tt0188667
+Hollow Man,2000,1,0,tt0164052
+Hollywood Revue,1928/29,1,0,tt0019993
+Hollywood in Uniform,1943,1,0,tt0036008
+Hollywood on Trial,1976,1,0,tt0074635
+Holy Matrimony,1943,1,0,tt0036009
+Homage to Chagall--The Colours of Love,1977,1,0,tt0076151
+Home in Indiana,1944,1,0,tt0036926
+Home-Made Car,1963,1,0,tt0057149
+Honeysuckle Rose,1980,1,0,tt0080888
+Hoop Dreams,1994,1,0,tt0110057
+Hooper,1978,1,0,tt0077696
+Hot Millions,1968,1,0,tt0063094
+House of Flying Daggers,2004,1,0,tt0385004
+House of Gucci,2021,1,0,tt11214590
+House on Telegraph Hill,1951,1,0,tt0043660
+How Do You Measure a Year?,2022,1,0,tt15026956
+How War Came,1941,1,0,tt0033730
+How to Avoid Friendship,1964,1,0,tt0058211
+How to Marry a Millionaire,1953,1,0,tt0045891
+How to Play Football,1944,1,0,tt0036933
+How to Survive a Plague,2012,1,0,tt2124803
+How to Train Your Dragon 2,2014,1,0,tt1646971
+How to Train Your Dragon: The Hidden World,2019,1,0,tt2386490
+Howl's Moving Castle,2005,1,0,tt0347149
+Humdrum,1999,1,0,tt0192145
+Humoresque,1946,1,0,tt0038622
+Hundertwasser's Rainy Day,1972,1,0,tt0067222
+Hungarians,1978,1,0,tt0077891
+Hunger,1974,1,0,tt0071636
+Hunger Ward,2020,1,0,tt12979636
+Hunky and Spunky,1938,1,0,tt0030250
+Hypothese Beta,1967,1,0,tt0061798
+I Am Love,2010,1,0,tt1226236
+I Am Not Your Negro,2016,1,0,tt5804038
+"I Am Ready, Warden",2024,1,0,tt31556921
+I Am Sam,2001,1,0,tt0277027
+I Dream Too Much,1935,1,0,tt0026507
+I Even Met Happy Gypsies,1967,1,0,tt0062277
+I Lost My Body,2019,1,0,tt9806192
+I Love You Rosa,1972,1,0,tt0068213
+I Married a Witch,1942,1,0,tt0034881
+I Met the Walrus,2007,1,0,tt1156511
+I Never Forget a Face,1956,1,0,tt0049352
+I Never Promised You a Rose Garden,1977,1,0,tt0076172
+I Want You,1951,1,0,tt0043664
+I Was a Communist for the F.B.I.,1951,1,0,tt0043665
+I'll Get By,1950,1,0,tt0042589
+I'll Wait for the Next One... (J'Attendrai Le Suivant...),2002,1,0,tt0325638
+I'm Not There,2007,1,0,tt0368794
+"I, Robot",2004,1,0,tt0343818
+Icarus Montgolfier Wright,1962,1,0,tt0056091
+Ice Age,2002,1,0,tt0268380
+Ice Castles,1979,1,0,tt0077716
+Ice Merchants,2022,1,0,tt19781688
+Ice-Capades,1941,1,0,tt0033749
+If I Had Legs I'd Kick You,2025,1,0,tt18382850
+If a Tree Falls: A Story of the Earth Liberation Front,2011,1,0,tt1787725
+Il Divo,2009,1,0,tt1023490
+Il Supplente (The Substitute),2007,1,0,tt0922627
+Imagination,1943,1,0,tt0036035
+Immortal Love,1961,1,0,tt0054845
+In & Out,1997,1,0,tt0119360
+In Bruges,2008,1,0,tt0780536
+In Darkness,2011,1,0,tt1417075
+In Harm's Way,1965,1,0,tt0059309
+In Our Water,1982,1,0,tt0084127
+In the Absence,2019,1,0,tt9464764
+In the Loop,2009,1,0,tt1226774
+In the Name of the People,1984,1,0,tt0087468
+In the Nuclear Shadow: What Can the Children Tell Us?,1983,1,0,tt0085722
+In the Valley of Elah,2007,1,0,tt0478134
+In the Wee Wee Hours...,1987,1,0,tt0093254
+In the Year of the Pig,1969,1,0,tt0064482
+Incendiary Blonde,1945,1,0,tt0037816
+Incendies,2010,1,0,tt1255953
+Incident,2024,1,0,tt27990245
+Incident in New Baghdad,2011,1,0,tt1746180
+Incredibles 2,2018,1,0,tt3606756
+Indiana Jones and the Dial of Destiny,2023,1,0,tt1462764
+Indiscretion of an American Wife,1954,1,0,tt0046366
+Information Please,1939,1,0,tt0031484
+Inja (Dog),2002,1,0,tt0303350
+Inside Fighting China,1942,1,0,tt0034897
+Inside Moves,1980,1,0,tt0080928
+Inside Out 2,2024,1,0,tt22022452
+Instead of Abracadabra,2009,1,0,tt1351684
+Instruments of a Beating Heart,2024,1,0,tt32280470
+Invincible,2023,1,0,tt22749100
+Invisible Agent,1942,1,0,tt0034902
+Io Capitano,2023,1,0,tt14225838
+Iphigenia,1977,1,0,tt0076208
+Iraq in Fragments,2006,1,0,tt0492466
+Irene,1940,1,0,tt0032638
+Irish Eyes Are Smiling,1944,1,0,tt0036961
+Iron Man 2,2010,1,0,tt1228705
+Iron Man 3,2013,1,0,tt1300854
+Isaac in America: A Journey with Isaac Bashevis Singer,1986,1,0,tt0091279
+Isadora,1968,1,0,tt0063141
+Island in Between,2023,1,0,tt30523942
+Islands in the Stream,1977,1,0,tt0076211
+Islands of the Sea,1960,1,0,tt0053956
+It Happened on Fifth Avenue,1947,1,0,tt0039502
+It Happens Every Spring,1949,1,0,tt0041514
+It Should Happen to You,1954,1,0,tt0047123
+It Started in Naples,1960,1,0,tt0053957
+It Started with Eve,1942,1,0,tt0033766
+It's Everybody's War,1942,1,0,tt0034906
+It's Good to Talk,1997,1,0,tt0141401
+It's Got Me Again,1931/32,1,0,tt0023067
+It's So Nice to Have a Wolf around the House,1979,1,0,tt0079354
+It's a Great Feeling,1949,1,0,tt0041515
+It's the Same World,1980,1,0,tt0080937
+Ivalu,2022,1,0,tt22054902
+Jack Johnson,1970,1,0,tt0065906
+Jack London,1944,1,0,tt0036051
+Jackass Presents: Bad Grandpa,2013,1,0,tt3063516
+Jackie Brown,1997,1,0,tt0119396
+"Jacob, the Liar",1976,1,0,tt0071688
+Jacqueline Susann's Once Is Not Enough,1975,1,0,tt0073190
+Jagged Edge,1985,1,0,tt0089360
+James and the Giant Peach,1996,1,0,tt0116683
+Jammin' the Blues,1944,1,0,tt0036968
+Jane Austen's Period Drama,2025,1,0,tt31171760
+Jane Eyre,2011,1,0,tt1229822
+Janie,1944,1,0,tt0036970
+Jasper and the Beanstalk,1945,1,0,tt0037828
+Jenny Is a Good Thing,1969,1,0,tt0064511
+Jerry's Cousin,1950,1,0,tt0043685
+Jesus Camp,2006,1,0,tt0486358
+Jesus Christ Superstar,1973,1,0,tt0070239
+Jesus of Montreal,1989,1,0,tt0097635
+Jim Dine: A Self-Portrait on the Walls,1995,1,0,tt0113473
+Jim: The James Foley Story,2016,1,0,tt5278466
+Jimmy Neutron: Boy Genius,2001,1,0,tt0268397
+Jimmy the C,1977,1,0,tt0076230
+Joan of Paris,1942,1,0,tt0034919
+Joanna,2014,1,0,tt2976354
+Job's Revolt,1983,1,0,tt0085767
+Joe,1970,1,0,tt0065916
+Joe's Violin,2016,1,0,tt5639178
+John Henry and the Inky Poo,1946,1,0,tt0038657
+John Muir's High Sierra,1974,1,0,tt0071699
+Johnny Come Lately,1943,1,0,tt0036057
+Johnny Doughboy,1942,1,0,tt0034921
+Johnny Flynton,2002,1,0,tt0329245
+Jolly Little Elves,1934,1,0,tt0025332
+Jolly Roger,1998,1,0,tt0188723
+Journey for Survival,1981,1,0,tt0082587
+Journey into Life: The World of the Unborn,1990,1,0,tt0099899
+Journey into Medicine,1947,1,0,tt0039517
+Journey to the Outer Limits,1973,1,0,tt0070249
+Joy,2015,1,0,tt2446980
+Joy of Living,1953,1,0,tt0045940
+Joyeux Noël,2005,1,0,tt0424205
+Ju Dou,1990,1,0,tt0099902
+Juke Box Jamboree,1942,1,0,tt0034925
+Julie & Julia,2009,1,0,tt1135503
+Junebug,2005,1,0,tt0418773
+Junior,1994,1,0,tt0110216
+Jurassic World Rebirth,2025,1,0,tt31036941
+Just Imagine,1930/31,1,0,tt0021016
+Just for You,1952,1,0,tt0044782
+K-Z,1972,1,0,tt0068790
+Kahl,1961,1,0,tt0055040
+Kama Sutra Rides Again,1972,1,0,tt0068793
+Kangaroo Court,1994,1,0,tt0110239
+Kapo,1960,1,0,tt0052961
+Karama Has No Walls,2013,1,0,tt2551790
+Kate & Leopold,2001,1,0,tt0035423
+Katyn,2007,1,0,tt0879843
+Kavi,2009,1,0,tt1399573
+Keats and His Nightingale: A Blind Date,1985,1,0,tt0089408
+Keeper of Promises (The Given Word),1962,1,0,tt0056322
+Kenji Comes Home,1949,1,0,tt0041542
+Kenojuak,1964,1,0,tt0058260
+Khartoum,1966,1,0,tt0060588
+Khovanshchina,1961,1,0,tt0055046
+Kick Me,1975,1,0,tt0073237
+Kill or Be Killed,1943,1,0,tt0034942
+Killing Joe,1999,1,0,tt0236386
+Killing in the Name,2010,1,0,tt1684897
+Kind Lady,1951,1,0,tt0043709
+King of Burlesque,1935,1,0,tt0026571
+King of the Zombies,1941,1,0,tt0033787
+King: A Filmed Record...Montgomery to Memphis,1970,1,0,tt0065944
+Kingdom of the Planet of the Apes,2024,1,0,tt11389872
+Kings Point,2012,1,0,tt2109153
+Kings of the Turf,1941,1,0,tt0033788
+Kinsey,2004,1,0,tt0362269
+Kiss Me Kate,1953,1,0,tt0045963
+Kisses for My President,1964,1,0,tt0058266
+Kitbull,2019,1,0,tt9536832
+Kitty,1946,1,0,tt0037849
+Klaus,2019,1,0,tt4729430
+Kleingeld (Small Change),1999,1,0,tt0200780
+Klondike Fury,1942,1,0,tt0034948
+Knickerbocker Holiday,1944,1,0,tt0036988
+Knife Skills,2017,1,0,tt5745110
+Knife in the Water,1963,1,0,tt0056291
+Knight of Fortune,2023,1,0,tt26600054
+Knives Out,2019,1,0,tt8946378
+Knock on Wood,1954,1,0,tt0047152
+Kokuho,2025,1,0,tt35231039
+Kon-Tiki,2012,1,0,tt1613750
+Kong: Skull Island,2017,1,0,tt3731562
+Koryo Celadon,1979,1,0,tt0079414
+"Krakatoa, East of Java",1969,1,0,tt0064555
+Kudzu,1976,1,0,tt0074765
+Kung Fu Panda,2008,1,0,tt0441773
+Kung Fu Panda 2,2011,1,0,tt1302011
+Kwaidan,1965,1,0,tt0058279
+L'Invitation,1973,1,0,tt0070224
+L'Uomo in Grigio (The Man in Gray),1961,1,0,tt0055576
+La Carte Postale (The Postcard),1998,1,0,tt0188485
+La Corona (The Crown),2007,1,0,tt1157626
+La Femme et le TGV,2016,1,0,tt4661660
+La Fiesta de Santa Barbara,1936,1,0,tt0027616
+La Grande Olimpiade (Olympic Games 1960),1961,1,0,tt0054940
+La Guerre Est Finie,1967,1,0,tt0060481
+La Luna,2011,1,0,tt1957945
+La Salla,1996,1,0,tt0117542
+La Venganza,1958,1,0,tt0051155
+La Vieille Dame et les Pigeons (The Old Lady and the Pigeons),1997,1,0,tt0127710
+La Vérité,1960,1,0,tt0054452
+LaLee's Kin: The Legacy of Cotton,2001,1,0,tt0274622
+"Lacombe, Lucien",1974,1,0,tt0071733
+Lady and Gent,1931/32,1,0,tt0023109
+Lady of Burlesque,1943,1,0,tt0036094
+Lady of the Tropics,1939,1,0,tt0031549
+Lady on a Train,1945,1,0,tt0037859
+Lagaan,2001,1,0,tt0169102
+"Lambert, the Sheepish Lion",1951,1,0,tt0044821
+Land of Mine,2016,1,0,tt3841424
+Land of My Mother,1943,1,0,tt2614420
+Land of Promise,1975,1,0,tt0072446
+Language Says It All,1987,1,0,tt0093388
+Lars and the Real Girl,2007,1,0,tt0805564
+Las Madres--The Mothers of Plaza de Mayo,1985,1,0,tt0089460
+Las Vegas Nights,1941,1,0,tt0033814
+Lassie Come Home,1943,1,0,tt0036098
+Last Breeze of Summer,1991,1,0,tt0102268
+Last Day of Freedom,2015,1,0,tt4172096
+Last Days in Vietnam,2014,1,0,tt3279124
+Last Men in Aleppo,2017,1,0,tt6333074
+Last Summer,1969,1,0,tt0064573
+Last Year at Marienbad,1962,1,0,tt0054632
+Late Afternoon,2018,1,0,tt7077824
+Laughter,1930/31,1,0,tt0021053
+Lavatory - Lovestory,2008,1,0,tt0983242
+Le Bal,1983,1,0,tt0085213
+Le Maillon et la Chaine (The Link and the Chain),1963,1,0,tt0057279
+Le Plaisir,1954,1,0,tt0045034
+Le Pupille,2022,1,0,tt20215392
+Le Volcan Interdit (The Forbidden Volcano),1966,1,0,tt0061163
+Lead Me Home,2021,1,0,tt15339848
+Legacy,2000,1,0,tt0188028
+Legend,1986,1,0,tt0089469
+Lenny Bruce: Swear to Tell the Truth,1998,1,0,tt0175844
+Leo Beuerman,1969,1,0,tt0064581
+Les Misérables,2019,1,0,tt10199590
+Let My People Go,1965,1,0,tt0857321
+Let's Get Lost,1988,1,0,tt0095515
+Let's Make Love,1960,1,0,tt0054022
+Let's Pollute,2010,1,0,tt1470652
+Lethal Weapon,1987,1,0,tt0093409
+Lethal Weapon 2,1989,1,0,tt0097733
+Letter from Home,1941,1,0,tt0033828
+Letter to a Hero,1943,1,0,tt0036107
+Letter to a Pig,2023,1,0,tt10346066
+Letters from Marusia,1975,1,0,tt0072601
+Leviathan,2014,1,0,tt2802154
+Li'l Abner,1959,1,0,tt0053001
+Libel!,1959,1,0,tt0053003
+Libeled Lady,1936,1,0,tt0027884
+Liberators: Fighting on Two Fronts in World War II,1992,1,0,tt0104721
+Library of Congress,1945,1,0,tt0037875
+Lies My Father Told Me,1975,1,0,tt0073293
+Life,1999,1,0,tt0123964
+Life Line,1943,1,0,tt6699132
+Life Overtakes Me,2019,1,0,tt9204606
+Life Times Nine,1973,1,0,tt0070317
+Life at the Zoo,1946,1,0,tt0038690
+Life of a Thoroughbred,1941,1,0,tt0033833
+Life with Feathers,1945,1,0,tt0037879
+"Life, Animated",2016,1,0,tt3917210
+Lifeboat,2018,1,0,tt7446332
+Lifted,2006,1,0,tt0945571
+Lillian Russell,1940,1,0,tt0032710
+Lilo & Stitch,2002,1,0,tt0275847
+Listen to Britain,1942,1,0,tt0034978
+Little Amélie or the Character of Rain,2025,1,0,tt29313285
+Little Belgium,1942,1,0,tt0034979
+Little Big Man,1970,1,0,tt0065988
+Little Caesar,1930/31,1,0,tt0021079
+Little Fugitive,1953,1,0,tt0046004
+Little Isles of Freedom,1942,1,0,tt0034981
+Little Johnny Jet,1952,1,0,tt0046005
+Little Surprises,1995,1,0,tt0113671
+Little Terrorist,2004,1,0,tt0425200
+Little Voice,1998,1,0,tt0147004
+Live and Let Die,1973,1,0,tt0070328
+Live for Life,1967,1,0,tt0062452
+Logan,2017,1,0,tt3315342
+Lolita,1962,1,0,tt0056193
+London Can Take It,1940,1,0,tt0032723
+Lone Star,1996,1,0,tt0116905
+Lonelyhearts,1958,1,0,tt0053017
+Long Day's Journey into Night,1962,1,0,tt0056196
+Long Night's Journey into Day,2000,1,0,tt0236447
+Longtime Companion,1990,1,0,tt0100049
+Look for the Silver Lining,1949,1,0,tt0041599
+Lorenzo,2004,1,0,tt0412936
+Los Tarantos,1963,1,0,tt0056555
+Lou,2017,1,0,tt6267732
+Louisa,1950,1,0,tt0042687
+Louisiana Story,1948,1,0,tt0040550
+Love Field,1992,1,0,tt0104765
+Love Me Forever,1935,1,0,tt0026654
+Love Struck,1986,1,0,tt0091438
+Love and Monsters,2020,1,0,tt2222042
+Loveless,2017,1,0,tt6304162
+Lover Come Back,1961,1,0,tt0055100
+Loves of a Blonde,1966,1,0,tt0059415
+Loving,2016,1,0,tt4669986
+Loving Vincent,2017,1,0,tt3262342
+Luca,2021,1,0,tt12801262
+Ludwig,1973,1,0,tt0068883
+Lunana: A Yak in the Classroom,2021,1,0,tt10189300
+Luther Metke at 94,1980,1,0,tt0081091
+Luxo Jr.,1986,1,0,tt0091455
+Lydia,1941,1,0,tt0033858
+Macario,1960,1,0,tt0054042
+"Madagascar, carnet de voyage (Madagascar, a Journey Diary)",2010,1,0,tt1590114
+Madame Bovary,1949,1,0,tt0041615
+Madame Bovary,1991,1,0,tt0102368
+Madame Tutli-Putli,2007,1,0,tt1029440
+Madeline,1952,1,0,tt0044865
+Madron,1970,1,0,tt0066034
+Maestro,2006,1,0,tt0951144
+"Maggie Simpson in \""The Longest Daycare\""",2012,1,0,tt2175842
+Magic Candies,2024,1,0,tt31888603
+Magnificent Obsession,1954,1,0,tt0047203
+Mahogany,1975,1,0,tt0073335
+Main Street Today,1944,1,0,tt0037039
+Major and Minor Miracles,1999,1,0,tt0239583
+Make a Wish,1937,1,0,tt0029193
+Making Overtures--The Story of a Community Orchestra,1985,1,0,tt0089535
+Making Waves,1987,1,0,tt0093478
+Malcolm X,1972,1,0,tt0068903
+Maleficent,2014,1,0,tt1587310
+Maleficent: Mistress of Evil,2019,1,0,tt4777008
+Mama Turns a Hundred,1979,1,0,tt0079517
+Man Alive!,1952,1,0,tt0044870
+Man in Space,1956,1,0,tt0046593
+Man of Iron,1981,1,0,tt0082222
+Man of La Mancha,1972,1,0,tt0068909
+Man of a Thousand Faces,1957,1,0,tt0050681
+Mandela,1996,1,0,tt0116980
+Mandela: Long Walk to Freedom,2013,1,0,tt2304771
+Mandragola,1966,1,0,tt0059424
+Mandy's Grandmother,1978,1,0,tt0077901
+Manhattan Merry-Go-Round,1937,1,0,tt0029209
+Mannequin,1938,1,0,tt0030413
+Mannequin,1987,1,0,tt0093493
+Manon on the Asphalt,2008,1,0,tt1186020
+Manson,1972,1,0,tt0068918
+Marathon Man,1976,1,0,tt0074860
+Marcel the Shell with Shoes On,2022,1,0,tt15339456
+Mardi Gras,1943,1,0,tt0036141
+Mardi Gras,1958,1,0,tt0051908
+Margin Call,2011,1,0,tt1615147
+Marguerite,2018,1,0,tt6803040
+Maria,2024,1,0,tt22893404
+Maria Full of Grace,2004,1,0,tt0390221
+Marines in the Making,1942,1,0,tt0035041
+Marjorie Morningstar,1958,1,0,tt0051911
+Marlene,1984,1,0,tt0085905
+Married to the Mob,1988,1,0,tt0095593
+Marshall,2017,1,0,tt5301662
+Marvel's The Avengers,2012,1,0,tt0848228
+Marvin's Room,1996,1,0,tt0116999
+Mary Shelley's Frankenstein,1994,1,0,tt0109836
+Match Point,2005,1,0,tt0416320
+Matewan,1987,1,0,tt0093509
+Maurice,1987,1,0,tt0093512
+Maverick,1994,1,0,tt0110478
+May December,2023,1,0,tt13651794
+McCabe & Mrs. Miller,1971,1,0,tt0067411
+Me and My Moulton,2014,1,0,tt3946086
+Meet John Doe,1941,1,0,tt0033891
+Meet Me in Las Vegas,1956,1,0,tt0049490
+Meet the Parents,2000,1,0,tt0212338
+Memoir of a Snail,2024,1,0,tt23770030
+Memorable,2019,1,0,tt10499942
+Memorial: Letters from American Soldiers,1991,1,0,tt0102430
+Men in Black,1934,1,0,tt0025488
+Menu,1932/33,1,0,tt0024327
+Mercy Island,1941,1,0,tt0033906
+Meteor,1979,1,0,tt0079550
+Metropolitan,1990,1,0,tt0100142
+Mexicali Shmoes,1959,1,0,tt0053064
+Mickey and the Seal,1948,1,0,tt0040588
+Mickey's Christmas Carol,1983,1,0,tt0085936
+Mickey's Orphans,1931/32,1,0,tt0022147
+Midnight Lace,1960,1,0,tt0054084
+Mighty Joe Young,1998,1,0,tt0120751
+Mighty Mouse in Gypsy Life,1945,1,0,tt0037912
+Mighty Times: The Legacy of Rosa Parks,2002,1,0,tt0353737
+Mike's New Car,2002,1,0,tt0323250
+Million Dollar Mermaid,1952,1,0,tt0044903
+Millions of Years Ahead of Man,1975,1,0,tt0073392
+Minding the Gap,2018,1,0,tt7476236
+Minority Report,2002,1,0,tt0181689
+Miracle Fish,2009,1,0,tt1337354
+Miracle of Fatima,1952,1,0,tt0044905
+Mirai,2018,1,0,tt6900448
+Mirror Mirror,2012,1,0,tt1667353
+Miss Sadie Thompson,1953,1,0,tt0046076
+Missing Link,2019,1,0,tt6348138
+Mission to Moscow,1943,1,0,tt0036166
+Mister 880,1950,1,0,tt0042742
+Mister Mugg,1932/33,1,0,tt0024342
+Mohammad - Messenger of God,1977,1,0,tt0074896
+Molly's Game,2017,1,0,tt4209788
+Mon Oncle D'Amerique,1980,1,0,tt0081176
+Mona Lisa,1986,1,0,tt0091538
+Mondays at Racine,2012,1,0,tt2083264
+Mondo Cane,1963,1,0,tt0057318
+Mongol,2007,1,0,tt0416044
+Monsieur Lazhar,2011,1,0,tt2011971
+Monsieur Pointu,1975,1,0,tt0073402
+Monsieur Verdoux,1947,1,0,tt0039631
+Monster House,2006,1,0,tt0385880
+Monument to the Dream,1967,1,0,tt0061990
+Moon Rockets,1947,1,0,tt0039633
+Moonraker,1979,1,0,tt0079574
+Moonrise,1948,1,0,tt0040607
+Moonrise Kingdom,2012,1,0,tt1748122
+Moontide,1942,1,0,tt0035082
+More,1998,1,0,tt0188913
+More about Nostradamus,1940,1,0,tt0032810
+Moscow Moods,1936,1,0,tt0027988
+Most (The Bridge),2003,1,0,tt0345672
+Mother,2018,1,0,tt6597824
+Mother Goose Goes Hollywood,1938,1,0,tt0030465
+Mother India,1957,1,0,tt0050188
+Mother Is a Freshman,1949,1,0,tt0041659
+Mouse Wreckers,1948,1,0,tt0041661
+Mouse and Garden,1960,1,0,tt0054096
+Movie Pests,1944,1,0,tt0037092
+Mr. & Mrs. Bridge,1990,1,0,tt0100200
+Mr. Blabbermouth!,1942,1,0,tt0035088
+Mr. Dodd Takes the Air,1937,1,0,tt0029267
+Mr. Gardenia Jones,1942,1,0,tt0035091
+Mr. Holland's Opus,1995,1,0,tt0113862
+Mr. Hulot's Holiday,1955,1,0,tt0046487
+Mr. Saturday Night,1992,1,0,tt0104928
+Mrs. Harris Goes to Paris,2022,1,0,tt5151570
+Mt. Head,2002,1,0,tt0351382
+Muddy River,1981,1,0,tt0082280
+Mulan,1998,1,0,tt0120762
+Mulholland Drive,2001,1,0,tt0166924
+Mural on Our Street,1965,1,0,tt0059483
+"Murder, Inc.",1960,1,0,tt0054102
+Murderball,2005,1,0,tt0436613
+Murmur of the Heart,1972,1,0,tt0067778
+Music Box,1989,1,0,tt0100211
+Music for Millions,1945,1,0,tt0037104
+Music for the Movies: Bernard Herrmann,1992,1,0,tt0104946
+Music in Manhattan,1944,1,0,tt0037105
+Music in My Heart,1940,1,0,tt0032823
+Mustang,2015,1,0,tt3966404
+My Architect,2003,1,0,tt0373175
+My Beautiful Laundrette,1986,1,0,tt0091578
+My Best Friend's Wedding,1997,1,0,tt0119738
+My Big Fat Greek Wedding,2002,1,0,tt0259446
+My Boy Johnny,1944,1,0,tt0037108
+My Brilliant Career,1980,1,0,tt0079596
+My Country 'Tis of Thee,1950,1,0,tt0042768
+"My Country, My Country",2006,1,0,tt4425258
+My Dearest Señorita,1972,1,0,tt0067425
+"My Family, Mi Familia",1995,1,0,tt0113896
+My Favorite Year,1982,1,0,tt0084370
+My Financial Career,1963,1,0,tt0057339
+My Geisha,1962,1,0,tt0056267
+My Grandmother Ironed the King's Shirts,1999,1,0,tt0210853
+My Life as a Zucchini,2016,1,0,tt2321405
+My Love (Moya Lyubov),2007,1,0,tt0874952
+My Nephew Emmett,2017,1,0,tt6598290
+My Sister Eileen,1942,1,0,tt0035105
+My Son John,1952,1,0,tt0044941
+"My Son, My Son!",1940,1,0,tt0032831
+My Sweet Little Village,1986,1,0,tt0090257
+My Wild Irish Rose,1947,1,0,tt0039647
+My Year of Dicks,2022,1,0,tt17663790
+Mysteries of the Deep,1959,1,0,tt0053090
+Mysterious Castles of Clay,1978,1,0,tt0077966
+Mystery Street,1950,1,0,tt0042771
+Même les Pigeons Vont au Paradis (Even Pigeons Go to Heaven),2007,1,0,tt1066329
+Na Wewe,2010,1,0,tt1764508
+Nai Nai & Wài Pó,2023,1,0,tt26218316
+Nails,1979,1,0,tt0079608
+Naked Yoga,1974,1,0,tt0071893
+Napoleon and Samantha,1972,1,0,tt0068990
+Nefta Football Club,2019,1,0,tt8551848
+Negative Space,2017,1,0,tt7090150
+Nell,1994,1,0,tt0110638
+Nelly's Folly,1961,1,0,tt0055223
+Never Cry Wolf,1983,1,0,tt0086005
+Never Give Up: The 20th Century Odyssey of Herbert Zipper,1995,1,0,tt0113963
+New Americans,1944,1,0,tt0037125
+New Boy,2008,1,0,tt1095191
+Nibbles,2003,1,0,tt0392542
+Night People,1954,1,0,tt0047279
+Night Ride,2022,1,0,tt12566792
+Night Train,1941,1,0,tt0032842
+Night and Day,1946,1,0,tt0038776
+Nightcrawler,2014,1,0,tt2872718
+Nightlife,1976,1,0,tt0074966
+Nights and Days,1976,1,0,tt0073460
+Nimona,2023,1,0,tt19500164
+Nine Lives,1957,1,0,tt0050762
+Nine to Five,1980,1,0,tt0080319
+Ninety-Five Senses,2023,1,0,tt11020596
+No,2012,1,0,tt2059255
+No End in Sight,2007,1,0,tt0912593
+No Hunting,1955,1,0,tt0048425
+No Sad Songs for Me,1950,1,0,tt0042790
+No Time for Love,1944,1,0,tt0036208
+No Time for Nuts,2006,1,0,tt0902999
+No Way Out,1950,1,0,tt0042792
+Noah's Ark,1959,1,0,tt0053120
+Nocturnal Animals,2016,1,0,tt4550098
+None Shall Escape,1944,1,0,tt0037136
+Norbit,2007,1,0,tt0477051
+Northwest Passage,1940,1,0,tt0032851
+Norway in Revolt,1941,1,0,tt0033961
+Not as a Stranger,1955,1,0,tt0048432
+Notes on the Popular Arts,1977,1,0,tt0076467
+Now Hear This,1962,1,0,tt0057367
+Now You See It,1947,1,0,tt0039671
+Nudnik #2,1964,1,0,tt0058416
+Number One,1976,1,0,tt0074986
+Nurse Edith Cavell,1939,1,0,tt0031737
+O Quatrilho,1995,1,0,tt0114212
+Obsession,1976,1,0,tt0074991
+Odd Man Out,1947,1,0,tt0039677
+Of Fathers and Sons,2018,1,0,tt7519174
+Of Human Bondage,1934,1,0,tt0025586
+Of Human Hearts,1938,1,0,tt0030517
+Of Men and Demons,1969,1,0,tt0064752
+"Of Time, Tombs and Treasure",1977,1,0,tt0076488
+Off the Edge,1976,1,0,tt0074997
+"Oh Brother, My Brother",1979,1,0,tt0079656
+Oh My Darling,1978,1,0,tt0078017
+"Oh, God!",1977,1,0,tt0076489
+"Oh, My Nerves",1935,1,0,tt0026803
+Oisin,1970,1,0,tt0066178
+Oktapodi,2008,1,0,tt1323941
+Old Mill Pond,1936,1,0,tt0028057
+Omar,2013,1,0,tt2852406
+On Any Sunday,1971,1,0,tt0067527
+On Body and Soul,2017,1,0,tt5607714
+On Hope,1994,1,0,tt0110726
+On My Mind,2021,1,0,tt15289736
+On Tiptoe: Gentle Steps to Freedom,2000,1,0,tt0254621
+On the Bowery,1957,1,0,tt0050800
+On the Ropes,1999,1,0,tt0181733
+On the Twelfth Day...,1955,1,0,tt0048447
+"Once More, My Darling",1949,1,0,tt0041255
+Once upon a Honeymoon,1942,1,0,tt0035151
+One Day Crossing,2000,1,0,tt0269658
+One Droopy Knight,1957,1,0,tt0050802
+One Fine Day,1996,1,0,tt0117247
+One Foot in Heaven,1941,1,0,tt0033980
+One Hour with You,1931/32,1,0,tt0023303
+One Man Band,2005,1,0,tt0479113
+"One Potato, Two Potato",1964,1,0,tt0058429
+One Small Step,2018,1,0,tt8783042
+One True Thing,1998,1,0,tt0120776
+One Who Came Back,1951,1,0,tt0043883
+One from the Heart,1982,1,0,tt0084445
+One in a Million,1936,1,0,tt0028063
+"One, Two, Three",1961,1,0,tt0055256
+One-Eyed Jacks,1961,1,0,tt0055257
+Onward,2020,1,0,tt7146812
+Open City,1946,1,0,tt0038890
+Open Doors,1990,1,0,tt0100389
+Open Heart,2012,1,0,tt2348322
+Opera,2020,1,0,tt14039636
+Operation Blue Jay,1953,1,0,tt0046146
+Operation Homecoming: Writing the Wartime Experience,2007,1,0,tt0970184
+Operation Petticoat,1959,1,0,tt0053143
+Operation Thunderbolt,1977,1,0,tt0076398
+Operation Vittles,1948,1,0,tt0040673
+Operator 13,1934,1,0,tt0025607
+Orchestra Wives,1942,1,0,tt0035157
+Oscar and Lucinda,1997,1,0,tt0119843
+Otello,1986,1,0,tt0091699
+Other Voices,1968,1,0,tt0064773
+Our Curse,2014,1,0,tt3069992
+Our Time Is Up,2005,1,0,tt0427617
+Our Uniform,2023,1,0,tt28058015
+Our Very Own,1950,1,0,tt0042819
+Outland,1981,1,0,tt0082869
+Outside the Law (Hors-la-loi),2010,1,0,tt1229381
+Ouverture,1965,1,0,tt0059559
+"Over There, 1914-18",1964,1,0,tt0056797
+Over the Moon,2020,1,0,tt7488208
+Overnight Sensation,1983,1,0,tt0086067
+Overture,1958,1,0,tt0052020
+Pachyderme,2023,1,0,tt20862526
+Pacific Liner,1938,1,0,tt0031774
+Paddle to the Sea,1967,1,0,tt0060810
+Paint Your Wagon,1969,1,0,tt0064782
+Paisan,1949,1,0,tt0038823
+Paix Sur Les Champs,1970,1,0,tt0066198
+Pan,1962,1,0,tt1534484
+Papillon,1973,1,0,tt0070511
+ParaNorman,2012,1,0,tt1623288
+Paradise,1984,1,0,tt0087880
+Paradise Lost 3: Purgatory,2011,1,0,tt2028530
+Paradise Now,2005,1,0,tt0445620
+Paramount News Issue #37 (Twentieth Anniversary Issue! 1927.....1947),1946,1,0,tt0038825
+Paris 36,2009,1,0,tt0948535
+Paris Blues,1961,1,0,tt0055278
+Paris--Underground,1945,1,0,tt0037972
+Partners,1993,1,0,tt0110781
+Parvaneh,2014,1,0,tt3008010
+Passport to Nowhere,1947,1,0,tt0039697
+Passport to Pimlico,1949,1,0,tt0041737
+Pat and Mike,1952,1,0,tt0045012
+Patch Adams,1998,1,0,tt0129290
+Pathfinder,1987,1,0,tt0093668
+Paul Bunyan,1958,1,0,tt0052056
+Paw,1959,1,0,tt0053158
+Peace on Earth,1939,1,0,tt0031790
+Pear Cider and Cigarettes,2016,1,0,tt5358978
+Pearl,2016,1,0,tt5599918
+Pennies from Heaven,1936,1,0,tt0028092
+Penny Serenade,1941,1,0,tt0034012
+Pentecost,2011,1,0,tt1866218
+People Soup,1969,1,0,tt0064799
+People of the Wind,1976,1,0,tt0075052
+Perfect Days,2023,1,0,tt27503384
+Perfectly a Strangeness,2025,1,0,tt32205767
+Period of Adjustment,1962,1,0,tt0056341
+Perri,1957,1,0,tt0050837
+Persepolis,2007,1,0,tt0808417
+Pete Kelly's Blues,1955,1,0,tt0048484
+Peter Ibbetson,1935,1,0,tt0026866
+Phaedra,1962,1,0,tt0056346
+Phantom of the Paradise,1974,1,0,tt0071994
+Pharaoh,1966,1,0,tt0060401
+Pianissimo,1963,1,0,tt0057410
+Pickup on South Street,1953,1,0,tt0046187
+Pieces of April,2003,1,0,tt0311648
+Pieces of Dreams,1970,1,0,tt0066222
+Pieces of a Woman,2020,1,0,tt11161474
+Pigs Is Pigs,1954,1,0,tt0047353
+Pigs in a Polka,1942,1,0,tt0036264
+Pigskin Parade,1936,1,0,tt0028103
+Pina,2011,1,0,tt1440266
+Pink and Blue Blues,1952,1,0,tt0045033
+Pirates,1986,1,0,tt0091757
+Pitääkö Mun Kaikki Hoitaa? (Do I Have to Take Care of Everything?),2013,1,0,tt2256646
+Placido,1961,1,0,tt0055310
+Plan for Destruction,1943,1,0,tt0036268
+Planet Ocean,1974,1,0,tt0072001
+Please Hold,2021,1,0,tt11383280
+Pluto's Blue Note,1947,1,0,tt0039711
+Poetic Justice,1993,1,0,tt0107840
+Point of View,1965,1,0,tt0059609
+Poltergeist II: The Other Side,1986,1,0,tt0091778
+Popular Science J-6-2,1936,1,0,tt0026880
+Popular Science J-7-1,1937,1,0,tt0029416
+Porcelain War,2024,1,0,tt30294282
+Portia on Trial,1937,1,0,tt0029433
+Portrait of Chieko,1967,1,0,tt0061471
+Portrait of Imogen,1988,1,0,tt0095892
+Portugal,1957,1,0,tt0050851
+Poseidon,2006,1,0,tt0409182
+Possessed,1947,1,0,tt0039725
+Possessions,2013,1,0,tt3080074
+Poster Girl,2010,1,0,tt1505384
+Predator,1987,1,0,tt0093773
+Prelude,1968,1,0,tt0063454
+Presto,2008,1,0,tt1245104
+Pretty Baby,1978,1,0,tt0078111
+Pretty Woman,1990,1,0,tt0100405
+Pride of the Marines,1945,1,0,tt0038000
+Primal Fear,1996,1,0,tt0117381
+Primrose Path,1940,1,0,tt0032946
+Prince of the City,1981,1,0,tt0082945
+Prison Terminal: The Last Days of Private Jack Hall,2013,1,0,tt3145026
+Prisoner of Paradise,2002,1,0,tt0316013
+Prisoner of the Mountains,1996,1,0,tt0116754
+Prisoners,2013,1,0,tt1392214
+Private Life,1982,1,0,tt0083732
+Private Smith of the U.S.A.,1942,1,0,tt0035219
+Private Worlds,1935,1,0,tt0026893
+Probes in Space,1975,1,0,tt0073578
+Prologue,2015,1,0,tt4955294
+Prometheus,2012,1,0,tt1446714
+Promises,2001,1,0,tt0282864
+Promises to Keep,1988,1,0,tt0095918
+Prophet without Honor,1939,1,0,tt0031827
+Psychiatric Nursing,1958,1,0,tt0052098
+Pulcinella,1973,1,0,tt0070574
+Puss Gets the Boot,1940,1,0,tt0032953
+Puss in Boots,2011,1,0,tt0448694
+Puss in Boots: The Last Wish,2022,1,0,tt3915174
+Qivitoq,1956,1,0,tt0048523
+Quality Street,1937,1,0,tt0029454
+Queen Margot,1994,1,0,tt0110963
+Quest for Camelot,1998,1,0,tt0120800
+"Quo Vadis, Aida?",2020,1,0,tt8633462
+Rabbit Hole,2010,1,0,tt0935075
+Rabbit à la Berlin,2009,1,0,tt1410281
+Rachel Getting Married,2008,1,0,tt1084950
+Racing Extinction,2015,1,0,tt1618448
+Radio Bikini,1987,1,0,tt0093817
+Raffles,1929/30,1,0,tt0021281
+Rainbow War,1985,1,0,tt0089878
+Raise the Red Lantern,1991,1,0,tt0101640
+Raju,2011,1,0,tt1819651
+Ralph Breaks the Internet,2018,1,0,tt5848272
+Rambo: First Blood Part II,1985,1,0,tt0089880
+Raoni,1978,1,0,tt0078140
+Rasputin and the Empress,1932/33,1,0,tt0023374
+Raven's End,1964,1,0,tt0057237
+Raya and the Last Dragon,2021,1,0,tt5109280
+Ready Player One,2018,1,0,tt1677720
+"Ready, Willing and Able",1937,1,0,tt0029467
+Real Steel,2011,1,0,tt0433035
+Reason and Emotion,1943,1,0,tt0036294
+Rebel in Paradise,1960,1,0,tt0054235
+"Reci, Reci, Reci... (Words, Words, Words)",1992,1,0,tt0105224
+Recollections of Pavlovsk,1984,1,0,tt0087984
+Recycled Life,2006,1,0,tt0859631
+Red Garters,1954,1,0,tt0047400
+Red Grooms: Sunflower in a Hothouse,1986,1,0,tt0091833
+"Red, White and Blue",2023,1,0,tt27759823
+Redemption,2012,1,0,tt2201886
+Redux Riding Hood,1997,1,0,tt0141560
+Regret to Inform,1998,1,0,tt0181786
+Rehearsing a Dream,2006,1,0,tt0982919
+Rejected,2000,1,0,tt0234588
+Rembrandt: A Self-Portrait,1954,1,0,tt0047404
+Remember Me,1979,1,0,tt0079791
+Remo Williams: The Adventure Begins,1985,1,0,tt0089901
+Report from the Aleutians,1943,1,0,tt0036301
+Requiem for a Dream,2000,1,0,tt0180093
+Resisting Enemy Interrogation,1944,1,0,tt0037215
+Restrepo,2010,1,0,tt1559549
+Retirement Plan,2025,1,0,tt33019507
+Return of the Seven,1966,1,0,tt0060897
+Return to Glennascaul,1953,1,0,tt0043964
+Return to Oz,1985,1,0,tt0089908
+Reunion in Vienna,1932/33,1,0,tt0024496
+Revanche,2008,1,0,tt1173745
+Revolting Rhymes,2017,1,0,tt6386210
+Rhapsody in Rivets,1941,1,0,tt0034097
+Rhythm in the Ranks,1941,1,0,tt0034098
+Rhythm on the River,1940,1,0,tt0032986
+"Rich, Young and Pretty",1951,1,0,tt0043968
+Richard III,1956,1,0,tt0049674
+Richard Jewell,2019,1,0,tt3513548
+Ride the Pink Horse,1947,1,0,tt0039768
+Ridicule,1996,1,0,tt0117477
+Ridin' on a Rainbow,1941,1,0,tt0034106
+Ridin' the Rails,1951,1,0,tt0043969
+Riding High,1943,1,0,tt0036313
+Rio,2011,1,0,tt1436562
+Rip Van Winkle,1978,1,0,tt0078168
+Rippling Romance,1945,1,0,tt0038028
+Rise of the Planet of the Apes,2011,1,0,tt1318514
+Road to Rio,1947,1,0,tt0039776
+Road to Utopia,1946,1,0,tt0038032
+Rob Roy,1995,1,0,tt0114287
+Roberta,1935,1,0,tt0026942
+Robin Hood,1973,1,0,tt0070608
+Robin Hood: Prince of Thieves,1991,1,0,tt0102798
+Robin Hoodlum,1948,1,0,tt0040741
+Robin Robin,2021,1,0,tt11332850
+Robot Dreams,2023,1,0,tt13429870
+Rocky III,1982,1,0,tt0084602
+Rogue Cop,1954,1,0,tt0047424
+Roller Derby Girl,1949,1,0,tt0041817
+"Roman J. Israel, Esq.",2017,1,0,tt6000478
+Romance of Radium,1937,1,0,tt0029497
+Romance of Transportation,1952,1,0,tt0045100
+Romancing the Stone,1984,1,0,tt0088011
+Rooftops of New York,1961,1,0,tt0055384
+Room on the Broom,2013,1,0,tt2484120
+Roommates,1995,1,0,tt0114296
+Rooty Toot Toot,1951,1,0,tt0043980
+Rose Kennedy: A Life to Remember,1990,1,0,tt0100517
+Royal Scotland,1952,1,0,tt0045108
+Royal Wedding,1951,1,0,tt0043983
+Rugged Bear,1953,1,0,tt0046256
+Ruggles of Red Gap,1935,1,0,tt0026955
+Runaway Brain,1995,1,0,tt0114308
+Russian Soil,1941,1,0,tt1847681
+Rustin,2023,1,0,tt14160834
+Sagebrush and Silver,1941,1,0,tt0034143
+Saint Matthew Passion,1966,1,0,tt0060927
+Sal of Singapore,1928/29,1,0,tt0019348
+Salaam Bombay!,1988,1,0,tt0096028
+Salim Baba,2007,1,0,tt1157707
+Sallah,1964,1,0,tt0058541
+Sally,1929/30,1,0,tt0020358
+Salt,2010,1,0,tt0944835
+Salty O'Rourke,1945,1,0,tt0038047
+Sam,1986,1,0,tt0091887
+Samba-Mania,1948,1,0,tt0040756
+Samoa,1956,1,0,tt0049709
+Sand,1949,1,0,tt0041840
+Sandakan No. 8,1975,1,0,tt0073654
+Sandy Claws,1954,1,0,tt0048581
+Sanjay's Super Team,2015,1,0,tt4661600
+Saraband,1949,1,0,tt0040758
+Sarah and Son,1929/30,1,0,tt0021335
+Saratoga Trunk,1946,1,0,tt0038053
+Sari's Mother,2007,1,0,tt0841160
+Saria,2019,1,0,tt11421246
+Saturday Night Fever,1977,1,0,tt0076666
+Saving Mr. Banks,2013,1,0,tt2140373
+Say Goodbye,1970,1,0,tt0066336
+Say One for Me,1959,1,0,tt0053245
+School in the Mailbox,1947,1,0,tt0039802
+School of Assassins,1994,1,0,tt0111088
+Schtonk!,1992,1,0,tt0105328
+Scottsboro: An American Tragedy,2000,1,0,tt0240885
+Scratch-As-Catch-Can,1931/32,1,0,tt0276472
+Screen Play,1992,1,0,tt0105335
+Screen Snapshots' 25th Anniversary,1945,1,0,tt0038059
+Screen Snapshots' 50th Anniversary of Motion Pictures,1944,1,0,tt0036576
+Screen Souvenirs,1931/32,1,0,tt0023441
+Scrooged,1988,1,0,tt0096061
+Seance on a Wet Afternoon,1964,1,0,tt0058557
+Searching for Bobby Fischer,1993,1,0,tt0108065
+Second Class Mail,1985,1,0,tt0089980
+Second Fiddle,1939,1,0,tt0031907
+Seconds,1966,1,0,tt0060955
+Secret Command,1944,1,0,tt0037253
+Secrets of the Heart,1997,1,0,tt0120090
+See What I Say,1981,1,0,tt0083044
+See You at the Pillar,1967,1,0,tt0062246
+Seeing Hands,1943,1,0,tt0036340
+Seeing Red,1983,1,0,tt0086273
+Self Defense--For Cowards,1962,1,0,tt0056464
+Selling Out,1972,1,0,tt0069245
+Sensations of 1945,1944,1,0,tt0037258
+Senzeni Na? (What Have We Done?),1990,1,0,tt0100579
+September 5,2024,1,0,tt28082769
+Seraglio,2000,1,0,tt0262758
+Servant of a Nation,1943,1,0,tt10126634
+Service with the Colors,1940,1,0,tt0033037
+Seven,1995,1,0,tt0114369
+Seven Thieves,1960,1,0,tt0054295
+Sewing Woman,1983,1,0,tt0086291
+Sexy Beast,2001,1,0,tt0203119
+Shadow of a Doubt,1943,1,0,tt0036342
+Shall We Dance,1937,1,0,tt0029546
+Shang-Chi and the Legend of the Ten Rings,2021,1,0,tt9376612
+Shanghai Triad,1995,1,0,tt0115012
+Shanks,1974,1,0,tt0072149
+Shark Tale,2004,1,0,tt0307453
+Shaun the Sheep Movie,2015,1,0,tt2872750
+She,1935,1,0,tt0026983
+She Done Him Wrong,1932/33,1,0,tt0024548
+She Loves Me Not,1934,1,0,tt0025774
+She Married a Cop,1939,1,0,tt0031921
+Shenandoah,1965,1,0,tt0059711
+Shoe-Shine,1947,1,0,tt0038913
+Shoeshine,1987,1,0,tt0093960
+Shok,2015,1,0,tt4273570
+Shoplifters,2018,1,0,tt8075192
+Short Cuts,1993,1,0,tt0108122
+Should Wives Work?,1937,1,0,tt0029555
+Shut Up...I'm Crying,1970,1,0,tt0066376
+Siam,1954,1,0,tt0047485
+Sicko,2007,1,0,tt0386032
+Sidney's Family Tree,1958,1,0,tt0052195
+Siege,1940,1,0,tt0033050
+Silence,2016,1,0,tt0490215
+Silent Nights,2016,1,0,tt6460636
+Silent Village,1943,1,0,tt0139612
+Silver Streak,1976,1,0,tt0075223
+Silver into Gold,1987,1,0,tt0093975
+Sinbad the Sailor,1936,1,0,tt0028119
+Sing Your Way Home,1945,1,0,tt0038091
+Sing!,2001,1,0,tt0308899
+"Sing, Baby, Sing",1936,1,0,tt0028255
+Singing Guns,1950,1,0,tt0042970
+Sis Hopkins,1941,1,0,tt0034193
+Sister,2019,1,0,tt9032798
+Sister Kenny,1946,1,0,tt0038948
+Sister Rose's Passion,2004,1,0,tt0420195
+Sisyphus,1975,1,0,tt0073715
+Sitting Pretty,1948,1,0,tt0040795
+Six Degrees of Separation,1993,1,0,tt0108149
+Six-Sided Triangle,1963,1,0,tt0057506
+Skaterdater,1965,1,0,tt0059725
+Sky over Holland,1967,1,0,tt0062278
+Skylark,1941,1,0,tt0034198
+Skyscraper,1928/29,1,0,tt0019398
+Skyscraper,1959,1,0,tt0053282
+Sleepers,1996,1,0,tt0117665
+Sleeping Beauty,1959,1,0,tt0053285
+Small Talk,1993,1,0,tt0108165
+Small Town Girl,1953,1,0,tt0046330
+Smart Money,1930/31,1,0,tt0022403
+Smart as a Fox,1946,1,0,tt0038953
+Smilin' Through,1932/33,1,0,tt0023488
+Smokey and the Bandit,1977,1,0,tt0076729
+Snow,1965,1,0,tt0059731
+Snow Capers,1948,1,0,tt0040807
+Snow Carnival,1949,1,0,tt0041889
+Snow Falling on Cedars,1999,1,0,tt0120834
+Snow White and the Seven Dwarfs,1937,1,0,tt0029583
+Snows of Aorangi,1958,1,0,tt0052208
+So Dear to My Heart,1949,1,0,tt0041890
+So Ends Our Night,1941,1,0,tt0034208
+So This Is Washington,1943,1,0,tt0036368
+So You Think You're Not Guilty,1949,1,0,tt0041892
+So You Want to Be in Pictures,1947,1,0,tt0039843
+So You Want to Be on the Radio,1948,1,0,tt0040813
+Soldiers in Hiding,1985,1,0,tt0090043
+Soldiers of the Sky,1941,1,0,tt0034213
+Solly's Diner,1979,1,0,tt0079923
+Solo,1972,1,0,tt0069296
+Solo: A Star Wars Story,2018,1,0,tt3778644
+Solomon and Gaenor,1999,1,0,tt0181830
+Somebody Waiting,1971,1,0,tt0067772
+Something to Sing About,1937,1,0,tt0029588
+Something's Gotta Give,2003,1,0,tt0337741
+Somewhere in Time,1980,1,0,tt0081534
+Son of Paleface,1952,1,0,tt0045177
+Son of the Bride,2001,1,0,tt0292542
+Song Sung Blue,2025,1,0,tt30343021
+Song of the Flame,1929/30,1,0,tt0021404
+Song of the Sea,2014,1,0,tt1865505
+Songwriter,1984,1,0,tt0088153
+Sophie Scholl - The Final Days,2005,1,0,tt0426578
+Sorcerer,1977,1,0,tt0076740
+Sorrell and Son,1927/28,1,0,tt0018429
+"Sorry, Wrong Number",1948,1,0,tt0040823
+Sound and Fury,2000,1,0,tt0240912
+Sound of Sunshine - Sound of Rain,1983,1,0,tt0086344
+Soundtrack to a Coup d'Etat,2024,1,0,tt14452174
+"South Park: Bigger, Longer & Uncut",1999,1,0,tt0158983
+Space Cowboys,2000,1,0,tt0186566
+Spaceborne,1977,1,0,tt0076742
+Spaces: The Architecture of Paul Rudolph,1983,1,0,tt0086347
+Speaking in Strings,1999,1,0,tt0181835
+Special Effects,1996,1,0,tt0117709
+Speed for Thespians,2001,1,0,tt0269899
+Speedy,1927/28,1,0,tt0019412
+Spellbound,2002,1,0,tt0334405
+Spencer,2021,1,0,tt12536294
+Spider-Man: Across the Spider-Verse,2023,1,0,tt9362722
+Spider-Man: No Way Home,2021,1,0,tt10872600
+Spills and Chills,1949,1,0,tt0041912
+Spirit: Stallion of the Cimarron,2002,1,0,tt0166813
+Splash,1984,1,0,tt0088161
+Split Cherry Tree,1982,1,0,tt0084713
+Squash,2003,1,0,tt0341588
+Squatter's Rights,1946,1,0,tt0038978
+Squires of San Quentin,1978,1,0,tt0078314
+Sredni Vashtar,1982,1,0,tt0084722
+St. Louis Superman,2019,1,0,tt10009148
+Stagecoach to Fury,1956,1,0,tt0049791
+Stand By for Action,1943,1,0,tt0036386
+Stand and Deliver,1988,1,0,tt0094027
+Stand by Me,1986,1,0,tt0092005
+Star Trek Beyond,2016,1,0,tt2660888
+Star Trek Into Darkness,2013,1,0,tt1408101
+Star Trek: First Contact,1996,1,0,tt0117731
+Star Wars Episode II Attack of the Clones,2002,1,0,tt0121765
+Star Wars: Episode III Revenge of the Sith,2005,1,0,tt0121766
+Starman,1984,1,0,tt0088172
+Starship Troopers,1997,1,0,tt0120201
+Steel Magnolias,1989,1,0,tt0098384
+Step Lively,1944,1,0,tt0037313
+Sticky My Fingers...Fleet My Feet,1970,1,0,tt0066406
+Still Kicking: The Fabulous Palm Springs Follies,1997,1,0,tt0141856
+Stolen Kisses,1968,1,0,tt0062695
+Stop the World--I Want to Get Off,1966,1,0,tt0061034
+"Stop, Look and Listen",1967,1,0,tt0062307
+Storm over Bengal,1938,1,0,tt0030798
+Story of a Dog,1945,1,0,tt0038121
+Stout Hearts and Willing Hands,1931/32,1,0,tt0023517
+Straight Outta Compton,2015,1,0,tt1398426
+Straight from the Heart,1994,1,0,tt0111295
+Strange Fruit,1978,1,0,tt0078329
+Strange Invaders,2001,1,0,tt0296874
+Stranger at the Gate,2022,1,0,tt20784118
+Strangers on a Train,1951,1,0,tt0044079
+Strategic Air Command,1955,1,0,tt0048667
+Straw Dogs,1971,1,0,tt0067800
+Strawberry and Chocolate,1994,1,0,tt0106966
+Street Fight,2005,1,0,tt0457496
+Street Smart,1987,1,0,tt0094056
+Street of Chance,1929/30,1,0,tt0021420
+Streetwise,1984,1,0,tt0088196
+Strikes and Spares,1934,1,0,tt0025840
+Strings,1991,1,0,tt0102997
+Strong Island,2017,1,0,tt5873150
+Stuart Little,1999,1,0,tt0164912
+Stubble Trouble,2001,1,0,tt0309121
+Sugarcane,2024,1,0,tt30319854
+Sully,2016,1,0,tt3263904
+Summer Storm,1944,1,0,tt0037325
+Sun Come Up,2010,1,0,tt1621975
+Sunbonnet Sue,1945,1,0,tt0038135
+Sunflower,1970,1,0,tt0065782
+Sunny,1941,1,0,tt0034243
+Sunrise over Tiananmen Square,1998,1,0,tt0189121
+Sunset,1988,1,0,tt0096193
+Super Chief: The Life and Legacy of Earl Warren,1989,1,0,tt0098413
+Super Size Me,2004,1,0,tt0390521
+Superman,1941,1,0,tt0034247
+Superman Returns,2006,1,0,tt0348150
+Sure Cures,1946,1,0,tt0038998
+Surf's Up,2007,1,0,tt0423294
+Suzanne Farrell: Elusive Muse,1996,1,0,tt0117793
+Suzy,1936,1,0,tt0028330
+Swan Song,1992,1,0,tt0105506
+Swanee River,1939,1,0,tt0031996
+Swedes in America,1943,1,0,tt0036405
+Sweet Dreams,1985,1,0,tt0090110
+Sweet and Low-Down,1944,1,0,tt0037333
+Sweethearts?,1997,1,0,tt0141868
+Swing High,1931/32,1,0,tt0152771
+Swing Shift,1984,1,0,tt0088213
+Swingtime in the Movies,1938,1,0,tt0030823
+Swiss Family Robinson,1940,1,0,tt0033124
+Switzerland,1955,1,0,tt0048683
+Swooner Crooner,1944,1,0,tt0037339
+Sword Fishing,1939,1,0,tt0032000
+Symposium on Popular Songs,1962,1,0,tt0056545
+Syrup,1994,1,0,tt0111338
+T Is for Tumbleweed,1958,1,0,tt0052267
+T-Men,1947,1,0,tt0039881
+Tabasco Road,1957,1,0,tt0051044
+Take the High Ground,1953,1,0,tt0046398
+Tales of Meeting and Parting,1984,1,0,tt0088223
+"Tall, Dark and Handsome",1941,1,0,tt0034262
+Tammy and the Bachelor,1957,1,0,tt0051051
+Tangerines,2014,1,0,tt2991224
+Tanghi Argentini,2007,1,0,tt0812387
+Tangled,2010,1,0,tt0398286
+Tango,1998,1,0,tt0120274
+Tanks a Million,1941,1,0,tt0034264
+Tanna,2016,1,0,tt4239726
+Taras Bulba,1962,1,0,tt0056556
+Task Force,1943,1,0,tt1537906
+Tea for Two Hundred,1948,1,0,tt0040863
+Technological Threat,1988,1,0,tt0096238
+Ted,2012,1,0,tt1637725
+Tell It like a Woman,2022,1,0,tt5850650
+Tell the Truth and Run: George Seldes and the American Press,1996,1,0,tt0117873
+Ten Gentlemen from West Point,1942,1,0,tt0035421
+Tender Is the Night,1962,1,0,tt0056566
+Tequila Sunrise,1988,1,0,tt0096244
+Teresa,1951,1,0,tt0044112
+Terminus,1963,1,0,tt0055514
+Testament,1983,1,0,tt0086429
+Thank Your Lucky Stars,1943,1,0,tt0036422
+Thanks a Million,1935,1,0,tt0027088
+Thar She Blows!,1952,1,0,tt0045228
+That Forsyte Woman,1950,1,0,tt0041955
+That Girl from Paris,1936,1,0,tt0028354
+That Lady in Ermine,1948,1,0,tt0040869
+That Man from Rio,1964,1,0,tt0058203
+That Thing You Do!,1996,1,0,tt0117887
+That Uncertain Feeling,1941,1,0,tt0034274
+That's Life,1986,1,0,tt0092079
+That's Me,1963,1,0,tt0057575
+The 100-Year-Old Man Who Climbed out the Window and Disappeared,2015,1,0,tt2113681
+The 400 Blows,1959,1,0,tt0053198
+"The 5,000 Fingers of Dr. T",1953,1,0,tt0045464
+The 500 Hats of Bartholomew Cubbins,1943,1,0,tt0035602
+The 81st Blow,1974,1,0,tt0071088
+The ABCs of Book Banning,2023,1,0,tt29361805
+The Absent-Minded Waiter,1977,1,0,tt0075626
+The Act of Killing,2013,1,0,tt2375605
+The Actress,1953,1,0,tt0045471
+The Addams Family,1991,1,0,tt0101272
+The Adventures of Tintin,2011,1,0,tt0983193
+The Adventures of Tom Sawyer,1938,1,0,tt0029844
+The Affair of the Necklace,2001,1,0,tt0242252
+The Affairs of Susan,1945,1,0,tt0037498
+The After,2023,1,0,tt28532006
+The Alabama Solution,2025,1,0,tt35307139
+The Amazing Mrs. Holliday,1943,1,0,tt0035631
+The American President,1995,1,0,tt0112346
+The Amityville Horror,1979,1,0,tt0078767
+The Angry Silence,1960,1,0,tt0053602
+The Apostle,1997,1,0,tt0118632
+The Apprenticeship of Duddy Kravitz,1974,1,0,tt0071155
+The Atomic City,1952,1,0,tt0044382
+The Awakening,1928/29,1,0,tt0018666
+The Baader Meinhof Complex,2008,1,0,tt0765432
+The Baby Maker,1970,1,0,tt0065441
+The Bachelor Party,1957,1,0,tt0050156
+The Balcony,1963,1,0,tt0056847
+The Barber of Birmingham: Foot Soldier of the Civil Rights Movement,2011,1,0,tt1844056
+The Barber of Little Rock,2023,1,0,tt28627868
+The Barker,1928/29,1,0,tt0018674
+The Barkleys of Broadway,1949,1,0,tt0041158
+The Battle of Neretva,1969,1,0,tt0064091
+The Battle of Russia,1943,1,0,tt0036629
+The Battle of the Bulge...The Brave Rifles,1965,1,0,tt0058948
+The Battle over Citizen Kane,1995,1,0,tt0115634
+The Bead Game,1977,1,0,tt0075732
+The Bear,1989,1,0,tt0095800
+The Best Little Whorehouse in Texas,1982,1,0,tt0083642
+The Best Man,1964,1,0,tt0057883
+The Best Things in Life Are Free,1956,1,0,tt0049002
+The Betrayal (Nerakhoon),2008,1,0,tt1157685
+The Bible,1966,1,0,tt0060164
+The Bicycle Thief,1949,1,0,tt0040522
+The Big Carnival,1951,1,0,tt0043338
+The Big Pond,1929/30,1,0,tt0020690
+The Big Sick,2017,1,0,tt5462602
+The Big Snit,1985,1,0,tt0088805
+The Big Story,1994,1,0,tt0109270
+The Bigger Picture,2014,1,0,tt3610188
+The Birdcage,1996,1,0,tt0115685
+The Birds,1963,1,0,tt0056869
+The Black Dahlia,2006,1,0,tt0387877
+The Black Rose,1950,1,0,tt0042256
+The Blue Dahlia,1946,1,0,tt0038369
+The Blue Lagoon,1980,1,0,tt0080453
+The Boat Is Full,1981,1,0,tt0082095
+The Bolshoi Ballet,1958,1,0,tt0051427
+The Book Thief,2013,1,0,tt0816442
+The Boss Baby,2017,1,0,tt3874544
+The Boxtrolls,2014,1,0,tt0787474
+The Boy Friend,1971,1,0,tt0066858
+The Boy and the Eagle,1949,1,0,tt0041202
+The Boys of Paul Street,1968,1,0,tt0062164
+The Breadwinner,2017,1,0,tt3901826
+The Bridge,1959,1,0,tt0052654
+The Bridge of San Luis Rey,1944,1,0,tt0036672
+The Bridges of Madison County,1995,1,0,tt0112579
+The Brink's Job,1978,1,0,tt0077275
+The Broadcast Tapes of Dr. Peter,1993,1,0,tt0106485
+The Broken Circle Breakdown,2013,1,0,tt2024519
+The Brothers Karamazov,1958,1,0,tt0051435
+The Brothers Karamazov,1969,1,0,tt0062757
+The Buccaneer,1938,1,0,tt0029950
+The Buccaneer,1958,1,0,tt0051436
+The Caddy,1953,1,0,tt0045589
+The Cadillac,1962,1,0,tt0055820
+The Calico Dragon,1935,1,0,tt0026162
+The California Reich,1975,1,0,tt0072757
+The Canterbury Tales,1998,1,0,tt0188478
+The Captain of Kopenick,1956,1,0,tt0049293
+The Captain's Paradise,1953,1,0,tt0045607
+The Caretakers,1963,1,0,tt0056908
+The Case of Sergeant Grischa,1929/30,1,0,tt0020744
+The Cat Came Back,1988,1,0,tt0094847
+The Cathedral,2002,1,0,tt0351167
+The Cave,2019,1,0,tt7178226
+The Cell,2000,1,0,tt0209958
+The Chalk Garden,1964,1,0,tt0057933
+The Challenge...A Tribute to Modern Art,1974,1,0,tt0071299
+The Champ,1979,1,0,tt0078950
+The Chicken from Outer Space,1995,1,0,tt0112661
+The Childeater,1989,1,0,tt0097057
+The Children of Leningradsky,2004,1,0,tt0442947
+The Children of Soong Ching Ling,1984,1,0,tt0087049
+The Children of Theatre Street,1977,1,0,tt0075839
+The Children's Storefront,1988,1,0,tt0094864
+The Clan of the Cave Bear,1986,1,0,tt0090848
+The Class,2008,1,0,tt1068646
+The Client,1994,1,0,tt0109446
+The Cliff Dwellers (formerly titled 'One Plus One'),1962,1,0,tt0055853
+The Climax,1944,1,0,tt0036715
+The Collector of Bedford Street,2002,1,0,tt0325193
+The Color Purple,2023,1,0,tt1200263
+The Colours of My Father: A Portrait of Sam Borenstein,1992,1,0,tt0103985
+The Commitments,1991,1,0,tt0101605
+The Concert,1963,1,0,tt0056946
+The Concert,1974,1,0,tt0071355
+The Confession,2010,1,0,tt1687903
+The Conformist,1971,1,0,tt0065571
+The Conquest of Everest,1953,1,0,tt0045646
+The Conscience of Nhem En,2008,1,0,tt1360057
+The Constant Nymph,1943,1,0,tt0035751
+The Cooler,2003,1,0,tt0318374
+The Cop,1928/29,1,0,tt0018792
+The Corsican Brothers,1942,1,0,tt0033490
+The Courage to Care,1985,1,0,tt0088957
+The Court-Martial of Billy Mitchell,1955,1,0,tt0047956
+The Cow,1989,1,0,tt0097118
+The Creation,1981,1,0,tt0082212
+The Creation of Woman,1960,1,0,tt0053737
+The Criminal Code,1930/31,1,0,tt0021770
+The Croods,2013,1,0,tt0481499
+The Cruel Sea,1953,1,0,tt0045659
+The Crusades,1935,1,0,tt0026249
+The Crush,2010,1,0,tt1509756
+The Cry of Reason - Beyers Naudé: An Afrikaner Speaks Out,1988,1,0,tt0094925
+The Dam Busters,1955,1,0,tt0046889
+The Dam Keeper,2014,1,0,tt3326262
+The Damned,1969,1,0,tt0064118
+The Dark Mirror,1946,1,0,tt0038455
+The Dark at the Top of the Stairs,1960,1,0,tt0053750
+The Dawns Here Are Quiet,1972,1,0,tt0068161
+The Day after Trinity,1980,1,0,tt0080594
+The Day of the Jackal,1973,1,0,tt0069947
+The Death of Kevin Carter: Casualty of the Bang Bang Club,2005,1,0,tt0439676
+The Decline of the American Empire,1986,1,0,tt0090985
+The Deep,1977,1,0,tt0075925
+The Deluge,1974,1,0,tt0072021
+The Desert Rats,1953,1,0,tt0045679
+The Desert Song,1944,1,0,tt0036755
+The Devil Came at Night,1957,1,0,tt0050746
+The Devil Dancer,1927/28,1,0,tt0017806
+The Devil Is Busy,2025,1,0,tt34205548
+The Devil Pays Off,1941,1,0,tt0033531
+The Devil's Holiday,1929/30,1,0,tt0020823
+The Disaster Artist,2017,1,0,tt3521126
+The Divided Trail: A Native American Odyssey,1978,1,0,tt0077442
+The Dizzy Acrobat,1943,1,0,tt0035812
+The Dolly Sisters,1946,1,0,tt0037651
+The Doonesbury Special,1977,1,0,tt0075953
+The Door,2009,1,0,tt1381557
+The Doorway to Hell,1930/31,1,0,tt0020836
+The Dove,1968,1,0,tt0062906
+The Drag,1966,1,0,tt0060346
+The Dress,2021,1,0,tt12299764
+The Dutch Master,1993,1,0,tt0112917
+The Dutch Tradition,1943,1,0,tt4457610
+The Earrings of Madame de...,1954,1,0,tt0046022
+The Edge of Democracy,2019,1,0,tt6016744
+The Egg and I,1947,1,0,tt0039349
+The Egyptian,1954,1,0,tt0046949
+The Electric Horseman,1979,1,0,tt0079100
+The Elementary School,1991,1,0,tt0102571
+The Eleven O'Clock,2017,1,0,tt6023474
+The Emperor's New Groove,2000,1,0,tt0120917
+The Enchanted Cottage,1945,1,0,tt0037671
+The End of the Road,1976,1,0,tt0074482
+The Entertainer,1960,1,0,tt0053796
+The Eruption of Mount St. Helens,1980,1,0,tt0080694
+The Eternal Memory,2023,1,0,tt24082488
+The Europeans,1979,1,0,tt0079123
+The Face of Genius,1966,1,0,tt0060389
+The Face of Jesus,1961,1,0,tt0054863
+The Fall of the Roman Empire,1964,1,0,tt0058085
+The Fallen Sparrow,1943,1,0,tt0035860
+The Family,1987,1,0,tt0093004
+The Family That Dwelt Apart,1974,1,0,tt0071484
+"The Farm: Angola, U.S.A.",1998,1,0,tt0139193
+The Field,1990,1,0,tt0099566
+The Fifth Element,1997,1,0,tt0119116
+The Fight for Life,1940,1,0,tt0032465
+The Fight: Science against Cancer,1950,1,0,tt0042460
+The Fighting Seabees,1944,1,0,tt0036824
+The Final Inch,2008,1,0,tt1360061
+The Finest Hours,1964,1,0,tt0058099
+The Firemen's Ball,1968,1,0,tt0061781
+The First Piano Quartette,1954,1,0,tt0046981
+The First Wives Club,1996,1,0,tt0116313
+The Five Cities of June,1963,1,0,tt0057061
+The Fixer,1968,1,0,tt0062977
+The Flame of New Orleans,1941,1,0,tt0033606
+The Flight of the Eagle,1982,1,0,tt0084136
+The Florida Project,2017,1,0,tt5649144
+The Flying Sailor,2022,1,0,tt20240228
+The Formula,1980,1,0,tt0080754
+The Forth Road Bridge,1965,1,0,tt0059193
+The Four Musketeers,1975,1,0,tt0073012
+The Four Poster,1953,1,0,tt0044631
+The Fox,1968,1,0,tt0062990
+The Foxes of Harrow,1947,1,0,tt0039394
+"The Frog, the Dog and the Devil",1986,1,0,tt0091082
+The Front,1976,1,0,tt0074554
+The Furies,1950,1,0,tt0042490
+The Further Adventures of Uncle Sam: Part Two,1970,1,0,tt0065751
+The Game (Igra),1963,1,0,tt0057185
+The Gang's All Here,1943,1,0,tt0035916
+The Garden,2008,1,0,tt1252486
+The Garden Spider (Epeira Diadema),1952,1,0,tt0044590
+The Garden of Eden,1984,1,0,tt0087316
+The Gatekeepers,2012,1,0,tt2309788
+The Gay Deception,1935,1,0,tt0026400
+The Gay Parisian,1941,1,0,tt0033651
+The Gazebo,1959,1,0,tt0052837
+The Ghost and Mrs. Muir,1947,1,0,tt0039420
+The Gifts,1970,1,0,tt0065779
+The Girl Said No,1937,1,0,tt0028931
+The Girl with the Needle,2024,1,0,tt10236164
+The Girl with the Pistol,1968,1,0,tt0063485
+The Glass Cell,1978,1,0,tt0077615
+The Go-Between,1971,1,0,tt0067144
+The Goddess,1958,1,0,tt0051667
+The Good German,2006,1,0,tt0452624
+The Good Shepherd,2006,1,0,tt0343737
+The Grain That Built a Hemisphere,1942,1,0,tt0034806
+The Grandfather,1998,1,0,tt0176415
+The Grass Is Always Greener,1949,1,0,tt0041425
+The Great Cognito,1982,1,0,tt0084023
+The Great Escape,1963,1,0,tt0057115
+The Great Heart,1938,1,0,tt0030201
+The Great Muppet Caper,1981,1,0,tt0082474
+The Great War,1959,1,0,tt0052861
+The Greatest Showman,2017,1,0,tt1485796
+The Green Goddess,1929/30,1,0,tt0020938
+The Gruffalo,2010,1,0,tt1461418
+The Gunfighter,1950,1,0,tt0042531
+The Hairy Ape,1944,1,0,tt0036892
+The Hand of God,2021,1,0,tt12680684
+The Hanging Tree,1959,1,0,tt0052876
+The Happiest Millionaire,1967,1,0,tt0061749
+The Harder They Fall,1956,1,0,tt0049291
+The Hasty Heart,1949,1,0,tt0041445
+The Hawaiians,1970,1,0,tt0065820
+The Hidden World,1958,1,0,tt0051719
+The Hill Farm,1989,1,0,tt0097509
+The Hoaxters,1952,1,0,tt0044713
+The Hobbit: The Battle of the Five Armies,2014,1,0,tt2310332
+The Horse Whisperer,1998,1,0,tt0119314
+The Horse's Mouth,1958,1,0,tt0051739
+The Hot Rock,1972,1,0,tt0068718
+The House That Ananda Built,1968,1,0,tt0063096
+The House That Jack Built,1968,1,0,tt0063262
+The House of Rothschild,1934,1,0,tt0025272
+The House of the Seven Gables,1940,1,0,tt0032610
+The House on Chelouche Street,1973,1,0,tt0069771
+The House without a Name,1956,1,0,tt0049338
+The Human Dutch,1964,1,0,tt0056819
+The Hunchback of Notre Dame,1996,1,0,tt0116583
+The Hunt,2013,1,0,tt2106476
+The Hunting Ground,2015,1,0,tt4185572
+The Hurricane,1999,1,0,tt0174856
+The Ides of March,2011,1,0,tt1124035
+The Illusionist,2006,1,0,tt0443543
+The Illusionist,2010,1,0,tt0775489
+The Important Man,1961,1,0,tt0055646
+The Impossible,2012,1,0,tt1649419
+The Incredible Machine,1975,1,0,tt0073164
+The Inn of the Sixth Happiness,1958,1,0,tt0051776
+The Insult,2017,1,0,tt7048622
+The Invisible Man Returns,1940,1,0,tt0032635
+The Invisible War,2012,1,0,tt2120152
+The Invisible Woman,1941,1,0,tt0032637
+The Invisible Woman,2013,1,0,tt1700845
+The Island at the Top of the World,1974,1,0,tt0071671
+The Janitor,1994,1,0,tt0110183
+The Jaywalker,1956,1,0,tt0049380
+The Jazz Singer,1927/28,1,0,tt0018037
+The Jazz Singer,1952,1,0,tt0044765
+The John Glenn Story,1962,1,0,tt0056122
+The Journey of Natty Gann,1985,1,0,tt0089385
+The Judge,2014,1,0,tt1872194
+The Jungle Book,1967,1,0,tt0061852
+The Jury Goes Round 'N' Round,1945,1,0,tt0037841
+The Kansan,1943,1,0,tt0036065
+The Karate Kid,1984,1,0,tt0087538
+The Karate Kid Part II,1986,1,0,tt0091326
+The Killing Ground,1979,1,0,tt0079402
+The Kiss,1958,1,0,tt0051821
+The Kite Runner,2007,1,0,tt0419887
+The Klan: A Legacy of Hate in America,1982,1,0,tt0084213
+The L-Shaped Room,1963,1,0,tt0057239
+The Labor Front,1943,1,0,tt2614378
+The Lady Eve,1941,1,0,tt0033804
+The Lady Objects,1938,1,0,tt0030340
+The Lady and the Reaper (La Dama y la Muerte),2009,1,0,tt1523317
+The Lady in Waiting,1992,1,0,tt0104669
+The Ladykillers,1956,1,0,tt0048281
+The Landlord,1970,1,0,tt0065963
+The Last Bomb,1945,1,0,tt0037861
+The Last Campaign of Governor Booth Gardner,2009,1,0,tt1534853
+The Last Farm,2005,1,0,tt0461847
+The Last Metro,1980,1,0,tt0080610
+The Last Ranger,2024,1,0,tt15802124
+The Last Temptation of Christ,1988,1,0,tt0095497
+The Last Truck: Closing of a GM Plant,2009,1,0,tt1487120
+The Last Tycoon,1976,1,0,tt0074777
+The Last Voyage,1960,1,0,tt0054016
+The Last of Mrs. Cheyney,1928/29,1,0,tt0020081
+The Last of the Mohicans,1936,1,0,tt0027869
+The Late Show,1977,1,0,tt0076301
+The Leatherneck,1928/29,1,0,tt0020088
+The Legend of Jimmy Blue Eyes,1964,1,0,tt0058288
+The Legend of John Henry,1973,1,0,tt0070296
+The Legend of Rock-a-bye Point,1955,1,0,tt0048292
+The Legendary Champions,1968,1,0,tt0063222
+The Lego Movie,2014,1,0,tt1490017
+The Leopard,1963,1,0,tt0057091
+The Letter,1928/29,1,0,tt0020092
+The Letter Room,2020,1,0,tt11962160
+The Life Ahead (La Vita Davanti a Se),2020,1,0,tt10627584
+The Life and Times of Judge Roy Bean,1972,1,0,tt0068853
+The Lighthouse,2019,1,0,tt7984734
+The Line King: The Al Hirschfeld Story,1996,1,0,tt0116886
+The Lion King,2019,1,0,tt6105098
+The Little Ark,1972,1,0,tt0068864
+The Little Match Girl,1937,1,0,tt0029151
+The Little Matchgirl,2006,1,0,tt0816562
+The Little Witch,1945,1,0,tt0037881
+The Lively Set,1964,1,0,tt0058296
+The Living City,1953,1,0,tt0046007
+The Living Sea,1995,1,0,tt0113676
+The Living Stone,1958,1,0,tt0051872
+The Lobster,2016,1,0,tt3464902
+The Longest Yard,1974,1,0,tt0071771
+The Look of Silence,2015,1,0,tt3521134
+The Lost Bus,2025,1,0,tt21103218
+The Lost Patrol,1934,1,0,tt0025423
+The Lost World: Jurassic Park,1997,1,0,tt0119567
+The Loud Mouth,1931/32,1,0,tt0023152
+The Lovely Bones,2009,1,0,tt0380510
+The Lover,1992,1,0,tt0101316
+The Lovers' Wind,1978,1,0,tt0080087
+The Loves of Carmen,1948,1,0,tt0040552
+The Luck of the Irish,1948,1,0,tt0040553
+The Luckiest Guy in the World,1946,1,0,tt0038708
+The Magic Flame,1927/28,1,0,tt0018129
+The Magic Fluke,1949,1,0,tt0041618
+The Magic Flute,1975,1,0,tt0073822
+The Magic Pear Tree,1968,1,0,tt0063257
+The Magic of Lassie,1978,1,0,tt0077890
+The Magnificent Brute,1936,1,0,tt0027930
+The Magnificent Seven,1960,1,0,tt0054047
+The Maids of Wilko,1979,1,0,tt0079696
+The Mambo Kings,1992,1,0,tt0104802
+The Man Who Could Not Remain Silent,2024,1,0,tt20519854
+The Man Who Shot Liberty Valance,1962,1,0,tt0056217
+The Man Who Sold His Skin,2020,1,0,tt10360862
+The Man Who Walked Alone,1945,1,0,tt0037893
+The Man Who Wasn't There,2001,1,0,tt0243133
+The Man in the Glass Booth,1975,1,0,tt0073345
+The Man in the Iron Mask,1939,1,0,tt0031619
+The Man in the White Suit,1952,1,0,tt0044876
+The Man on Lincoln's Nose,2000,1,0,tt0271628
+The Man without a Country,1937,1,0,tt0029204
+The Man without a Past,2002,1,0,tt0311519
+The Mark,1961,1,0,tt0055146
+The Mark of Zorro,1940,1,0,tt0032762
+The Mark of the Maker,1991,1,0,tt0102406
+The Martha Mitchell Effect,2022,1,0,tt16379454
+The Mask,1994,1,0,tt0110475
+The Masters of Disaster,1986,1,0,tt0091494
+The Mating Season,1951,1,0,tt0043792
+The Mayor of 44th Street,1942,1,0,tt0035048
+The Medium,1952,1,0,tt0043794
+The Member of the Wedding,1952,1,0,tt0044896
+The Men,1950,1,0,tt0042727
+The Men in Her Life,1941,1,0,tt0033900
+The Mermaid,1997,1,0,tt0130860
+The Merry Monahans,1944,1,0,tt0037070
+The Merry Old Soul,1932/33,1,0,tt0142655
+The Midnight Sky,2020,1,0,tt10539608
+The Mighty River,1993,1,0,tt0107574
+The Mikado,1939,1,0,tt0031650
+The Milk of Sorrow,2009,1,0,tt1206488
+The Miracle of Morgan's Creek,1944,1,0,tt0037077
+The Missing Picture,2013,1,0,tt2852470
+The Mississippi Gambler,1953,1,0,tt0046080
+The Mitchells vs. the Machines,2021,1,0,tt7979580
+The Model and the Marriage Broker,1951,1,0,tt0043813
+The Mole Agent,2020,1,0,tt11394298
+The Molly Maguires,1970,1,0,tt0066090
+The Monk and the Fish,1994,1,0,tt0110547
+The Moon and Sixpence,1943,1,0,tt0035078
+The Morning After,1986,1,0,tt0091554
+The Morning Spider,1976,1,0,tt0074919
+The Most Dangerous Man in America: Daniel Ellsberg and the Pentagon Papers,2009,1,0,tt1319726
+The Mudlark,1951,1,0,tt0042757
+The Mummy,1999,1,0,tt0120616
+The Muppets Take Manhattan,1984,1,0,tt0087755
+The Mushroom Club,2005,1,0,tt0762119
+The Music Teacher,1988,1,0,tt0095606
+The Mysterious Geographic Explorations of Jasper Morello,2005,1,0,tt0469146
+The Naked Eye,1956,1,0,tt0049538
+The Naked Prey,1966,1,0,tt0060736
+The Naked Spur,1953,1,0,tt0044953
+The Narrow Margin,1952,1,0,tt0044954
+The Nasty Girl,1990,1,0,tt0100557
+The Navy Comes Through,1942,1,0,tt0035113
+The Nest,1980,1,0,tt0079625
+The New Land,1972,1,0,tt0069035
+The New Spirit,1942,1,0,tt0035120
+The New World,2005,1,0,tt0402399
+The Night before Christmas,1941,1,0,tt0033952
+The Nightmare before Christmas,1993,1,0,tt0107688
+The Ninth Circle,1960,1,0,tt0053764
+The Noose,1927/28,1,0,tt0019217
+The Numbers Start with the River,1971,1,0,tt0067507
+The Odds Against,1966,1,0,tt0060776
+The Olympics in Mexico,1969,1,0,tt0064756
+The One and Only Ivan,2020,1,0,tt3661394
+The Organizer,1964,1,0,tt0056945
+The Other Half of the Sky: A China Memoir,1975,1,0,tt0073495
+The Other Side of Midnight,1977,1,0,tt0076507
+The Other Side of Sunday,1996,1,0,tt0117817
+The Other Side of the Mountain,1975,1,0,tt0073496
+The Outlaw Josey Wales,1976,1,0,tt0075029
+The Ox,1991,1,0,tt0102619
+The Ox-Bow Incident,1943,1,0,tt0036244
+The Painted Door,1984,1,0,tt0087871
+The Paper,1994,1,0,tt0110771
+The Paradine Case,1947,1,0,tt0039694
+The Passover Plot,1976,1,0,tt0075043
+The Patent Leather Kid,1927/28,1,0,tt0018253
+The Pawnbroker,1965,1,0,tt0059575
+The Pedestrian,1973,1,0,tt0070086
+The Perfect Neighbor,2025,1,0,tt34962891
+The Perils of Pauline,1947,1,0,tt0039698
+The Periwig-Maker,2000,1,0,tt0239797
+The Pickwick Papers,1955,1,0,tt0045030
+The Pied Piper of Guadalupe,1961,1,0,tt0055298
+The Pig,2008,1,0,tt1333640
+The Pigeon That Took Rome,1962,1,0,tt0056349
+The Pink Blueprint,1966,1,0,tt0060834
+The Pink Panther,1964,1,0,tt0057413
+The Pink Panther Strikes Again,1976,1,0,tt0075066
+The Pirate,1948,1,0,tt0040694
+The Pirates! Band of Misfits,2012,1,0,tt1430626
+The Pleasure Seekers,1965,1,0,tt0058479
+The Poet and Peasant,1945,1,0,tt0037994
+The Pointer,1939,1,0,tt0031803
+The Policeman,1971,1,0,tt0066374
+The Pope of Greenwich Village,1984,1,0,tt0087932
+The Power and the Prize,1956,1,0,tt0049635
+The Preacher's Wife,1996,1,0,tt0117372
+The Present,2020,1,0,tt11474480
+The Price of Victory,1942,1,0,tt0035210
+The Pride of St. Louis,1952,1,0,tt0045049
+The Princess Bride,1987,1,0,tt0093779
+The Private Life of Helen of Troy,1927/28,1,0,tt0017979
+The Private War of Major Benson,1955,1,0,tt0048513
+The Prizefighter and the Lady,1932/33,1,0,tt0024475
+The Profession of Arms,1983,1,0,tt0086147
+The Promise,1979,1,0,tt0079756
+The Promoter,1952,1,0,tt0045056
+The Proud and the Beautiful,1956,1,0,tt0046149
+The Public Enemy,1930/31,1,0,tt0022286
+The Pumpkin Eater,1964,1,0,tt0058500
+The Purple Rose of Cairo,1985,1,0,tt0089853
+The Pursuit of Happyness,2006,1,0,tt0454921
+The Quiet American,2002,1,0,tt0258068
+The Quiet Girl,2022,1,0,tt15109082
+The RA Expeditions,1971,1,0,tt0069151
+The Race for Space,1959,1,0,tt0053205
+The Racket,1927/28,1,0,tt0019304
+The Rains of Ranchipur,1955,1,0,tt0048538
+The Really Big Family,1966,1,0,tt0062180
+The Reaper (La Parka),2014,1,0,tt3438472
+The Rear Gunner,1943,1,0,tt0036293
+The Red Danube,1950,1,0,tt0041788
+The Red Lanterns,1963,1,0,tt0057229
+The Red Suitcase,2022,1,0,tt22763378
+The Red Turtle,2016,1,0,tt3666024
+The Rehearsal,1971,1,0,tt0067662
+The Rescuers,1977,1,0,tt0076618
+The Restless Conscience,1991,1,0,tt0102778
+The Return of Martin Guerre,1983,1,0,tt0084589
+The Revolving Door,1968,1,0,tt0063504
+The Richest Girl in the World,1934,1,0,tt0025718
+The Right to Love,1930/31,1,0,tt0021301
+The Rise and Fall of Legs Diamond,1960,1,0,tt0054243
+The Rising Tide,1949,1,0,tt0041813
+The Road a Year Long,1958,1,0,tt0052250
+The Road to the Wall,1962,1,0,tt0056418
+The Rock,1996,1,0,tt0117500
+The Rogue Song,1929/30,1,0,tt0021307
+The Roman Spring of Mrs. Stone,1961,1,0,tt0055382
+The Rookie Bear,1941,1,0,tt0034127
+The Royal Family of Broadway,1930/31,1,0,tt0021322
+The Royal Tenenbaums,2001,1,0,tt0265666
+The Ruling Class,1972,1,0,tt0069198
+"The Running, Jumping and Standing-Still Film",1959,1,0,tt0053231
+The Salt of the Earth,2014,1,0,tt3674140
+The Sandman,1992,1,0,tt0105311
+The Saviour,2006,1,0,tt0467485
+The Scent of Green Papaya,1993,1,0,tt0107617
+The Screw (La Vis),1993,1,0,tt0108498
+The Sea,1932/33,1,0,tt0023443
+The Sea Beast,2022,1,0,tt9288046
+The Sea Wolf,1941,1,0,tt0034162
+The Secret of Kells,2009,1,0,tt0485601
+The Seed of the Sacred Fig,2024,1,0,tt32178949
+The Seeing Eye,1951,1,0,tt0044017
+The Selfish Giant,1971,1,0,tt0067731
+The Sessions,2012,1,0,tt1866249
+The Seven Little Foys,1955,1,0,tt0048604
+The Seventh Cross,1944,1,0,tt0037263
+The Shadow of Hate,1995,1,0,tt0114405
+The Sheep Has Five Legs,1955,1,0,tt0047250
+The Sheepman,1958,1,0,tt0052190
+The Shepherd,1970,1,0,tt0066367
+The Shetland Experience,1977,1,0,tt0076700
+The Shootist,1976,1,0,tt0075213
+The Sign of the Cross,1932/33,1,0,tt0023470
+The Silence,1982,1,0,tt0084683
+The Silent Revolution,1972,1,0,tt0069271
+The Singing Nun,1966,1,0,tt0060983
+The Six Triple Eight,2024,1,0,tt24458622
+The Smashing Machine,2025,1,0,tt11214558
+The Smiling Lieutenant,1931/32,1,0,tt0022074
+The Sniper,1952,1,0,tt0045161
+The Snowman,1982,1,0,tt0084701
+The Solar Film,1979,1,0,tt0083104
+The Son of Monte Cristo,1941,1,0,tt0033076
+The Sorrow and the Pity,1971,1,0,tt0066904
+The Spanish Main,1945,1,0,tt0038108
+The Spiral Staircase,1946,1,0,tt0038975
+The Spirit of America,1963,1,0,tt0057524
+The Spirit of St. Louis,1957,1,0,tt0051003
+The Spoilers,1942,1,0,tt0035369
+The Square,2013,1,0,tt2486682
+The Square,2017,1,0,tt4995790
+The Squid and the Whale,2005,1,0,tt0367089
+The Stairs,1950,1,0,tt0042996
+The Star,1952,1,0,tt0045186
+The Star Maker,1995,1,0,tt0114808
+The Star Witness,1931/32,1,0,tt0022430
+The Statue of Liberty,1985,1,0,tt0092011
+The Stepmother,1972,1,0,tt0067793
+The Sting II,1983,1,0,tt0086370
+The Story of Adele H.,1975,1,0,tt0073114
+The Story of Dr. Wassell,1944,1,0,tt0037316
+The Story of Three Loves,1953,1,0,tt0046374
+The Story of Time,1951,1,0,tt0044077
+The Story of the Weeping Camel,2004,1,0,tt0373861
+The Straight Story,1999,1,0,tt0166896
+The Strange Love of Martha Ivers,1946,1,0,tt0038988
+The Stranger,1946,1,0,tt0038991
+The Stratford Adventure,1954,1,0,tt0047530
+The Strauss Fantasy,1954,1,0,tt0047531
+The Strawberry Blonde,1941,1,0,tt0034236
+The Street,1976,1,0,tt0075273
+The Strip,1951,1,0,tt0044083
+The Stripper,1963,1,0,tt0057537
+The Sullivans,1944,1,0,tt0037323
+The Swarm,1978,1,0,tt0078350
+The Sword in the Stone,1963,1,0,tt0057546
+The Tale of the Princess Kaguya,2014,1,0,tt2576852
+The Tanks Are Coming,1941,1,0,tt0034263
+The Taste of Others,2000,1,0,tt0216787
+The Teachers' Lounge,2023,1,0,tt26612950
+The Tell Tale Heart,1953,1,0,tt0046408
+The Tempest,2010,1,0,tt1274300
+The Tender Tale of Cinderella Penguin,1981,1,0,tt0083182
+The Tender Trap,1955,1,0,tt0048705
+The Texas Rangers,1936,1,0,tt0028352
+The Thief,1952,1,0,tt0045230
+The Thief,1997,1,0,tt0124207
+The Thieving Magpie (La Gazza Ladra),1965,1,0,tt0059214
+The Three Musketeers,1948,1,0,tt0040876
+The Three Sisters,2025,1,0,tt35676079
+The Tide of Traffic,1972,1,0,tt0069379
+The Time Machine,2002,1,0,tt0268695
+"The Time, the Place and the Girl",1947,1,0,tt0039038
+The Tin Star,1957,1,0,tt0051087
+The Toast of New Orleans,1950,1,0,tt0043053
+The Tonto Woman,2007,1,0,tt1176466
+The Town,2010,1,0,tt0840361
+The Train,1965,1,0,tt0059825
+The Trespasser,1929/30,1,0,tt0020514
+The Truce,1974,1,0,tt0072315
+The Truth about Mother Goose,1957,1,0,tt0051115
+The Tsunami and the Cherry Blossom,2011,1,0,tt2028578
+The Twilight Samurai,2003,1,0,tt0351817
+The Ugly Stepsister,2025,1,0,tt29344903
+The Uninvited,1944,1,0,tt0037415
+The United States vs. Billie Holiday,2020,1,0,tt8521718
+The Unseen,1945,1,0,tt0038205
+The Usual Unidentified Thieves,1958,1,0,tt0052216
+The Vagabond King,1929/30,1,0,tt0021511
+The Village,1993,1,0,tt0108494
+The Village,2004,1,0,tt0368447
+The Village on the River,1959,1,0,tt0051552
+The Violin,1974,1,0,tt0072370
+The Violinist,1959,1,0,tt0053425
+The Virgin Queen,1955,1,0,tt0048791
+The Visit,1964,1,0,tt0058724
+The Visitor,2008,1,0,tt0857191
+The Voice That Thrilled the World,1943,1,0,tt0153585
+The Voice of Hind Rajab,2025,1,0,tt36943034
+The Voorman Problem,2013,1,0,tt1998355
+The War Room,1993,1,0,tt0108515
+The War against Mrs. Hadley,1942,1,0,tt0035531
+The War at Home,1979,1,0,tt0080118
+The Warriors of Qiugang,2010,1,0,tt1744887
+The Way Back,2010,1,0,tt1023114
+The Weather Underground,2003,1,0,tt0343168
+The Wedding Banquet,1993,1,0,tt0107156
+The West Point Story,1950,1,0,tt0043123
+The Whales of August,1987,1,0,tt0094315
+The Whisperers,1967,1,0,tt0061180
+The White Cliffs of Dover,1944,1,0,tt0037462
+The White Tiger,2020,1,0,tt6571548
+The Wife,2018,1,0,tt3750872
+The Wild Bunch: An Album in Montage,1996,1,0,tt0118167
+The Wild Thornberrys Movie,2002,1,0,tt0282120
+The Wild and the Brave,1974,1,0,tt0072333
+The Wildest Show in the South: The Angola Prison Rodeo,1999,1,0,tt0240216
+The Wind Rises,2013,1,0,tt2013293
+The Window,1949,1,0,tt0042046
+The Winning Strain,1966,1,0,tt0061200
+The Witness - From the Balcony of Room 306,2008,1,0,tt1360068
+The Wizard of the Strings,1985,1,0,tt0090332
+The Wolf Men,1969,1,0,tt0065220
+The Woman in the Window,1945,1,0,tt0037469
+The Word,1953,1,0,tt0046559
+The World Is Rich,1947,1,0,tt0040004
+The Yanks Are Coming,1963,1,0,tt0057698
+The Yellow Star - The Persecution of the Jews in Europe 1933-45,1980,1,0,tt0080780
+The Young Girls of Rochefort,1968,1,0,tt0062873
+The Young Land,1959,1,0,tt0053461
+Theeb,2015,1,0,tt3170902
+Their Own Desire,1929/30,1,0,tt0020488
+Them!,1954,1,0,tt0047573
+There Goes My Heart,1938,1,0,tt0030856
+These Three,1936,1,0,tt0028356
+They Knew What They Wanted,1940,1,0,tt0033150
+They Planted a Stone,1953,1,0,tt0046420
+They Shall Have Music,1939,1,0,tt0032023
+They're Always Caught,1938,1,0,tt0030860
+Thin Ice,1937,1,0,tt0029659
+Thirteen,2003,1,0,tt0328538
+Thirty Million Letters,1963,1,0,tt0057576
+This Is Cinerama,1953,1,0,tt0045231
+This Love of Ours,1945,1,0,tt0038162
+This Way Up,2008,1,0,tt1279499
+This Woman Is Mine,1941,1,0,tt0034285
+Those Magnificent Men in Their Flying Machines,1965,1,0,tt0059797
+Three,1966,1,0,tt0059829
+Three Brothers,1981,1,0,tt0083226
+Three Comrades,1938,1,0,tt0030865
+Three Days of the Condor,1975,1,0,tt0073802
+Three Is a Family,1945,1,0,tt0037371
+Three Kisses,1955,1,0,tt0048718
+Three Little Girls in Blue,1946,1,0,tt0039026
+Three Little Words,1950,1,0,tt0043044
+Three Men and a Cradle,1985,1,0,tt0090206
+Three Russian Girls,1944,1,0,tt0037374
+Three Songs for Benazir,2021,1,0,tt14608922
+Throw Momma from the Train,1987,1,0,tt0094142
+Thunderbolt,1928/29,1,0,tt0020499
+Thunderbolt and Lightfoot,1974,1,0,tt0072288
+Tim Burton's Corpse Bride,2005,1,0,tt0121164
+Timber Toppers,1938,1,0,tt0030872
+Timbuktu,2014,1,0,tt3409392
+Time,2020,1,0,tt11416746
+Time Freak,2011,1,0,tt1733689
+Time Is Running Out,1970,1,0,tt0066458
+Time Piece,1965,1,0,tt0059807
+Time Stood Still,1956,1,0,tt0049855
+Timecode,2016,1,0,tt5699202
+Tit for Tat,1935,1,0,tt0027113
+Titus,1999,1,0,tt0120866
+Tlayucan,1962,1,0,tt0055527
+To Be or Not to Be,1942,1,0,tt0035446
+To Be or Not to Be,1983,1,0,tt0086450
+To Die in Madrid,1965,1,0,tt0057327
+To Forget Venice,1979,1,0,tt0079054
+To Kill a Tiger,2023,1,0,tt21688772
+To Leslie,2022,1,0,tt8129806
+To Live Again,1963,1,0,tt0057587
+To Live or Let Die,1982,1,0,tt0084798
+To the People of the United States,1943,1,0,tt0036445
+To the Shores of Iwo Jima,1945,1,0,tt0038175
+To the Shores of Tripoli,1942,1,0,tt0035447
+Tobruk,1967,1,0,tt0062377
+"Tom, Dick and Harry",1941,1,0,tt0034299
+Tomorrow We Fly,1943,1,0,tt0036448
+Toni Erdmann,2016,1,0,tt4048272
+Too Many Husbands,1940,1,0,tt0033174
+Too Young to Kiss,1951,1,0,tt0044138
+Topper Takes a Trip,1939,1,0,tt0032043
+Torch Song,1953,1,0,tt0046446
+Torero!,1957,1,0,tt0051099
+Torpedo Run,1958,1,0,tt0052303
+Tortilla Flat,1942,1,0,tt0035460
+"Touché, Pussy Cat",1954,1,0,tt0047600
+Town without Pity,1961,1,0,tt0055539
+Toy Story 2,1999,1,0,tt0120363
+Toy Tinkers,1949,1,0,tt0041978
+Toys in the Attic,1963,1,0,tt0057598
+Trader Horn,1930/31,1,0,tt0022495
+Trading Places,1983,1,0,tt0086465
+Traffic Stop,2017,1,0,tt7874708
+Traffic with the Devil,1946,1,0,tt0039043
+Trail of the Lonesome Pine,1936,1,0,tt0028401
+Trainspotting,1996,1,0,tt0117951
+Transformers: Revenge of the Fallen,2009,1,0,tt1055369
+Traveling Hopefully,1982,1,0,tt0084820
+Treasure Planet,2002,1,0,tt0133240
+Trees and Jamaica Daddy,1957,1,0,tt0051108
+Trial,1955,1,0,tt0048748
+Triangle,1994,1,0,tt0111489
+Tribute,1980,1,0,tt0081656
+Trio,1950,1,0,tt0042752
+Tristana,1970,1,0,tt0066491
+Trolls,2016,1,0,tt1679335
+Tron: Legacy,2010,1,0,tt1104001
+Tropic Holiday,1938,1,0,tt0030897
+Tropic Thunder,2008,1,0,tt0942385
+Trouble Indemnity,1950,1,0,tt0043073
+Trouble the Water,2008,1,0,tt1149405
+Troublesome Creek: A Midwestern,1995,1,0,tt1614420
+Troy,2004,1,0,tt0332452
+Truant Officer Donald,1941,1,0,tt0034314
+True Lies,1994,1,0,tt0111503
+Trumbo,2015,1,0,tt3203606
+Tuba Atlantic,2011,1,0,tt2061843
+Tubby the Tuba,1947,1,0,tt0039919
+Tuesday Morning Ride,1995,1,0,tt0114742
+Tulips Shall Grow,1942,1,0,tt0035476
+Tulsa,1949,1,0,tt0041994
+Tumbleweeds,1999,1,0,tt0161023
+Tunes of Glory,1960,1,0,tt0054412
+Tup Tup,1972,1,0,tt0069422
+Tupac: Resurrection,2004,1,0,tt0343121
+Turkey the Bridge,1966,1,0,tt0061128
+Turkish Delight,1973,1,0,tt0070842
+Turning Red,2022,1,0,tt8097030
+Twenty-One Miles,1942,1,0,tt0035478
+Twice in a Lifetime,1985,1,0,tt0090223
+Twin Sisters,2003,1,0,tt0322674
+Twin Sisters of Kyoto,1963,1,0,tt0056154
+Twist of Faith,2004,1,0,tt0436857
+"Two Cars, One Night",2004,1,0,tt0390579
+"Two Days, One Night",2014,1,0,tt2737050
+Two Girls and a Sailor,1944,1,0,tt0037408
+Two Hands,2006,1,0,tt0951151
+Two Tickets to Broadway,1951,1,0,tt0044158
+Two for the Road,1967,1,0,tt0062407
+Two-Minute Warning,1976,1,0,tt0075359
+Typhoon,1940,1,0,tt0033196
+Ugetsu,1955,1,0,tt0046478
+Ulee's Gold,1997,1,0,tt0120402
+Ulysses,1967,1,0,tt0062414
+Umberto D.,1956,1,0,tt0045274
+Unchained,1955,1,0,tt0048762
+Unconquered,1947,1,0,tt0039931
+Under Fire,1983,1,0,tt0086510
+Under Western Stars,1938,1,0,tt0030910
+Under the Sun,1999,1,0,tt0158302
+Unfaithful,2002,1,0,tt0250797
+Unfinished Business,1985,1,0,tt0092136
+Union Maids,1977,1,0,tt0075372
+Union Pacific,1939,1,0,tt0032080
+United States Marine Band,1942,1,0,tt0035493
+Universe,1960,1,0,tt0054429
+Universe,1976,1,0,tt0075373
+Unstoppable,2010,1,0,tt0477080
+Unstrung Heroes,1995,1,0,tt0114798
+Up Close and Personal,1996,1,0,tt0118055
+Up in Mabel's Room,1944,1,0,tt0037421
+Urge to Build,1981,1,0,tt0083265
+Valiant Is the Word for Carrie,1936,1,0,tt0028455
+Valley of the Dolls,1967,1,0,tt0062430
+Valmont,1989,1,0,tt0098575
+Vanilla Sky,2001,1,0,tt0259711
+Varsity Show,1937,1,0,tt0029725
+Vatel,2000,1,0,tt0190861
+Velvet Goldmine,1998,1,0,tt0120879
+Venus,2006,1,0,tt0489327
+"Very Nice, Very Nice",1961,1,0,tt0055594
+Vesuvius Express,1953,1,0,tt0046506
+Victor,1998,1,0,tt0189186
+Victory through Air Power,1943,1,0,tt0036497
+Virunga,2014,1,0,tt3455224
+Visit to a Small Planet,1960,1,0,tt0054446
+Vitelloni,1957,1,0,tt0046521
+Viva Italia!,1978,1,0,tt0078012
+Viva Verdi!,2025,1,0,tt3595454
+Volcano: An Inquiry into the Life and Death of Malcolm Lowry,1976,1,0,tt0070889
+Volver,2006,1,0,tt0441909
+Von Ryan's Express,1965,1,0,tt0059885
+Voyage to Next,1974,1,0,tt0072380
+W.E.,2011,1,0,tt1536048
+Wabash Avenue,1950,1,0,tt0043116
+Waco: The Rules of Engagement,1997,1,0,tt0120472
+Wait until Dark,1967,1,0,tt0062467
+Waldo Salt: A Screenwriter's Journey,1990,1,0,tt0100900
+Walk Run Cha-Cha,2019,1,0,tt10182854
+Walk on the Wild Side,1962,1,0,tt0056671
+Walking,1969,1,0,tt0064284
+Walky Talky Hawky,1946,1,0,tt0039093
+Wallace & Gromit: Vengeance Most Fowl,2024,1,0,tt17163970
+Walls of Fire,1973,1,0,tt0067960
+Waltz with Bashir,2008,1,0,tt1185616
+Waltzing Regitze,1989,1,0,tt0097155
+Wander to Wonder,2024,1,0,tt28768679
+"Wanted, a Master",1936,1,0,tt0028480
+War Clouds in the Pacific,1941,1,0,tt0034372
+War Department Report,1943,1,0,tt0036512
+War Photographer,2001,1,0,tt0309061
+War Witch,2012,1,0,tt1820488
+War for the Planet of the Apes,2017,1,0,tt3450958
+War/Dance,2007,1,0,tt0912599
+Warrior,2011,1,0,tt1291584
+Wartime Romance,1984,1,0,tt0086561
+Waste Land,2010,1,0,tt1268204
+Wat's Pig,1996,1,0,tt0118123
+Watani: My Homeland,2016,1,0,tt6195494
+Water,2006,1,0,tt0240200
+Water Trix,1949,1,0,tt0042034
+Water--Friend or Enemy,1943,1,0,tt2620212
+Waterworld,1995,1,0,tt0114898
+Watu Wote/All of Us,2017,1,0,tt6333422
+Way Down South,1939,1,0,tt0032114
+Way Out West,1937,1,0,tt0029747
+We Can't Live without Cosmos,2015,1,0,tt3965660
+We Refuse to Die,1942,1,0,tt0035536
+"We've Come a Long, Long Way",1943,1,0,tt10126676
+Weary River,1928/29,1,0,tt0019557
+Wee Water Wonders,1953,1,0,tt0046537
+Wee Willie Winkie,1937,1,0,tt0029751
+Weekends,2018,1,0,tt7375186
+Wells Fargo,1937,1,0,tt0029752
+Wet Blanket Policy,1948,1,0,tt0040958
+Whale Rider,2003,1,0,tt0298228
+What Happened to Santiago,1989,1,0,tt0097766
+"What Happened, Miss Simone?",2015,1,0,tt4284010
+"What Next, Corporal Hargrove?",1945,1,0,tt0038243
+What Price Hollywood?,1931/32,1,0,tt0023686
+What on Earth!,1967,1,0,tt0062353
+What's Eating Gilbert Grape,1993,1,0,tt0108550
+What's New Pussycat?,1965,1,0,tt0059903
+What's the Matter with Helen?,1971,1,0,tt0067975
+"What, No Men!",1934,1,0,tt0025977
+When Abortion Was Illegal: Untold Stories,1992,1,0,tt0105805
+When Dinosaurs Ruled the Earth,1971,1,0,tt0066561
+When Father Was Away on Business,1985,1,0,tt0089748
+When Harry Met Sally...,1989,1,0,tt0098635
+When Ladies Meet,1932/33,1,0,tt0024763
+When Ladies Meet,1941,1,0,tt0034386
+When Life Departs,1998,1,0,tt0189205
+When Marnie Was There,2015,1,0,tt3398268
+When Time Ran Out,1980,1,0,tt0081747
+When We Were Bullies,2021,1,0,tt13796488
+When Willie Comes Marching Home,1950,1,0,tt0043129
+When the Day Breaks,1999,1,0,tt0200282
+Where Love Has Gone,1964,1,0,tt0058745
+Where Mountains Float,1956,1,0,tt0049349
+Which Way Home,2009,1,0,tt0489342
+Whiffs,1975,1,0,tt0073891
+While I Run This Race,1967,1,0,tt0062489
+Whistling Smith,1975,1,0,tt0073893
+White Banners,1938,1,0,tt0030973
+White Bim Black Ear,1978,1,0,tt0077222
+White Christmas,1954,1,0,tt0047673
+White Eagle,1942,1,0,tt0035554
+White Earth,2014,1,0,tt3044564
+White Eye,2020,1,0,tt10538710
+White Heat,1949,1,0,tt0042041
+White Rhapsody,1945,1,0,tt0038247
+Who Is Harry Kellerman and Why Is He Saying Those Terrible Things about Me?,1971,1,0,tt0067980
+Who Killed Cock Robin?,1935,1,0,tt0027212
+Who Killed Vincent Chin?,1988,1,0,tt0096440
+Whoopee!,1930/31,1,0,tt0021549
+Why Can't We Be a Family Again?,2002,1,0,tt0344563
+Wild Life,2011,1,0,tt2097943
+Wild Strawberries,1959,1,0,tt0050986
+Wild Tales,2014,1,0,tt3011894
+Wild at Heart,1990,1,0,tt0100935
+Wild by Law,1991,1,0,tt0103260
+Wild in the Streets,1968,1,0,tt0063808
+William Shakespeare's Romeo & Juliet,1996,1,0,tt0117509
+Willy Wonka and the Chocolate Factory,1971,1,0,tt0067992
+Windy Day,1968,1,0,tt0063816
+Wing and a Prayer,1944,1,0,tt0037466
+Winged Migration,2002,1,0,tt0301727
+Wings Up,1943,1,0,tt0036539
+Wings over Honolulu,1937,1,0,tt0029784
+Winnie the Pooh and Tigger Too,1974,1,0,tt0072410
+Winning Your Wings,1942,1,0,tt0035565
+Winter Paradise,1953,1,0,tt0046554
+Winter on Fire: Ukraine's Fight for Freedom,2015,1,0,tt4908644
+Wish 143,2010,1,0,tt1518330
+With Babies and Banners: Story of the Women's Emergency Brigade,1978,1,0,tt0078501
+With These Hands,1950,1,0,tt0043138
+Witness to Apartheid,1986,1,0,tt0092229
+Wives and Lovers,1963,1,0,tt0057688
+Wolfgang,1997,1,0,tt0141995
+Wolfwalkers,2020,1,0,tt5198068
+Woman of the Town,1944,1,0,tt0037470
+Women at War,1943,1,0,tt0036544
+Women in War,1940,1,0,tt0033274
+Women on the Verge of a Nervous Breakdown,1988,1,0,tt0095675
+Wonder,2017,1,0,tt2543472
+Wonder of Women,1928/29,1,0,tt0020603
+Wordless,1996,1,0,tt0118191
+World of Tomorrow,2015,1,0,tt4171032
+Wreck-It Ralph,2012,1,0,tt1772341
+Writing with Fire,2021,1,0,tt13630174
+Wrong Way Butch,1950,1,0,tt0043148
+Wyatt Earp,1994,1,0,tt0111756
+X-Men: Days of Future Past,2014,1,0,tt1877832
+Y Tu Mamá También,2002,1,0,tt0245574
+Yad Vashem: Preserving the Past to Ensure the Future,1989,1,0,tt0098685
+Yeats Country,1965,1,0,tt0059926
+"Yes, Giorgio",1982,1,0,tt0084931
+Yes-People,2020,1,0,tt12706728
+Yesterday,2004,1,0,tt0419279
+Yojimbo,1961,1,0,tt0055630
+You Are Free (Ihr Zent Frei),1983,1,0,tt0085714
+You Can't Win,1948,1,0,tt0040981
+You'll Find Out,1940,1,0,tt0033283
+You're a Big Boy Now,1966,1,0,tt0061209
+You're a Sweetheart,1937,1,0,tt0029809
+Young Americans,1968,1,0,tt0062515
+Young Guns II,1990,1,0,tt0100994
+Young Mr. Lincoln,1939,1,0,tt0032155
+Young Sherlock Holmes,1985,1,0,tt0090357
+Your Face,1987,1,0,tt0094364
+Your National Gallery,1945,1,0,tt0038265
+Youth,2015,1,0,tt3312830
+Youth in Crisis,1943,1,0,tt0036555
+Youth on Parade,1942,1,0,tt0035587
+Yuck!,2024,1,0,tt28356173
+Zelary,2003,1,0,tt0288330
+Zootopia 2,2025,1,0,tt26443597
+Zus & Zo,2002,1,0,tt0245157
+images,1972,1,0,tt0068732
+"sex, lies, and videotape",1989,1,0,tt0098724
+the end,1995,1,0,tt0112958
+À Nous la Liberté,1931/32,1,0,tt0022599
+Ådalen '31,1969,1,0,tt0065261
+Éramos Pocos (One Too Many),2006,1,0,tt0460616

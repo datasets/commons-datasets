@@ -1,0 +1,242 @@
+{
+  "name": "nba-games",
+  "title": "NBA games: every result from 1946 to 2015, with team ratings",
+  "description": "All 63,000 games of the NBA and its old rival the ABA from 1946 to 2015, with a rating of both teams before each game. NBA teams scored 119 points a game in 1962, the most of any season, and 100 in 2015.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/fivethirtyeight/data/tree/master/nba-elo",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reuben Fischer-Baum and Nate Silver, FiveThirtyEight, The Complete History Of The NBA (2015)",
+      "path": "https://github.com/fivethirtyeight/data/tree/master/nba-elo"
+    },
+    {
+      "title": "Basketball-Reference.com, for the results",
+      "path": "https://www.basketball-reference.com/"
+    }
+  ],
+  "keywords": [
+    "NBA games dataset",
+    "NBA Elo ratings",
+    "NBA results history",
+    "basketball data",
+    "home advantage NBA",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/nba-elo/nbaallelo.csv",
+      "path": "data/games.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "seasons",
+      "title": "NBA seasons",
+      "path": "data/seasons.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Points and home wins in each NBA season, play-offs left out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "season",
+            "type": "integer",
+            "description": "Season, by the year it ended"
+          },
+          {
+            "name": "games",
+            "type": "integer",
+            "description": "Games"
+          },
+          {
+            "name": "points_per_team",
+            "type": "number",
+            "description": "Average points of a team in a game"
+          },
+          {
+            "name": "percent_home_wins",
+            "type": "number",
+            "description": "Percent of games won by the home team, games on a neutral court left out"
+          }
+        ],
+        "primaryKey": "season"
+      }
+    },
+    {
+      "name": "games",
+      "title": "Every game",
+      "path": "data/games.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every NBA and ABA game, play-offs included.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date"
+          },
+          {
+            "name": "season",
+            "type": "integer",
+            "description": "Season, by the year it ended"
+          },
+          {
+            "name": "league",
+            "type": "string",
+            "description": "NBA or ABA"
+          },
+          {
+            "name": "playoffs",
+            "type": "boolean",
+            "description": "Whether it was a play-off game"
+          },
+          {
+            "name": "neutral_court",
+            "type": "boolean",
+            "description": "Whether the source marks it as on a neutral court; only 38 games are, all since the 1991 season"
+          },
+          {
+            "name": "home_team",
+            "type": "string",
+            "description": "Home team, by the name its club has now or had last"
+          },
+          {
+            "name": "away_team",
+            "type": "string",
+            "description": "Away team"
+          },
+          {
+            "name": "home_points",
+            "type": "integer",
+            "description": "Points of the home team"
+          },
+          {
+            "name": "away_points",
+            "type": "integer",
+            "description": "Points of the away team"
+          },
+          {
+            "name": "home_rating_before",
+            "type": "integer",
+            "description": "Rating of the home team before the game; 1500 is about average, but teams began at 1300 in 1946"
+          },
+          {
+            "name": "away_rating_before",
+            "type": "integer",
+            "description": "Rating of the away team before the game"
+          },
+          {
+            "name": "home_win_chance",
+            "type": "integer",
+            "description": "Chance that the home team wins, in percent, by the ratings and the help of playing at home"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Note at the source, often the city where it was played; mostly blank"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "points",
+      "title": "NBA teams scored 119 points a game in 1962, the most of any season to 2015",
+      "description": "Average points of a team in a game, by the year the season ended. Play-offs left out.",
+      "resourceName": "seasons",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Points a game",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            130
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "season",
+            "y": "points_per_team",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "season": 1962,
+                "points_per_team": 118.8,
+                "label": "1962: 119"
+              }
+            ],
+            "x": "season",
+            "y": "points_per_team",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "season": 1999,
+                "points_per_team": 91.6,
+                "label": "1999: 92"
+              }
+            ],
+            "x": "season",
+            "y": "points_per_team",
+            "text": "label",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "season": 1955,
+                "points_per_team": 93.1,
+                "label": "1955: first season with a 24-second limit to shoot"
+              }
+            ],
+            "x": "season",
+            "y": "points_per_team",
+            "text": "label",
+            "dx": 12,
+            "dy": 14,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "name": "european-parliament-votes",
+  "title": "European Parliament votes: 26,000 votes and who votes alike",
+  "description": "The biggest group in the European Parliament, the centre-right EPP, took the same side as the liberals in 88% of votes since July 2024, and the same side as the ESN group in 32%. All 26,000 recorded votes since July 2019.",
+  "image": "screenshot.png",
+  "homepage": "https://howtheyvote.eu/",
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License 1.0",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HowTheyVote.eu, from the records of the European Parliament",
+      "path": "https://howtheyvote.eu/"
+    },
+    {
+      "title": "Weekly files on GitHub",
+      "path": "https://github.com/HowTheyVote/data"
+    }
+  ],
+  "keywords": [
+    "European Parliament votes",
+    "MEP voting records",
+    "roll-call votes dataset",
+    "HowTheyVote data",
+    "European Parliament groups",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/HowTheyVote/data/releases/tag/2026-12-19",
+      "path": "data/votes.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "groups-that-vote-alike",
+      "title": "Groups that vote alike",
+      "path": "data/groups-that-vote-alike.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "For each pair of groups, how often most of their members took the same side.",
+      "schema": {
+        "fields": [
+          {
+            "name": "term",
+            "type": "integer",
+            "description": "9 is July 2019 to July 2024, 10 is since July 2024"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group"
+          },
+          {
+            "name": "other_group",
+            "type": "string",
+            "description": "Group it is compared with"
+          },
+          {
+            "name": "votes",
+            "type": "integer",
+            "description": "Votes where both groups had a side"
+          },
+          {
+            "name": "percent_same_side",
+            "type": "number",
+            "description": "Percent of those votes where they took the same side"
+          }
+        ],
+        "primaryKey": [
+          "term",
+          "group",
+          "other_group"
+        ]
+      }
+    },
+    {
+      "name": "votes",
+      "title": "Every vote",
+      "path": "data/votes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Recorded votes from July 2019 to 17 December 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "vote_id",
+            "type": "integer",
+            "description": "Number of the vote; its page is howtheyvote.eu/votes/ and this number"
+          },
+          {
+            "name": "time",
+            "type": "string",
+            "description": "Date and time"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title"
+          },
+          {
+            "name": "what_was_voted",
+            "type": "string",
+            "description": "Part of the text voted on, as the Parliament puts it"
+          },
+          {
+            "name": "document",
+            "type": "string",
+            "description": "Number of the document"
+          },
+          {
+            "name": "main_vote",
+            "type": "boolean",
+            "description": "Whether HowTheyVote counts it as the main vote on the matter"
+          },
+          {
+            "name": "for",
+            "type": "integer",
+            "description": "Members for"
+          },
+          {
+            "name": "against",
+            "type": "integer",
+            "description": "Members against"
+          },
+          {
+            "name": "abstained",
+            "type": "integer",
+            "description": "Members who abstained"
+          },
+          {
+            "name": "result",
+            "type": "string",
+            "description": "adopted or rejected; blank before 2024"
+          }
+        ],
+        "primaryKey": "vote_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "epp",
+      "title": "The biggest group sided with the liberals in 88% of votes since 2024, and with the ESN group in 32%",
+      "description": "Percent of votes since July 2024 in which most members of the group took the same side as most of the EPP, the centre-right group and the biggest. About 7,100 votes, amendments included. Renew is the liberals and S&D the centre-left; ECR, PfE and ESN stand to the right of the EPP.",
+      "resourceName": "groups-that-vote-alike",
+      "specType": "plot",
+      "spec": {
+        "height": 320,
+        "marginLeft": 100,
+        "x": {
+          "label": "Percent of votes on the same side as the EPP",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            100
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_same_side",
+            "y": "other_group",
+            "fill": "#111827",
+            "sort": "percent_same_side"
+          },
+          {
+            "type": "text",
+            "x": "percent_same_side",
+            "y": "other_group",
+            "text": "percent_same_side",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": [
+          {
+            "field": "term",
+            "eq": 10
+          },
+          {
+            "field": "group",
+            "eq": "EPP"
+          }
+        ]
+      }
+    }
+  ]
+}

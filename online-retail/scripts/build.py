@@ -1,0 +1,14 @@
+"""Orders at a UK online gift shop, December 2010 to December 2011, from the UCI Online Retail dataset. Needs pandas and openpyxl. Run from the entry folder."""
+import io, json, re, sys, urllib.request
+import pandas as pd
+def fetch(u): return io.BytesIO(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "DataHub (datahub.io)"}), timeout=600).read())
+def src(u, i=1): return open(sys.argv[i], "rb") if len(sys.argv) > i else fetch(u)
+def save(d, p, **k):
+    for c in d.columns:
+        if d[c].map(lambda v: isinstance(v, str)).any(): d[c] = d[c].map(lambda v: v.strip() if isinstance(v, str) else v)
+    d.to_csv(p, index=False, lineterminator="\n", **k)
+import zipfile
+d = pd.read_excel(io.BytesIO(zipfile.ZipFile(io.BytesIO(src("https://archive.ics.uci.edu/static/public/352/online+retail.zip").read())).read("Online Retail.xlsx")), dtype={"InvoiceNo": str, "StockCode": str}); d["v"] = d.Quantity * d.UnitPrice; print(len(d), d.InvoiceDate.min(), d.InvoiceDate.max())
+d["kind"] = d.InvoiceNo.str[0].map({"C": "cancelled", "A": "bad debt"}).fillna("order"); g = d.groupby("InvoiceNo"); i = pd.DataFrame(dict(time=g.InvoiceDate.min(), kind=g.kind.first(), customer=g.CustomerID.first().astype("Int64"), country=g.Country.first(), lines=g.size(), items=g.Quantity.sum(), total_gbp=g.v.sum().round(2))).reset_index().rename(columns={"InvoiceNo": "invoice"}); i.loc[(i.kind == "order") & (i.total_gbp == 0), "kind"] = "stock adjustment"; save(i, "data/invoices.csv")
+d["month"] = d.InvoiceDate.dt.strftime("%Y-%m"); a = d[d.kind == "order"].groupby("month"); m = pd.DataFrame(dict(orders=i[(i.kind == "order") & (i.total_gbp > 0)].assign(m=lambda q: q.time.dt.strftime("%Y-%m")).groupby("m").size(), ordered_gbp=a.v.sum().round().astype(int), cancelled_gbp=(-d[d.kind == "cancelled"].groupby("month").v.sum()).round().astype(int))).rename_axis("month").reset_index(); m["month_name"] = pd.to_datetime(m.month + "-01").dt.strftime("%b %Y"); m = m[["month", "month_name", "orders", "ordered_gbp", "cancelled_gbp"]]; save(m, "data/months.csv"); print(m)
+q = d.dropna(subset=["Description"]); q = q[q.StockCode.str.match(r"^\d{5}")]; n = q[q.UnitPrice > 0].groupby("StockCode").Description.agg(lambda s: s.str.strip().value_counts().index[0]); q = q[q.UnitPrice > 0]; p = q.groupby("StockCode").agg(items=("Quantity", "sum"), sales_gbp=("v", "sum")).round(2); p.insert(0, "product", n); p = p.dropna().reset_index().rename(columns={"StockCode": "product_code"}).sort_values("sales_gbp", ascending=False); save(p, "data/products.csv"); print(p.head(8)); c = d.groupby("Country").v.sum().sort_values(ascending=False); print(c.head(5), c / c.sum()); print(i.kind.value_counts(), i.customer.isna().sum(), i.customer.nunique(), g.InvoiceDate.nunique().gt(1).sum(), g.CustomerID.nunique().gt(1).sum(), len(p))

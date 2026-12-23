@@ -1,0 +1,225 @@
+{
+  "name": "online-retail",
+  "title": "Online Retail: a year of orders at a British gift shop",
+  "description": "Every order at a British online gift shop from December 2010 to December 2011: 20,000 orders, 4,000 products and 36 countries. Orders came to £1.5 million in November 2011, twice as much as in July.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Daqing Chen (2015), Online Retail, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/352/online+retail"
+    }
+  ],
+  "keywords": [
+    "Online Retail dataset",
+    "UCI online retail",
+    "ecommerce dataset",
+    "customer segmentation data",
+    "sales data for practice",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+      "path": "data/invoices.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "months",
+      "title": "Orders by month",
+      "path": "data/months.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Orders and cancelled orders by month. December 2011 has only nine days.",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Month"
+          },
+          {
+            "name": "month_name",
+            "type": "string",
+            "description": "Month, for charts"
+          },
+          {
+            "name": "orders",
+            "type": "integer",
+            "description": "Orders with a value above zero"
+          },
+          {
+            "name": "ordered_gbp",
+            "type": "integer",
+            "description": "Value of orders in pounds"
+          },
+          {
+            "name": "cancelled_gbp",
+            "type": "integer",
+            "description": "Value of cancelled orders in pounds"
+          }
+        ],
+        "primaryKey": "month"
+      }
+    },
+    {
+      "name": "invoices",
+      "title": "Every order",
+      "path": "data/invoices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row for each invoice, cancelled ones included.",
+      "schema": {
+        "fields": [
+          {
+            "name": "invoice",
+            "type": "string",
+            "description": "Number of the invoice; C at the front means cancelled"
+          },
+          {
+            "name": "time",
+            "type": "string",
+            "description": "Date and time"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "order, cancelled, stock adjustment or bad debt"
+          },
+          {
+            "name": "customer",
+            "type": "integer",
+            "description": "Number of the customer; blank where not given"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the customer; EIRE is Ireland and RSA South Africa, and a few are not given"
+          },
+          {
+            "name": "lines",
+            "type": "integer",
+            "description": "Lines on the invoice"
+          },
+          {
+            "name": "items",
+            "type": "integer",
+            "description": "Items in all; below zero for returns"
+          },
+          {
+            "name": "total_gbp",
+            "type": "number",
+            "description": "Value in pounds"
+          }
+        ],
+        "primaryKey": "invoice"
+      }
+    },
+    {
+      "name": "products",
+      "title": "Every product",
+      "path": "data/products.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Items sold and sales of each product, less those cancelled.",
+      "schema": {
+        "fields": [
+          {
+            "name": "product_code",
+            "type": "string",
+            "description": "Code of the product"
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Name used most often"
+          },
+          {
+            "name": "items",
+            "type": "integer",
+            "description": "Items sold, less those cancelled"
+          },
+          {
+            "name": "sales_gbp",
+            "type": "number",
+            "description": "Sales in pounds, less those cancelled"
+          }
+        ],
+        "primaryKey": "product_code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "months",
+      "title": "Orders at a British gift shop came to £1.5 million in November 2011, twice as much as in July",
+      "description": "Value of orders by month, in pounds, before cancelled orders are taken off. December 2011 has only nine days.",
+      "resourceName": "months",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 80,
+        "x": {
+          "label": "Pounds",
+          "tickFormat": ".1s",
+          "domain": [
+            0,
+            1700000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Dec 2010",
+            "Jan 2011",
+            "Feb 2011",
+            "Mar 2011",
+            "Apr 2011",
+            "May 2011",
+            "Jun 2011",
+            "Jul 2011",
+            "Aug 2011",
+            "Sep 2011",
+            "Oct 2011",
+            "Nov 2011",
+            "Dec 2011"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "ordered_gbp",
+            "y": "month_name",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "ordered_gbp",
+            "y": "month_name",
+            "text": "ordered_gbp",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
