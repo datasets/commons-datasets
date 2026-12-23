@@ -127,7 +127,7 @@
     {
       "name": "colour-wheel",
       "title": "The colours people have names for crowd into the oranges, yellows and browns",
-      "description": "Each dot is one of the 949 colours from the survey, drawn in that colour. Hue runs from red through green and blue back to red, and lighter colours are higher up..",
+      "description": "Each dot is one of the 949 colours from the survey, drawn in that colour. Hue runs from red through green and blue back to red, and lighter colours are higher up.",
       "resourceName": "colors",
       "specType": "plot",
       "spec": {

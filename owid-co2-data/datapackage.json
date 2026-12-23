@@ -238,8 +238,8 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dx": -8,
-            "dy": 0,
+            "dx": -24,
+            "dy": -6,
             "textAnchor": "end"
           },
           {
