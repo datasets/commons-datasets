@@ -1,0 +1,237 @@
+{
+  "name": "open-english-wordnet",
+  "title": "WordNet: 128,000 English words and how many meanings each has",
+  "description": "The word break has 75 meanings, more than any other in Open English WordNet, and cut has 70. Eight words in ten have only one. A list of 128,000 English words and phrases with the number of meanings of each.",
+  "image": "screenshot.png",
+  "homepage": "https://en-word.net/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "WordNet-3.0",
+      "title": "WordNet licence (Princeton University)",
+      "path": "WNDB_License.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open English WordNet Community, Open English WordNet, 2026 edition",
+      "path": "https://en-word.net/"
+    },
+    {
+      "title": "Princeton University, WordNet, which it is built on",
+      "path": "https://wordnet.princeton.edu/"
+    }
+  ],
+  "keywords": [
+    "WordNet dataset",
+    "English word list with meanings",
+    "words with the most meanings",
+    "Open English WordNet",
+    "NLP word data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/globalwordnet/english-wordnet/releases/download/2026-edition/english-wordnet-2026-json.zip",
+      "path": "data/words.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "most-meanings",
+      "title": "Words with the most meanings",
+      "path": "data/most-meanings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 100 words with the most meanings. Twelve more words also have 21 meanings, like the last ones here.",
+      "schema": {
+        "fields": [
+          {
+            "name": "word",
+            "type": "string",
+            "description": "Word"
+          },
+          {
+            "name": "meanings",
+            "type": "integer",
+            "description": "Meanings in all"
+          },
+          {
+            "name": "noun",
+            "type": "integer",
+            "description": "Meanings as a noun"
+          },
+          {
+            "name": "verb",
+            "type": "integer",
+            "description": "Meanings as a verb"
+          },
+          {
+            "name": "adjective",
+            "type": "integer",
+            "description": "Meanings as an adjective"
+          },
+          {
+            "name": "adverb",
+            "type": "integer",
+            "description": "Meanings as an adverb"
+          }
+        ],
+        "primaryKey": "word"
+      }
+    },
+    {
+      "name": "words",
+      "title": "Every word",
+      "path": "data/words.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every word or phrase, once for each part of speech.",
+      "schema": {
+        "fields": [
+          {
+            "name": "word",
+            "type": "string",
+            "description": "Word or phrase"
+          },
+          {
+            "name": "part_of_speech",
+            "type": "string",
+            "description": "noun, verb, adjective or adverb"
+          },
+          {
+            "name": "meanings",
+            "type": "integer",
+            "description": "Number of meanings"
+          }
+        ],
+        "primaryKey": [
+          "word",
+          "part_of_speech"
+        ]
+      }
+    },
+    {
+      "name": "meanings-of-the-top-20",
+      "title": "Meanings of the top 20 words",
+      "path": "data/meanings-of-the-top-20.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every meaning of the 20 words that have the most.",
+      "schema": {
+        "fields": [
+          {
+            "name": "word",
+            "type": "string",
+            "description": "Word"
+          },
+          {
+            "name": "part_of_speech",
+            "type": "string",
+            "description": "noun, verb, adjective or adverb"
+          },
+          {
+            "name": "meaning",
+            "type": "string",
+            "description": "Meaning"
+          }
+        ]
+      }
+    },
+    {
+      "name": "meanings-by-subject",
+      "title": "Meanings by subject",
+      "path": "data/meanings-by-subject.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of meanings by subject.",
+      "schema": {
+        "fields": [
+          {
+            "name": "part_of_speech",
+            "type": "string",
+            "description": "noun, verb, adjective or adverb"
+          },
+          {
+            "name": "subject",
+            "type": "string",
+            "description": "Subject, as WordNet names it"
+          },
+          {
+            "name": "meanings",
+            "type": "integer",
+            "description": "Meanings"
+          },
+          {
+            "name": "words",
+            "type": "integer",
+            "description": "Words listed under them"
+          }
+        ],
+        "primaryKey": [
+          "part_of_speech",
+          "subject"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "most",
+      "title": "\"Break\" has 75 meanings, more than any other English word in WordNet",
+      "description": "Meanings of the 20 words that have the most, as noun, verb, adjective and adverb together.",
+      "resourceName": "most-meanings",
+      "specType": "plot",
+      "spec": {
+        "height": 480,
+        "marginLeft": 80,
+        "x": {
+          "label": "Meanings",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            82
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "meanings",
+            "y": "word",
+            "fill": "#111827",
+            "sort": "meanings"
+          },
+          {
+            "type": "text",
+            "x": "meanings",
+            "y": "word",
+            "text": "meanings",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "meanings",
+          "gte": 39
+        }
+      }
+    }
+  ]
+}
