@@ -1,0 +1,1249 @@
+match_id,cup,year,date,stage,team_1,team_2,goals_1,goals_2,extra_time,shootout_score,stadium,city,host
+M-1930-01,Men,1930,1930-07-13,group stage,France,Mexico,4,1,false,,Estadio Pocitos,Montevideo,Uruguay
+M-1930-02,Men,1930,1930-07-13,group stage,United States,Belgium,3,0,false,,Estadio Gran Parque Central,Montevideo,Uruguay
+M-1930-03,Men,1930,1930-07-14,group stage,Yugoslavia,Brazil,2,1,false,,Estadio Gran Parque Central,Montevideo,Uruguay
+M-1930-04,Men,1930,1930-07-14,group stage,Romania,Peru,3,1,false,,Estadio Pocitos,Montevideo,Uruguay
+M-1930-05,Men,1930,1930-07-15,group stage,Argentina,France,1,0,false,,Estadio Gran Parque Central,Montevideo,Uruguay
+M-1930-06,Men,1930,1930-07-16,group stage,Chile,Mexico,3,0,false,,Estadio Gran Parque Central,Montevideo,Uruguay
+M-1930-07,Men,1930,1930-07-17,group stage,Yugoslavia,Bolivia,4,0,false,,Estadio Gran Parque Central,Montevideo,Uruguay
+M-1930-08,Men,1930,1930-07-17,group stage,United States,Paraguay,3,0,false,,Estadio Gran Parque Central,Montevideo,Uruguay
+M-1930-09,Men,1930,1930-07-18,group stage,Uruguay,Peru,1,0,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-10,Men,1930,1930-07-19,group stage,Chile,France,1,0,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-11,Men,1930,1930-07-19,group stage,Argentina,Mexico,6,3,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-12,Men,1930,1930-07-20,group stage,Brazil,Bolivia,4,0,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-13,Men,1930,1930-07-20,group stage,Paraguay,Belgium,1,0,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-14,Men,1930,1930-07-21,group stage,Uruguay,Romania,4,0,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-15,Men,1930,1930-07-22,group stage,Argentina,Chile,3,1,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-16,Men,1930,1930-07-26,semi-finals,Argentina,United States,6,1,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-17,Men,1930,1930-07-27,semi-finals,Uruguay,Yugoslavia,6,1,false,,Estadio Centenario,Montevideo,Uruguay
+M-1930-18,Men,1930,1930-07-30,final,Uruguay,Argentina,4,2,false,,Estadio Centenario,Montevideo,Uruguay
+M-1934-01,Men,1934,1934-05-27,round of 16,Austria,France,3,2,true,,Stadio Benito Mussolini,Turin,Italy
+M-1934-02,Men,1934,1934-05-27,round of 16,Czechoslovakia,Romania,2,1,false,,Stadio Littorio,Trieste,Italy
+M-1934-03,Men,1934,1934-05-27,round of 16,Germany,Belgium,5,2,false,,Stadio Giovanni Berta,Florence,Italy
+M-1934-04,Men,1934,1934-05-27,round of 16,Hungary,Egypt,4,2,false,,Stadio Giorgio Ascarelli,Naples,Italy
+M-1934-05,Men,1934,1934-05-27,round of 16,Italy,United States,7,1,false,,Stadio Nazionale PNF,Rome,Italy
+M-1934-06,Men,1934,1934-05-27,round of 16,Spain,Brazil,3,1,false,,Stadio Luigi Ferraris,Genoa,Italy
+M-1934-07,Men,1934,1934-05-27,round of 16,Sweden,Argentina,3,2,false,,Stadio Renato Dall'Ara,Bologna,Italy
+M-1934-08,Men,1934,1934-05-27,round of 16,Switzerland,Netherlands,3,2,false,,San Siro,Milan,Italy
+M-1934-09,Men,1934,1934-05-31,quarter-finals,Austria,Hungary,2,1,false,,Stadio Renato Dall'Ara,Bologna,Italy
+M-1934-10,Men,1934,1934-05-31,quarter-finals,Czechoslovakia,Switzerland,3,2,false,,Stadio Benito Mussolini,Turin,Italy
+M-1934-11,Men,1934,1934-05-31,quarter-finals,Germany,Sweden,2,1,false,,San Siro,Milan,Italy
+M-1934-12,Men,1934,1934-05-31,quarter-finals,Italy,Spain,1,1,true,,Stadio Giovanni Berta,Florence,Italy
+M-1934-13,Men,1934,1934-06-01,quarter-finals,Italy,Spain,1,0,false,,Stadio Giovanni Berta,Florence,Italy
+M-1934-14,Men,1934,1934-06-03,semi-finals,Czechoslovakia,Germany,3,1,false,,Stadio Nazionale PNF,Rome,Italy
+M-1934-15,Men,1934,1934-06-03,semi-finals,Italy,Austria,1,0,false,,San Siro,Milan,Italy
+M-1934-16,Men,1934,1934-06-07,third-place match,Germany,Austria,3,2,false,,Stadio Giorgio Ascarelli,Naples,Italy
+M-1934-17,Men,1934,1934-06-10,final,Italy,Czechoslovakia,2,1,true,,Stadio Nazionale PNF,Rome,Italy
+M-1938-01,Men,1938,1938-06-04,round of 16,Switzerland,Germany,1,1,true,,Parc des Princes,Paris,France
+M-1938-02,Men,1938,1938-06-05,round of 16,Cuba,Romania,3,3,true,,Stade du T.O.E.C.,Toulouse,France
+M-1938-03,Men,1938,1938-06-05,round of 16,France,Belgium,3,1,false,,Stade Olympique de Colombes,Paris,France
+M-1938-04,Men,1938,1938-06-05,round of 16,Hungary,Dutch East Indies,6,0,false,,Vélodrome Municipal,Reims,France
+M-1938-05,Men,1938,1938-06-05,round of 16,Italy,Norway,2,1,true,,Stade Vélodrome,Marseille,France
+M-1938-06,Men,1938,1938-06-05,round of 16,Brazil,Poland,6,5,true,,Stade de la Meinau,Strasbourg,France
+M-1938-07,Men,1938,1938-06-05,round of 16,Czechoslovakia,Netherlands,3,0,true,,Stade Jules Deschaseaux,Le Havre,France
+M-1938-08,Men,1938,1938-06-09,round of 16,Cuba,Romania,2,1,false,,Stade du T.O.E.C.,Toulouse,France
+M-1938-09,Men,1938,1938-06-09,round of 16,Switzerland,Germany,4,2,false,,Parc des Princes,Paris,France
+M-1938-10,Men,1938,1938-06-12,quarter-finals,Brazil,Czechoslovakia,1,1,true,,Stade du Parc Lescure,Bordeaux,France
+M-1938-11,Men,1938,1938-06-12,quarter-finals,Hungary,Switzerland,2,0,false,,Stade Victor Boucquey,Lille,France
+M-1938-12,Men,1938,1938-06-12,quarter-finals,Italy,France,3,1,false,,Stade Olympique de Colombes,Paris,France
+M-1938-13,Men,1938,1938-06-12,quarter-finals,Sweden,Cuba,8,0,false,,Stade du Fort Carré,Antibes,France
+M-1938-14,Men,1938,1938-06-14,quarter-finals,Brazil,Czechoslovakia,2,1,false,,Stade du Parc Lescure,Bordeaux,France
+M-1938-15,Men,1938,1938-06-16,semi-finals,Hungary,Sweden,5,1,false,,Parc des Princes,Paris,France
+M-1938-16,Men,1938,1938-06-16,semi-finals,Italy,Brazil,2,1,false,,Stade Vélodrome,Marseille,France
+M-1938-17,Men,1938,1938-06-19,third-place match,Brazil,Sweden,4,2,false,,Stade du Parc Lescure,Bordeaux,France
+M-1938-18,Men,1938,1938-06-19,final,Italy,Hungary,4,2,false,,Stade Olympique de Colombes,Paris,France
+M-1950-01,Men,1950,1950-06-24,group stage,Brazil,Mexico,4,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1950-02,Men,1950,1950-06-25,group stage,Yugoslavia,Switzerland,3,0,false,,Estádio Independência,Belo Horizonte,Brazil
+M-1950-03,Men,1950,1950-06-25,group stage,England,Chile,2,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1950-04,Men,1950,1950-06-25,group stage,Spain,United States,3,1,false,,Estádio Vila Capanema,Curitiba,Brazil
+M-1950-05,Men,1950,1950-06-25,group stage,Sweden,Italy,3,2,false,,Estádio do Pacaembu,São Paulo,Brazil
+M-1950-06,Men,1950,1950-06-28,group stage,Brazil,Switzerland,2,2,false,,Estádio do Pacaembu,São Paulo,Brazil
+M-1950-07,Men,1950,1950-06-28,group stage,Yugoslavia,Mexico,4,1,false,,Estádio dos Eucaliptos,Porto Alegre,Brazil
+M-1950-08,Men,1950,1950-06-29,group stage,Spain,Chile,2,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1950-09,Men,1950,1950-06-29,group stage,United States,England,1,0,false,,Estádio Independência,Belo Horizonte,Brazil
+M-1950-10,Men,1950,1950-06-29,group stage,Sweden,Paraguay,2,2,false,,Estádio Vila Capanema,Curitiba,Brazil
+M-1950-11,Men,1950,1950-07-01,group stage,Brazil,Yugoslavia,2,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1950-12,Men,1950,1950-07-02,group stage,Chile,United States,5,2,false,,Estádio Ilha do Retiro,Recife,Brazil
+M-1950-13,Men,1950,1950-07-02,group stage,Spain,England,1,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1950-14,Men,1950,1950-07-02,group stage,Italy,Paraguay,2,0,false,,Estádio do Pacaembu,São Paulo,Brazil
+M-1950-15,Men,1950,1950-07-02,group stage,Uruguay,Bolivia,8,0,false,,Estádio Independência,Belo Horizonte,Brazil
+M-1950-16,Men,1950,1950-07-02,group stage,Switzerland,Mexico,2,1,false,,Estádio dos Eucaliptos,Porto Alegre,Brazil
+M-1950-17,Men,1950,1950-07-09,final round,Brazil,Sweden,7,1,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1950-18,Men,1950,1950-07-09,final round,Uruguay,Spain,2,2,false,,Estádio do Pacaembu,São Paulo,Brazil
+M-1950-19,Men,1950,1950-07-13,final round,Brazil,Spain,6,1,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1950-20,Men,1950,1950-07-13,final round,Uruguay,Sweden,3,2,false,,Estádio do Pacaembu,São Paulo,Brazil
+M-1950-21,Men,1950,1950-07-16,final round,Sweden,Spain,3,1,false,,Estádio do Pacaembu,São Paulo,Brazil
+M-1950-22,Men,1950,1950-07-16,final round,Uruguay,Brazil,2,1,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-1954-01,Men,1954,1954-06-16,group stage,Brazil,Mexico,5,0,false,,Charmilles Stadium,Geneva,Switzerland
+M-1954-02,Men,1954,1954-06-16,group stage,Yugoslavia,France,1,0,false,,Stade Olympique de la Pontaise,Lausanne,Switzerland
+M-1954-03,Men,1954,1954-06-16,group stage,Austria,Scotland,1,0,false,,Hardturm Stadium,Zürich,Switzerland
+M-1954-04,Men,1954,1954-06-16,group stage,Uruguay,Czechoslovakia,2,0,false,,Wankdorf Stadium,Bern,Switzerland
+M-1954-05,Men,1954,1954-06-17,group stage,Switzerland,Italy,2,1,false,,Stade Olympique de la Pontaise,Lausanne,Switzerland
+M-1954-06,Men,1954,1954-06-17,group stage,Hungary,South Korea,9,0,false,,Hardturm Stadium,Zürich,Switzerland
+M-1954-07,Men,1954,1954-06-17,group stage,West Germany,Turkey,4,1,false,,Wankdorf Stadium,Bern,Switzerland
+M-1954-08,Men,1954,1954-06-17,group stage,England,Belgium,4,4,true,,St. Jakob Stadium,Basel,Switzerland
+M-1954-09,Men,1954,1954-06-19,group stage,Uruguay,Scotland,7,0,false,,St. Jakob Stadium,Basel,Switzerland
+M-1954-10,Men,1954,1954-06-19,group stage,Brazil,Yugoslavia,1,1,true,,Stade Olympique de la Pontaise,Lausanne,Switzerland
+M-1954-11,Men,1954,1954-06-19,group stage,Austria,Czechoslovakia,5,0,false,,Hardturm Stadium,Zürich,Switzerland
+M-1954-12,Men,1954,1954-06-19,group stage,France,Mexico,3,2,false,,Charmilles Stadium,Geneva,Switzerland
+M-1954-13,Men,1954,1954-06-20,group stage,Hungary,West Germany,8,3,false,,St. Jakob Stadium,Basel,Switzerland
+M-1954-14,Men,1954,1954-06-20,group stage,Turkey,South Korea,7,0,false,,Charmilles Stadium,Geneva,Switzerland
+M-1954-15,Men,1954,1954-06-20,group stage,Italy,Belgium,4,1,false,,Cornaredo Stadium,Lugano,Switzerland
+M-1954-16,Men,1954,1954-06-20,group stage,England,Switzerland,2,0,false,,Wankdorf Stadium,Bern,Switzerland
+M-1954-17,Men,1954,1954-06-23,group stage,West Germany,Turkey,7,2,false,,Hardturm Stadium,Zürich,Switzerland
+M-1954-18,Men,1954,1954-06-23,group stage,Switzerland,Italy,4,1,false,,St. Jakob Stadium,Basel,Switzerland
+M-1954-19,Men,1954,1954-06-26,quarter-finals,Austria,Switzerland,7,5,false,,Stade Olympique de la Pontaise,Lausanne,Switzerland
+M-1954-20,Men,1954,1954-06-26,quarter-finals,Uruguay,England,4,2,false,,St. Jakob Stadium,Basel,Switzerland
+M-1954-21,Men,1954,1954-06-27,quarter-finals,Hungary,Brazil,4,2,false,,Wankdorf Stadium,Bern,Switzerland
+M-1954-22,Men,1954,1954-06-27,quarter-finals,West Germany,Yugoslavia,2,0,false,,Charmilles Stadium,Geneva,Switzerland
+M-1954-23,Men,1954,1954-06-30,semi-finals,Hungary,Uruguay,4,2,true,,Stade Olympique de la Pontaise,Lausanne,Switzerland
+M-1954-24,Men,1954,1954-06-30,semi-finals,West Germany,Austria,6,1,false,,St. Jakob Stadium,Basel,Switzerland
+M-1954-25,Men,1954,1954-07-03,third-place match,Austria,Uruguay,3,1,false,,Hardturm Stadium,Zürich,Switzerland
+M-1954-26,Men,1954,1954-07-04,final,West Germany,Hungary,3,2,false,,Wankdorf Stadium,Bern,Switzerland
+M-1958-01,Men,1958,1958-06-08,group stage,Sweden,Mexico,3,0,false,,Råsunda Stadium,Solna,Sweden
+M-1958-02,Men,1958,1958-06-08,group stage,Argentina,West Germany,1,3,false,,Malmö Stadion,Malmö,Sweden
+M-1958-03,Men,1958,1958-06-08,group stage,Northern Ireland,Czechoslovakia,1,0,false,,Örjans Vall,Halmstad,Sweden
+M-1958-04,Men,1958,1958-06-08,group stage,France,Paraguay,7,3,false,,Idrottsparken,Norrköping,Sweden
+M-1958-05,Men,1958,1958-06-08,group stage,Yugoslavia,Scotland,1,1,false,,Arosvallen,Västerås,Sweden
+M-1958-06,Men,1958,1958-06-08,group stage,Hungary,Wales,1,1,false,,Jernvallen,Sandviken,Sweden
+M-1958-07,Men,1958,1958-06-08,group stage,Brazil,Austria,3,0,false,,Rimnersvallen,Uddevalla,Sweden
+M-1958-08,Men,1958,1958-06-08,group stage,Soviet Union,England,2,2,false,,Ullevi,Gothenburg,Sweden
+M-1958-09,Men,1958,1958-06-11,group stage,Argentina,Northern Ireland,3,1,false,,Örjans Vall,Halmstad,Sweden
+M-1958-10,Men,1958,1958-06-11,group stage,West Germany,Czechoslovakia,2,2,false,,Olympia,Helsingborg,Sweden
+M-1958-11,Men,1958,1958-06-11,group stage,Paraguay,Scotland,3,2,false,,Idrottsparken,Norrköping,Sweden
+M-1958-12,Men,1958,1958-06-11,group stage,Yugoslavia,France,3,2,false,,Arosvallen,Västerås,Sweden
+M-1958-13,Men,1958,1958-06-11,group stage,Mexico,Wales,1,1,false,,Råsunda Stadium,Solna,Sweden
+M-1958-14,Men,1958,1958-06-11,group stage,Brazil,England,0,0,false,,Ullevi,Gothenburg,Sweden
+M-1958-15,Men,1958,1958-06-11,group stage,Soviet Union,Austria,2,0,false,,Ryavallen,Borås,Sweden
+M-1958-16,Men,1958,1958-06-12,group stage,Sweden,Hungary,2,1,false,,Råsunda Stadium,Solna,Sweden
+M-1958-17,Men,1958,1958-06-15,group stage,Sweden,Wales,0,0,false,,Råsunda Stadium,Solna,Sweden
+M-1958-18,Men,1958,1958-06-15,group stage,Czechoslovakia,Argentina,6,1,false,,Olympia,Helsingborg,Sweden
+M-1958-19,Men,1958,1958-06-15,group stage,West Germany,Northern Ireland,2,2,false,,Malmö Stadion,Malmö,Sweden
+M-1958-20,Men,1958,1958-06-15,group stage,France,Scotland,2,1,false,,Eyravallen,Örebro,Sweden
+M-1958-21,Men,1958,1958-06-15,group stage,Paraguay,Yugoslavia,3,3,false,,Tunavallen,Eskilstuna,Sweden
+M-1958-22,Men,1958,1958-06-15,group stage,Hungary,Mexico,4,0,false,,Jernvallen,Sandviken,Sweden
+M-1958-23,Men,1958,1958-06-15,group stage,Brazil,Soviet Union,2,0,false,,Ullevi,Gothenburg,Sweden
+M-1958-24,Men,1958,1958-06-15,group stage,England,Austria,2,2,false,,Ryavallen,Borås,Sweden
+M-1958-25,Men,1958,1958-06-17,group stage,Northern Ireland,Czechoslovakia,2,1,true,,Malmö Stadion,Malmö,Sweden
+M-1958-26,Men,1958,1958-06-17,group stage,Wales,Hungary,2,1,false,,Råsunda Stadium,Solna,Sweden
+M-1958-27,Men,1958,1958-06-17,group stage,Soviet Union,England,1,0,false,,Ullevi,Gothenburg,Sweden
+M-1958-28,Men,1958,1958-06-19,quarter-finals,Brazil,Wales,1,0,false,,Ullevi,Gothenburg,Sweden
+M-1958-29,Men,1958,1958-06-19,quarter-finals,France,Northern Ireland,4,0,false,,Idrottsparken,Norrköping,Sweden
+M-1958-30,Men,1958,1958-06-19,quarter-finals,Sweden,Soviet Union,2,0,false,,Råsunda Stadium,Solna,Sweden
+M-1958-31,Men,1958,1958-06-19,quarter-finals,West Germany,Yugoslavia,1,0,false,,Malmö Stadion,Malmö,Sweden
+M-1958-32,Men,1958,1958-06-24,semi-finals,Brazil,France,5,2,false,,Råsunda Stadium,Solna,Sweden
+M-1958-33,Men,1958,1958-06-24,semi-finals,Sweden,West Germany,3,1,false,,Ullevi,Gothenburg,Sweden
+M-1958-34,Men,1958,1958-06-28,third-place match,France,West Germany,6,3,false,,Ullevi,Gothenburg,Sweden
+M-1958-35,Men,1958,1958-06-29,final,Brazil,Sweden,5,2,false,,Råsunda Stadium,Solna,Sweden
+M-1962-01,Men,1962,1962-05-30,group stage,Uruguay,Colombia,2,1,false,,Estadio Carlos Dittborn,Arica,Chile
+M-1962-02,Men,1962,1962-05-30,group stage,Chile,Switzerland,3,1,false,,Estadio Nacional,Santiago,Chile
+M-1962-03,Men,1962,1962-05-30,group stage,Brazil,Mexico,2,0,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-04,Men,1962,1962-05-30,group stage,Argentina,Bulgaria,1,0,false,,Estadio El Teniente,Rancagua,Chile
+M-1962-05,Men,1962,1962-05-31,group stage,Soviet Union,Yugoslavia,2,0,false,,Estadio Carlos Dittborn,Arica,Chile
+M-1962-06,Men,1962,1962-05-31,group stage,West Germany,Italy,0,0,false,,Estadio Nacional,Santiago,Chile
+M-1962-07,Men,1962,1962-05-31,group stage,Czechoslovakia,Spain,1,0,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-08,Men,1962,1962-05-31,group stage,Hungary,England,2,1,false,,Estadio El Teniente,Rancagua,Chile
+M-1962-09,Men,1962,1962-06-02,group stage,Yugoslavia,Uruguay,3,1,false,,Estadio Carlos Dittborn,Arica,Chile
+M-1962-10,Men,1962,1962-06-02,group stage,Chile,Italy,2,0,false,,Estadio Nacional,Santiago,Chile
+M-1962-11,Men,1962,1962-06-02,group stage,Brazil,Czechoslovakia,0,0,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-12,Men,1962,1962-06-02,group stage,England,Argentina,3,1,false,,Estadio El Teniente,Rancagua,Chile
+M-1962-13,Men,1962,1962-06-03,group stage,Soviet Union,Colombia,4,4,false,,Estadio Carlos Dittborn,Arica,Chile
+M-1962-14,Men,1962,1962-06-03,group stage,West Germany,Switzerland,2,1,false,,Estadio Nacional,Santiago,Chile
+M-1962-15,Men,1962,1962-06-03,group stage,Spain,Mexico,1,0,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-16,Men,1962,1962-06-03,group stage,Hungary,Bulgaria,6,1,false,,Estadio El Teniente,Rancagua,Chile
+M-1962-17,Men,1962,1962-06-06,group stage,Soviet Union,Uruguay,2,1,false,,Estadio Carlos Dittborn,Arica,Chile
+M-1962-18,Men,1962,1962-06-06,group stage,West Germany,Chile,2,0,false,,Estadio Nacional,Santiago,Chile
+M-1962-19,Men,1962,1962-06-06,group stage,Brazil,Spain,2,1,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-20,Men,1962,1962-06-06,group stage,Hungary,Argentina,0,0,false,,Estadio El Teniente,Rancagua,Chile
+M-1962-21,Men,1962,1962-06-07,group stage,Yugoslavia,Colombia,5,0,false,,Estadio Carlos Dittborn,Arica,Chile
+M-1962-22,Men,1962,1962-06-07,group stage,Italy,Switzerland,3,0,false,,Estadio Nacional,Santiago,Chile
+M-1962-23,Men,1962,1962-06-07,group stage,Mexico,Czechoslovakia,3,1,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-24,Men,1962,1962-06-07,group stage,England,Bulgaria,0,0,false,,Estadio El Teniente,Rancagua,Chile
+M-1962-25,Men,1962,1962-06-10,quarter-finals,Brazil,England,3,1,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-26,Men,1962,1962-06-10,quarter-finals,Chile,Soviet Union,2,1,false,,Estadio Carlos Dittborn,Arica,Chile
+M-1962-27,Men,1962,1962-06-10,quarter-finals,Czechoslovakia,Hungary,1,0,false,,Estadio El Teniente,Rancagua,Chile
+M-1962-28,Men,1962,1962-06-10,quarter-finals,Yugoslavia,West Germany,1,0,false,,Estadio Nacional,Santiago,Chile
+M-1962-29,Men,1962,1962-06-13,semi-finals,Brazil,Chile,4,2,false,,Estadio Nacional,Santiago,Chile
+M-1962-30,Men,1962,1962-06-13,semi-finals,Czechoslovakia,Yugoslavia,3,1,false,,Estadio Sausalito,Viña del Mar,Chile
+M-1962-31,Men,1962,1962-06-16,third-place match,Chile,Yugoslavia,1,0,false,,Estadio Nacional,Santiago,Chile
+M-1962-32,Men,1962,1962-06-17,final,Brazil,Czechoslovakia,3,1,false,,Estadio Nacional,Santiago,Chile
+M-1966-01,Men,1966,1966-07-11,group stage,England,Uruguay,0,0,false,,Wembley Stadium,London,England
+M-1966-02,Men,1966,1966-07-12,group stage,West Germany,Switzerland,5,0,false,,Hillsborough Stadium,Sheffield,England
+M-1966-03,Men,1966,1966-07-12,group stage,Brazil,Bulgaria,2,0,false,,Goodison Park,Liverpool,England
+M-1966-04,Men,1966,1966-07-12,group stage,Soviet Union,North Korea,3,0,false,,Ayresome Park,Middlesbrough,England
+M-1966-05,Men,1966,1966-07-13,group stage,France,Mexico,1,1,false,,Wembley Stadium,London,England
+M-1966-06,Men,1966,1966-07-13,group stage,Argentina,Spain,2,1,false,,Villa Park,Birmingham,England
+M-1966-07,Men,1966,1966-07-13,group stage,Portugal,Hungary,3,1,false,,Old Trafford,Manchester,England
+M-1966-08,Men,1966,1966-07-13,group stage,Italy,Chile,2,0,false,,Roker Park,Sunderland,England
+M-1966-09,Men,1966,1966-07-15,group stage,Uruguay,France,2,1,false,,White City Stadium,London,England
+M-1966-10,Men,1966,1966-07-15,group stage,Spain,Switzerland,2,1,false,,Hillsborough Stadium,Sheffield,England
+M-1966-11,Men,1966,1966-07-15,group stage,Hungary,Brazil,3,1,false,,Goodison Park,Liverpool,England
+M-1966-12,Men,1966,1966-07-15,group stage,Chile,North Korea,1,1,false,,Ayresome Park,Middlesbrough,England
+M-1966-13,Men,1966,1966-07-16,group stage,Argentina,West Germany,0,0,false,,Villa Park,Birmingham,England
+M-1966-14,Men,1966,1966-07-16,group stage,Portugal,Bulgaria,3,0,false,,Old Trafford,Manchester,England
+M-1966-15,Men,1966,1966-07-16,group stage,Soviet Union,Italy,1,0,false,,Roker Park,Sunderland,England
+M-1966-16,Men,1966,1966-07-16,group stage,England,Mexico,2,0,false,,Wembley Stadium,London,England
+M-1966-17,Men,1966,1966-07-19,group stage,Mexico,Uruguay,0,0,false,,Wembley Stadium,London,England
+M-1966-18,Men,1966,1966-07-19,group stage,Argentina,Switzerland,2,0,false,,Hillsborough Stadium,Sheffield,England
+M-1966-19,Men,1966,1966-07-19,group stage,Portugal,Brazil,3,1,false,,Goodison Park,Liverpool,England
+M-1966-20,Men,1966,1966-07-19,group stage,North Korea,Italy,1,0,false,,Ayresome Park,Middlesbrough,England
+M-1966-21,Men,1966,1966-07-20,group stage,England,France,2,0,false,,Wembley Stadium,London,England
+M-1966-22,Men,1966,1966-07-20,group stage,West Germany,Spain,2,1,false,,Villa Park,Birmingham,England
+M-1966-23,Men,1966,1966-07-20,group stage,Hungary,Bulgaria,3,1,false,,Old Trafford,Manchester,England
+M-1966-24,Men,1966,1966-07-20,group stage,Soviet Union,Chile,2,1,false,,Roker Park,Sunderland,England
+M-1966-25,Men,1966,1966-07-23,quarter-finals,England,Argentina,1,0,false,,Wembley Stadium,London,England
+M-1966-26,Men,1966,1966-07-23,quarter-finals,Portugal,North Korea,5,3,false,,Goodison Park,Liverpool,England
+M-1966-27,Men,1966,1966-07-23,quarter-finals,Soviet Union,Hungary,2,1,false,,Roker Park,Sunderland,England
+M-1966-28,Men,1966,1966-07-23,quarter-finals,West Germany,Uruguay,4,0,false,,Hillsborough Stadium,Sheffield,England
+M-1966-29,Men,1966,1966-07-25,semi-finals,West Germany,Soviet Union,2,1,false,,Goodison Park,Liverpool,England
+M-1966-30,Men,1966,1966-07-26,semi-finals,England,Portugal,2,1,false,,Wembley Stadium,London,England
+M-1966-31,Men,1966,1966-07-28,third-place match,Portugal,Soviet Union,2,1,false,,Wembley Stadium,London,England
+M-1966-32,Men,1966,1966-07-30,final,England,West Germany,4,2,true,,Wembley Stadium,London,England
+M-1970-01,Men,1970,1970-05-31,group stage,Mexico,Soviet Union,0,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1970-02,Men,1970,1970-06-02,group stage,Uruguay,Israel,2,0,false,,Estadio Cuauhtémoc,Puebla,Mexico
+M-1970-03,Men,1970,1970-06-02,group stage,England,Romania,1,0,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-04,Men,1970,1970-06-02,group stage,Peru,Bulgaria,3,2,false,,Estadio Nou Camp,León,Mexico
+M-1970-05,Men,1970,1970-06-03,group stage,Belgium,El Salvador,3,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1970-06,Men,1970,1970-06-03,group stage,Italy,Sweden,1,0,false,,La Bombonera,Toluca,Mexico
+M-1970-07,Men,1970,1970-06-03,group stage,Brazil,Czechoslovakia,4,1,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-08,Men,1970,1970-06-03,group stage,West Germany,Morocco,2,1,false,,Estadio Nou Camp,León,Mexico
+M-1970-09,Men,1970,1970-06-06,group stage,Soviet Union,Belgium,4,1,false,,Estadio Azteca,Mexico City,Mexico
+M-1970-10,Men,1970,1970-06-06,group stage,Uruguay,Italy,0,0,false,,Estadio Cuauhtémoc,Puebla,Mexico
+M-1970-11,Men,1970,1970-06-06,group stage,Romania,Czechoslovakia,2,1,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-12,Men,1970,1970-06-06,group stage,Peru,Morocco,3,0,false,,Estadio Nou Camp,León,Mexico
+M-1970-13,Men,1970,1970-06-07,group stage,Mexico,El Salvador,4,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1970-14,Men,1970,1970-06-07,group stage,Sweden,Israel,1,1,false,,La Bombonera,Toluca,Mexico
+M-1970-15,Men,1970,1970-06-07,group stage,Brazil,England,1,0,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-16,Men,1970,1970-06-07,group stage,West Germany,Bulgaria,5,2,false,,Estadio Nou Camp,León,Mexico
+M-1970-17,Men,1970,1970-06-10,group stage,Soviet Union,El Salvador,2,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1970-18,Men,1970,1970-06-10,group stage,Sweden,Uruguay,1,0,false,,Estadio Cuauhtémoc,Puebla,Mexico
+M-1970-19,Men,1970,1970-06-10,group stage,Brazil,Romania,3,2,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-20,Men,1970,1970-06-10,group stage,West Germany,Peru,3,1,false,,Estadio Nou Camp,León,Mexico
+M-1970-21,Men,1970,1970-06-11,group stage,Mexico,Belgium,1,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1970-22,Men,1970,1970-06-11,group stage,Italy,Israel,0,0,false,,La Bombonera,Toluca,Mexico
+M-1970-23,Men,1970,1970-06-11,group stage,England,Czechoslovakia,1,0,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-24,Men,1970,1970-06-11,group stage,Bulgaria,Morocco,1,1,false,,Estadio Nou Camp,León,Mexico
+M-1970-25,Men,1970,1970-06-14,quarter-finals,Brazil,Peru,4,2,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-26,Men,1970,1970-06-14,quarter-finals,Italy,Mexico,4,1,false,,La Bombonera,Toluca,Mexico
+M-1970-27,Men,1970,1970-06-14,quarter-finals,Soviet Union,Uruguay,0,1,true,,Estadio Azteca,Mexico City,Mexico
+M-1970-28,Men,1970,1970-06-14,quarter-finals,West Germany,England,3,2,true,,Estadio Nou Camp,León,Mexico
+M-1970-29,Men,1970,1970-06-17,semi-finals,Brazil,Uruguay,3,1,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1970-30,Men,1970,1970-06-17,semi-finals,Italy,West Germany,4,3,true,,Estadio Azteca,Mexico City,Mexico
+M-1970-31,Men,1970,1970-06-20,third-place match,West Germany,Uruguay,1,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1970-32,Men,1970,1970-06-21,final,Brazil,Italy,4,1,false,,Estadio Azteca,Mexico City,Mexico
+M-1974-01,Men,1974,1974-06-13,group stage,Brazil,Yugoslavia,0,0,false,,Waldstadion,Frankfurt,Germany
+M-1974-02,Men,1974,1974-06-14,group stage,West Germany,Chile,1,0,false,,Olympiastadion,Berlin,Germany
+M-1974-03,Men,1974,1974-06-14,group stage,East Germany,Australia,2,0,false,,Volksparkstadion,Hamburg,Germany
+M-1974-04,Men,1974,1974-06-14,group stage,Zaire,Scotland,0,2,false,,Westfalenstadion,Dortmund,Germany
+M-1974-05,Men,1974,1974-06-15,group stage,Sweden,Bulgaria,0,0,false,,Rheinstadion,Düsseldorf,Germany
+M-1974-06,Men,1974,1974-06-15,group stage,Uruguay,Netherlands,0,2,false,,Niedersachsenstadion,Hanover,Germany
+M-1974-07,Men,1974,1974-06-15,group stage,Italy,Haiti,3,1,false,,Olympiastadion,Munich,Germany
+M-1974-08,Men,1974,1974-06-15,group stage,Poland,Argentina,3,2,false,,Neckarstadion,Stuttgart,Germany
+M-1974-09,Men,1974,1974-06-18,group stage,Australia,West Germany,0,3,false,,Volksparkstadion,Hamburg,Germany
+M-1974-10,Men,1974,1974-06-18,group stage,Chile,East Germany,1,1,false,,Olympiastadion,Berlin,Germany
+M-1974-11,Men,1974,1974-06-18,group stage,Scotland,Brazil,0,0,false,,Waldstadion,Frankfurt,Germany
+M-1974-12,Men,1974,1974-06-18,group stage,Yugoslavia,Zaire,9,0,false,,Parkstadion,Gelsenkirchen,Germany
+M-1974-13,Men,1974,1974-06-19,group stage,Bulgaria,Uruguay,1,1,false,,Niedersachsenstadion,Hanover,Germany
+M-1974-14,Men,1974,1974-06-19,group stage,Netherlands,Sweden,0,0,false,,Westfalenstadion,Dortmund,Germany
+M-1974-15,Men,1974,1974-06-19,group stage,Argentina,Italy,1,1,false,,Neckarstadion,Stuttgart,Germany
+M-1974-16,Men,1974,1974-06-19,group stage,Haiti,Poland,0,7,false,,Olympiastadion,Munich,Germany
+M-1974-17,Men,1974,1974-06-22,group stage,Australia,Chile,0,0,false,,Olympiastadion,Berlin,Germany
+M-1974-18,Men,1974,1974-06-22,group stage,Scotland,Yugoslavia,1,1,false,,Waldstadion,Frankfurt,Germany
+M-1974-19,Men,1974,1974-06-22,group stage,Zaire,Brazil,0,3,false,,Parkstadion,Gelsenkirchen,Germany
+M-1974-20,Men,1974,1974-06-22,group stage,East Germany,West Germany,1,0,false,,Volksparkstadion,Hamburg,Germany
+M-1974-21,Men,1974,1974-06-23,group stage,Bulgaria,Netherlands,1,4,false,,Westfalenstadion,Dortmund,Germany
+M-1974-22,Men,1974,1974-06-23,group stage,Sweden,Uruguay,3,0,false,,Rheinstadion,Düsseldorf,Germany
+M-1974-23,Men,1974,1974-06-23,group stage,Argentina,Haiti,4,1,false,,Olympiastadion,Munich,Germany
+M-1974-24,Men,1974,1974-06-23,group stage,Poland,Italy,2,1,false,,Neckarstadion,Stuttgart,Germany
+M-1974-25,Men,1974,1974-06-26,second group stage,Yugoslavia,West Germany,0,2,false,,Rheinstadion,Düsseldorf,Germany
+M-1974-26,Men,1974,1974-06-26,second group stage,Brazil,East Germany,1,0,false,,Niedersachsenstadion,Hanover,Germany
+M-1974-27,Men,1974,1974-06-26,second group stage,Netherlands,Argentina,4,0,false,,Parkstadion,Gelsenkirchen,Germany
+M-1974-28,Men,1974,1974-06-26,second group stage,Sweden,Poland,0,1,false,,Neckarstadion,Stuttgart,Germany
+M-1974-29,Men,1974,1974-06-30,second group stage,Argentina,Brazil,1,2,false,,Niedersachsenstadion,Hanover,Germany
+M-1974-30,Men,1974,1974-06-30,second group stage,East Germany,Netherlands,0,2,false,,Parkstadion,Gelsenkirchen,Germany
+M-1974-31,Men,1974,1974-06-30,second group stage,Poland,Yugoslavia,2,1,false,,Waldstadion,Frankfurt,Germany
+M-1974-32,Men,1974,1974-06-30,second group stage,West Germany,Sweden,4,2,false,,Rheinstadion,Düsseldorf,Germany
+M-1974-33,Men,1974,1974-07-03,second group stage,Poland,West Germany,0,1,false,,Waldstadion,Frankfurt,Germany
+M-1974-34,Men,1974,1974-07-03,second group stage,Argentina,East Germany,1,1,false,,Parkstadion,Gelsenkirchen,Germany
+M-1974-35,Men,1974,1974-07-03,second group stage,Netherlands,Brazil,2,0,false,,Westfalenstadion,Dortmund,Germany
+M-1974-36,Men,1974,1974-07-03,second group stage,Sweden,Yugoslavia,2,1,false,,Rheinstadion,Düsseldorf,Germany
+M-1974-37,Men,1974,1974-07-06,third-place match,Brazil,Poland,0,1,false,,Olympiastadion,Munich,Germany
+M-1974-38,Men,1974,1974-07-07,final,Netherlands,West Germany,1,2,false,,Olympiastadion,Munich,Germany
+M-1978-01,Men,1978,1978-06-01,group stage,West Germany,Poland,0,0,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-02,Men,1978,1978-06-02,group stage,Italy,France,2,1,false,,Estadio José María Minella,Mar del Plata,Argentina
+M-1978-03,Men,1978,1978-06-02,group stage,Tunisia,Mexico,3,1,false,,Estadio Gigante de Arroyito,Rosario,Argentina
+M-1978-04,Men,1978,1978-06-02,group stage,Argentina,Hungary,2,1,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-05,Men,1978,1978-06-03,group stage,Austria,Spain,2,1,false,,Estadio José Amalfitani,Buenos Aires,Argentina
+M-1978-06,Men,1978,1978-06-03,group stage,Brazil,Sweden,1,1,false,,Estadio José María Minella,Mar del Plata,Argentina
+M-1978-07,Men,1978,1978-06-03,group stage,Netherlands,Iran,3,0,false,,Estadio Ciudad de Mendoza,Mendoza,Argentina
+M-1978-08,Men,1978,1978-06-03,group stage,Peru,Scotland,3,1,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-09,Men,1978,1978-06-06,group stage,Italy,Hungary,3,1,false,,Estadio José María Minella,Mar del Plata,Argentina
+M-1978-10,Men,1978,1978-06-06,group stage,Poland,Tunisia,1,0,false,,Estadio Gigante de Arroyito,Rosario,Argentina
+M-1978-11,Men,1978,1978-06-06,group stage,West Germany,Mexico,6,0,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-12,Men,1978,1978-06-06,group stage,Argentina,France,2,1,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-13,Men,1978,1978-06-07,group stage,Austria,Sweden,1,0,false,,Estadio José Amalfitani,Buenos Aires,Argentina
+M-1978-14,Men,1978,1978-06-07,group stage,Brazil,Spain,0,0,false,,Estadio José María Minella,Mar del Plata,Argentina
+M-1978-15,Men,1978,1978-06-07,group stage,Netherlands,Peru,0,0,false,,Estadio Ciudad de Mendoza,Mendoza,Argentina
+M-1978-16,Men,1978,1978-06-07,group stage,Scotland,Iran,1,1,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-17,Men,1978,1978-06-10,group stage,France,Hungary,3,1,false,,Estadio José María Minella,Mar del Plata,Argentina
+M-1978-18,Men,1978,1978-06-10,group stage,Poland,Mexico,3,1,false,,Estadio Gigante de Arroyito,Rosario,Argentina
+M-1978-19,Men,1978,1978-06-10,group stage,West Germany,Tunisia,0,0,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-20,Men,1978,1978-06-10,group stage,Argentina,Italy,0,1,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-21,Men,1978,1978-06-11,group stage,Brazil,Austria,1,0,false,,Estadio José María Minella,Mar del Plata,Argentina
+M-1978-22,Men,1978,1978-06-11,group stage,Spain,Sweden,1,0,false,,Estadio José Amalfitani,Buenos Aires,Argentina
+M-1978-23,Men,1978,1978-06-11,group stage,Peru,Iran,4,1,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-24,Men,1978,1978-06-11,group stage,Scotland,Netherlands,3,2,false,,Estadio Ciudad de Mendoza,Mendoza,Argentina
+M-1978-25,Men,1978,1978-06-14,second group stage,Austria,Netherlands,1,5,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-26,Men,1978,1978-06-14,second group stage,Italy,West Germany,0,0,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-27,Men,1978,1978-06-14,second group stage,Brazil,Peru,3,0,false,,Estadio Ciudad de Mendoza,Mendoza,Argentina
+M-1978-28,Men,1978,1978-06-14,second group stage,Argentina,Poland,2,0,false,,Estadio Gigante de Arroyito,Rosario,Argentina
+M-1978-29,Men,1978,1978-06-18,second group stage,Peru,Poland,0,1,false,,Estadio Ciudad de Mendoza,Mendoza,Argentina
+M-1978-30,Men,1978,1978-06-18,second group stage,Italy,Austria,1,0,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-31,Men,1978,1978-06-18,second group stage,Netherlands,West Germany,2,2,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-32,Men,1978,1978-06-18,second group stage,Argentina,Brazil,0,0,false,,Estadio Gigante de Arroyito,Rosario,Argentina
+M-1978-33,Men,1978,1978-06-21,second group stage,Austria,West Germany,3,2,false,,Estadio Chateau Carreras,Córdoba,Argentina
+M-1978-34,Men,1978,1978-06-21,second group stage,Italy,Netherlands,1,2,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-35,Men,1978,1978-06-21,second group stage,Brazil,Poland,3,1,false,,Estadio Ciudad de Mendoza,Mendoza,Argentina
+M-1978-36,Men,1978,1978-06-21,second group stage,Argentina,Peru,6,0,false,,Estadio Gigante de Arroyito,Rosario,Argentina
+M-1978-37,Men,1978,1978-06-24,third-place match,Brazil,Italy,2,1,false,,Estadio Monumental,Buenos Aires,Argentina
+M-1978-38,Men,1978,1978-06-25,final,Argentina,Netherlands,3,1,true,,Estadio Monumental,Buenos Aires,Argentina
+M-1982-01,Men,1982,1982-06-13,group stage,Argentina,Belgium,0,1,false,,Camp Nou,Barcelona,Spain
+M-1982-02,Men,1982,1982-06-14,group stage,Italy,Poland,0,0,false,,Balaídos,Vigo,Spain
+M-1982-03,Men,1982,1982-06-14,group stage,Brazil,Soviet Union,2,1,false,,Estadio Ramón Sánchez Pizjuán,Seville,Spain
+M-1982-04,Men,1982,1982-06-15,group stage,Peru,Cameroon,0,0,false,,Estadio Riazor,A Coruña,Spain
+M-1982-05,Men,1982,1982-06-15,group stage,Hungary,El Salvador,10,1,false,,Nuevo Estadio,Elche,Spain
+M-1982-06,Men,1982,1982-06-15,group stage,Scotland,New Zealand,5,2,false,,Estadio La Rosaleda,Málaga,Spain
+M-1982-07,Men,1982,1982-06-16,group stage,West Germany,Algeria,1,2,false,,Estadio El Molinón,Gijón,Spain
+M-1982-08,Men,1982,1982-06-16,group stage,England,France,3,1,false,,Estadio San Mamés,Bilbao,Spain
+M-1982-09,Men,1982,1982-06-16,group stage,Spain,Honduras,1,1,false,,Estadio Luis Casanova,Valencia,Spain
+M-1982-10,Men,1982,1982-06-17,group stage,Chile,Austria,0,1,false,,Estadio Carlos Tartiere,Oviedo,Spain
+M-1982-11,Men,1982,1982-06-17,group stage,Czechoslovakia,Kuwait,1,1,false,,Estadio José Zorrilla,Valladolid,Spain
+M-1982-12,Men,1982,1982-06-17,group stage,Yugoslavia,Northern Ireland,0,0,false,,Estadio La Romareda,Zaragoza,Spain
+M-1982-13,Men,1982,1982-06-18,group stage,Italy,Peru,1,1,false,,Balaídos,Vigo,Spain
+M-1982-14,Men,1982,1982-06-18,group stage,Argentina,Hungary,4,1,false,,Estadio José Rico Pérez,Alicante,Spain
+M-1982-15,Men,1982,1982-06-18,group stage,Brazil,Scotland,4,1,false,,Estadio Benito Villamarín,Seville,Spain
+M-1982-16,Men,1982,1982-06-19,group stage,Poland,Cameroon,0,0,false,,Estadio Riazor,A Coruña,Spain
+M-1982-17,Men,1982,1982-06-19,group stage,Belgium,El Salvador,1,0,false,,Nuevo Estadio,Elche,Spain
+M-1982-18,Men,1982,1982-06-19,group stage,Soviet Union,New Zealand,3,0,false,,Estadio La Rosaleda,Málaga,Spain
+M-1982-19,Men,1982,1982-06-20,group stage,West Germany,Chile,4,1,false,,Estadio El Molinón,Gijón,Spain
+M-1982-20,Men,1982,1982-06-20,group stage,England,Czechoslovakia,2,0,false,,Estadio San Mamés,Bilbao,Spain
+M-1982-21,Men,1982,1982-06-20,group stage,Spain,Yugoslavia,2,1,false,,Estadio Luis Casanova,Valencia,Spain
+M-1982-22,Men,1982,1982-06-21,group stage,Algeria,Austria,0,2,false,,Estadio Carlos Tartiere,Oviedo,Spain
+M-1982-23,Men,1982,1982-06-21,group stage,France,Kuwait,4,1,false,,Estadio José Zorrilla,Valladolid,Spain
+M-1982-24,Men,1982,1982-06-21,group stage,Honduras,Northern Ireland,1,1,false,,Estadio La Romareda,Zaragoza,Spain
+M-1982-25,Men,1982,1982-06-22,group stage,Poland,Peru,5,1,false,,Estadio Riazor,A Coruña,Spain
+M-1982-26,Men,1982,1982-06-22,group stage,Belgium,Hungary,1,1,false,,Nuevo Estadio,Elche,Spain
+M-1982-27,Men,1982,1982-06-22,group stage,Soviet Union,Scotland,2,2,false,,Estadio La Rosaleda,Málaga,Spain
+M-1982-28,Men,1982,1982-06-23,group stage,Italy,Cameroon,1,1,false,,Balaídos,Vigo,Spain
+M-1982-29,Men,1982,1982-06-23,group stage,Argentina,El Salvador,2,0,false,,Estadio José Rico Pérez,Alicante,Spain
+M-1982-30,Men,1982,1982-06-23,group stage,Brazil,New Zealand,4,0,false,,Estadio Benito Villamarín,Seville,Spain
+M-1982-31,Men,1982,1982-06-24,group stage,Algeria,Chile,3,2,false,,Estadio Carlos Tartiere,Oviedo,Spain
+M-1982-32,Men,1982,1982-06-24,group stage,France,Czechoslovakia,1,1,false,,Estadio José Zorrilla,Valladolid,Spain
+M-1982-33,Men,1982,1982-06-24,group stage,Honduras,Yugoslavia,0,1,false,,Estadio La Romareda,Zaragoza,Spain
+M-1982-34,Men,1982,1982-06-25,group stage,West Germany,Austria,1,0,false,,Estadio El Molinón,Gijón,Spain
+M-1982-35,Men,1982,1982-06-25,group stage,England,Kuwait,1,0,false,,Estadio San Mamés,Bilbao,Spain
+M-1982-36,Men,1982,1982-06-25,group stage,Spain,Northern Ireland,0,1,false,,Estadio Luis Casanova,Valencia,Spain
+M-1982-37,Men,1982,1982-06-28,second group stage,Austria,France,0,1,false,,Vicente Calderón,Madrid,Spain
+M-1982-38,Men,1982,1982-06-28,second group stage,Poland,Belgium,3,0,false,,Camp Nou,Barcelona,Spain
+M-1982-39,Men,1982,1982-06-29,second group stage,Italy,Argentina,2,1,false,,Estadi de Sarrià,Barcelona,Spain
+M-1982-40,Men,1982,1982-06-29,second group stage,West Germany,England,0,0,false,,Estadio Santiago Bernabéu,Madrid,Spain
+M-1982-41,Men,1982,1982-07-01,second group stage,Austria,Northern Ireland,2,2,false,,Vicente Calderón,Madrid,Spain
+M-1982-42,Men,1982,1982-07-01,second group stage,Belgium,Soviet Union,0,1,false,,Camp Nou,Barcelona,Spain
+M-1982-43,Men,1982,1982-07-02,second group stage,Argentina,Brazil,1,3,false,,Estadi de Sarrià,Barcelona,Spain
+M-1982-44,Men,1982,1982-07-02,second group stage,West Germany,Spain,2,1,false,,Estadio Santiago Bernabéu,Madrid,Spain
+M-1982-45,Men,1982,1982-07-04,second group stage,France,Northern Ireland,4,1,false,,Vicente Calderón,Madrid,Spain
+M-1982-46,Men,1982,1982-07-04,second group stage,Soviet Union,Poland,0,0,false,,Camp Nou,Barcelona,Spain
+M-1982-47,Men,1982,1982-07-05,second group stage,Italy,Brazil,3,2,false,,Estadi de Sarrià,Barcelona,Spain
+M-1982-48,Men,1982,1982-07-05,second group stage,Spain,England,0,0,false,,Estadio Santiago Bernabéu,Madrid,Spain
+M-1982-49,Men,1982,1982-07-08,semi-finals,Poland,Italy,0,2,false,,Camp Nou,Barcelona,Spain
+M-1982-50,Men,1982,1982-07-08,semi-finals,West Germany,France,3,3,true,5-4,Estadio Ramón Sánchez Pizjuán,Seville,Spain
+M-1982-51,Men,1982,1982-07-10,third-place match,Poland,France,3,2,false,,Estadio José Rico Pérez,Alicante,Spain
+M-1982-52,Men,1982,1982-07-11,final,Italy,West Germany,3,1,false,,Estadio Santiago Bernabéu,Madrid,Spain
+M-1986-01,Men,1986,1986-05-31,group stage,Bulgaria,Italy,1,1,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-02,Men,1986,1986-06-01,group stage,Spain,Brazil,0,1,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1986-03,Men,1986,1986-06-01,group stage,Canada,France,0,1,false,,Estadio Nou Camp,León,Mexico
+M-1986-04,Men,1986,1986-06-02,group stage,Argentina,South Korea,3,1,false,,Estadio Olímpico Universitario,Mexico City,Mexico
+M-1986-05,Men,1986,1986-06-02,group stage,Soviet Union,Hungary,6,0,false,,Estadio Sergio León Chavez,Irapuato,Mexico
+M-1986-06,Men,1986,1986-06-02,group stage,Morocco,Poland,0,0,false,,Estadio Universitario,Monterrey,Mexico
+M-1986-07,Men,1986,1986-06-03,group stage,Belgium,Mexico,1,2,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-08,Men,1986,1986-06-03,group stage,Algeria,Northern Ireland,1,1,false,,Estadio Tres de Marzo,Guadalajara,Mexico
+M-1986-09,Men,1986,1986-06-03,group stage,Portugal,England,1,0,false,,Estadio Tecnológico,Monterrey,Mexico
+M-1986-10,Men,1986,1986-06-04,group stage,Paraguay,Iraq,1,0,false,,La Bombonera,Toluca,Mexico
+M-1986-11,Men,1986,1986-06-04,group stage,Uruguay,West Germany,1,1,false,,Estadio La Corregidora,Querétaro,Mexico
+M-1986-12,Men,1986,1986-06-04,group stage,Scotland,Denmark,0,1,false,,Estadio Neza 86,Nezahualcóyotl,Mexico
+M-1986-13,Men,1986,1986-06-05,group stage,Italy,Argentina,1,1,false,,Estadio Cuauhtémoc,Puebla,Mexico
+M-1986-14,Men,1986,1986-06-05,group stage,France,Soviet Union,1,1,false,,Estadio Nou Camp,León,Mexico
+M-1986-15,Men,1986,1986-06-05,group stage,South Korea,Bulgaria,1,1,false,,Estadio Olímpico Universitario,Mexico City,Mexico
+M-1986-16,Men,1986,1986-06-06,group stage,Hungary,Canada,2,0,false,,Estadio Sergio León Chavez,Irapuato,Mexico
+M-1986-17,Men,1986,1986-06-06,group stage,Brazil,Algeria,1,0,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1986-18,Men,1986,1986-06-06,group stage,England,Morocco,0,0,false,,Estadio Tecnológico,Monterrey,Mexico
+M-1986-19,Men,1986,1986-06-07,group stage,Mexico,Paraguay,1,1,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-20,Men,1986,1986-06-07,group stage,Northern Ireland,Spain,1,2,false,,Estadio Tres de Marzo,Guadalajara,Mexico
+M-1986-21,Men,1986,1986-06-07,group stage,Poland,Portugal,1,0,false,,Estadio Universitario,Monterrey,Mexico
+M-1986-22,Men,1986,1986-06-08,group stage,Iraq,Belgium,1,2,false,,La Bombonera,Toluca,Mexico
+M-1986-23,Men,1986,1986-06-08,group stage,West Germany,Scotland,2,1,false,,Estadio La Corregidora,Querétaro,Mexico
+M-1986-24,Men,1986,1986-06-08,group stage,Denmark,Uruguay,6,1,false,,Estadio Neza 86,Nezahualcóyotl,Mexico
+M-1986-25,Men,1986,1986-06-09,group stage,Hungary,France,0,3,false,,Estadio Nou Camp,León,Mexico
+M-1986-26,Men,1986,1986-06-09,group stage,Soviet Union,Canada,2,0,false,,Estadio Sergio León Chavez,Irapuato,Mexico
+M-1986-27,Men,1986,1986-06-10,group stage,Argentina,Bulgaria,2,0,false,,Estadio Olímpico Universitario,Mexico City,Mexico
+M-1986-28,Men,1986,1986-06-10,group stage,South Korea,Italy,2,3,false,,Estadio Cuauhtémoc,Puebla,Mexico
+M-1986-29,Men,1986,1986-06-11,group stage,Iraq,Mexico,0,1,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-30,Men,1986,1986-06-11,group stage,Paraguay,Belgium,2,2,false,,La Bombonera,Toluca,Mexico
+M-1986-31,Men,1986,1986-06-11,group stage,England,Poland,3,0,false,,Estadio Universitario,Monterrey,Mexico
+M-1986-32,Men,1986,1986-06-11,group stage,Portugal,Morocco,1,3,false,,Estadio Tres de Marzo,Guadalajara,Mexico
+M-1986-33,Men,1986,1986-06-12,group stage,Algeria,Spain,0,3,false,,Estadio Tecnológico,Monterrey,Mexico
+M-1986-34,Men,1986,1986-06-12,group stage,Northern Ireland,Brazil,0,3,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1986-35,Men,1986,1986-06-13,group stage,Denmark,West Germany,2,0,false,,Estadio La Corregidora,Querétaro,Mexico
+M-1986-36,Men,1986,1986-06-13,group stage,Scotland,Uruguay,0,0,false,,Estadio Neza 86,Nezahualcóyotl,Mexico
+M-1986-37,Men,1986,1986-06-15,round of 16,Mexico,Bulgaria,2,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-38,Men,1986,1986-06-15,round of 16,Soviet Union,Belgium,3,4,true,,Estadio Nou Camp,León,Mexico
+M-1986-39,Men,1986,1986-06-16,round of 16,Brazil,Poland,4,0,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1986-40,Men,1986,1986-06-16,round of 16,Argentina,Uruguay,1,0,false,,Estadio Cuauhtémoc,Puebla,Mexico
+M-1986-41,Men,1986,1986-06-17,round of 16,Italy,France,0,2,false,,Estadio Olímpico Universitario,Mexico City,Mexico
+M-1986-42,Men,1986,1986-06-17,round of 16,Morocco,West Germany,0,1,false,,Estadio Universitario,Monterrey,Mexico
+M-1986-43,Men,1986,1986-06-18,round of 16,England,Paraguay,3,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-44,Men,1986,1986-06-18,round of 16,Denmark,Spain,1,5,false,,Estadio La Corregidora,Querétaro,Mexico
+M-1986-45,Men,1986,1986-06-21,quarter-finals,Brazil,France,1,1,true,3-4,Estadio Jalisco,Guadalajara,Mexico
+M-1986-46,Men,1986,1986-06-21,quarter-finals,West Germany,Mexico,0,0,true,4-1,Estadio Universitario,Monterrey,Mexico
+M-1986-47,Men,1986,1986-06-22,quarter-finals,Argentina,England,2,1,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-48,Men,1986,1986-06-22,quarter-finals,Spain,Belgium,1,1,true,4-5,Estadio Cuauhtémoc,Puebla,Mexico
+M-1986-49,Men,1986,1986-06-25,semi-finals,France,West Germany,0,2,false,,Estadio Jalisco,Guadalajara,Mexico
+M-1986-50,Men,1986,1986-06-25,semi-finals,Argentina,Belgium,2,0,false,,Estadio Azteca,Mexico City,Mexico
+M-1986-51,Men,1986,1986-06-28,third-place match,Belgium,France,2,4,true,,Estadio Cuauhtémoc,Puebla,Mexico
+M-1986-52,Men,1986,1986-06-29,final,Argentina,West Germany,3,2,false,,Estadio Azteca,Mexico City,Mexico
+M-1990-01,Men,1990,1990-06-08,group stage,Argentina,Cameroon,0,1,false,,San Siro,Milan,Italy
+M-1990-02,Men,1990,1990-06-09,group stage,Soviet Union,Romania,0,2,false,,Stadio San Nicola,Bari,Italy
+M-1990-03,Men,1990,1990-06-09,group stage,United Arab Emirates,Colombia,0,2,false,,Stadio Renato Dall'Ara,Bologna,Italy
+M-1990-04,Men,1990,1990-06-09,group stage,Italy,Austria,1,0,false,,Stadio Olimpico,Rome,Italy
+M-1990-05,Men,1990,1990-06-10,group stage,United States,Czechoslovakia,1,5,false,,Stadio Comunale,Florence,Italy
+M-1990-06,Men,1990,1990-06-10,group stage,Brazil,Sweden,2,1,false,,Stadio delle Alpi,Turin,Italy
+M-1990-07,Men,1990,1990-06-10,group stage,West Germany,Yugoslavia,4,1,false,,San Siro,Milan,Italy
+M-1990-08,Men,1990,1990-06-11,group stage,Costa Rica,Scotland,1,0,false,,Stadio Luigi Ferraris,Genoa,Italy
+M-1990-09,Men,1990,1990-06-11,group stage,England,Republic of Ireland,1,1,false,,Stadio Sant'Elia,Cagliari,Italy
+M-1990-10,Men,1990,1990-06-12,group stage,Belgium,South Korea,2,0,false,,Stadio Marc'Antonio Bentegodi,Verona,Italy
+M-1990-11,Men,1990,1990-06-12,group stage,Netherlands,Egypt,1,1,false,,Stadio La Favorita,Palermo,Italy
+M-1990-12,Men,1990,1990-06-13,group stage,Uruguay,Spain,0,0,false,,Stadio Friuli,Udine,Italy
+M-1990-13,Men,1990,1990-06-13,group stage,Argentina,Soviet Union,2,0,false,,Stadio San Paolo,Naples,Italy
+M-1990-14,Men,1990,1990-06-14,group stage,Cameroon,Romania,2,1,false,,Stadio San Nicola,Bari,Italy
+M-1990-15,Men,1990,1990-06-14,group stage,Yugoslavia,Colombia,1,0,false,,Stadio Renato Dall'Ara,Bologna,Italy
+M-1990-16,Men,1990,1990-06-14,group stage,Italy,United States,1,0,false,,Stadio Olimpico,Rome,Italy
+M-1990-17,Men,1990,1990-06-15,group stage,Austria,Czechoslovakia,0,1,false,,Stadio Comunale,Florence,Italy
+M-1990-18,Men,1990,1990-06-15,group stage,West Germany,United Arab Emirates,5,1,false,,San Siro,Milan,Italy
+M-1990-19,Men,1990,1990-06-16,group stage,Brazil,Costa Rica,1,0,false,,Stadio delle Alpi,Turin,Italy
+M-1990-20,Men,1990,1990-06-16,group stage,Sweden,Scotland,1,2,false,,Stadio Luigi Ferraris,Genoa,Italy
+M-1990-21,Men,1990,1990-06-16,group stage,England,Netherlands,0,0,false,,Stadio Sant'Elia,Cagliari,Italy
+M-1990-22,Men,1990,1990-06-17,group stage,Republic of Ireland,Egypt,0,0,false,,Stadio La Favorita,Palermo,Italy
+M-1990-23,Men,1990,1990-06-17,group stage,Belgium,Uruguay,3,1,false,,Stadio Marc'Antonio Bentegodi,Verona,Italy
+M-1990-24,Men,1990,1990-06-17,group stage,South Korea,Spain,1,3,false,,Stadio Friuli,Udine,Italy
+M-1990-25,Men,1990,1990-06-18,group stage,Argentina,Romania,1,1,false,,Stadio San Paolo,Naples,Italy
+M-1990-26,Men,1990,1990-06-18,group stage,Cameroon,Soviet Union,0,4,false,,Stadio San Nicola,Bari,Italy
+M-1990-27,Men,1990,1990-06-19,group stage,West Germany,Colombia,1,1,false,,San Siro,Milan,Italy
+M-1990-28,Men,1990,1990-06-19,group stage,Yugoslavia,United Arab Emirates,4,1,false,,Stadio Renato Dall'Ara,Bologna,Italy
+M-1990-29,Men,1990,1990-06-19,group stage,Austria,United States,2,1,false,,Stadio Comunale,Florence,Italy
+M-1990-30,Men,1990,1990-06-19,group stage,Italy,Czechoslovakia,2,0,false,,Stadio Olimpico,Rome,Italy
+M-1990-31,Men,1990,1990-06-20,group stage,Brazil,Scotland,1,0,false,,Stadio delle Alpi,Turin,Italy
+M-1990-32,Men,1990,1990-06-20,group stage,Sweden,Costa Rica,1,2,false,,Stadio Luigi Ferraris,Genoa,Italy
+M-1990-33,Men,1990,1990-06-21,group stage,Belgium,Spain,1,2,false,,Stadio Marc'Antonio Bentegodi,Verona,Italy
+M-1990-34,Men,1990,1990-06-21,group stage,South Korea,Uruguay,0,1,false,,Stadio Friuli,Udine,Italy
+M-1990-35,Men,1990,1990-06-21,group stage,England,Egypt,1,0,false,,Stadio Sant'Elia,Cagliari,Italy
+M-1990-36,Men,1990,1990-06-21,group stage,Republic of Ireland,Netherlands,1,1,false,,Stadio La Favorita,Palermo,Italy
+M-1990-37,Men,1990,1990-06-23,round of 16,Cameroon,Colombia,2,1,true,,Stadio San Paolo,Naples,Italy
+M-1990-38,Men,1990,1990-06-23,round of 16,Czechoslovakia,Costa Rica,4,1,false,,Stadio San Nicola,Bari,Italy
+M-1990-39,Men,1990,1990-06-24,round of 16,Brazil,Argentina,0,1,false,,Stadio delle Alpi,Turin,Italy
+M-1990-40,Men,1990,1990-06-24,round of 16,West Germany,Netherlands,2,1,false,,San Siro,Milan,Italy
+M-1990-41,Men,1990,1990-06-25,round of 16,Republic of Ireland,Romania,0,0,true,5-4,Stadio Luigi Ferraris,Genoa,Italy
+M-1990-42,Men,1990,1990-06-25,round of 16,Italy,Uruguay,2,0,false,,Stadio Olimpico,Rome,Italy
+M-1990-43,Men,1990,1990-06-26,round of 16,Spain,Yugoslavia,1,2,true,,Stadio Marc'Antonio Bentegodi,Verona,Italy
+M-1990-44,Men,1990,1990-06-26,round of 16,England,Belgium,1,0,true,,Stadio Renato Dall'Ara,Bologna,Italy
+M-1990-45,Men,1990,1990-06-30,quarter-finals,Argentina,Yugoslavia,0,0,true,3-2,Stadio Comunale,Florence,Italy
+M-1990-46,Men,1990,1990-06-30,quarter-finals,Republic of Ireland,Italy,0,1,false,,Stadio Olimpico,Rome,Italy
+M-1990-47,Men,1990,1990-07-01,quarter-finals,Czechoslovakia,West Germany,0,1,false,,San Siro,Milan,Italy
+M-1990-48,Men,1990,1990-07-01,quarter-finals,Cameroon,England,2,3,true,,Stadio San Paolo,Naples,Italy
+M-1990-49,Men,1990,1990-07-03,semi-finals,Argentina,Italy,1,1,true,4-3,Stadio San Paolo,Naples,Italy
+M-1990-50,Men,1990,1990-07-04,semi-finals,West Germany,England,1,1,true,4-3,Stadio delle Alpi,Turin,Italy
+M-1990-51,Men,1990,1990-07-07,third-place match,Italy,England,2,1,false,,Stadio San Nicola,Bari,Italy
+M-1990-52,Men,1990,1990-07-08,final,West Germany,Argentina,1,0,false,,Stadio Olimpico,Rome,Italy
+M-1991-01,Women,1991,1991-11-16,group stage,China,Norway,4,0,false,,Tainhe Stadium,Guangzhou,China
+M-1991-02,Women,1991,1991-11-17,group stage,Germany,Nigeria,4,0,false,,Jiangmen Stadium,Jiangmen,China
+M-1991-03,Women,1991,1991-11-17,group stage,Denmark,New Zealand,3,0,false,,Tainhe Stadium,Guangzhou,China
+M-1991-04,Women,1991,1991-11-17,group stage,Japan,Brazil,0,1,false,,New Plaza Stadium,Foshan,China
+M-1991-05,Women,1991,1991-11-17,group stage,Sweden,United States,2,3,false,,Ying Tung Stadium,Guangzhou,China
+M-1991-06,Women,1991,1991-11-17,group stage,Chinese Taipei,Italy,0,5,false,,Jiangmen Stadium,Jiangmen,China
+M-1991-07,Women,1991,1991-11-19,group stage,Norway,New Zealand,4,0,false,,Gaungdong Provincial Stadium,Guangzhou,China
+M-1991-08,Women,1991,1991-11-19,group stage,Italy,Nigeria,1,0,false,,Zhongshan Stadium,Zhongshan,China
+M-1991-09,Women,1991,1991-11-19,group stage,China,Denmark,2,2,false,,Gaungdong Provincial Stadium,Guangzhou,China
+M-1991-10,Women,1991,1991-11-19,group stage,Brazil,United States,0,5,false,,Ying Tung Stadium,Guangzhou,China
+M-1991-11,Women,1991,1991-11-19,group stage,Japan,Sweden,0,8,false,,New Plaza Stadium,Foshan,China
+M-1991-12,Women,1991,1991-11-19,group stage,Chinese Taipei,Germany,0,3,false,,Zhongshan Stadium,Zhongshan,China
+M-1991-13,Women,1991,1991-11-21,group stage,Brazil,Sweden,0,2,false,,Ying Tung Stadium,Guangzhou,China
+M-1991-14,Women,1991,1991-11-21,group stage,Japan,United States,0,3,false,,New Plaza Stadium,Foshan,China
+M-1991-15,Women,1991,1991-11-21,group stage,China,New Zealand,4,1,false,,New Plaza Stadium,Foshan,China
+M-1991-16,Women,1991,1991-11-21,group stage,Norway,Denmark,2,1,false,,New Plaza Stadium,Foshan,China
+M-1991-17,Women,1991,1991-11-21,group stage,Chinese Taipei,Nigeria,2,0,false,,Jiangmen Stadium,Jiangmen,China
+M-1991-18,Women,1991,1991-11-21,group stage,Italy,Germany,0,2,false,,Zhongshan Stadium,Zhongshan,China
+M-1991-19,Women,1991,1991-11-24,quarter-finals,Denmark,Germany,1,2,true,,Zhongshan Stadium,Zhongshan,China
+M-1991-20,Women,1991,1991-11-24,quarter-finals,China,Sweden,0,1,false,,Tianhe Stadium,Guangzhou,China
+M-1991-21,Women,1991,1991-11-24,quarter-finals,Norway,Italy,3,2,true,,Jiangmen Stadium,Jiangmen,China
+M-1991-22,Women,1991,1991-11-24,quarter-finals,United States,Chinese Taipei,7,0,false,,New Plaza Stadium,Foshan,China
+M-1991-23,Women,1991,1991-11-27,semi-finals,Sweden,Norway,1,4,false,,Ying Tung Stadium,Guangzhou,China
+M-1991-24,Women,1991,1991-11-27,semi-finals,Germany,United States,2,5,false,,Guangdong Provincial Stadium,Guangzhou,China
+M-1991-25,Women,1991,1991-11-29,third-place match,Sweden,Germany,4,0,false,,Gaungdong Provincial Stadium,Guangzhou,China
+M-1991-26,Women,1991,1991-11-30,final,Norway,United States,1,2,false,,Tianhe Stadium,Guangzhou,China
+M-1994-01,Men,1994,1994-06-17,group stage,Germany,Bolivia,1,0,false,,Soldier Field,Chicago,United States
+M-1994-02,Men,1994,1994-06-17,group stage,Spain,South Korea,2,2,false,,Cotton Bowl,Dallas,United States
+M-1994-03,Men,1994,1994-06-18,group stage,United States,Switzerland,1,1,false,,Pontiac Silverdome,Pontiac,United States
+M-1994-04,Men,1994,1994-06-18,group stage,Italy,Republic of Ireland,0,1,false,,Giants Stadium,East Rutherford,United States
+M-1994-05,Men,1994,1994-06-18,group stage,Colombia,Romania,1,3,false,,Rose Bowl,Pasadena,United States
+M-1994-06,Men,1994,1994-06-19,group stage,Belgium,Morocco,1,0,false,,Citrus Bowl,Orlando,United States
+M-1994-07,Men,1994,1994-06-19,group stage,Norway,Mexico,1,0,false,,RFK Stadium,"Washington, D.C.",United States
+M-1994-08,Men,1994,1994-06-19,group stage,Cameroon,Sweden,2,2,false,,Rose Bowl,Pasadena,United States
+M-1994-09,Men,1994,1994-06-20,group stage,Brazil,Russia,2,0,false,,Stanford Stadium,Stanford,United States
+M-1994-10,Men,1994,1994-06-20,group stage,Netherlands,Saudi Arabia,2,1,false,,RFK Stadium,"Washington, D.C.",United States
+M-1994-11,Men,1994,1994-06-21,group stage,Argentina,Greece,4,0,false,,Foxboro Stadium,Foxborough,United States
+M-1994-12,Men,1994,1994-06-21,group stage,Germany,Spain,1,1,false,,Soldier Field,Chicago,United States
+M-1994-13,Men,1994,1994-06-21,group stage,Nigeria,Bulgaria,3,0,false,,Cotton Bowl,Dallas,United States
+M-1994-14,Men,1994,1994-06-22,group stage,Romania,Switzerland,1,4,false,,Pontiac Silverdome,Pontiac,United States
+M-1994-15,Men,1994,1994-06-22,group stage,United States,Colombia,2,1,false,,Rose Bowl,Pasadena,United States
+M-1994-16,Men,1994,1994-06-23,group stage,Italy,Norway,1,0,false,,Giants Stadium,East Rutherford,United States
+M-1994-17,Men,1994,1994-06-23,group stage,South Korea,Bolivia,0,0,false,,Foxboro Stadium,Foxborough,United States
+M-1994-18,Men,1994,1994-06-24,group stage,Mexico,Republic of Ireland,2,1,false,,Citrus Bowl,Orlando,United States
+M-1994-19,Men,1994,1994-06-24,group stage,Brazil,Cameroon,3,0,false,,Stanford Stadium,Stanford,United States
+M-1994-20,Men,1994,1994-06-24,group stage,Sweden,Russia,3,1,false,,Pontiac Silverdome,Pontiac,United States
+M-1994-21,Men,1994,1994-06-25,group stage,Belgium,Netherlands,1,0,false,,Citrus Bowl,Orlando,United States
+M-1994-22,Men,1994,1994-06-25,group stage,Saudi Arabia,Morocco,2,1,false,,Giants Stadium,East Rutherford,United States
+M-1994-23,Men,1994,1994-06-25,group stage,Argentina,Nigeria,2,1,false,,Foxboro Stadium,Foxborough,United States
+M-1994-24,Men,1994,1994-06-26,group stage,Bulgaria,Greece,4,0,false,,Soldier Field,Chicago,United States
+M-1994-25,Men,1994,1994-06-26,group stage,Switzerland,Colombia,0,2,false,,Stanford Stadium,Stanford,United States
+M-1994-26,Men,1994,1994-06-26,group stage,United States,Romania,0,1,false,,Rose Bowl,Pasadena,United States
+M-1994-27,Men,1994,1994-06-27,group stage,Bolivia,Spain,1,3,false,,Soldier Field,Chicago,United States
+M-1994-28,Men,1994,1994-06-27,group stage,Germany,South Korea,3,2,false,,Cotton Bowl,Dallas,United States
+M-1994-29,Men,1994,1994-06-28,group stage,Italy,Mexico,1,1,false,,RFK Stadium,"Washington, D.C.",United States
+M-1994-30,Men,1994,1994-06-28,group stage,Republic of Ireland,Norway,0,0,false,,Giants Stadium,East Rutherford,United States
+M-1994-31,Men,1994,1994-06-28,group stage,Russia,Cameroon,6,1,false,,Stanford Stadium,Stanford,United States
+M-1994-32,Men,1994,1994-06-28,group stage,Brazil,Sweden,1,1,false,,Pontiac Silverdome,Pontiac,United States
+M-1994-33,Men,1994,1994-06-29,group stage,Belgium,Saudi Arabia,0,1,false,,RFK Stadium,"Washington, D.C.",United States
+M-1994-34,Men,1994,1994-06-29,group stage,Morocco,Netherlands,1,2,false,,Citrus Bowl,Orlando,United States
+M-1994-35,Men,1994,1994-06-30,group stage,Argentina,Bulgaria,0,2,false,,Cotton Bowl,Dallas,United States
+M-1994-36,Men,1994,1994-06-30,group stage,Greece,Nigeria,0,2,false,,Foxboro Stadium,Foxborough,United States
+M-1994-37,Men,1994,1994-07-02,round of 16,Germany,Belgium,3,2,false,,Soldier Field,Chicago,United States
+M-1994-38,Men,1994,1994-07-02,round of 16,Spain,Switzerland,3,0,false,,RFK Stadium,"Washington, D.C.",United States
+M-1994-39,Men,1994,1994-07-03,round of 16,Saudi Arabia,Sweden,1,3,false,,Cotton Bowl,Dallas,United States
+M-1994-40,Men,1994,1994-07-03,round of 16,Romania,Argentina,3,2,false,,Rose Bowl,Pasadena,United States
+M-1994-41,Men,1994,1994-07-04,round of 16,Netherlands,Republic of Ireland,2,0,false,,Citrus Bowl,Orlando,United States
+M-1994-42,Men,1994,1994-07-04,round of 16,Brazil,United States,1,0,false,,Stanford Stadium,Stanford,United States
+M-1994-43,Men,1994,1994-07-05,round of 16,Nigeria,Italy,1,2,true,,Foxboro Stadium,Foxborough,United States
+M-1994-44,Men,1994,1994-07-05,round of 16,Mexico,Bulgaria,1,1,true,1-3,Giants Stadium,East Rutherford,United States
+M-1994-45,Men,1994,1994-07-09,quarter-finals,Italy,Spain,2,1,false,,Foxboro Stadium,Foxborough,United States
+M-1994-46,Men,1994,1994-07-09,quarter-finals,Netherlands,Brazil,2,3,false,,Cotton Bowl,Dallas,United States
+M-1994-47,Men,1994,1994-07-10,quarter-finals,Bulgaria,Germany,2,1,false,,Giants Stadium,East Rutherford,United States
+M-1994-48,Men,1994,1994-07-10,quarter-finals,Romania,Sweden,2,2,true,4-5,Stanford Stadium,Stanford,United States
+M-1994-49,Men,1994,1994-07-13,semi-finals,Bulgaria,Italy,1,2,false,,Giants Stadium,East Rutherford,United States
+M-1994-50,Men,1994,1994-07-13,semi-finals,Sweden,Brazil,0,1,false,,Rose Bowl,Pasadena,United States
+M-1994-51,Men,1994,1994-07-16,third-place match,Sweden,Bulgaria,4,0,false,,Rose Bowl,Pasadena,United States
+M-1994-52,Men,1994,1994-07-17,final,Brazil,Italy,0,0,true,3-2,Rose Bowl,Pasadena,United States
+M-1995-01,Women,1995,1995-06-05,group stage,Germany,Japan,1,0,false,,Tingvalla IP,Karlstad,Sweden
+M-1995-02,Women,1995,1995-06-05,group stage,Sweden,Brazil,0,1,false,,Olympia,Helsingborg,Sweden
+M-1995-03,Women,1995,1995-06-06,group stage,England,Canada,3,2,false,,Olympia,Helsingborg,Sweden
+M-1995-04,Women,1995,1995-06-06,group stage,Norway,Nigeria,8,0,false,,Tingvalla IP,Karlstad,Sweden
+M-1995-05,Women,1995,1995-06-06,group stage,Denmark,Australia,5,0,false,,Arosvallen,Västerås,Sweden
+M-1995-06,Women,1995,1995-06-06,group stage,United States,China,3,3,false,,Strömvallen,Gävle,Sweden
+M-1995-07,Women,1995,1995-06-07,group stage,Brazil,Japan,1,2,false,,Tingvalla IP,Karlstad,Sweden
+M-1995-08,Women,1995,1995-06-07,group stage,Sweden,Germany,3,2,false,,Olympia,Helsingborg,Sweden
+M-1995-09,Women,1995,1995-06-08,group stage,Nigeria,Canada,3,3,false,,Olympia,Helsingborg,Sweden
+M-1995-10,Women,1995,1995-06-08,group stage,Norway,England,2,0,false,,Tingvalla IP,Karlstad,Sweden
+M-1995-11,Women,1995,1995-06-08,group stage,China,Australia,4,2,false,,Arosvallen,Västerås,Sweden
+M-1995-12,Women,1995,1995-06-08,group stage,United States,Denmark,2,0,false,,Strömvallen,Gävle,Sweden
+M-1995-13,Women,1995,1995-06-09,group stage,Brazil,Germany,1,6,false,,Tingvalla IP,Karlstad,Sweden
+M-1995-14,Women,1995,1995-06-09,group stage,Sweden,Japan,2,0,false,,Arosvallen,Västerås,Sweden
+M-1995-15,Women,1995,1995-06-10,group stage,Nigeria,England,2,3,false,,Tingvalla IP,Karlstad,Sweden
+M-1995-16,Women,1995,1995-06-10,group stage,Norway,Canada,7,0,false,,Strömvallen,Gävle,Sweden
+M-1995-17,Women,1995,1995-06-10,group stage,China,Denmark,3,1,false,,Arosvallen,Västerås,Sweden
+M-1995-18,Women,1995,1995-06-10,group stage,United States,Australia,4,1,false,,Olympia,Helsingborg,Sweden
+M-1995-19,Women,1995,1995-06-13,quarter-finals,Japan,United States,0,4,false,,Strömvallen,Gävle,Sweden
+M-1995-20,Women,1995,1995-06-13,quarter-finals,Norway,Denmark,3,1,false,,Tingvalla IP,Karlstad,Sweden
+M-1995-21,Women,1995,1995-06-13,quarter-finals,Germany,England,3,0,false,,Arosvallen,Västerås,Sweden
+M-1995-22,Women,1995,1995-06-13,quarter-finals,Sweden,China,1,1,true,3-4,Olympia,Helsingborg,Sweden
+M-1995-23,Women,1995,1995-06-15,semi-finals,United States,Norway,0,1,false,,Arosvallen,Västerås,Sweden
+M-1995-24,Women,1995,1995-06-15,semi-finals,Germany,China,1,0,false,,Olympia,Helsingborg,Sweden
+M-1995-25,Women,1995,1995-06-17,third-place match,China,United States,0,2,false,,Strömvallen,Gävle,Sweden
+M-1995-26,Women,1995,1995-06-18,final,Germany,Norway,0,2,false,,Råsunda Stadium,Solna,Sweden
+M-1998-01,Men,1998,1998-06-10,group stage,Brazil,Scotland,2,1,false,,Stade de France,Saint-Denis,France
+M-1998-02,Men,1998,1998-06-10,group stage,Morocco,Norway,2,2,false,,Stade de la Mosson,Montpellier,France
+M-1998-03,Men,1998,1998-06-11,group stage,Italy,Chile,2,2,false,,Stade du Parc Lescure,Bordeaux,France
+M-1998-04,Men,1998,1998-06-11,group stage,Cameroon,Austria,1,1,false,,Stade de Toulouse,Toulouse,France
+M-1998-05,Men,1998,1998-06-12,group stage,Paraguay,Bulgaria,0,0,false,,Stade de la Mosson,Montpellier,France
+M-1998-06,Men,1998,1998-06-12,group stage,Saudi Arabia,Denmark,0,1,false,,Stade Félix-Bollaert,Lens,France
+M-1998-07,Men,1998,1998-06-12,group stage,France,South Africa,3,0,false,,Stade Vélodrome,Marseille,France
+M-1998-08,Men,1998,1998-06-13,group stage,Spain,Nigeria,2,3,false,,Stade de la Beaujoire,Nantes,France
+M-1998-09,Men,1998,1998-06-13,group stage,South Korea,Mexico,1,3,false,,Stade de Gerland,Lyon,France
+M-1998-10,Men,1998,1998-06-13,group stage,Netherlands,Belgium,0,0,false,,Stade de France,Saint-Denis,France
+M-1998-11,Men,1998,1998-06-14,group stage,Argentina,Japan,1,0,false,,Stade de Toulouse,Toulouse,France
+M-1998-12,Men,1998,1998-06-14,group stage,Yugoslavia,Iran,1,0,false,,Stade Geoffroy-Guichard,Saint-Étienne,France
+M-1998-13,Men,1998,1998-06-14,group stage,Jamaica,Croatia,1,3,false,,Stade Félix-Bollaert,Lens,France
+M-1998-14,Men,1998,1998-06-15,group stage,England,Tunisia,2,0,false,,Stade Vélodrome,Marseille,France
+M-1998-15,Men,1998,1998-06-15,group stage,Romania,Colombia,1,0,false,,Stade de Gerland,Lyon,France
+M-1998-16,Men,1998,1998-06-15,group stage,Germany,United States,2,0,false,,Parc des Princes,Paris,France
+M-1998-17,Men,1998,1998-06-16,group stage,Scotland,Norway,1,1,false,,Stade du Parc Lescure,Bordeaux,France
+M-1998-18,Men,1998,1998-06-16,group stage,Brazil,Morocco,3,0,false,,Stade de la Beaujoire,Nantes,France
+M-1998-19,Men,1998,1998-06-17,group stage,Chile,Austria,1,1,false,,Stade Geoffroy-Guichard,Saint-Étienne,France
+M-1998-20,Men,1998,1998-06-17,group stage,Italy,Cameroon,3,0,false,,Stade de la Mosson,Montpellier,France
+M-1998-21,Men,1998,1998-06-18,group stage,South Africa,Denmark,1,1,false,,Stade de Toulouse,Toulouse,France
+M-1998-22,Men,1998,1998-06-18,group stage,France,Saudi Arabia,4,0,false,,Stade de France,Saint-Denis,France
+M-1998-23,Men,1998,1998-06-19,group stage,Nigeria,Bulgaria,1,0,false,,Parc des Princes,Paris,France
+M-1998-24,Men,1998,1998-06-19,group stage,Spain,Paraguay,0,0,false,,Stade Geoffroy-Guichard,Saint-Étienne,France
+M-1998-25,Men,1998,1998-06-20,group stage,Japan,Croatia,0,1,false,,Stade de la Beaujoire,Nantes,France
+M-1998-26,Men,1998,1998-06-20,group stage,Belgium,Mexico,2,2,false,,Stade du Parc Lescure,Bordeaux,France
+M-1998-27,Men,1998,1998-06-20,group stage,Netherlands,South Korea,5,0,false,,Stade Vélodrome,Marseille,France
+M-1998-28,Men,1998,1998-06-21,group stage,Germany,Yugoslavia,2,2,false,,Stade Félix-Bollaert,Lens,France
+M-1998-29,Men,1998,1998-06-21,group stage,Argentina,Jamaica,5,0,false,,Parc des Princes,Paris,France
+M-1998-30,Men,1998,1998-06-21,group stage,United States,Iran,1,2,false,,Stade de Gerland,Lyon,France
+M-1998-31,Men,1998,1998-06-22,group stage,Colombia,Tunisia,1,0,false,,Stade de la Mosson,Montpellier,France
+M-1998-32,Men,1998,1998-06-22,group stage,Romania,England,2,1,false,,Stade de Toulouse,Toulouse,France
+M-1998-33,Men,1998,1998-06-23,group stage,Chile,Cameroon,1,1,false,,Stade de la Beaujoire,Nantes,France
+M-1998-34,Men,1998,1998-06-23,group stage,Italy,Austria,2,1,false,,Stade de France,Saint-Denis,France
+M-1998-35,Men,1998,1998-06-23,group stage,Brazil,Norway,1,2,false,,Stade Vélodrome,Marseille,France
+M-1998-36,Men,1998,1998-06-23,group stage,Scotland,Morocco,0,3,false,,Stade Geoffroy-Guichard,Saint-Étienne,France
+M-1998-37,Men,1998,1998-06-24,group stage,France,Denmark,2,1,false,,Stade de Gerland,Lyon,France
+M-1998-38,Men,1998,1998-06-24,group stage,South Africa,Saudi Arabia,2,2,false,,Stade du Parc Lescure,Bordeaux,France
+M-1998-39,Men,1998,1998-06-24,group stage,Nigeria,Paraguay,1,3,false,,Stade de Toulouse,Toulouse,France
+M-1998-40,Men,1998,1998-06-24,group stage,Spain,Bulgaria,6,1,false,,Stade Félix-Bollaert,Lens,France
+M-1998-41,Men,1998,1998-06-25,group stage,Belgium,South Korea,1,1,false,,Parc des Princes,Paris,France
+M-1998-42,Men,1998,1998-06-25,group stage,Netherlands,Mexico,2,2,false,,Stade Geoffroy-Guichard,Saint-Étienne,France
+M-1998-43,Men,1998,1998-06-25,group stage,Germany,Iran,2,0,false,,Stade de la Mosson,Montpellier,France
+M-1998-44,Men,1998,1998-06-25,group stage,United States,Yugoslavia,0,1,false,,Stade de la Beaujoire,Nantes,France
+M-1998-45,Men,1998,1998-06-26,group stage,Argentina,Croatia,1,0,false,,Stade du Parc Lescure,Bordeaux,France
+M-1998-46,Men,1998,1998-06-26,group stage,Japan,Jamaica,1,2,false,,Stade de Gerland,Lyon,France
+M-1998-47,Men,1998,1998-06-26,group stage,Colombia,England,0,2,false,,Stade Félix-Bollaert,Lens,France
+M-1998-48,Men,1998,1998-06-26,group stage,Romania,Tunisia,1,1,false,,Stade de France,Saint-Denis,France
+M-1998-49,Men,1998,1998-06-27,round of 16,Italy,Norway,1,0,false,,Stade Vélodrome,Marseille,France
+M-1998-50,Men,1998,1998-06-27,round of 16,Brazil,Chile,4,1,false,,Parc des Princes,Paris,France
+M-1998-51,Men,1998,1998-06-28,round of 16,France,Paraguay,1,0,true,,Stade Félix-Bollaert,Lens,France
+M-1998-52,Men,1998,1998-06-28,round of 16,Nigeria,Denmark,1,4,false,,Stade de France,Saint-Denis,France
+M-1998-53,Men,1998,1998-06-29,round of 16,Germany,Mexico,2,1,false,,Stade de la Mosson,Montpellier,France
+M-1998-54,Men,1998,1998-06-29,round of 16,Netherlands,Yugoslavia,2,1,false,,Stade de Toulouse,Toulouse,France
+M-1998-55,Men,1998,1998-06-30,round of 16,Romania,Croatia,0,1,false,,Stade du Parc Lescure,Bordeaux,France
+M-1998-56,Men,1998,1998-06-30,round of 16,Argentina,England,2,2,true,4-3,Stade Geoffroy-Guichard,Saint-Étienne,France
+M-1998-57,Men,1998,1998-07-03,quarter-finals,Italy,France,0,0,true,3-4,Stade de France,Saint-Denis,France
+M-1998-58,Men,1998,1998-07-03,quarter-finals,Brazil,Denmark,3,2,false,,Stade de la Beaujoire,Nantes,France
+M-1998-59,Men,1998,1998-07-04,quarter-finals,Netherlands,Argentina,2,1,false,,Stade Vélodrome,Marseille,France
+M-1998-60,Men,1998,1998-07-04,quarter-finals,Germany,Croatia,0,3,false,,Stade de Gerland,Lyon,France
+M-1998-61,Men,1998,1998-07-07,semi-finals,Brazil,Netherlands,1,1,true,4-2,Stade Vélodrome,Marseille,France
+M-1998-62,Men,1998,1998-07-08,semi-finals,France,Croatia,2,1,false,,Stade de France,Saint-Denis,France
+M-1998-63,Men,1998,1998-07-11,third-place match,Netherlands,Croatia,1,2,false,,Parc des Princes,Paris,France
+M-1998-64,Men,1998,1998-07-12,final,Brazil,France,0,3,false,,Stade de France,Saint-Denis,France
+M-1999-01,Women,1999,1999-06-19,group stage,United States,Denmark,3,0,false,,Giants Stadium,New York City,United States
+M-1999-02,Women,1999,1999-06-19,group stage,China,Sweden,2,1,false,,Spartan Stadium,San Jose,United States
+M-1999-03,Women,1999,1999-06-19,group stage,Brazil,Mexico,7,1,false,,Giants Stadium,New York City,United States
+M-1999-04,Women,1999,1999-06-19,group stage,Japan,Canada,1,1,false,,Spartan Stadium,San Jose,United States
+M-1999-05,Women,1999,1999-06-20,group stage,Germany,Italy,1,1,false,,Rose Bowl,Los Angeles,United States
+M-1999-06,Women,1999,1999-06-20,group stage,Norway,Russia,2,1,false,,Foxboro Stadium,Boston,United States
+M-1999-07,Women,1999,1999-06-20,group stage,North Korea,Nigeria,1,2,false,,Rose Bowl,Los Angeles,United States
+M-1999-08,Women,1999,1999-06-20,group stage,Australia,Ghana,1,1,false,,Foxboro Stadium,Boston,United States
+M-1999-09,Women,1999,1999-06-23,group stage,Japan,Russia,0,5,false,,Civic Stadium,Portland,United States
+M-1999-10,Women,1999,1999-06-23,group stage,Norway,Canada,7,1,false,,Jack Kent Cooke Stadium,"Washington, D.C.",United States
+M-1999-11,Women,1999,1999-06-23,group stage,Australia,Sweden,1,3,false,,Jack Kent Cooke Stadium,"Washington, D.C.",United States
+M-1999-12,Women,1999,1999-06-23,group stage,China,Ghana,7,0,false,,Civic Stadium,Portland,United States
+M-1999-13,Women,1999,1999-06-24,group stage,Brazil,Italy,2,0,false,,Soldier Field,Chicago,United States
+M-1999-14,Women,1999,1999-06-24,group stage,North Korea,Denmark,3,1,false,,Civic Stadium,Portland,United States
+M-1999-15,Women,1999,1999-06-24,group stage,United States,Nigeria,7,1,false,,Soldier Field,Chicago,United States
+M-1999-16,Women,1999,1999-06-24,group stage,Germany,Mexico,6,0,false,,Civic Stadium,Portland,United States
+M-1999-17,Women,1999,1999-06-26,group stage,Canada,Russia,1,4,false,,Giants Stadium,New York City,United States
+M-1999-18,Women,1999,1999-06-26,group stage,China,Australia,3,1,false,,Giants Stadium,New York City,United States
+M-1999-19,Women,1999,1999-06-26,group stage,Ghana,Sweden,0,2,false,,Soldier Field,Chicago,United States
+M-1999-20,Women,1999,1999-06-26,group stage,Norway,Japan,4,0,false,,Soldier Field,Chicago,United States
+M-1999-21,Women,1999,1999-06-27,group stage,Germany,Brazil,3,3,false,,Jack Kent Cooke Stadium,"Washington, D.C.",United States
+M-1999-22,Women,1999,1999-06-27,group stage,Nigeria,Denmark,2,0,false,,Jack Kent Cooke Stadium,"Washington, D.C.",United States
+M-1999-23,Women,1999,1999-06-27,group stage,Mexico,Italy,0,2,false,,Foxboro Stadium,Boston,United States
+M-1999-24,Women,1999,1999-06-27,group stage,United States,North Korea,3,0,false,,Foxboro Stadium,Boston,United States
+M-1999-25,Women,1999,1999-06-30,quarter-finals,China,Russia,2,0,false,,Spartan Stadium,San Jose,United States
+M-1999-26,Women,1999,1999-06-30,quarter-finals,Norway,Sweden,3,1,false,,Spartan Stadium,San Jose,United States
+M-1999-27,Women,1999,1999-07-01,quarter-finals,United States,Germany,3,2,false,,Jack Kent Cooke Stadium,"Washington, D.C.",United States
+M-1999-28,Women,1999,1999-07-01,quarter-finals,Brazil,Nigeria,4,3,true,,Jack Kent Cooke Stadium,"Washington, D.C.",United States
+M-1999-29,Women,1999,1999-07-04,semi-finals,United States,Brazil,2,0,false,,Stanford Stadium,San Fransisco,United States
+M-1999-30,Women,1999,1999-07-04,semi-finals,Norway,China,0,5,false,,Foxboro Stadium,Boston,United States
+M-1999-31,Women,1999,1999-07-10,third-place match,Brazil,Norway,0,0,false,5-4,Rose Bowl,Los Angeles,United States
+M-1999-32,Women,1999,1999-07-10,final,United States,China,0,0,true,5-4,Rose Bowl,Los Angeles,United States
+M-2002-01,Men,2002,2002-05-31,group stage,France,Senegal,0,1,false,,Seoul World Cup Stadium,Seoul,South Korea
+M-2002-02,Men,2002,2002-06-01,group stage,Republic of Ireland,Cameroon,1,1,false,,Niigata Stadium,Niigata,Japan
+M-2002-03,Men,2002,2002-06-01,group stage,Uruguay,Denmark,1,2,false,,Ulsan Munsu Football Stadium,Ulsan,South Korea
+M-2002-04,Men,2002,2002-06-01,group stage,Germany,Saudi Arabia,8,0,false,,Sapporo Dome,Sapporo,Japan
+M-2002-05,Men,2002,2002-06-02,group stage,Argentina,Nigeria,1,0,false,,Kashima Stadium,Ibaraki,Japan
+M-2002-06,Men,2002,2002-06-02,group stage,Paraguay,South Africa,2,2,false,,Busan Asiad Stadium,Busan,South Korea
+M-2002-07,Men,2002,2002-06-02,group stage,England,Sweden,1,1,false,,Saitama Stadium,Saitama,Japan
+M-2002-08,Men,2002,2002-06-02,group stage,Spain,Slovenia,3,1,false,,Gwangju World Cup Stadium,Gwangju,South Korea
+M-2002-09,Men,2002,2002-06-03,group stage,Croatia,Mexico,0,1,false,,Niigata Stadium,Niigata,Japan
+M-2002-10,Men,2002,2002-06-03,group stage,Brazil,Turkey,2,1,false,,Ulsan Munsu Football Stadium,Ulsan,South Korea
+M-2002-11,Men,2002,2002-06-03,group stage,Italy,Ecuador,2,0,false,,Sapporo Dome,Sapporo,Japan
+M-2002-12,Men,2002,2002-06-04,group stage,China,Costa Rica,0,2,false,,Gwangju World Cup Stadium,Gwangju,South Korea
+M-2002-13,Men,2002,2002-06-04,group stage,Japan,Belgium,2,2,false,,Saitama Stadium,Saitama,Japan
+M-2002-14,Men,2002,2002-06-04,group stage,South Korea,Poland,2,0,false,,Busan Asiad Stadium,Busan,South Korea
+M-2002-15,Men,2002,2002-06-05,group stage,Russia,Tunisia,2,0,false,,Kobe Wing Stadium,Kobe,Japan
+M-2002-16,Men,2002,2002-06-05,group stage,United States,Portugal,3,2,false,,Suwon World Cup Stadium,Suwon,South Korea
+M-2002-17,Men,2002,2002-06-05,group stage,Germany,Republic of Ireland,1,1,false,,Kashima Stadium,Ibaraki,Japan
+M-2002-18,Men,2002,2002-06-06,group stage,Denmark,Senegal,1,1,false,,Daegu World Cup Stadium,Daegu,South Korea
+M-2002-19,Men,2002,2002-06-06,group stage,Cameroon,Saudi Arabia,1,0,false,,Saitama Stadium,Saitama,Japan
+M-2002-20,Men,2002,2002-06-06,group stage,France,Uruguay,0,0,false,,Busan Asiad Stadium,Busan,South Korea
+M-2002-21,Men,2002,2002-06-07,group stage,Sweden,Nigeria,2,1,false,,Kobe Wing Stadium,Kobe,Japan
+M-2002-22,Men,2002,2002-06-07,group stage,Spain,Paraguay,3,1,false,,Jeonju World Cup Stadium,Jeonju,South Korea
+M-2002-23,Men,2002,2002-06-07,group stage,Argentina,England,0,1,false,,Sapporo Dome,Sapporo,Japan
+M-2002-24,Men,2002,2002-06-08,group stage,South Africa,Slovenia,1,0,false,,Daegu World Cup Stadium,Daegu,South Korea
+M-2002-25,Men,2002,2002-06-08,group stage,Italy,Croatia,1,2,false,,Kashima Stadium,Ibaraki,Japan
+M-2002-26,Men,2002,2002-06-08,group stage,Brazil,China,4,0,false,,Jeju World Cup Stadium,Seogwipo,South Korea
+M-2002-27,Men,2002,2002-06-09,group stage,Mexico,Ecuador,2,1,false,,Miyagi Stadium,Miyagi,Japan
+M-2002-28,Men,2002,2002-06-09,group stage,Costa Rica,Turkey,1,1,false,,Incheon Munhak Stadium,Incheon,South Korea
+M-2002-29,Men,2002,2002-06-09,group stage,Japan,Russia,1,0,false,,International Stadium Yokohama,Yokohama,Japan
+M-2002-30,Men,2002,2002-06-10,group stage,South Korea,United States,1,1,false,,Daegu World Cup Stadium,Daegu,South Korea
+M-2002-31,Men,2002,2002-06-10,group stage,Tunisia,Belgium,1,1,false,,Ōita Stadium,Ōita,Japan
+M-2002-32,Men,2002,2002-06-10,group stage,Portugal,Poland,4,0,false,,Jeonju World Cup Stadium,Jeonju,South Korea
+M-2002-33,Men,2002,2002-06-11,group stage,Denmark,France,2,0,false,,Incheon Munhak Stadium,Incheon,South Korea
+M-2002-34,Men,2002,2002-06-11,group stage,Senegal,Uruguay,3,3,false,,Suwon World Cup Stadium,Suwon,South Korea
+M-2002-35,Men,2002,2002-06-11,group stage,Cameroon,Germany,0,2,false,,Shizuoka Stadium ECOPA,Shizuoka,Japan
+M-2002-36,Men,2002,2002-06-11,group stage,Saudi Arabia,Republic of Ireland,0,3,false,,International Stadium Yokohama,Yokohama,Japan
+M-2002-37,Men,2002,2002-06-12,group stage,Nigeria,England,0,0,false,,Nagai Stadium,Osaka,Japan
+M-2002-38,Men,2002,2002-06-12,group stage,Sweden,Argentina,1,1,false,,Miyagi Stadium,Miyagi,Japan
+M-2002-39,Men,2002,2002-06-12,group stage,Slovenia,Paraguay,1,3,false,,Jeju World Cup Stadium,Seogwipo,South Korea
+M-2002-40,Men,2002,2002-06-12,group stage,South Africa,Spain,2,3,false,,Daejeon World Cup Stadium,Daejeon,South Korea
+M-2002-41,Men,2002,2002-06-13,group stage,Costa Rica,Brazil,2,5,false,,Suwon World Cup Stadium,Suwon,South Korea
+M-2002-42,Men,2002,2002-06-13,group stage,Turkey,China,3,0,false,,Seoul World Cup Stadium,Seoul,South Korea
+M-2002-43,Men,2002,2002-06-13,group stage,Ecuador,Croatia,1,0,false,,International Stadium Yokohama,Yokohama,Japan
+M-2002-44,Men,2002,2002-06-13,group stage,Mexico,Italy,1,1,false,,Ōita Stadium,Ōita,Japan
+M-2002-45,Men,2002,2002-06-14,group stage,Belgium,Russia,3,2,false,,Shizuoka Stadium ECOPA,Shizuoka,Japan
+M-2002-46,Men,2002,2002-06-14,group stage,Tunisia,Japan,0,2,false,,Nagai Stadium,Osaka,Japan
+M-2002-47,Men,2002,2002-06-14,group stage,Poland,United States,3,1,false,,Daejeon World Cup Stadium,Daejeon,South Korea
+M-2002-48,Men,2002,2002-06-14,group stage,Portugal,South Korea,0,1,false,,Incheon Munhak Stadium,Incheon,South Korea
+M-2002-49,Men,2002,2002-06-15,round of 16,Germany,Paraguay,1,0,false,,Jeju World Cup Stadium,Seogwipo,South Korea
+M-2002-50,Men,2002,2002-06-15,round of 16,Denmark,England,0,3,false,,Niigata Stadium,Niigata,Japan
+M-2002-51,Men,2002,2002-06-16,round of 16,Sweden,Senegal,1,2,true,,Ōita Stadium,Ōita,Japan
+M-2002-52,Men,2002,2002-06-16,round of 16,Spain,Republic of Ireland,1,1,true,3-2,Suwon World Cup Stadium,Suwon,South Korea
+M-2002-53,Men,2002,2002-06-17,round of 16,Mexico,United States,0,2,false,,Jeonju World Cup Stadium,Jeonju,South Korea
+M-2002-54,Men,2002,2002-06-17,round of 16,Brazil,Belgium,2,0,false,,Kobe Wing Stadium,Kobe,Japan
+M-2002-55,Men,2002,2002-06-18,round of 16,Japan,Turkey,0,1,false,,Miyagi Stadium,Miyagi,Japan
+M-2002-56,Men,2002,2002-06-18,round of 16,South Korea,Italy,2,1,true,,Daejeon World Cup Stadium,Daejeon,South Korea
+M-2002-57,Men,2002,2002-06-21,quarter-finals,England,Brazil,1,2,false,,Shizuoka Stadium ECOPA,Shizuoka,Japan
+M-2002-58,Men,2002,2002-06-21,quarter-finals,Germany,United States,1,0,false,,Ulsan Munsu Football Stadium,Ulsan,South Korea
+M-2002-59,Men,2002,2002-06-22,quarter-finals,Spain,South Korea,0,0,true,3-5,Gwangju World Cup Stadium,Gwangju,South Korea
+M-2002-60,Men,2002,2002-06-22,quarter-finals,Senegal,Turkey,0,1,true,,Nagai Stadium,Osaka,Japan
+M-2002-61,Men,2002,2002-06-25,semi-finals,Germany,South Korea,1,0,false,,Seoul World Cup Stadium,Seoul,South Korea
+M-2002-62,Men,2002,2002-06-26,semi-finals,Brazil,Turkey,1,0,false,,Saitama Stadium,Saitama,Japan
+M-2002-63,Men,2002,2002-06-29,third-place match,South Korea,Turkey,2,3,false,,Daegu World Cup Stadium,Daegu,South Korea
+M-2002-64,Men,2002,2002-06-30,final,Germany,Brazil,0,2,false,,International Stadium Yokohama,Yokohama,Japan
+M-2003-01,Women,2003,2003-09-20,group stage,Norway,France,2,0,false,,Lincoln Financial Field,Philadelphia,United States
+M-2003-02,Women,2003,2003-09-20,group stage,Nigeria,North Korea,0,3,false,,Lincoln Financial Field,Philadelphia,United States
+M-2003-03,Women,2003,2003-09-20,group stage,Germany,Canada,4,1,false,,Columbus Crew Stadium,Columbus,United States
+M-2003-04,Women,2003,2003-09-20,group stage,Japan,Argentina,6,0,false,,Columbus Crew Stadium,Columbus,United States
+M-2003-05,Women,2003,2003-09-21,group stage,United States,Sweden,3,1,false,,RFK Stadium,"Washington, D.C.",United States
+M-2003-06,Women,2003,2003-09-21,group stage,Brazil,South Korea,3,0,false,,RFK Stadium,"Washington, D.C.",United States
+M-2003-07,Women,2003,2003-09-21,group stage,Australia,Russia,1,2,false,,Home Depot Center,Carson,United States
+M-2003-08,Women,2003,2003-09-21,group stage,China,Ghana,1,0,false,,Home Depot Center,Carson,United States
+M-2003-09,Women,2003,2003-09-24,group stage,Norway,Brazil,1,4,false,,RFK Stadium,"Washington, D.C.",United States
+M-2003-10,Women,2003,2003-09-24,group stage,Germany,Japan,3,0,false,,Columbus Crew Stadium,Columbus,United States
+M-2003-11,Women,2003,2003-09-24,group stage,France,South Korea,1,0,false,,RFK Stadium,"Washington, D.C.",United States
+M-2003-12,Women,2003,2003-09-24,group stage,Canada,Argentina,3,0,false,,Columbus Crew Stadium,Columbus,United States
+M-2003-13,Women,2003,2003-09-25,group stage,Ghana,Russia,0,3,false,,Home Depot Center,Carson,United States
+M-2003-14,Women,2003,2003-09-25,group stage,Sweden,North Korea,1,0,false,,Lincoln Financial Field,Philadelphia,United States
+M-2003-15,Women,2003,2003-09-25,group stage,China,Australia,1,1,false,,Home Depot Center,Carson,United States
+M-2003-16,Women,2003,2003-09-25,group stage,United States,Nigeria,5,0,false,,Lincoln Financial Field,Philadelphia,United States
+M-2003-17,Women,2003,2003-09-27,group stage,France,Brazil,1,1,false,,RFK Stadium,"Washington, D.C.",United States
+M-2003-18,Women,2003,2003-09-27,group stage,South Korea,Norway,1,7,false,,Gillette Stadium,Foxborough,United States
+M-2003-19,Women,2003,2003-09-27,group stage,Argentina,Germany,1,6,false,,RFK Stadium,"Washington, D.C.",United States
+M-2003-20,Women,2003,2003-09-27,group stage,Canada,Japan,3,1,false,,Gillette Stadium,Foxborough,United States
+M-2003-21,Women,2003,2003-09-28,group stage,Sweden,Nigeria,3,0,false,,Columbus Crew Stadium,Columbus,United States
+M-2003-22,Women,2003,2003-09-28,group stage,North Korea,United States,0,3,false,,Columbus Crew Stadium,Columbus,United States
+M-2003-23,Women,2003,2003-09-28,group stage,Ghana,Australia,2,1,false,,PGE Park,Portland,United States
+M-2003-24,Women,2003,2003-09-28,group stage,China,Russia,1,0,false,,PGE Park,Portland,United States
+M-2003-25,Women,2003,2003-10-01,quarter-finals,Brazil,Sweden,1,2,false,,Gillette Stadium,Foxborough,United States
+M-2003-26,Women,2003,2003-10-01,quarter-finals,United States,Norway,1,0,false,,Gillette Stadium,Foxborough,United States
+M-2003-27,Women,2003,2003-10-02,quarter-finals,Germany,Russia,7,1,false,,PGE Park,Portland,United States
+M-2003-28,Women,2003,2003-10-02,quarter-finals,China,Canada,0,1,false,,PGE Park,Portland,United States
+M-2003-29,Women,2003,2003-10-05,semi-finals,United States,Germany,0,3,false,,PGE Park,Portland,United States
+M-2003-30,Women,2003,2003-10-05,semi-finals,Sweden,Canada,2,1,false,,PGE Park,Portland,United States
+M-2003-31,Women,2003,2003-10-11,third-place match,United States,Canada,3,1,false,,Home Depot Center,Carson,United States
+M-2003-32,Women,2003,2003-10-12,final,Germany,Sweden,2,1,true,,Home Depot Center,Carson,United States
+M-2006-01,Men,2006,2006-06-09,group stage,Germany,Costa Rica,4,2,false,,Allianz Arena,Munich,Germany
+M-2006-02,Men,2006,2006-06-09,group stage,Poland,Ecuador,0,2,false,,Arena AufShalke,Gelsenkirchen,Germany
+M-2006-03,Men,2006,2006-06-10,group stage,England,Paraguay,1,0,false,,Waldstadion,Frankfurt,Germany
+M-2006-04,Men,2006,2006-06-10,group stage,Trinidad and Tobago,Sweden,0,0,false,,Westfalenstadion,Dortmund,Germany
+M-2006-05,Men,2006,2006-06-10,group stage,Argentina,Ivory Coast,2,1,false,,Volksparkstadion,Hamburg,Germany
+M-2006-06,Men,2006,2006-06-11,group stage,Serbia and Montenegro,Netherlands,0,1,false,,Zentralstadion,Leipzig,Germany
+M-2006-07,Men,2006,2006-06-11,group stage,Mexico,Iran,3,1,false,,Frankenstadion,Nuremberg,Germany
+M-2006-08,Men,2006,2006-06-11,group stage,Angola,Portugal,0,1,false,,RheinEnergieStadion,Cologne,Germany
+M-2006-09,Men,2006,2006-06-12,group stage,Australia,Japan,3,1,false,,Fritz-Walter-Stadion,Kaiserslautern,Germany
+M-2006-10,Men,2006,2006-06-12,group stage,United States,Czech Republic,0,3,false,,Arena AufShalke,Gelsenkirchen,Germany
+M-2006-11,Men,2006,2006-06-12,group stage,Italy,Ghana,2,0,false,,Niedersachsenstadion,Hanover,Germany
+M-2006-12,Men,2006,2006-06-13,group stage,South Korea,Togo,2,1,false,,Waldstadion,Frankfurt,Germany
+M-2006-13,Men,2006,2006-06-13,group stage,France,Switzerland,0,0,false,,Neckarstadion,Stuttgart,Germany
+M-2006-14,Men,2006,2006-06-13,group stage,Brazil,Croatia,1,0,false,,Olympiastadion,Berlin,Germany
+M-2006-15,Men,2006,2006-06-14,group stage,Spain,Ukraine,4,0,false,,Zentralstadion,Leipzig,Germany
+M-2006-16,Men,2006,2006-06-14,group stage,Tunisia,Saudi Arabia,2,2,false,,Allianz Arena,Munich,Germany
+M-2006-17,Men,2006,2006-06-14,group stage,Germany,Poland,1,0,false,,Westfalenstadion,Dortmund,Germany
+M-2006-18,Men,2006,2006-06-15,group stage,Ecuador,Costa Rica,3,0,false,,Volksparkstadion,Hamburg,Germany
+M-2006-19,Men,2006,2006-06-15,group stage,England,Trinidad and Tobago,2,0,false,,Frankenstadion,Nuremberg,Germany
+M-2006-20,Men,2006,2006-06-15,group stage,Sweden,Paraguay,1,0,false,,Olympiastadion,Berlin,Germany
+M-2006-21,Men,2006,2006-06-16,group stage,Argentina,Serbia and Montenegro,6,0,false,,Arena AufShalke,Gelsenkirchen,Germany
+M-2006-22,Men,2006,2006-06-16,group stage,Netherlands,Ivory Coast,2,1,false,,Neckarstadion,Stuttgart,Germany
+M-2006-23,Men,2006,2006-06-16,group stage,Mexico,Angola,0,0,false,,Niedersachsenstadion,Hanover,Germany
+M-2006-24,Men,2006,2006-06-17,group stage,Portugal,Iran,2,0,false,,Waldstadion,Frankfurt,Germany
+M-2006-25,Men,2006,2006-06-17,group stage,Czech Republic,Ghana,0,2,false,,RheinEnergieStadion,Cologne,Germany
+M-2006-26,Men,2006,2006-06-17,group stage,Italy,United States,1,1,false,,Fritz-Walter-Stadion,Kaiserslautern,Germany
+M-2006-27,Men,2006,2006-06-18,group stage,Japan,Croatia,0,0,false,,Frankenstadion,Nuremberg,Germany
+M-2006-28,Men,2006,2006-06-18,group stage,Brazil,Australia,2,0,false,,Allianz Arena,Munich,Germany
+M-2006-29,Men,2006,2006-06-18,group stage,France,South Korea,1,1,false,,Zentralstadion,Leipzig,Germany
+M-2006-30,Men,2006,2006-06-19,group stage,Togo,Switzerland,0,2,false,,Westfalenstadion,Dortmund,Germany
+M-2006-31,Men,2006,2006-06-19,group stage,Saudi Arabia,Ukraine,0,4,false,,Volksparkstadion,Hamburg,Germany
+M-2006-32,Men,2006,2006-06-19,group stage,Spain,Tunisia,3,1,false,,Neckarstadion,Stuttgart,Germany
+M-2006-33,Men,2006,2006-06-20,group stage,Costa Rica,Poland,1,2,false,,Niedersachsenstadion,Hanover,Germany
+M-2006-34,Men,2006,2006-06-20,group stage,Ecuador,Germany,0,3,false,,Olympiastadion,Berlin,Germany
+M-2006-35,Men,2006,2006-06-20,group stage,Paraguay,Trinidad and Tobago,2,0,false,,Fritz-Walter-Stadion,Kaiserslautern,Germany
+M-2006-36,Men,2006,2006-06-20,group stage,Sweden,England,2,2,false,,RheinEnergieStadion,Cologne,Germany
+M-2006-37,Men,2006,2006-06-21,group stage,Iran,Angola,1,1,false,,Zentralstadion,Leipzig,Germany
+M-2006-38,Men,2006,2006-06-21,group stage,Portugal,Mexico,2,1,false,,Arena AufShalke,Gelsenkirchen,Germany
+M-2006-39,Men,2006,2006-06-21,group stage,Ivory Coast,Serbia and Montenegro,3,2,false,,Allianz Arena,Munich,Germany
+M-2006-40,Men,2006,2006-06-21,group stage,Netherlands,Argentina,0,0,false,,Waldstadion,Frankfurt,Germany
+M-2006-41,Men,2006,2006-06-22,group stage,Czech Republic,Italy,0,2,false,,Volksparkstadion,Hamburg,Germany
+M-2006-42,Men,2006,2006-06-22,group stage,Ghana,United States,2,1,false,,Frankenstadion,Nuremberg,Germany
+M-2006-43,Men,2006,2006-06-22,group stage,Croatia,Australia,2,2,false,,Neckarstadion,Stuttgart,Germany
+M-2006-44,Men,2006,2006-06-22,group stage,Japan,Brazil,1,4,false,,Westfalenstadion,Dortmund,Germany
+M-2006-45,Men,2006,2006-06-23,group stage,Saudi Arabia,Spain,0,1,false,,Fritz-Walter-Stadion,Kaiserslautern,Germany
+M-2006-46,Men,2006,2006-06-23,group stage,Ukraine,Tunisia,1,0,false,,Olympiastadion,Berlin,Germany
+M-2006-47,Men,2006,2006-06-23,group stage,Switzerland,South Korea,2,0,false,,Niedersachsenstadion,Hanover,Germany
+M-2006-48,Men,2006,2006-06-23,group stage,Togo,France,0,2,false,,RheinEnergieStadion,Cologne,Germany
+M-2006-49,Men,2006,2006-06-24,round of 16,Germany,Sweden,2,0,false,,Allianz Arena,Munich,Germany
+M-2006-50,Men,2006,2006-06-24,round of 16,Argentina,Mexico,2,1,true,,Zentralstadion,Leipzig,Germany
+M-2006-51,Men,2006,2006-06-25,round of 16,England,Ecuador,1,0,false,,Neckarstadion,Stuttgart,Germany
+M-2006-52,Men,2006,2006-06-25,round of 16,Portugal,Netherlands,1,0,false,,Frankenstadion,Nuremberg,Germany
+M-2006-53,Men,2006,2006-06-26,round of 16,Italy,Australia,1,0,false,,Fritz-Walter-Stadion,Kaiserslautern,Germany
+M-2006-54,Men,2006,2006-06-26,round of 16,Switzerland,Ukraine,0,0,true,0-3,RheinEnergieStadion,Cologne,Germany
+M-2006-55,Men,2006,2006-06-27,round of 16,Brazil,Ghana,3,0,false,,Westfalenstadion,Dortmund,Germany
+M-2006-56,Men,2006,2006-06-27,round of 16,Spain,France,1,3,false,,Niedersachsenstadion,Hanover,Germany
+M-2006-57,Men,2006,2006-06-30,quarter-finals,Germany,Argentina,1,1,true,4-2,Olympiastadion,Berlin,Germany
+M-2006-58,Men,2006,2006-06-30,quarter-finals,Italy,Ukraine,3,0,false,,Volksparkstadion,Hamburg,Germany
+M-2006-59,Men,2006,2006-07-01,quarter-finals,England,Portugal,0,0,true,1-3,Arena AufShalke,Gelsenkirchen,Germany
+M-2006-60,Men,2006,2006-07-01,quarter-finals,Brazil,France,0,1,false,,Waldstadion,Frankfurt,Germany
+M-2006-61,Men,2006,2006-07-04,semi-finals,Germany,Italy,0,2,true,,Westfalenstadion,Dortmund,Germany
+M-2006-62,Men,2006,2006-07-05,semi-finals,Portugal,France,0,1,false,,Allianz Arena,Munich,Germany
+M-2006-63,Men,2006,2006-07-08,third-place match,Germany,Portugal,3,1,false,,Neckarstadion,Stuttgart,Germany
+M-2006-64,Men,2006,2006-07-09,final,Italy,France,1,1,true,5-3,Olympiastadion,Berlin,Germany
+M-2007-01,Women,2007,2007-09-10,group stage,Germany,Argentina,11,0,false,,Hongkou Football Stadium,Shanghai,China
+M-2007-02,Women,2007,2007-09-11,group stage,United States,North Korea,2,2,false,,Chengdu Sports Center,Chengdu,China
+M-2007-03,Women,2007,2007-09-11,group stage,Japan,England,2,2,false,,Hongkou Football Stadium,Shanghai,China
+M-2007-04,Women,2007,2007-09-11,group stage,Nigeria,Sweden,1,1,false,,Chengdu Sports Center,Chengdu,China
+M-2007-05,Women,2007,2007-09-12,group stage,Ghana,Australia,1,4,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-06,Women,2007,2007-09-12,group stage,New Zealand,Brazil,0,5,false,,Wuhan Sports Center,Wuhan,China
+M-2007-07,Women,2007,2007-09-12,group stage,Norway,Canada,2,1,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-08,Women,2007,2007-09-12,group stage,China,Denmark,3,2,false,,Wuhan Sports Center,Wuhan,China
+M-2007-09,Women,2007,2007-09-14,group stage,Argentina,Japan,0,1,false,,Hongkou Football Stadium,Shanghai,China
+M-2007-10,Women,2007,2007-09-14,group stage,Sweden,United States,0,2,false,,Chengdu Sports Center,Chengdu,China
+M-2007-11,Women,2007,2007-09-14,group stage,England,Germany,0,0,false,,Hongkou Football Stadium,Shanghai,China
+M-2007-12,Women,2007,2007-09-14,group stage,North Korea,Nigeria,2,0,false,,Chengdu Sports Center,Chengdu,China
+M-2007-13,Women,2007,2007-09-15,group stage,Canada,Ghana,4,0,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-14,Women,2007,2007-09-15,group stage,Denmark,New Zealand,2,0,false,,Wuhan Sports Center,Wuhan,China
+M-2007-15,Women,2007,2007-09-15,group stage,Australia,Norway,1,1,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-16,Women,2007,2007-09-15,group stage,Brazil,China,4,0,false,,Wuhan Sports Center,Wuhan,China
+M-2007-17,Women,2007,2007-09-17,group stage,England,Argentina,6,1,false,,Chengdu Sports Center,Chengdu,China
+M-2007-18,Women,2007,2007-09-17,group stage,Germany,Japan,2,0,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-19,Women,2007,2007-09-18,group stage,Nigeria,United States,0,1,false,,Hongkou Football Stadium,Shanghai,China
+M-2007-20,Women,2007,2007-09-18,group stage,North Korea,Sweden,1,2,false,,Tianjin Olympic Center,Tianjin,China
+M-2007-21,Women,2007,2007-09-20,group stage,Australia,Canada,2,2,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-22,Women,2007,2007-09-20,group stage,Norway,Ghana,7,2,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-23,Women,2007,2007-09-20,group stage,Brazil,Denmark,1,0,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-24,Women,2007,2007-09-20,group stage,China,New Zealand,2,0,false,,Tianjin Olympic Center,Tianjin,China
+M-2007-25,Women,2007,2007-09-22,quarter-finals,Germany,North Korea,3,0,false,,Wuhan Sports Center,Wuhan,China
+M-2007-26,Women,2007,2007-09-22,quarter-finals,United States,England,3,0,false,,Tianjin Olympic Center,Tianjin,China
+M-2007-27,Women,2007,2007-09-23,quarter-finals,Norway,China,1,0,false,,Wuhan Sports Center,Wuhan,China
+M-2007-28,Women,2007,2007-09-23,quarter-finals,Brazil,Australia,3,2,false,,Tianjin Olympic Center,Tianjin,China
+M-2007-29,Women,2007,2007-09-26,semi-finals,Germany,Norway,3,0,false,,Tianjin Olympic Center,Tianjin,China
+M-2007-30,Women,2007,2007-09-27,semi-finals,United States,Brazil,0,4,false,,Yellow Dragon Sports Center,Hangzhou,China
+M-2007-31,Women,2007,2007-09-30,third-place match,Norway,United States,1,4,false,,Hongkou Football Stadium,Shanghai,China
+M-2007-32,Women,2007,2007-09-30,final,Germany,Brazil,2,0,false,,Hongkou Football Stadium,Shanghai,China
+M-2010-01,Men,2010,2010-06-11,group stage,South Africa,Mexico,1,1,false,,Soccer City,Johannesburg,South Africa
+M-2010-02,Men,2010,2010-06-11,group stage,Uruguay,France,0,0,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-03,Men,2010,2010-06-12,group stage,South Korea,Greece,2,0,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-04,Men,2010,2010-06-12,group stage,Argentina,Nigeria,1,0,false,,Ellis Park Stadium,Johannesburg,South Africa
+M-2010-05,Men,2010,2010-06-12,group stage,England,United States,1,1,false,,Royal Bafokeng Stadium,Rustenburg,South Africa
+M-2010-06,Men,2010,2010-06-13,group stage,Algeria,Slovenia,0,1,false,,Peter Mokaba Stadium,Polokwane,South Africa
+M-2010-07,Men,2010,2010-06-13,group stage,Serbia,Ghana,0,1,false,,Loftus Versfeld Stadium,Pretoria,South Africa
+M-2010-08,Men,2010,2010-06-13,group stage,Germany,Australia,4,0,false,,Moses Mabhida Stadium,Durban,South Africa
+M-2010-09,Men,2010,2010-06-14,group stage,Netherlands,Denmark,2,0,false,,Soccer City,Johannesburg,South Africa
+M-2010-10,Men,2010,2010-06-14,group stage,Japan,Cameroon,1,0,false,,Free State Stadium,Bloemfontein,South Africa
+M-2010-11,Men,2010,2010-06-14,group stage,Italy,Paraguay,1,1,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-12,Men,2010,2010-06-15,group stage,New Zealand,Slovakia,1,1,false,,Royal Bafokeng Stadium,Rustenburg,South Africa
+M-2010-13,Men,2010,2010-06-15,group stage,Ivory Coast,Portugal,0,0,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-14,Men,2010,2010-06-15,group stage,Brazil,North Korea,2,1,false,,Ellis Park Stadium,Johannesburg,South Africa
+M-2010-15,Men,2010,2010-06-16,group stage,Honduras,Chile,0,1,false,,Mbombela Stadium,Nelspruit,South Africa
+M-2010-16,Men,2010,2010-06-16,group stage,Spain,Switzerland,0,1,false,,Moses Mabhida Stadium,Durban,South Africa
+M-2010-17,Men,2010,2010-06-16,group stage,South Africa,Uruguay,0,3,false,,Loftus Versfeld Stadium,Pretoria,South Africa
+M-2010-18,Men,2010,2010-06-17,group stage,Argentina,South Korea,4,1,false,,Soccer City,Johannesburg,South Africa
+M-2010-19,Men,2010,2010-06-17,group stage,Greece,Nigeria,2,1,false,,Free State Stadium,Bloemfontein,South Africa
+M-2010-20,Men,2010,2010-06-17,group stage,France,Mexico,0,2,false,,Peter Mokaba Stadium,Polokwane,South Africa
+M-2010-21,Men,2010,2010-06-18,group stage,Germany,Serbia,0,1,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-22,Men,2010,2010-06-18,group stage,Slovenia,United States,2,2,false,,Ellis Park Stadium,Johannesburg,South Africa
+M-2010-23,Men,2010,2010-06-18,group stage,England,Algeria,0,0,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-24,Men,2010,2010-06-19,group stage,Netherlands,Japan,1,0,false,,Moses Mabhida Stadium,Durban,South Africa
+M-2010-25,Men,2010,2010-06-19,group stage,Ghana,Australia,1,1,false,,Royal Bafokeng Stadium,Rustenburg,South Africa
+M-2010-26,Men,2010,2010-06-19,group stage,Cameroon,Denmark,1,2,false,,Loftus Versfeld Stadium,Pretoria,South Africa
+M-2010-27,Men,2010,2010-06-20,group stage,Slovakia,Paraguay,0,2,false,,Free State Stadium,Bloemfontein,South Africa
+M-2010-28,Men,2010,2010-06-20,group stage,Italy,New Zealand,1,1,false,,Mbombela Stadium,Nelspruit,South Africa
+M-2010-29,Men,2010,2010-06-20,group stage,Brazil,Ivory Coast,3,1,false,,Soccer City,Johannesburg,South Africa
+M-2010-30,Men,2010,2010-06-21,group stage,Portugal,North Korea,7,0,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-31,Men,2010,2010-06-21,group stage,Chile,Switzerland,1,0,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-32,Men,2010,2010-06-21,group stage,Spain,Honduras,2,0,false,,Ellis Park Stadium,Johannesburg,South Africa
+M-2010-33,Men,2010,2010-06-22,group stage,France,South Africa,1,2,false,,Free State Stadium,Bloemfontein,South Africa
+M-2010-34,Men,2010,2010-06-22,group stage,Mexico,Uruguay,0,1,false,,Royal Bafokeng Stadium,Rustenburg,South Africa
+M-2010-35,Men,2010,2010-06-22,group stage,Greece,Argentina,0,2,false,,Peter Mokaba Stadium,Polokwane,South Africa
+M-2010-36,Men,2010,2010-06-22,group stage,Nigeria,South Korea,2,2,false,,Moses Mabhida Stadium,Durban,South Africa
+M-2010-37,Men,2010,2010-06-23,group stage,Slovenia,England,0,1,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-38,Men,2010,2010-06-23,group stage,United States,Algeria,1,0,false,,Loftus Versfeld Stadium,Pretoria,South Africa
+M-2010-39,Men,2010,2010-06-23,group stage,Australia,Serbia,2,1,false,,Mbombela Stadium,Nelspruit,South Africa
+M-2010-40,Men,2010,2010-06-23,group stage,Ghana,Germany,0,1,false,,Soccer City,Johannesburg,South Africa
+M-2010-41,Men,2010,2010-06-24,group stage,Paraguay,New Zealand,0,0,false,,Peter Mokaba Stadium,Polokwane,South Africa
+M-2010-42,Men,2010,2010-06-24,group stage,Slovakia,Italy,3,2,false,,Ellis Park Stadium,Johannesburg,South Africa
+M-2010-43,Men,2010,2010-06-24,group stage,Cameroon,Netherlands,1,2,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-44,Men,2010,2010-06-24,group stage,Denmark,Japan,1,3,false,,Royal Bafokeng Stadium,Rustenburg,South Africa
+M-2010-45,Men,2010,2010-06-25,group stage,North Korea,Ivory Coast,0,3,false,,Mbombela Stadium,Nelspruit,South Africa
+M-2010-46,Men,2010,2010-06-25,group stage,Portugal,Brazil,0,0,false,,Moses Mabhida Stadium,Durban,South Africa
+M-2010-47,Men,2010,2010-06-25,group stage,Chile,Spain,1,2,false,,Loftus Versfeld Stadium,Pretoria,South Africa
+M-2010-48,Men,2010,2010-06-25,group stage,Switzerland,Honduras,0,0,false,,Free State Stadium,Bloemfontein,South Africa
+M-2010-49,Men,2010,2010-06-26,round of 16,Uruguay,South Korea,2,1,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-50,Men,2010,2010-06-26,round of 16,United States,Ghana,1,2,true,,Royal Bafokeng Stadium,Rustenburg,South Africa
+M-2010-51,Men,2010,2010-06-27,round of 16,Germany,England,4,1,false,,Free State Stadium,Bloemfontein,South Africa
+M-2010-52,Men,2010,2010-06-27,round of 16,Argentina,Mexico,3,1,false,,Soccer City,Johannesburg,South Africa
+M-2010-53,Men,2010,2010-06-28,round of 16,Netherlands,Slovakia,2,1,false,,Moses Mabhida Stadium,Durban,South Africa
+M-2010-54,Men,2010,2010-06-28,round of 16,Brazil,Chile,3,0,false,,Ellis Park Stadium,Johannesburg,South Africa
+M-2010-55,Men,2010,2010-06-29,round of 16,Paraguay,Japan,0,0,true,5-3,Loftus Versfeld Stadium,Pretoria,South Africa
+M-2010-56,Men,2010,2010-06-29,round of 16,Spain,Portugal,1,0,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-57,Men,2010,2010-07-02,quarter-finals,Netherlands,Brazil,2,1,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-58,Men,2010,2010-07-02,quarter-finals,Uruguay,Ghana,1,1,true,4-2,Soccer City,Johannesburg,South Africa
+M-2010-59,Men,2010,2010-07-03,quarter-finals,Argentina,Germany,0,4,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-60,Men,2010,2010-07-03,quarter-finals,Paraguay,Spain,0,1,false,,Ellis Park Stadium,Johannesburg,South Africa
+M-2010-61,Men,2010,2010-07-06,semi-finals,Uruguay,Netherlands,2,3,false,,Cape Town Stadium,Cape Town,South Africa
+M-2010-62,Men,2010,2010-07-07,semi-finals,Germany,Spain,0,1,false,,Moses Mabhida Stadium,Durban,South Africa
+M-2010-63,Men,2010,2010-07-10,third-place match,Uruguay,Germany,2,3,false,,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa
+M-2010-64,Men,2010,2010-07-11,final,Netherlands,Spain,0,1,true,,Soccer City,Johannesburg,South Africa
+M-2011-01,Women,2011,2011-06-26,group stage,Nigeria,France,0,1,false,,Rhein-Neckar-Arena,Sinsheim,Germany
+M-2011-02,Women,2011,2011-06-26,group stage,Germany,Canada,2,1,false,,Olympiastadion,Berlin,Germany
+M-2011-03,Women,2011,2011-06-27,group stage,Japan,New Zealand,2,1,false,,Ruhrstadion,Bochum,Germany
+M-2011-04,Women,2011,2011-06-27,group stage,Mexico,England,1,1,false,,Volkswagen Arena,Wolfsburg,Germany
+M-2011-05,Women,2011,2011-06-28,group stage,Colombia,Sweden,0,1,false,,BayArena,Leverkusen,Germany
+M-2011-06,Women,2011,2011-06-28,group stage,United States,North Korea,2,0,false,,Rudolf-Harbig-Stadion,Dresden,Germany
+M-2011-07,Women,2011,2011-06-29,group stage,Norway,Equatorial Guinea,1,0,false,,Impuls Arena,Augsburg,Germany
+M-2011-08,Women,2011,2011-06-29,group stage,Brazil,Australia,1,0,false,,Borussia-Park,Mönchengladbach,Germany
+M-2011-09,Women,2011,2011-06-30,group stage,Canada,France,0,4,false,,Ruhrstadion,Bochum,Germany
+M-2011-10,Women,2011,2011-06-30,group stage,Germany,Nigeria,1,0,false,,Waldstadion,Frankfurt,Germany
+M-2011-11,Women,2011,2011-07-01,group stage,Japan,Mexico,4,0,false,,BayArena,Leverkusen,Germany
+M-2011-12,Women,2011,2011-07-01,group stage,New Zealand,England,1,2,false,,Rudolf-Harbig-Stadion,Dresden,Germany
+M-2011-13,Women,2011,2011-07-02,group stage,North Korea,Sweden,0,1,false,,Impuls Arena,Augsburg,Germany
+M-2011-14,Women,2011,2011-07-02,group stage,United States,Colombia,3,0,false,,Rhein-Neckar-Arena,Sinsheim,Germany
+M-2011-15,Women,2011,2011-07-03,group stage,Australia,Equatorial Guinea,3,2,false,,Ruhrstadion,Bochum,Germany
+M-2011-16,Women,2011,2011-07-03,group stage,Brazil,Norway,3,0,false,,Volkswagen Arena,Wolfsburg,Germany
+M-2011-17,Women,2011,2011-07-05,group stage,England,Japan,2,0,false,,Impuls Arena,Augsburg,Germany
+M-2011-18,Women,2011,2011-07-05,group stage,New Zealand,Mexico,2,2,false,,Rhein-Neckar-Arena,Sinsheim,Germany
+M-2011-19,Women,2011,2011-07-05,group stage,Canada,Nigeria,0,1,false,,Rudolf-Harbig-Stadion,Dresden,Germany
+M-2011-20,Women,2011,2011-07-05,group stage,France,Germany,2,4,false,,Borussia-Park,Mönchengladbach,Germany
+M-2011-21,Women,2011,2011-07-06,group stage,Australia,Norway,2,1,false,,BayArena,Leverkusen,Germany
+M-2011-22,Women,2011,2011-07-06,group stage,Equatorial Guinea,Brazil,0,3,false,,Waldstadion,Frankfurt,Germany
+M-2011-23,Women,2011,2011-07-06,group stage,North Korea,Colombia,0,0,false,,Ruhrstadion,Bochum,Germany
+M-2011-24,Women,2011,2011-07-06,group stage,Sweden,United States,2,1,false,,Volkswagen Arena,Wolfsburg,Germany
+M-2011-25,Women,2011,2011-07-09,quarter-finals,England,France,1,1,true,3-4,BayArena,Leverkusen,Germany
+M-2011-26,Women,2011,2011-07-09,quarter-finals,Germany,Japan,0,1,true,,Volkswagen Arena,Wolfsburg,Germany
+M-2011-27,Women,2011,2011-07-10,quarter-finals,Sweden,Australia,3,1,false,,Impuls Arena,Augsburg,Germany
+M-2011-28,Women,2011,2011-07-10,quarter-finals,Brazil,United States,2,2,true,3-5,Rudolf-Harbig-Stadion,Dresden,Germany
+M-2011-29,Women,2011,2011-07-13,semi-finals,France,United States,1,3,false,,Borussia-Park,Mönchengladbach,Germany
+M-2011-30,Women,2011,2011-07-13,semi-finals,Japan,Sweden,3,1,false,,Waldstadion,Frankfurt,Germany
+M-2011-31,Women,2011,2011-07-16,third-place match,Sweden,France,2,1,false,,Rhein-Neckar-Arena,Sinsheim,Germany
+M-2011-32,Women,2011,2011-07-17,final,Japan,United States,2,2,true,3-1,Waldstadion,Frankfurt,Germany
+M-2014-01,Men,2014,2014-06-12,group stage,Brazil,Croatia,3,1,false,,Arena Corinthians,São Paulo,Brazil
+M-2014-02,Men,2014,2014-06-13,group stage,Mexico,Cameroon,1,0,false,,Arena das Dunas,Natal,Brazil
+M-2014-03,Men,2014,2014-06-13,group stage,Spain,Netherlands,1,5,false,,Arena Fonte Nova,Salvador,Brazil
+M-2014-04,Men,2014,2014-06-13,group stage,Chile,Australia,3,1,false,,Arena Pantanal,Cuiabá,Brazil
+M-2014-05,Men,2014,2014-06-14,group stage,Colombia,Greece,3,0,false,,Estádio Mineirão,Belo Horizonte,Brazil
+M-2014-06,Men,2014,2014-06-14,group stage,Uruguay,Costa Rica,1,3,false,,Estádio Castelão,Fortaleza,Brazil
+M-2014-07,Men,2014,2014-06-14,group stage,England,Italy,1,2,false,,Arena da Amazônia,Manaus,Brazil
+M-2014-08,Men,2014,2014-06-14,group stage,Ivory Coast,Japan,2,1,false,,Arena Pernambuco,Recife,Brazil
+M-2014-09,Men,2014,2014-06-15,group stage,Switzerland,Ecuador,2,1,false,,Estádio Nacional,Brasília,Brazil
+M-2014-10,Men,2014,2014-06-15,group stage,France,Honduras,3,0,false,,Estádio Beira-Rio,Porto Alegre,Brazil
+M-2014-11,Men,2014,2014-06-15,group stage,Argentina,Bosnia and Herzegovina,2,1,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-2014-12,Men,2014,2014-06-16,group stage,Germany,Portugal,4,0,false,,Arena Fonte Nova,Salvador,Brazil
+M-2014-13,Men,2014,2014-06-16,group stage,Iran,Nigeria,0,0,false,,Arena da Baixada,Curitiba,Brazil
+M-2014-14,Men,2014,2014-06-16,group stage,Ghana,United States,1,2,false,,Arena das Dunas,Natal,Brazil
+M-2014-15,Men,2014,2014-06-17,group stage,Belgium,Algeria,2,1,false,,Estádio Mineirão,Belo Horizonte,Brazil
+M-2014-16,Men,2014,2014-06-17,group stage,Brazil,Mexico,0,0,false,,Estádio Castelão,Fortaleza,Brazil
+M-2014-17,Men,2014,2014-06-17,group stage,Russia,South Korea,1,1,false,,Arena Pantanal,Cuiabá,Brazil
+M-2014-18,Men,2014,2014-06-18,group stage,Australia,Netherlands,2,3,false,,Estádio Beira-Rio,Porto Alegre,Brazil
+M-2014-19,Men,2014,2014-06-18,group stage,Spain,Chile,0,2,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-2014-20,Men,2014,2014-06-18,group stage,Cameroon,Croatia,0,4,false,,Arena da Amazônia,Manaus,Brazil
+M-2014-21,Men,2014,2014-06-19,group stage,Colombia,Ivory Coast,2,1,false,,Estádio Nacional,Brasília,Brazil
+M-2014-22,Men,2014,2014-06-19,group stage,Uruguay,England,2,1,false,,Arena Corinthians,São Paulo,Brazil
+M-2014-23,Men,2014,2014-06-19,group stage,Japan,Greece,0,0,false,,Arena das Dunas,Natal,Brazil
+M-2014-24,Men,2014,2014-06-20,group stage,Italy,Costa Rica,0,1,false,,Arena Pernambuco,Recife,Brazil
+M-2014-25,Men,2014,2014-06-20,group stage,Switzerland,France,2,5,false,,Arena Fonte Nova,Salvador,Brazil
+M-2014-26,Men,2014,2014-06-20,group stage,Honduras,Ecuador,1,2,false,,Arena da Baixada,Curitiba,Brazil
+M-2014-27,Men,2014,2014-06-21,group stage,Argentina,Iran,1,0,false,,Estádio Mineirão,Belo Horizonte,Brazil
+M-2014-28,Men,2014,2014-06-21,group stage,Germany,Ghana,2,2,false,,Estádio Castelão,Fortaleza,Brazil
+M-2014-29,Men,2014,2014-06-21,group stage,Nigeria,Bosnia and Herzegovina,1,0,false,,Arena Pantanal,Cuiabá,Brazil
+M-2014-30,Men,2014,2014-06-22,group stage,Belgium,Russia,1,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-2014-31,Men,2014,2014-06-22,group stage,South Korea,Algeria,2,4,false,,Estádio Beira-Rio,Porto Alegre,Brazil
+M-2014-32,Men,2014,2014-06-22,group stage,United States,Portugal,2,2,false,,Arena da Amazônia,Manaus,Brazil
+M-2014-33,Men,2014,2014-06-23,group stage,Australia,Spain,0,3,false,,Arena da Baixada,Curitiba,Brazil
+M-2014-34,Men,2014,2014-06-23,group stage,Netherlands,Chile,2,0,false,,Arena Corinthians,São Paulo,Brazil
+M-2014-35,Men,2014,2014-06-23,group stage,Cameroon,Brazil,1,4,false,,Estádio Nacional,Brasília,Brazil
+M-2014-36,Men,2014,2014-06-23,group stage,Croatia,Mexico,1,3,false,,Arena Pernambuco,Recife,Brazil
+M-2014-37,Men,2014,2014-06-24,group stage,Costa Rica,England,0,0,false,,Estádio Mineirão,Belo Horizonte,Brazil
+M-2014-38,Men,2014,2014-06-24,group stage,Italy,Uruguay,0,1,false,,Arena das Dunas,Natal,Brazil
+M-2014-39,Men,2014,2014-06-24,group stage,Japan,Colombia,1,4,false,,Arena Pantanal,Cuiabá,Brazil
+M-2014-40,Men,2014,2014-06-24,group stage,Greece,Ivory Coast,2,1,false,,Estádio Castelão,Fortaleza,Brazil
+M-2014-41,Men,2014,2014-06-25,group stage,Bosnia and Herzegovina,Iran,3,1,false,,Arena Fonte Nova,Salvador,Brazil
+M-2014-42,Men,2014,2014-06-25,group stage,Nigeria,Argentina,2,3,false,,Estádio Beira-Rio,Porto Alegre,Brazil
+M-2014-43,Men,2014,2014-06-25,group stage,Honduras,Switzerland,0,3,false,,Arena da Amazônia,Manaus,Brazil
+M-2014-44,Men,2014,2014-06-25,group stage,Ecuador,France,0,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-2014-45,Men,2014,2014-06-26,group stage,Portugal,Ghana,2,1,false,,Estádio Nacional,Brasília,Brazil
+M-2014-46,Men,2014,2014-06-26,group stage,United States,Germany,0,1,false,,Arena Pernambuco,Recife,Brazil
+M-2014-47,Men,2014,2014-06-26,group stage,Algeria,Russia,1,1,false,,Arena da Baixada,Curitiba,Brazil
+M-2014-48,Men,2014,2014-06-26,group stage,South Korea,Belgium,0,1,false,,Arena Corinthians,São Paulo,Brazil
+M-2014-49,Men,2014,2014-06-28,round of 16,Brazil,Chile,1,1,true,3-2,Estádio Mineirão,Belo Horizonte,Brazil
+M-2014-50,Men,2014,2014-06-28,round of 16,Colombia,Uruguay,2,0,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-2014-51,Men,2014,2014-06-29,round of 16,Netherlands,Mexico,2,1,false,,Estádio Castelão,Fortaleza,Brazil
+M-2014-52,Men,2014,2014-06-29,round of 16,Costa Rica,Greece,1,1,true,5-3,Arena Pernambuco,Recife,Brazil
+M-2014-53,Men,2014,2014-06-30,round of 16,France,Nigeria,2,0,false,,Estádio Nacional,Brasília,Brazil
+M-2014-54,Men,2014,2014-06-30,round of 16,Germany,Algeria,2,1,true,,Estádio Beira-Rio,Porto Alegre,Brazil
+M-2014-55,Men,2014,2014-07-01,round of 16,Argentina,Switzerland,1,0,true,,Arena Corinthians,São Paulo,Brazil
+M-2014-56,Men,2014,2014-07-01,round of 16,Belgium,United States,2,1,true,,Arena Fonte Nova,Salvador,Brazil
+M-2014-57,Men,2014,2014-07-04,quarter-finals,France,Germany,0,1,false,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-2014-58,Men,2014,2014-07-04,quarter-finals,Brazil,Colombia,2,1,false,,Estádio Castelão,Fortaleza,Brazil
+M-2014-59,Men,2014,2014-07-05,quarter-finals,Argentina,Belgium,1,0,false,,Estádio Nacional,Brasília,Brazil
+M-2014-60,Men,2014,2014-07-05,quarter-finals,Netherlands,Costa Rica,0,0,true,4-3,Arena Fonte Nova,Salvador,Brazil
+M-2014-61,Men,2014,2014-07-08,semi-finals,Brazil,Germany,1,7,false,,Estádio Mineirão,Belo Horizonte,Brazil
+M-2014-62,Men,2014,2014-07-09,semi-finals,Netherlands,Argentina,0,0,true,2-4,Arena Corinthians,São Paulo,Brazil
+M-2014-63,Men,2014,2014-07-12,third-place match,Brazil,Netherlands,0,3,false,,Estádio Nacional,Brasília,Brazil
+M-2014-64,Men,2014,2014-07-13,final,Germany,Argentina,1,0,true,,Estádio do Maracanã,Rio de Janeiro,Brazil
+M-2015-01,Women,2015,2015-06-06,group stage,Canada,China,1,0,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-02,Women,2015,2015-06-06,group stage,New Zealand,Netherlands,0,1,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-03,Women,2015,2015-06-07,group stage,Norway,Thailand,4,0,false,,TD Place Stadium,Ottawa,Canada
+M-2015-04,Women,2015,2015-06-07,group stage,Germany,Ivory Coast,10,0,false,,TD Place Stadium,Ottawa,Canada
+M-2015-05,Women,2015,2015-06-08,group stage,Sweden,Nigeria,3,3,false,,Investors Group Field,Winnipeg,Canada
+M-2015-06,Women,2015,2015-06-08,group stage,Cameroon,Ecuador,6,0,false,,BC Place,Vancouver,Canada
+M-2015-07,Women,2015,2015-06-08,group stage,United States,Australia,3,1,false,,Investors Group Field,Winnipeg,Canada
+M-2015-08,Women,2015,2015-06-08,group stage,Japan,Switzerland,1,0,false,,BC Place,Vancouver,Canada
+M-2015-09,Women,2015,2015-06-09,group stage,France,England,1,0,false,,Moncton Stadium,Moncton,Canada
+M-2015-10,Women,2015,2015-06-09,group stage,Spain,Costa Rica,1,1,false,,Olympic Stadium,Montreal,Canada
+M-2015-11,Women,2015,2015-06-09,group stage,Colombia,Mexico,1,1,false,,Moncton Stadium,Moncton,Canada
+M-2015-12,Women,2015,2015-06-09,group stage,Brazil,South Korea,2,0,false,,Olympic Stadium,Montreal,Canada
+M-2015-13,Women,2015,2015-06-11,group stage,China,Netherlands,1,0,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-14,Women,2015,2015-06-11,group stage,Germany,Norway,1,1,false,,TD Place Stadium,Ottawa,Canada
+M-2015-15,Women,2015,2015-06-11,group stage,Canada,New Zealand,0,0,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-16,Women,2015,2015-06-11,group stage,Ivory Coast,Thailand,2,3,false,,TD Place Stadium,Ottawa,Canada
+M-2015-17,Women,2015,2015-06-12,group stage,Switzerland,Ecuador,10,1,false,,BC Place,Vancouver,Canada
+M-2015-18,Women,2015,2015-06-12,group stage,Australia,Nigeria,2,0,false,,Investors Group Field,Winnipeg,Canada
+M-2015-19,Women,2015,2015-06-12,group stage,Japan,Cameroon,2,1,false,,BC Place,Vancouver,Canada
+M-2015-20,Women,2015,2015-06-12,group stage,United States,Sweden,0,0,false,,Investors Group Field,Winnipeg,Canada
+M-2015-21,Women,2015,2015-06-13,group stage,France,Colombia,0,2,false,,Moncton Stadium,Moncton,Canada
+M-2015-22,Women,2015,2015-06-13,group stage,Brazil,Spain,1,0,false,,Olympic Stadium,Montreal,Canada
+M-2015-23,Women,2015,2015-06-13,group stage,England,Mexico,2,1,false,,Moncton Stadium,Moncton,Canada
+M-2015-24,Women,2015,2015-06-13,group stage,South Korea,Costa Rica,2,2,false,,Olympic Stadium,Montreal,Canada
+M-2015-25,Women,2015,2015-06-15,group stage,Thailand,Germany,0,4,false,,Investors Group Field,Winnipeg,Canada
+M-2015-26,Women,2015,2015-06-15,group stage,Ivory Coast,Norway,1,3,false,,Moncton Stadium,Moncton,Canada
+M-2015-27,Women,2015,2015-06-15,group stage,China,New Zealand,2,2,false,,Investors Group Field,Winnipeg,Canada
+M-2015-28,Women,2015,2015-06-15,group stage,Netherlands,Canada,1,1,false,,Olympic Stadium,Montreal,Canada
+M-2015-29,Women,2015,2015-06-16,group stage,Switzerland,Cameroon,1,2,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-30,Women,2015,2015-06-16,group stage,Ecuador,Japan,0,1,false,,Investors Group Field,Winnipeg,Canada
+M-2015-31,Women,2015,2015-06-16,group stage,Nigeria,United States,0,1,false,,BC Place,Vancouver,Canada
+M-2015-32,Women,2015,2015-06-16,group stage,Australia,Sweden,1,1,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-33,Women,2015,2015-06-17,group stage,England,Colombia,2,1,false,,Olympic Stadium,Montreal,Canada
+M-2015-34,Women,2015,2015-06-17,group stage,Mexico,France,0,5,false,,TD Place Stadium,Ottawa,Canada
+M-2015-35,Women,2015,2015-06-17,group stage,South Korea,Spain,2,1,false,,TD Place Stadium,Ottawa,Canada
+M-2015-36,Women,2015,2015-06-17,group stage,Costa Rica,Brazil,0,1,false,,Moncton Stadium,Moncton,Canada
+M-2015-37,Women,2015,2015-06-20,round of 16,Germany,Sweden,4,1,false,,TD Place Stadium,Ottawa,Canada
+M-2015-38,Women,2015,2015-06-20,round of 16,China,Cameroon,1,0,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-39,Women,2015,2015-06-21,round of 16,Brazil,Australia,0,1,false,,Moncton Stadium,Moncton,Canada
+M-2015-40,Women,2015,2015-06-21,round of 16,France,South Korea,3,0,false,,Olympic Stadium,Montreal,Canada
+M-2015-41,Women,2015,2015-06-21,round of 16,Canada,Switzerland,1,0,false,,BC Place,Vancouver,Canada
+M-2015-42,Women,2015,2015-06-22,round of 16,Norway,England,1,2,false,,TD Place Stadium,Ottawa,Canada
+M-2015-43,Women,2015,2015-06-22,round of 16,United States,Colombia,2,0,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-44,Women,2015,2015-06-23,round of 16,Japan,Netherlands,2,1,false,,BC Place,Vancouver,Canada
+M-2015-45,Women,2015,2015-06-26,quarter-finals,Germany,France,1,1,true,5-4,Olympic Stadium,Montreal,Canada
+M-2015-46,Women,2015,2015-06-26,quarter-finals,China,United States,0,1,false,,TD Place Stadium,Ottawa,Canada
+M-2015-47,Women,2015,2015-06-27,quarter-finals,Australia,Japan,0,1,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-48,Women,2015,2015-06-27,quarter-finals,England,Canada,2,1,false,,BC Place,Vancouver,Canada
+M-2015-49,Women,2015,2015-06-30,semi-finals,United States,Germany,2,0,false,,Olympic Stadium,Montreal,Canada
+M-2015-50,Women,2015,2015-07-01,semi-finals,Japan,England,2,1,false,,Commonwealth Stadium,Edmonton,Canada
+M-2015-51,Women,2015,2015-07-04,third-place match,Germany,England,0,1,true,,Commonwealth Stadium,Edmonton,Canada
+M-2015-52,Women,2015,2015-07-05,final,United States,Japan,5,2,false,,BC Place,Vancouver,Canada
+M-2018-01,Men,2018,2018-06-14,group stage,Russia,Saudi Arabia,5,0,false,,Luzhniki Stadium,Moscow,Russia
+M-2018-02,Men,2018,2018-06-15,group stage,Egypt,Uruguay,0,1,false,,Central Stadium,Yekaterinburg,Russia
+M-2018-03,Men,2018,2018-06-15,group stage,Morocco,Iran,0,1,false,,Krestovsky Stadium,Saint Petersburg,Russia
+M-2018-04,Men,2018,2018-06-15,group stage,Portugal,Spain,3,3,false,,Fisht Olympic Stadium,Sochi,Russia
+M-2018-05,Men,2018,2018-06-16,group stage,France,Australia,2,1,false,,Kazan Arena,Kazan,Russia
+M-2018-06,Men,2018,2018-06-16,group stage,Argentina,Iceland,1,1,false,,Otkritie Arena,Moscow,Russia
+M-2018-07,Men,2018,2018-06-16,group stage,Peru,Denmark,0,1,false,,Mordovia Arena,Saransk,Russia
+M-2018-08,Men,2018,2018-06-16,group stage,Croatia,Nigeria,2,0,false,,Kaliningrad Stadium,Kaliningrad,Russia
+M-2018-09,Men,2018,2018-06-17,group stage,Costa Rica,Serbia,0,1,false,,Samara Arena,Samara,Russia
+M-2018-10,Men,2018,2018-06-17,group stage,Germany,Mexico,0,1,false,,Luzhniki Stadium,Moscow,Russia
+M-2018-11,Men,2018,2018-06-17,group stage,Brazil,Switzerland,1,1,false,,Rostov Arena,Rostov-on-Don,Russia
+M-2018-12,Men,2018,2018-06-18,group stage,Sweden,South Korea,1,0,false,,Nizhny Novgorod Stadium,Nizhny Novgorod,Russia
+M-2018-13,Men,2018,2018-06-18,group stage,Belgium,Panama,3,0,false,,Fisht Olympic Stadium,Sochi,Russia
+M-2018-14,Men,2018,2018-06-18,group stage,Tunisia,England,1,2,false,,Volgograd Arena,Volgograd,Russia
+M-2018-15,Men,2018,2018-06-19,group stage,Colombia,Japan,1,2,false,,Mordovia Arena,Saransk,Russia
+M-2018-16,Men,2018,2018-06-19,group stage,Poland,Senegal,1,2,false,,Otkritie Arena,Moscow,Russia
+M-2018-17,Men,2018,2018-06-19,group stage,Russia,Egypt,3,1,false,,Krestovsky Stadium,Saint Petersburg,Russia
+M-2018-18,Men,2018,2018-06-20,group stage,Portugal,Morocco,1,0,false,,Luzhniki Stadium,Moscow,Russia
+M-2018-19,Men,2018,2018-06-20,group stage,Uruguay,Saudi Arabia,1,0,false,,Rostov Arena,Rostov-on-Don,Russia
+M-2018-20,Men,2018,2018-06-20,group stage,Iran,Spain,0,1,false,,Kazan Arena,Kazan,Russia
+M-2018-21,Men,2018,2018-06-21,group stage,Denmark,Australia,1,1,false,,Samara Arena,Samara,Russia
+M-2018-22,Men,2018,2018-06-21,group stage,France,Peru,1,0,false,,Central Stadium,Yekaterinburg,Russia
+M-2018-23,Men,2018,2018-06-21,group stage,Argentina,Croatia,0,3,false,,Nizhny Novgorod Stadium,Nizhny Novgorod,Russia
+M-2018-24,Men,2018,2018-06-22,group stage,Brazil,Costa Rica,2,0,false,,Krestovsky Stadium,Saint Petersburg,Russia
+M-2018-25,Men,2018,2018-06-22,group stage,Nigeria,Iceland,2,0,false,,Volgograd Arena,Volgograd,Russia
+M-2018-26,Men,2018,2018-06-22,group stage,Serbia,Switzerland,1,2,false,,Kaliningrad Stadium,Kaliningrad,Russia
+M-2018-27,Men,2018,2018-06-23,group stage,Belgium,Tunisia,5,2,false,,Otkritie Arena,Moscow,Russia
+M-2018-28,Men,2018,2018-06-23,group stage,South Korea,Mexico,1,2,false,,Rostov Arena,Rostov-on-Don,Russia
+M-2018-29,Men,2018,2018-06-23,group stage,Germany,Sweden,2,1,false,,Fisht Olympic Stadium,Sochi,Russia
+M-2018-30,Men,2018,2018-06-24,group stage,England,Panama,6,1,false,,Nizhny Novgorod Stadium,Nizhny Novgorod,Russia
+M-2018-31,Men,2018,2018-06-24,group stage,Japan,Senegal,2,2,false,,Central Stadium,Yekaterinburg,Russia
+M-2018-32,Men,2018,2018-06-24,group stage,Poland,Colombia,0,3,false,,Kazan Arena,Kazan,Russia
+M-2018-33,Men,2018,2018-06-25,group stage,Saudi Arabia,Egypt,2,1,false,,Volgograd Arena,Volgograd,Russia
+M-2018-34,Men,2018,2018-06-25,group stage,Uruguay,Russia,3,0,false,,Samara Arena,Samara,Russia
+M-2018-35,Men,2018,2018-06-25,group stage,Spain,Morocco,2,2,false,,Kaliningrad Stadium,Kaliningrad,Russia
+M-2018-36,Men,2018,2018-06-25,group stage,Iran,Portugal,1,1,false,,Mordovia Arena,Saransk,Russia
+M-2018-37,Men,2018,2018-06-26,group stage,Australia,Peru,0,2,false,,Fisht Olympic Stadium,Sochi,Russia
+M-2018-38,Men,2018,2018-06-26,group stage,Denmark,France,0,0,false,,Luzhniki Stadium,Moscow,Russia
+M-2018-39,Men,2018,2018-06-26,group stage,Iceland,Croatia,1,2,false,,Rostov Arena,Rostov-on-Don,Russia
+M-2018-40,Men,2018,2018-06-26,group stage,Nigeria,Argentina,1,2,false,,Krestovsky Stadium,Saint Petersburg,Russia
+M-2018-41,Men,2018,2018-06-27,group stage,South Korea,Germany,2,0,false,,Kazan Arena,Kazan,Russia
+M-2018-42,Men,2018,2018-06-27,group stage,Mexico,Sweden,0,3,false,,Central Stadium,Yekaterinburg,Russia
+M-2018-43,Men,2018,2018-06-27,group stage,Serbia,Brazil,0,2,false,,Otkritie Arena,Moscow,Russia
+M-2018-44,Men,2018,2018-06-27,group stage,Switzerland,Costa Rica,2,2,false,,Nizhny Novgorod Stadium,Nizhny Novgorod,Russia
+M-2018-45,Men,2018,2018-06-28,group stage,Japan,Poland,0,1,false,,Volgograd Arena,Volgograd,Russia
+M-2018-46,Men,2018,2018-06-28,group stage,Senegal,Colombia,0,1,false,,Samara Arena,Samara,Russia
+M-2018-47,Men,2018,2018-06-28,group stage,England,Belgium,0,1,false,,Kaliningrad Stadium,Kaliningrad,Russia
+M-2018-48,Men,2018,2018-06-28,group stage,Panama,Tunisia,1,2,false,,Mordovia Arena,Saransk,Russia
+M-2018-49,Men,2018,2018-06-30,round of 16,France,Argentina,4,3,false,,Kazan Arena,Kazan,Russia
+M-2018-50,Men,2018,2018-06-30,round of 16,Uruguay,Portugal,2,1,false,,Fisht Olympic Stadium,Sochi,Russia
+M-2018-51,Men,2018,2018-07-01,round of 16,Spain,Russia,1,1,true,3-4,Luzhniki Stadium,Moscow,Russia
+M-2018-52,Men,2018,2018-07-01,round of 16,Croatia,Denmark,1,1,true,3-2,Nizhny Novgorod Stadium,Nizhny Novgorod,Russia
+M-2018-53,Men,2018,2018-07-02,round of 16,Brazil,Mexico,2,0,false,,Samara Arena,Samara,Russia
+M-2018-54,Men,2018,2018-07-02,round of 16,Belgium,Japan,3,2,false,,Rostov Arena,Rostov-on-Don,Russia
+M-2018-55,Men,2018,2018-07-03,round of 16,Sweden,Switzerland,1,0,false,,Krestovsky Stadium,Saint Petersburg,Russia
+M-2018-56,Men,2018,2018-07-03,round of 16,Colombia,England,1,1,true,3-4,Otkritie Arena,Moscow,Russia
+M-2018-57,Men,2018,2018-07-06,quarter-finals,Uruguay,France,0,2,false,,Nizhny Novgorod Stadium,Nizhny Novgorod,Russia
+M-2018-58,Men,2018,2018-07-06,quarter-finals,Brazil,Belgium,1,2,false,,Kazan Arena,Kazan,Russia
+M-2018-59,Men,2018,2018-07-07,quarter-finals,Sweden,England,0,2,false,,Samara Arena,Samara,Russia
+M-2018-60,Men,2018,2018-07-07,quarter-finals,Russia,Croatia,2,2,true,3-4,Fisht Olympic Stadium,Sochi,Russia
+M-2018-61,Men,2018,2018-07-10,semi-finals,France,Belgium,1,0,false,,Krestovsky Stadium,Saint Petersburg,Russia
+M-2018-62,Men,2018,2018-07-11,semi-finals,Croatia,England,2,1,true,,Luzhniki Stadium,Moscow,Russia
+M-2018-63,Men,2018,2018-07-14,third-place match,Belgium,England,2,0,false,,Krestovsky Stadium,Saint Petersburg,Russia
+M-2018-64,Men,2018,2018-07-15,final,France,Croatia,4,2,false,,Luzhniki Stadium,Moscow,Russia
+M-2019-01,Women,2019,2019-06-07,group stage,France,South Korea,4,0,false,,Parc des Princes,Paris,France
+M-2019-02,Women,2019,2019-06-08,group stage,Germany,China,1,0,false,,Roazhon Park,Rennes,France
+M-2019-03,Women,2019,2019-06-08,group stage,Spain,South Africa,3,1,false,,Stade Océane,Le Havre,France
+M-2019-04,Women,2019,2019-06-08,group stage,Norway,Nigeria,3,0,false,,Stade Auguste-Delaune,Reims,France
+M-2019-05,Women,2019,2019-06-09,group stage,Australia,Italy,1,2,false,,Stade du Hainaut,Valenciennes,France
+M-2019-06,Women,2019,2019-06-09,group stage,Brazil,Jamaica,3,0,false,,Stade des Alpes,Grenoble,France
+M-2019-07,Women,2019,2019-06-09,group stage,England,Scotland,2,1,false,,Allianz Riviera,Nice,France
+M-2019-08,Women,2019,2019-06-10,group stage,Argentina,Japan,0,0,false,,Parc des Princes,Paris,France
+M-2019-09,Women,2019,2019-06-10,group stage,Canada,Cameroon,1,0,false,,Stade de la Mosson,Montpellier,France
+M-2019-10,Women,2019,2019-06-11,group stage,New Zealand,Netherlands,0,1,false,,Stade Océane,Le Havre,France
+M-2019-11,Women,2019,2019-06-11,group stage,Chile,Sweden,0,2,false,,Roazhon Park,Rennes,France
+M-2019-12,Women,2019,2019-06-11,group stage,United States,Thailand,13,0,false,,Stade Auguste-Delaune,Reims,France
+M-2019-13,Women,2019,2019-06-12,group stage,Nigeria,South Korea,2,0,false,,Stade des Alpes,Grenoble,France
+M-2019-14,Women,2019,2019-06-12,group stage,Germany,Spain,1,0,false,,Stade du Hainaut,Valenciennes,France
+M-2019-15,Women,2019,2019-06-12,group stage,France,Norway,2,1,false,,Allianz Riviera,Nice,France
+M-2019-16,Women,2019,2019-06-13,group stage,Australia,Brazil,3,2,false,,Stade de la Mosson,Montpellier,France
+M-2019-17,Women,2019,2019-06-13,group stage,South Africa,China,0,1,false,,Parc des Princes,Paris,France
+M-2019-18,Women,2019,2019-06-14,group stage,Japan,Scotland,2,1,false,,Roazhon Park,Rennes,France
+M-2019-19,Women,2019,2019-06-14,group stage,Jamaica,Italy,0,5,false,,Stade Auguste-Delaune,Reims,France
+M-2019-20,Women,2019,2019-06-14,group stage,England,Argentina,1,0,false,,Stade Océane,Le Havre,France
+M-2019-21,Women,2019,2019-06-15,group stage,Netherlands,Cameroon,3,1,false,,Stade du Hainaut,Valenciennes,France
+M-2019-22,Women,2019,2019-06-15,group stage,Canada,New Zealand,2,0,false,,Stade des Alpes,Grenoble,France
+M-2019-23,Women,2019,2019-06-16,group stage,Sweden,Thailand,5,1,false,,Allianz Riviera,Nice,France
+M-2019-24,Women,2019,2019-06-16,group stage,United States,Chile,3,0,false,,Parc des Princes,Paris,France
+M-2019-25,Women,2019,2019-06-17,group stage,China,Spain,0,0,false,,Stade Océane,Le Havre,France
+M-2019-26,Women,2019,2019-06-17,group stage,South Africa,Germany,0,4,false,,Stade de la Mosson,Montpellier,France
+M-2019-27,Women,2019,2019-06-17,group stage,Nigeria,France,0,1,false,,Roazhon Park,Rennes,France
+M-2019-28,Women,2019,2019-06-17,group stage,South Korea,Norway,1,2,false,,Stade Auguste-Delaune,Reims,France
+M-2019-29,Women,2019,2019-06-18,group stage,Italy,Brazil,0,1,false,,Stade du Hainaut,Valenciennes,France
+M-2019-30,Women,2019,2019-06-18,group stage,Jamaica,Australia,1,4,false,,Stade des Alpes,Grenoble,France
+M-2019-31,Women,2019,2019-06-19,group stage,Japan,England,0,2,false,,Allianz Riviera,Nice,France
+M-2019-32,Women,2019,2019-06-19,group stage,Scotland,Argentina,3,3,false,,Parc des Princes,Paris,France
+M-2019-33,Women,2019,2019-06-20,group stage,Cameroon,New Zealand,2,1,false,,Stade de la Mosson,Montpellier,France
+M-2019-34,Women,2019,2019-06-20,group stage,Netherlands,Canada,2,1,false,,Stade Auguste-Delaune,Reims,France
+M-2019-35,Women,2019,2019-06-20,group stage,Sweden,United States,0,2,false,,Stade Océane,Le Havre,France
+M-2019-36,Women,2019,2019-06-20,group stage,Thailand,Chile,0,2,false,,Roazhon Park,Rennes,France
+M-2019-37,Women,2019,2019-06-22,round of 16,Germany,Nigeria,3,0,false,,Stade des Alpes,Grenoble,France
+M-2019-38,Women,2019,2019-06-22,round of 16,Norway,Australia,1,1,true,4-1,Allianz Riviera,Nice,France
+M-2019-39,Women,2019,2019-06-23,round of 16,England,Cameroon,3,0,false,,Stade du Hainaut,Valenciennes,France
+M-2019-40,Women,2019,2019-06-23,round of 16,France,Brazil,2,1,true,,Stade Océane,Le Havre,France
+M-2019-41,Women,2019,2019-06-24,round of 16,Spain,United States,1,2,false,,Stade Auguste-Delaune,Reims,France
+M-2019-42,Women,2019,2019-06-24,round of 16,Sweden,Canada,1,0,false,,Parc des Princes,Paris,France
+M-2019-43,Women,2019,2019-06-25,round of 16,Italy,China,2,0,false,,Stade de la Mosson,Montpellier,France
+M-2019-44,Women,2019,2019-06-25,round of 16,Netherlands,Japan,2,1,false,,Roazhon Park,Rennes,France
+M-2019-45,Women,2019,2019-06-27,quarter-finals,Norway,England,0,3,false,,Stade Océane,Le Havre,France
+M-2019-46,Women,2019,2019-06-28,quarter-finals,France,United States,1,2,false,,Parc des Princes,Paris,France
+M-2019-47,Women,2019,2019-06-29,quarter-finals,Italy,Netherlands,0,2,false,,Stade du Hainaut,Valenciennes,France
+M-2019-48,Women,2019,2019-06-29,quarter-finals,Germany,Sweden,1,2,false,,Roazhon Park,Rennes,France
+M-2019-49,Women,2019,2019-07-02,semi-finals,England,United States,1,2,false,,Parc Olympique Lyonnais,Lyon,France
+M-2019-50,Women,2019,2019-07-03,semi-finals,Netherlands,Sweden,1,0,true,,Parc Olympique Lyonnais,Lyon,France
+M-2019-51,Women,2019,2019-07-06,third-place match,England,Sweden,1,2,false,,Allianz Riviera,Nice,France
+M-2019-52,Women,2019,2019-07-07,final,United States,Netherlands,2,0,false,,Parc Olympique Lyonnais,Lyon,France
+M-2022-01,Men,2022,2022-11-20,group stage,Qatar,Ecuador,0,2,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-02,Men,2022,2022-11-21,group stage,England,Iran,6,2,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-03,Men,2022,2022-11-21,group stage,Senegal,Netherlands,0,2,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-04,Men,2022,2022-11-21,group stage,United States,Wales,1,1,false,,Ahmad bin Ali Stadium,Al Rayyan,Qatar
+M-2022-05,Men,2022,2022-11-22,group stage,Argentina,Saudi Arabia,1,2,false,,Lusail Stadium,Lusail,Qatar
+M-2022-06,Men,2022,2022-11-22,group stage,Denmark,Tunisia,0,0,false,,Education City Stadium,Al Rayyan,Qatar
+M-2022-07,Men,2022,2022-11-22,group stage,Mexico,Poland,0,0,false,,Stadium 974,Doha,Qatar
+M-2022-08,Men,2022,2022-11-22,group stage,France,Australia,4,1,false,,Al Janoub Stadium,Al Wakrah,Qatar
+M-2022-09,Men,2022,2022-11-23,group stage,Morocco,Croatia,0,0,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-10,Men,2022,2022-11-23,group stage,Germany,Japan,1,2,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-11,Men,2022,2022-11-23,group stage,Spain,Costa Rica,7,0,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-12,Men,2022,2022-11-23,group stage,Belgium,Canada,1,0,false,,Ahmad bin Ali Stadium,Al Rayyan,Qatar
+M-2022-13,Men,2022,2022-11-24,group stage,Switzerland,Cameroon,1,0,false,,Al Janoub Stadium,Al Wakrah,Qatar
+M-2022-14,Men,2022,2022-11-24,group stage,Uruguay,South Korea,0,0,false,,Education City Stadium,Al Rayyan,Qatar
+M-2022-15,Men,2022,2022-11-24,group stage,Portugal,Ghana,3,2,false,,Stadium 974,Doha,Qatar
+M-2022-16,Men,2022,2022-11-24,group stage,Brazil,Serbia,2,0,false,,Lusail Stadium,Lusail,Qatar
+M-2022-17,Men,2022,2022-11-25,group stage,Wales,Iran,0,2,false,,Ahmad bin Ali Stadium,Al Rayyan,Qatar
+M-2022-18,Men,2022,2022-11-25,group stage,Qatar,Senegal,1,3,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-19,Men,2022,2022-11-25,group stage,Netherlands,Ecuador,1,1,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-20,Men,2022,2022-11-25,group stage,England,United States,0,0,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-21,Men,2022,2022-11-26,group stage,Tunisia,Australia,0,1,false,,Al Janoub Stadium,Al Wakrah,Qatar
+M-2022-22,Men,2022,2022-11-26,group stage,Poland,Saudi Arabia,2,0,false,,Education City Stadium,Al Rayyan,Qatar
+M-2022-23,Men,2022,2022-11-26,group stage,France,Denmark,2,1,false,,Stadium 974,Doha,Qatar
+M-2022-24,Men,2022,2022-11-26,group stage,Argentina,Mexico,2,0,false,,Lusail Stadium,Lusail,Qatar
+M-2022-25,Men,2022,2022-11-27,group stage,Japan,Costa Rica,0,1,false,,Ahmad bin Ali Stadium,Al Rayyan,Qatar
+M-2022-26,Men,2022,2022-11-27,group stage,Belgium,Morocco,0,2,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-27,Men,2022,2022-11-27,group stage,Croatia,Canada,4,1,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-28,Men,2022,2022-11-27,group stage,Spain,Germany,1,1,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-29,Men,2022,2022-11-28,group stage,Cameroon,Serbia,3,3,false,,Al Janoub Stadium,Al Wakrah,Qatar
+M-2022-30,Men,2022,2022-11-28,group stage,South Korea,Ghana,2,3,false,,Education City Stadium,Al Rayyan,Qatar
+M-2022-31,Men,2022,2022-11-28,group stage,Brazil,Switzerland,1,0,false,,Stadium 974,Doha,Qatar
+M-2022-32,Men,2022,2022-11-28,group stage,Portugal,Uruguay,2,0,false,,Lusail Stadium,Lusail,Qatar
+M-2022-33,Men,2022,2022-11-29,group stage,Ecuador,Senegal,1,2,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-34,Men,2022,2022-11-29,group stage,Netherlands,Qatar,2,0,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-35,Men,2022,2022-11-29,group stage,Iran,United States,0,1,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-36,Men,2022,2022-11-29,group stage,Wales,England,0,3,false,,Ahmad bin Ali Stadium,Al Rayyan,Qatar
+M-2022-37,Men,2022,2022-11-30,group stage,Australia,Denmark,1,0,false,,Al Janoub Stadium,Al Wakrah,Qatar
+M-2022-38,Men,2022,2022-11-30,group stage,Tunisia,France,1,0,false,,Education City Stadium,Al Rayyan,Qatar
+M-2022-39,Men,2022,2022-11-30,group stage,Poland,Argentina,0,2,false,,Stadium 974,Doha,Qatar
+M-2022-40,Men,2022,2022-11-30,group stage,Saudi Arabia,Mexico,1,2,false,,Lusail Stadium,Lusail,Qatar
+M-2022-41,Men,2022,2022-12-01,group stage,Canada,Morocco,1,2,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-42,Men,2022,2022-12-01,group stage,Croatia,Belgium,0,0,false,,Ahmad bin Ali Stadium,Al Rayyan,Qatar
+M-2022-43,Men,2022,2022-12-01,group stage,Costa Rica,Germany,2,4,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-44,Men,2022,2022-12-01,group stage,Japan,Spain,2,1,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-45,Men,2022,2022-12-02,group stage,Ghana,Uruguay,0,2,false,,Al Janoub Stadium,Al Wakrah,Qatar
+M-2022-46,Men,2022,2022-12-02,group stage,South Korea,Portugal,2,1,false,,Education City Stadium,Al Rayyan,Qatar
+M-2022-47,Men,2022,2022-12-02,group stage,Cameroon,Brazil,1,0,false,,Lusail Stadium,Lusail,Qatar
+M-2022-48,Men,2022,2022-12-02,group stage,Serbia,Switzerland,2,3,false,,Stadium 974,Doha,Qatar
+M-2022-49,Men,2022,2022-12-03,round of 16,Netherlands,United States,3,1,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-50,Men,2022,2022-12-03,round of 16,Argentina,Australia,2,1,false,,Ahmad bin Ali Stadium,Al Rayyan,Qatar
+M-2022-51,Men,2022,2022-12-04,round of 16,France,Poland,3,1,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-52,Men,2022,2022-12-04,round of 16,England,Senegal,3,0,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-53,Men,2022,2022-12-05,round of 16,Japan,Croatia,1,1,true,1-3,Al Janoub Stadium,Al Wakrah,Qatar
+M-2022-54,Men,2022,2022-12-05,round of 16,Brazil,South Korea,4,1,false,,Stadium 974,Doha,Qatar
+M-2022-55,Men,2022,2022-12-06,round of 16,Morocco,Spain,0,0,true,3-0,Education City Stadium,Al Rayyan,Qatar
+M-2022-56,Men,2022,2022-12-06,round of 16,Portugal,Switzerland,6,1,false,,Lusail Stadium,Lusail,Qatar
+M-2022-57,Men,2022,2022-12-09,quarter-finals,Croatia,Brazil,1,1,true,4-2,Education City Stadium,Al Rayyan,Qatar
+M-2022-58,Men,2022,2022-12-09,quarter-finals,Netherlands,Argentina,2,2,true,3-4,Lusail Stadium,Lusail,Qatar
+M-2022-59,Men,2022,2022-12-10,quarter-finals,Morocco,Portugal,1,0,false,,Al Thumama Stadium,Doha,Qatar
+M-2022-60,Men,2022,2022-12-10,quarter-finals,England,France,1,2,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-61,Men,2022,2022-12-13,semi-finals,Argentina,Croatia,3,0,false,,Lusail Stadium,Lusail,Qatar
+M-2022-62,Men,2022,2022-12-14,semi-finals,France,Morocco,2,0,false,,Al Bayt Stadium,Al Khor,Qatar
+M-2022-63,Men,2022,2022-12-17,third-place match,Croatia,Morocco,2,1,false,,Khalifa International Stadium,Al Rayyan,Qatar
+M-2022-64,Men,2022,2022-12-18,final,Argentina,France,3,3,true,4-2,Lusail Stadium,Lusail,Qatar

@@ -1,0 +1,248 @@
+{
+  "name": "convict-ships",
+  "title": "Convict ships to Australia: 745 voyages, 1788 to 1868",
+  "description": "Every voyage on Wikipedia's lists of the ships that took British convicts to Australia, with ship, port, date and colony. Arrivals peaked at 35 in 1833.",
+  "image": "screenshot.png",
+  "homepage": "https://zenodo.org/records/24134593",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hotham (2026), Transported: The Convict Ships to Australia, 1788 to 1868",
+      "path": "https://zenodo.org/records/24134593"
+    },
+    {
+      "title": "Wikipedia, lists of convict ship voyages",
+      "path": "https://en.wikipedia.org/wiki/Convicts_in_Australia"
+    }
+  ],
+  "keywords": [
+    "convict ships to Australia",
+    "penal transportation dataset",
+    "First Fleet data",
+    "Australian history data",
+    "convict voyages list",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://zenodo.org/records/24134593",
+      "path": "data/voyages.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "voyages-by-year",
+      "title": "Voyages by year",
+      "path": "data/voyages-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Convict ships that arrived from overseas each year, by colony.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of arrival"
+          },
+          {
+            "name": "voyages",
+            "type": "integer",
+            "description": "Voyages from overseas"
+          },
+          {
+            "name": "new_south_wales",
+            "type": "integer",
+            "description": "To New South Wales"
+          },
+          {
+            "name": "tasmania",
+            "type": "integer",
+            "description": "To Van Diemen's Land, now Tasmania"
+          },
+          {
+            "name": "norfolk_island",
+            "type": "integer",
+            "description": "To Norfolk Island"
+          },
+          {
+            "name": "western_australia",
+            "type": "integer",
+            "description": "To Western Australia"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "voyages",
+      "title": "Every voyage",
+      "path": "data/voyages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 834 voyages on the lists.",
+      "schema": {
+        "fields": [
+          {
+            "name": "voyage_id",
+            "type": "string",
+            "description": "Number of the voyage in the source"
+          },
+          {
+            "name": "ship",
+            "type": "string",
+            "description": "Ship"
+          },
+          {
+            "name": "colony",
+            "type": "string",
+            "description": "Colony"
+          },
+          {
+            "name": "arrived",
+            "type": "string",
+            "description": "Date of arrival as on the list"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of arrival"
+          },
+          {
+            "name": "sailed_from",
+            "type": "string",
+            "description": "Port it sailed from as on the list"
+          },
+          {
+            "name": "sailed_from_region",
+            "type": "string",
+            "description": "Part of the world it sailed from"
+          },
+          {
+            "name": "departed",
+            "type": "string",
+            "description": "Date it sailed, where known"
+          },
+          {
+            "name": "voyage_days",
+            "type": "integer",
+            "description": "Days at sea, where known"
+          },
+          {
+            "name": "embarked",
+            "type": "integer",
+            "description": "Convicts who went on board, where known"
+          },
+          {
+            "name": "landed",
+            "type": "integer",
+            "description": "Convicts who were landed, where known"
+          },
+          {
+            "name": "convicts",
+            "type": "integer",
+            "description": "Number of convicts on the list, where given"
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Convicts who died on the way, where known"
+          },
+          {
+            "name": "overseas",
+            "type": "boolean",
+            "description": "Whether the source counts it as an arrival from overseas; false for moves within Australia, voyages listed twice, ships that never arrived and seven ships of Parkhurst boys"
+          },
+          {
+            "name": "same_voyage_as",
+            "type": "string",
+            "description": "For a voyage listed twice, the number of the other row"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Notes on the list"
+          },
+          {
+            "name": "article",
+            "type": "string",
+            "description": "Wikipedia article on the ship"
+          }
+        ],
+        "primaryKey": "voyage_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-year",
+      "title": "Convict ships to Australia peaked at 35 in 1833",
+      "description": "Voyages a year that brought convicts from overseas, 745 in all. New South Wales stopped taking them in 1840, except for one ship in 1842 and four in 1849, and the last ship reached Western Australia in January 1868.",
+      "resourceName": "voyages-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 50,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Ships a year",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            40
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "voyages",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "voyages",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1833,
+                "voyages": 35,
+                "label": "35 in 1833"
+              }
+            ],
+            "x": "year",
+            "y": "voyages",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

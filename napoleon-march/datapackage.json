@@ -1,0 +1,736 @@
+{
+  "name": "napoleon-march",
+  "title": "Minard's map: Napoleon's march to Moscow in 1812 as data",
+  "description": "The figures behind what has been called the best chart ever drawn: how many men were left at each point on Napoleon's march to Moscow and back, with places and temperatures. 422,000 marched in and 10,000 returned.",
+  "image": "screenshot.png",
+  "homepage": "https://friendly.github.io/HistData/reference/Minard.html",
+  "licenses": [
+    {
+      "name": "GPL",
+      "title": "GNU General Public License (version 2 or 3)",
+      "path": "https://www.gnu.org/licenses/gpl-3.0.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Friendly et al., HistData package for R",
+      "path": "https://friendly.github.io/HistData/reference/Minard.html"
+    },
+    {
+      "title": "Minard (1869), Carte figurative des pertes successives en hommes de l'Armée française dans la campagne de Russie 1812-1813",
+      "path": "https://commons.wikimedia.org/wiki/File:Minard.png"
+    }
+  ],
+  "keywords": [
+    "Minard map data",
+    "Napoleon march to Moscow dataset",
+    "Charles Minard",
+    "1812 Russia campaign data",
+    "history of data visualisation",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/vincentarelbundock/Rdatasets/tree/master/csv/HistData",
+      "path": "data/soldiers.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "map",
+      "title": "The map",
+      "path": "data/map.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The march as closely spaced points, filled in by us between those on the map, so that it can be drawn as a band. Each step has the number from its start. A row without a place ends each part.",
+      "schema": {
+        "fields": [
+          {
+            "name": "direction",
+            "type": "string",
+            "description": "to Moscow or back"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "soldiers",
+            "type": "integer",
+            "description": "Men left"
+          },
+          {
+            "name": "line_width",
+            "type": "integer",
+            "description": "Width of the line in the chart; 36 for 340,000 men, and never under 1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "soldiers",
+      "title": "Men left at each point",
+      "path": "data/soldiers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 51 points on the map.",
+      "schema": {
+        "fields": [
+          {
+            "name": "point",
+            "type": "integer",
+            "description": "Number"
+          },
+          {
+            "name": "column",
+            "type": "string",
+            "description": "Part of the army: main, second or third"
+          },
+          {
+            "name": "direction",
+            "type": "string",
+            "description": "to Moscow or back"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "soldiers",
+            "type": "integer",
+            "description": "Men left"
+          }
+        ],
+        "primaryKey": "point"
+      }
+    },
+    {
+      "name": "temperatures",
+      "title": "Temperatures on the way back",
+      "path": "data/temperatures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The nine temperatures under the map.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date; blank for one point"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "reaumur",
+            "type": "integer",
+            "description": "Temperature on the Réaumur scale. The 0 for 24 October comes from the source; the map only says rain"
+          },
+          {
+            "name": "celsius",
+            "type": "number",
+            "description": "The same in degrees Celsius, worked out by us"
+          }
+        ],
+        "primaryKey": "longitude"
+      }
+    },
+    {
+      "name": "places",
+      "title": "Places",
+      "path": "data/places.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 20 places named on the map.",
+      "schema": {
+        "fields": [
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Name today, or in English"
+          },
+          {
+            "name": "name_on_map",
+            "type": "string",
+            "description": "Name in the source, close to how Minard wrote it"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          }
+        ],
+        "primaryKey": "place"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "march",
+      "title": "422,000 men marched into Russia with Napoleon and 10,000 came back",
+      "description": "The width of the line is the number of men left, as on Minard's map; the thinnest parts are drawn a little too wide. Orange is the way there in the summer of 1812, black the way back. The 340,000 is the main column. The two smaller ones branch off north, and the one from Polotsk rejoins on the way back but is drawn beside it.",
+      "resourceName": "map",
+      "specType": "plot",
+      "spec": {
+        "height": 430,
+        "marginLeft": 50,
+        "marginRight": 50,
+        "x": {
+          "label": "Longitude (degrees east)",
+          "tickFormat": "d",
+          "domain": [
+            22.7,
+            38.2
+          ]
+        },
+        "y": {
+          "grid": false,
+          "label": "Latitude (degrees north)",
+          "tickFormat": "~g",
+          "domain": [
+            53.4,
+            56.3
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "longitude",
+            "y": "latitude",
+            "stroke": "#F0C08A",
+            "filter": {
+              "field": "direction",
+              "eq": "to Moscow"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 18.0,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 36
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 17.0,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 34
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 16.0,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 32
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 15.0,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 30
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 12.5,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 25
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 11.0,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 22
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 9.5,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 19
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 7.5,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 15
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 6.5,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 13
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 5.5,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 11
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 3.0,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 6
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 2.0,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 4
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 1.5,
+            "fill": "#F0C08A",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "to Moscow"
+              },
+              {
+                "field": "line_width",
+                "eq": 3
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "longitude",
+            "y": "latitude",
+            "stroke": "#111827",
+            "filter": {
+              "field": "direction",
+              "eq": "back"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 5.5,
+            "fill": "#111827",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "back"
+              },
+              {
+                "field": "line_width",
+                "eq": 11
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 5.0,
+            "fill": "#111827",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "back"
+              },
+              {
+                "field": "line_width",
+                "eq": 10
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 4.5,
+            "fill": "#111827",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "back"
+              },
+              {
+                "field": "line_width",
+                "eq": 9
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 3.0,
+            "fill": "#111827",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "back"
+              },
+              {
+                "field": "line_width",
+                "eq": 6
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 2.0,
+            "fill": "#111827",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "back"
+              },
+              {
+                "field": "line_width",
+                "eq": 4
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "r": 1.5,
+            "fill": "#111827",
+            "filter": [
+              {
+                "field": "direction",
+                "eq": "back"
+              },
+              {
+                "field": "line_width",
+                "eq": 3
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 24.0,
+                "latitude": 55.0,
+                "label": "Kaunas"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 0,
+            "dy": -46,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 25.3,
+                "latitude": 54.7,
+                "label": "Vilnius"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 0,
+            "dy": 52,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 28.7,
+                "latitude": 55.5,
+                "label": "Polotsk"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 32.0,
+                "latitude": 54.8,
+                "label": "Smolensk"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 18,
+            "dy": -26,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 37.6,
+                "latitude": 55.8,
+                "label": "Moscow"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 0,
+            "dy": -16,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 27.6,
+                "latitude": 53.9,
+                "label": "Minsk"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 0,
+            "dy": 4,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 24.0,
+                "latitude": 54.9,
+                "label": "340,000"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": -22,
+            "dy": 4,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 36.0,
+                "latitude": 55.5,
+                "label": "100,000"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 0,
+            "dy": -18,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "longitude": 24.1,
+                "latitude": 54.4,
+                "label": "10,000 back"
+              }
+            ],
+            "x": "longitude",
+            "y": "latitude",
+            "text": "label",
+            "dx": 0,
+            "dy": 20,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "name": "galton-heights",
+  "title": "Galton's heights: 934 children and their parents",
+  "description": "The family heights that gave statistics the word regression. Francis Galton collected them in Britain in the 1880s. For every inch the parents gain, the children gain about 0.7.",
+  "image": "screenshot.png",
+  "homepage": "https://friendly.github.io/HistData/reference/GaltonFamilies.html",
+  "licenses": [
+    {
+      "name": "GPL",
+      "title": "GNU General Public License (version 2 or 3)",
+      "path": "https://www.gnu.org/licenses/gpl-3.0.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Friendly et al., HistData package for R",
+      "path": "https://friendly.github.io/HistData/reference/GaltonFamilies.html"
+    },
+    {
+      "title": "Hanley (2004), 'Transmuting' Women into Men: Galton's Family Data on Human Stature",
+      "path": "https://jhanley.biostat.mcgill.ca/galton/"
+    }
+  ],
+  "keywords": [
+    "Galton height data",
+    "GaltonFamilies dataset",
+    "regression to the mean",
+    "parent child height",
+    "statistics teaching data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/HistData/GaltonFamilies.csv",
+      "path": "data/children.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "averages",
+      "title": "Average by height of parents",
+      "path": "data/averages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average height of the children by the height of their parents, in groups of one inch. The first group is all below 65.5 inches, the last all from 72.5.",
+      "schema": {
+        "fields": [
+          {
+            "name": "children",
+            "type": "integer",
+            "description": "Children in the group"
+          },
+          {
+            "name": "parents_inches",
+            "type": "number",
+            "description": "Average height of the parents in the group, in inches"
+          },
+          {
+            "name": "child_scaled_inches",
+            "type": "number",
+            "description": "Average height of the children, in inches, with daughters multiplied by 1.08"
+          }
+        ],
+        "primaryKey": "parents_inches"
+      }
+    },
+    {
+      "name": "children",
+      "title": "Every child",
+      "path": "data/children.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 934 grown children with their parents.",
+      "schema": {
+        "fields": [
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Number of the family"
+          },
+          {
+            "name": "father_inches",
+            "type": "number",
+            "description": "Height of the father, in inches"
+          },
+          {
+            "name": "mother_inches",
+            "type": "number",
+            "description": "Height of the mother, in inches"
+          },
+          {
+            "name": "parents_inches",
+            "type": "number",
+            "description": "Average of father and mother, with the mother multiplied by 1.08"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "male or female"
+          },
+          {
+            "name": "child_inches",
+            "type": "number",
+            "description": "Height of the child as an adult, in inches"
+          },
+          {
+            "name": "child_scaled_inches",
+            "type": "number",
+            "description": "Height of the child, in inches, with daughters multiplied by 1.08"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "regression",
+      "title": "For every extra inch in their parents, children were 0.7 inches taller",
+      "description": "Average height of 934 grown children by the average height of their parents, in Britain in the 1880s. The 0.7 is the slope of a line fitted to all of them. If children simply matched their parents they would be on the dashed line. Women's heights are multiplied by 1.08, as Galton did, to put them on the same scale as men's.",
+      "resourceName": "averages",
+      "specType": "plot",
+      "spec": {
+        "height": 440,
+        "marginLeft": 50,
+        "marginRight": 90,
+        "x": {
+          "label": "Average height of parents (inches)",
+          "tickFormat": "d",
+          "domain": [
+            64.5,
+            74.2
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Average height of children (inches)",
+          "tickFormat": "d",
+          "domain": [
+            64.5,
+            74.5
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "staticData": [
+              {
+                "parents_inches": 65,
+                "child_scaled_inches": 65
+              },
+              {
+                "parents_inches": 74,
+                "child_scaled_inches": 74
+              }
+            ],
+            "x": "parents_inches",
+            "y": "child_scaled_inches",
+            "stroke": "#8b929d",
+            "strokeDasharray": "5,5",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "parents_inches",
+            "y": "child_scaled_inches",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "parents_inches": 73.5,
+                "child_scaled_inches": 72.9,
+                "label": "Children"
+              }
+            ],
+            "x": "parents_inches",
+            "y": "child_scaled_inches",
+            "text": "label",
+            "dx": 8,
+            "dy": 6,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "parents_inches": 72,
+                "child_scaled_inches": 72,
+                "label": "Same as parents"
+              }
+            ],
+            "x": "parents_inches",
+            "y": "child_scaled_inches",
+            "text": "label",
+            "dx": -10,
+            "dy": -4,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "name": "cleveland-museum-of-art",
+  "title": "Cleveland Museum of Art: 69,000 works, 42,000 free images",
+  "description": "Title, artist, date and kind of nearly 69,000 works in one of the big American art museums, from ancient Egypt to today. Images of 42,000 of them are free for any use. Prints are the largest group.",
+  "image": "screenshot.png",
+  "homepage": "https://www.clevelandart.org/open-access",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cleveland Museum of Art, Open Access",
+      "path": "https://www.clevelandart.org/open-access"
+    },
+    {
+      "title": "Open Access data on GitHub",
+      "path": "https://github.com/ClevelandMuseumArt/openaccess"
+    }
+  ],
+  "keywords": [
+    "Cleveland Museum of Art dataset",
+    "museum open access data",
+    "art collection dataset",
+    "public domain art images",
+    "art history data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/ClevelandMuseumArt/openaccess",
+      "path": "data/works.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "works-by-kind",
+      "title": "Works by kind",
+      "path": "data/works-by-kind.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Works of each kind, as the museum sorts them.",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of work"
+          },
+          {
+            "name": "works",
+            "type": "integer",
+            "description": "Works"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of all works"
+          }
+        ],
+        "primaryKey": "kind"
+      }
+    },
+    {
+      "name": "works",
+      "title": "Every work",
+      "path": "data/works.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 68,835 works in the open data on 18 December 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "museum_number",
+            "type": "string",
+            "description": "Number the museum gives the work; clevelandart.org/art/ and this number is its page"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title, cut at 120 characters"
+          },
+          {
+            "name": "artist",
+            "type": "string",
+            "description": "First artist or maker named, without dates"
+          },
+          {
+            "name": "made",
+            "type": "string",
+            "description": "When it was made, in words"
+          },
+          {
+            "name": "year_from",
+            "type": "integer",
+            "description": "Earliest year it could have been made; negative for years BC"
+          },
+          {
+            "name": "year_to",
+            "type": "integer",
+            "description": "Latest year it could have been made"
+          },
+          {
+            "name": "culture",
+            "type": "string",
+            "description": "Country or culture it comes from, cut at 60 characters"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of work"
+          },
+          {
+            "name": "department",
+            "type": "string",
+            "description": "Department of the museum"
+          },
+          {
+            "name": "free_image",
+            "type": "boolean",
+            "description": "Whether there is an image and the museum marks the work CC0, so that it is free for any use"
+          }
+        ],
+        "primaryKey": "museum_number"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-kind",
+      "title": "Three in ten works in the Cleveland Museum of Art are prints",
+      "description": "The 14 largest kinds among the 69,000 works in the museum's open data, in December 2026. Pages of books and albums that have their own number count as works too.",
+      "resourceName": "works-by-kind",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 120,
+        "x": {
+          "label": "Works",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            22500
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "works",
+            "y": "kind",
+            "fill": "#111827",
+            "sort": "works"
+          },
+          {
+            "type": "text",
+            "x": "works",
+            "y": "kind",
+            "text": "works",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "works",
+          "gte": 1100
+        }
+      }
+    }
+  ]
+}

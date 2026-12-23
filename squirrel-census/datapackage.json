@@ -1,0 +1,293 @@
+{
+  "name": "squirrel-census",
+  "title": "Squirrel Census: 3,000 sightings in Central Park",
+  "description": "Where volunteers saw squirrels in Central Park, New York, 3,023 times over two weeks in October 2018, with fur colour and what each was doing. Eight in ten were grey. One in five ran away.",
+  "image": "screenshot.png",
+  "homepage": "https://data.cityofnewyork.us/Environment/2018-Central-Park-Squirrel-Census-Squirrel-Data/vfnx-vebw",
+  "licenses": [
+    {
+      "name": "other-open",
+      "title": "NYC Open Data, no restrictions on use",
+      "path": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-204577"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Squirrel Census, 2018 Central Park Squirrel Census, NYC Open Data",
+      "path": "https://data.cityofnewyork.us/Environment/2018-Central-Park-Squirrel-Census-Squirrel-Data/vfnx-vebw"
+    },
+    {
+      "title": "The Squirrel Census",
+      "path": "https://www.thesquirrelcensus.com/"
+    }
+  ],
+  "keywords": [
+    "squirrel census dataset",
+    "Central Park squirrels",
+    "NYC squirrel data",
+    "urban wildlife data",
+    "fun datasets",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://data.cityofnewyork.us/resource/vfnx-vebw.csv",
+      "path": "data/sightings.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "sightings",
+      "title": "Every sighting",
+      "path": "data/sightings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 3,023 sightings.",
+      "schema": {
+        "fields": [
+          {
+            "name": "sighting_id",
+            "type": "string",
+            "description": "Square of the park, morning or afternoon, day and number; five are used twice"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date"
+          },
+          {
+            "name": "time_of_day",
+            "type": "string",
+            "description": "morning or afternoon"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "adult or juvenile; blank for 125 where not known"
+          },
+          {
+            "name": "fur",
+            "type": "string",
+            "description": "Main colour of the fur: gray, cinnamon or black"
+          },
+          {
+            "name": "fur_highlights",
+            "type": "string",
+            "description": "Other colours in the fur"
+          },
+          {
+            "name": "where",
+            "type": "string",
+            "description": "On the ground or above it when first seen; blank where not noted"
+          },
+          {
+            "name": "feet_above_ground",
+            "type": "integer",
+            "description": "Height above the ground, in feet; blank for those on the ground and where not noted"
+          },
+          {
+            "name": "running",
+            "type": "boolean",
+            "description": "Seen running"
+          },
+          {
+            "name": "chasing",
+            "type": "boolean",
+            "description": "Seen chasing another squirrel"
+          },
+          {
+            "name": "climbing",
+            "type": "boolean",
+            "description": "Seen climbing"
+          },
+          {
+            "name": "eating",
+            "type": "boolean",
+            "description": "Seen eating"
+          },
+          {
+            "name": "foraging",
+            "type": "boolean",
+            "description": "Seen looking for food"
+          },
+          {
+            "name": "came_closer",
+            "type": "boolean",
+            "description": "Came towards a person, looking for food"
+          },
+          {
+            "name": "took_no_notice",
+            "type": "boolean",
+            "description": "Took no notice of people"
+          },
+          {
+            "name": "ran_away",
+            "type": "boolean",
+            "description": "Ran from people"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "What else it was doing"
+          }
+        ]
+      }
+    },
+    {
+      "name": "behaviour",
+      "title": "What they were doing",
+      "path": "data/behaviour.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Sightings with each kind of behaviour. One squirrel can have several.",
+      "schema": {
+        "fields": [
+          {
+            "name": "what",
+            "type": "string",
+            "description": "Behaviour"
+          },
+          {
+            "name": "sightings",
+            "type": "integer",
+            "description": "Sightings"
+          },
+          {
+            "name": "percent",
+            "type": "integer",
+            "description": "Percent of all sightings"
+          }
+        ],
+        "primaryKey": "what"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "Eight in ten squirrels seen in Central Park were grey",
+      "description": "Each dot is a sighting in October 2018, and together they draw the park. The 55 with no colour noted are left out. Grey dots are grey squirrels, orange dots cinnamon ones and black dots black ones, which are all the same species. The empty patches are mostly lakes and lawns.",
+      "resourceName": "sightings",
+      "specType": "plot",
+      "spec": {
+        "height": 760,
+        "marginLeft": 70,
+        "marginRight": 20,
+        "x": {
+          "label": "Longitude",
+          "tickFormat": "~g",
+          "domain": [
+            -74.004,
+            -73.927
+          ]
+        },
+        "y": {
+          "grid": false,
+          "label": "Latitude",
+          "tickFormat": "~g",
+          "domain": [
+            40.763,
+            40.802
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#b6bcc6",
+            "r": 2.4,
+            "filter": {
+              "field": "fur",
+              "eq": "gray"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#E17C05",
+            "r": 2.4,
+            "filter": {
+              "field": "fur",
+              "eq": "cinnamon"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#111827",
+            "r": 2.4,
+            "filter": {
+              "field": "fur",
+              "eq": "black"
+            },
+            "tip": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "behaviour",
+      "title": "In one in five sightings the squirrel ran away from people, and in one in 17 it came closer",
+      "description": "Sightings with each behaviour, out of 3,023. A sighting can be in several rows. In 780 of them no reaction to people was noted.",
+      "resourceName": "behaviour",
+      "specType": "plot",
+      "spec": {
+        "height": 320,
+        "marginLeft": 120,
+        "x": {
+          "label": "Sightings",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            1600
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "sightings",
+            "y": "what",
+            "fill": "#111827",
+            "sort": "sightings"
+          },
+          {
+            "type": "text",
+            "x": "sightings",
+            "y": "what",
+            "text": "sightings",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

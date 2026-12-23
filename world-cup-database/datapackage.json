@@ -1,0 +1,375 @@
+{
+  "name": "world-cup-database",
+  "title": "World Cup matches and goals: men 1930 to 2022, women 1991 to 2019",
+  "description": "All 1,248 matches and 3,637 goals of 22 men's and 8 women's football World Cups, with scorer and minute. The men's cup has averaged fewer than three goals a match since 1962.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/jfjelstul/worldcup",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Joshua C. Fjelstul, The Fjelstul World Cup Database, © 2023",
+      "path": "https://github.com/jfjelstul/worldcup"
+    }
+  ],
+  "keywords": [
+    "World Cup dataset",
+    "FIFA World Cup results",
+    "World Cup goals data",
+    "football World Cup csv",
+    "women's World Cup data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/jfjelstul/worldcup/tree/master/data-csv",
+      "path": "data/matches.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "tournaments",
+      "title": "Every tournament",
+      "path": "data/tournaments.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 30 tournaments with host, winner and goals.",
+      "schema": {
+        "fields": [
+          {
+            "name": "cup",
+            "type": "string",
+            "description": "Men or Women"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "matches",
+            "type": "integer",
+            "description": "Matches played"
+          },
+          {
+            "name": "goals",
+            "type": "integer",
+            "description": "Goals, without those in penalty shootouts"
+          },
+          {
+            "name": "goals_per_match",
+            "type": "number",
+            "description": "Goals per match"
+          },
+          {
+            "name": "host",
+            "type": "string",
+            "description": "Host country"
+          },
+          {
+            "name": "winner",
+            "type": "string",
+            "description": "Winner"
+          },
+          {
+            "name": "teams",
+            "type": "integer",
+            "description": "Teams"
+          }
+        ],
+        "primaryKey": [
+          "cup",
+          "year"
+        ]
+      }
+    },
+    {
+      "name": "matches",
+      "title": "Every match",
+      "path": "data/matches.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 1,248 matches.",
+      "schema": {
+        "fields": [
+          {
+            "name": "match_id",
+            "type": "string",
+            "description": "Number of the match in the source"
+          },
+          {
+            "name": "cup",
+            "type": "string",
+            "description": "Men or Women"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the tournament"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date"
+          },
+          {
+            "name": "stage",
+            "type": "string",
+            "description": "Stage of the tournament"
+          },
+          {
+            "name": "team_1",
+            "type": "string",
+            "description": "First team"
+          },
+          {
+            "name": "team_2",
+            "type": "string",
+            "description": "Second team"
+          },
+          {
+            "name": "goals_1",
+            "type": "integer",
+            "description": "Goals for the first team, with extra time"
+          },
+          {
+            "name": "goals_2",
+            "type": "integer",
+            "description": "Goals for the second team, with extra time"
+          },
+          {
+            "name": "extra_time",
+            "type": "boolean",
+            "description": "Whether it went to extra time"
+          },
+          {
+            "name": "shootout_score",
+            "type": "string",
+            "description": "Score of the penalty shootout, where there was one"
+          },
+          {
+            "name": "stadium",
+            "type": "string",
+            "description": "Stadium"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City"
+          },
+          {
+            "name": "host",
+            "type": "string",
+            "description": "Country it was played in"
+          }
+        ],
+        "primaryKey": "match_id"
+      }
+    },
+    {
+      "name": "goals",
+      "title": "Every goal",
+      "path": "data/goals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 3,637 goals, without those in penalty shootouts.",
+      "schema": {
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": "string",
+            "description": "Number of the goal in the source"
+          },
+          {
+            "name": "match_id",
+            "type": "string",
+            "description": "Number of the match"
+          },
+          {
+            "name": "cup",
+            "type": "string",
+            "description": "Men or Women"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the tournament"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date"
+          },
+          {
+            "name": "team",
+            "type": "string",
+            "description": "Team the goal counted for"
+          },
+          {
+            "name": "player",
+            "type": "string",
+            "description": "Scorer"
+          },
+          {
+            "name": "player_id",
+            "type": "string",
+            "description": "Number of the player in the source"
+          },
+          {
+            "name": "player_team",
+            "type": "string",
+            "description": "Team of the scorer; differs from the other for own goals"
+          },
+          {
+            "name": "minute",
+            "type": "integer",
+            "description": "Minute"
+          },
+          {
+            "name": "added_minutes",
+            "type": "integer",
+            "description": "Minutes into added time, as in 45+2"
+          },
+          {
+            "name": "own_goal",
+            "type": "boolean",
+            "description": "Whether it was an own goal"
+          },
+          {
+            "name": "penalty",
+            "type": "boolean",
+            "description": "Whether it was a penalty"
+          }
+        ],
+        "primaryKey": "goal_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "goals-per-match",
+      "title": "The men's World Cup last averaged three goals a match in 1958",
+      "description": "Goals per match at each World Cup, without penalty shootouts. The men's peak was 5.4 in Switzerland in 1954, the low 2.2 in Italy in 1990. There were no men's cups in 1942 and 1946.",
+      "resourceName": "tournaments",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 50,
+        "marginRight": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Goals per match",
+          "tickFormat": "~g",
+          "domain": [
+            0,
+            6
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "goals_per_match",
+            "stroke": "#111827",
+            "filter": {
+              "field": "cup",
+              "eq": "Men"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "goals_per_match",
+            "stroke": "#E17C05",
+            "filter": {
+              "field": "cup",
+              "eq": "Women"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2022,
+                "goals_per_match": 2.69,
+                "label": "Men"
+              }
+            ],
+            "x": "year",
+            "y": "goals_per_match",
+            "text": "label",
+            "dx": 8,
+            "dy": 4,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1999,
+                "goals_per_match": 3.84,
+                "label": "Women"
+              }
+            ],
+            "x": "year",
+            "y": "goals_per_match",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1954,
+                "goals_per_match": 5.38,
+                "label": "5.4 in 1954"
+              }
+            ],
+            "x": "year",
+            "y": "goals_per_match",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1990,
+                "goals_per_match": 2.21,
+                "label": "2.2 in 1990"
+              }
+            ],
+            "x": "year",
+            "y": "goals_per_match",
+            "text": "label",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2599 @@
+district,english_name,french_name,trees,on_streets
+Bois de Boulogne,Horse chestnut,Marronnier,1311,1214
+Bois de Boulogne,Lime (linden),Tilleul,797,597
+Bois de Boulogne,Plane,Platane,683,661
+Bois de Boulogne,Maple,Erable,598,495
+Bois de Boulogne,Oak,Chêne,591,92
+Bois de Boulogne,Yew,If,534,0
+Bois de Boulogne,Turkish hazel,Noisetier de Byzance,455,452
+Bois de Boulogne,Pine,Pin,246,72
+Bois de Boulogne,,Buis,92,0
+Bois de Boulogne,Hornbeam,Charme,86,60
+Bois de Boulogne,Hop hornbeam,Charme-Houblon,86,85
+Bois de Boulogne,Nettle tree,Micocoulier,82,59
+Bois de Boulogne,Elm,Orme,79,71
+Bois de Boulogne,Wild cherry,Merisier,52,46
+Bois de Boulogne,Ash,Frêne,49,18
+Bois de Boulogne,Beech,Hêtre,40,0
+Bois de Boulogne,Manna ash,Frêne à fleurs,36,33
+Bois de Boulogne,,Orme de Sibérie,28,22
+Bois de Boulogne,Cedar,Cèdre,27,0
+Bois de Boulogne,Magnolia,Magnolia,26,0
+Bois de Boulogne,Flowering cherry,Cerisier à fleurs,25,6
+Bois de Boulogne,Black locust,Robinier,25,0
+Bois de Boulogne,,Non spécifié,23,9
+Bois de Boulogne,Pagoda tree,Sophora,18,10
+Bois de Boulogne,Judas tree,Arbre de Judée,15,2
+Bois de Boulogne,,Laurier-Cerise,14,0
+Bois de Boulogne,,Prunus n. sp.,13,0
+Bois de Boulogne,Honey locust,Fevier,10,6
+Bois de Boulogne,,Pterocarya,10,6
+Bois de Boulogne,,Troëne,10,0
+Bois de Boulogne,,Epicéa,9,0
+Bois de Boulogne,,Laurier du Portugal,9,0
+Bois de Boulogne,Poplar,Peuplier,9,0
+Bois de Boulogne,,Arbre à perruque,8,0
+Bois de Boulogne,,Cornouiller,8,0
+Bois de Boulogne,Holly,Houx,8,0
+Bois de Boulogne,Ginkgo,Arbre aux quarante écus,7,0
+Bois de Boulogne,Walnut,Noyer,7,1
+Bois de Boulogne,,Sequoia,7,0
+Bois de Boulogne,Mulberry,Mûrier,6,0
+Bois de Boulogne,,Parrotie de Perse - Arbre de fer,6,0
+Bois de Boulogne,,Plaqueminier,6,0
+Bois de Boulogne,,Arbousier,5,0
+Bois de Boulogne,,Cytise,5,0
+Bois de Boulogne,,Filaire,5,0
+Bois de Boulogne,,Pommier,5,0
+Bois de Boulogne,,Sapin,5,0
+Bois de Boulogne,,Catalpa,4,0
+Bois de Boulogne,,Cognassier,4,0
+Bois de Boulogne,,Cyprès Chauve,4,0
+Bois de Boulogne,,Figuier,4,0
+Bois de Boulogne,,Genévrier,4,0
+Bois de Boulogne,,Prunier à fleurs,4,0
+Bois de Boulogne,,Savonnier,4,0
+Bois de Boulogne,,Alangium,3,0
+Bois de Boulogne,,Alisier,3,3
+Bois de Boulogne,,Aria edulis,3,3
+Bois de Boulogne,,Cabrillet,3,0
+Bois de Boulogne,,Céphalotaxe,3,0
+Bois de Boulogne,,Eucalyptus,3,0
+Bois de Boulogne,,Faux-cyprès,3,0
+Bois de Boulogne,,Metaséquoia,3,0
+Bois de Boulogne,,Noisetier,3,0
+Bois de Boulogne,Olive,Olivier,3,0
+Bois de Boulogne,,Oranger des Osages,3,0
+Bois de Boulogne,Flowering pear,Poirier à fleurs,3,3
+Bois de Boulogne,,Sapin Douglas,3,0
+Bois de Boulogne,,Sorbier,3,0
+Bois de Boulogne,Tree of heaven,Ailante,2,0
+Bois de Boulogne,,Araucaria,2,0
+Bois de Boulogne,,Arbre à Gutta-Percha,2,0
+Bois de Boulogne,,Aubepine,2,0
+Bois de Boulogne,Alder,Aulne,2,0
+Bois de Boulogne,Birch,Bouleau,2,0
+Bois de Boulogne,,Cormier,2,0
+Bois de Boulogne,,Cunninghamia,2,0
+Bois de Boulogne,Cypress,Cyprès,2,0
+Bois de Boulogne,,Eleagnus - Chalef,2,0
+Bois de Boulogne,,Fontanesia,2,0
+Bois de Boulogne,,Hybride Parrotia x Sycopsis,2,0
+Bois de Boulogne,,Libocèdre,2,0
+Bois de Boulogne,,Muscadier,2,0
+Bois de Boulogne,,Paliurus,2,0
+Bois de Boulogne,,Plagianthe,2,0
+Bois de Boulogne,Flowering crab apple,Pommier à fleurs,2,0
+Bois de Boulogne,,Pêcher,2,0
+Bois de Boulogne,Willow,Saule,2,0
+Bois de Boulogne,,Sureau,2,0
+Bois de Boulogne,Tulip tree,Tulipier,2,0
+Bois de Boulogne,,Aliboufier,1,0
+Bois de Boulogne,,Arbre aux mouchoirs,1,0
+Bois de Boulogne,,Arbre à caramel,1,0
+Bois de Boulogne,,Arbre à miel,1,0
+Bois de Boulogne,,Asiminier,1,0
+Bois de Boulogne,,Bischofia,1,0
+Bois de Boulogne,,Cedrele,1,0
+Bois de Boulogne,Sweet chestnut,Châtaignier,1,0
+Bois de Boulogne,,Copalme,1,0
+Bois de Boulogne,,Cyprès de l''Arizona'',1,0
+Bois de Boulogne,,Exochorde,1,0
+Bois de Boulogne,,Faux pistachier,1,0
+Bois de Boulogne,,Ficus,1,0
+Bois de Boulogne,,Laurier de Californie,1,0
+Bois de Boulogne,,Lindera,1,0
+Bois de Boulogne,,Mélèze,1,0
+Bois de Boulogne,,Néflier,1,0
+Bois de Boulogne,,Ormeau épineux,1,0
+Bois de Boulogne,,Parrotie de Perse,1,0
+Bois de Boulogne,Foxglove tree,Paulownia,1,1
+Bois de Boulogne,,Pin de Wollemi,1,0
+Bois de Boulogne,,Podocarpus,1,0
+Bois de Boulogne,,Poliothyrsis,1,0
+Bois de Boulogne,,Prunellier,1,0
+Bois de Boulogne,,Sycopsis,1,0
+Bois de Boulogne,,Taiwania,1,0
+Bois de Boulogne,,Thuya,1,0
+Bois de Boulogne,,Troene,1,0
+Bois de Boulogne,,Tupélo,1,0
+Bois de Boulogne,,Virgilier,1,0
+Bois de Vincennes,Lime (linden),Tilleul,1963,1738
+Bois de Vincennes,Oak,Chêne,1417,309
+Bois de Vincennes,Maple,Erable,1381,618
+Bois de Vincennes,Plane,Platane,1260,1137
+Bois de Vincennes,Horse chestnut,Marronnier,1160,955
+Bois de Vincennes,Pine,Pin,983,0
+Bois de Vincennes,Beech,Hêtre,303,0
+Bois de Vincennes,Hornbeam,Charme,253,0
+Bois de Vincennes,Pagoda tree,Sophora,212,198
+Bois de Vincennes,Cedar,Cèdre,189,0
+Bois de Vincennes,,Non spécifié,188,113
+Bois de Vincennes,Sweet chestnut,Châtaignier,185,173
+Bois de Vincennes,Birch,Bouleau,153,0
+Bois de Vincennes,Walnut,Noyer,135,111
+Bois de Vincennes,Ash,Frêne,129,11
+Bois de Vincennes,Black locust,Robinier,128,0
+Bois de Vincennes,Wild cherry,Merisier,111,6
+Bois de Vincennes,Turkish hazel,Noisetier de Byzance,97,86
+Bois de Vincennes,Poplar,Peuplier,84,0
+Bois de Vincennes,Magnolia,Magnolia,76,0
+Bois de Vincennes,Yew,If,68,0
+Bois de Vincennes,,Epicéa,65,0
+Bois de Vincennes,,Prunus n. sp.,63,22
+Bois de Vincennes,Flowering cherry,Cerisier à fleurs,61,0
+Bois de Vincennes,Willow,Saule,58,0
+Bois de Vincennes,Nettle tree,Micocoulier,51,1
+Bois de Vincennes,,Copalme,49,0
+Bois de Vincennes,,Pommier,46,0
+Bois de Vincennes,,Sapin,43,0
+Bois de Vincennes,Flowering crab apple,Pommier à fleurs,38,0
+Bois de Vincennes,,Faux-cyprès,33,0
+Bois de Vincennes,Elm,Orme,31,0
+Bois de Vincennes,Ginkgo,Arbre aux quarante écus,29,0
+Bois de Vincennes,Mulberry,Mûrier,29,0
+Bois de Vincennes,,Sorbier,27,13
+Bois de Vincennes,,Aubépine,25,0
+Bois de Vincennes,,Thuya,25,0
+Bois de Vincennes,Manna ash,Frêne à fleurs,22,0
+Bois de Vincennes,Cypress,Cyprès,21,0
+Bois de Vincennes,,Noisetier,21,0
+Bois de Vincennes,,Plaqueminier,21,0
+Bois de Vincennes,,Genévrier,20,0
+Bois de Vincennes,,Catalpa,19,0
+Bois de Vincennes,,Palmier,18,0
+Bois de Vincennes,Tulip tree,Tulipier,18,0
+Bois de Vincennes,Judas tree,Arbre de Judée,16,0
+Bois de Vincennes,Alder,Aulne,16,0
+Bois de Vincennes,,Savonnier,16,0
+Bois de Vincennes,Hop hornbeam,Charme-Houblon,15,1
+Bois de Vincennes,,Mélèze,15,0
+Bois de Vincennes,,Aubepine,14,0
+Bois de Vincennes,Holly,Houx,13,0
+Bois de Vincennes,,Sequoia,13,0
+Bois de Vincennes,,Arbre à caramel,12,0
+Bois de Vincennes,Apple,Pommier à fruits,12,0
+Bois de Vincennes,,Troëne,12,0
+Bois de Vincennes,Honey locust,Fevier,11,0
+Bois de Vincennes,,Cyprès Chauve,10,0
+Bois de Vincennes,,Libocèdre,10,0
+Bois de Vincennes,Olive,Olivier,10,0
+Bois de Vincennes,,Orme de Sibérie,10,1
+Bois de Vincennes,,Poirier,10,6
+Bois de Vincennes,,Prunier à fleurs,10,0
+Bois de Vincennes,,Alisier,9,1
+Bois de Vincennes,,Parrotie de Perse - Arbre de fer,9,1
+Bois de Vincennes,,Pterocarya,9,0
+Bois de Vincennes,,Cabrillet,8,0
+Bois de Vincennes,,Caryer,8,0
+Bois de Vincennes,,Cognassier,8,0
+Bois de Vincennes,,Cornouiller,8,0
+Bois de Vincennes,,Figuier,8,0
+Bois de Vincennes,Tree of heaven,Ailante,7,0
+Bois de Vincennes,,Céphalotaxe,7,0
+Bois de Vincennes,,Tupélo,7,0
+Bois de Vincennes,,Virgilier,7,0
+Bois de Vincennes,,Araucaria,6,0
+Bois de Vincennes,,Aria edulis,6,4
+Bois de Vincennes,,Chicot du Canada,6,0
+Bois de Vincennes,,Cormier,6,0
+Bois de Vincennes,Foxglove tree,Paulownia,6,3
+Bois de Vincennes,,Poivrier,6,0
+Bois de Vincennes,,Sumac,6,0
+Bois de Vincennes,,Cedrele,5,0
+Bois de Vincennes,,Chimonanthe,5,0
+Bois de Vincennes,,Cunninghamia,5,0
+Bois de Vincennes,,Eucalyptus,5,0
+Bois de Vincennes,,Metaséquoia,5,0
+Bois de Vincennes,,Néflier commun,5,0
+Bois de Vincennes,,Phellodendron,5,0
+Bois de Vincennes,,Raisinier,5,0
+Bois de Vincennes,,Sureau,5,0
+Bois de Vincennes,,Troene,5,0
+Bois de Vincennes,,Alangium,4,0
+Bois de Vincennes,,Arbre à Gutta-Percha,4,0
+Bois de Vincennes,,Chitalpa,4,0
+Bois de Vincennes,,Cryptomeria,4,0
+Bois de Vincennes,,Cytise,4,0
+Bois de Vincennes,,Gainier,4,0
+Bois de Vincennes,,Laurier des Iroquois,4,0
+Bois de Vincennes,,Orme de Samarie,4,0
+Bois de Vincennes,,Pin de Wollemi,4,0
+Bois de Vincennes,,Poirier à fruits,4,0
+Bois de Vincennes,,Prunier à fruits,4,0
+Bois de Vincennes,,Sapin Douglas,4,0
+Bois de Vincennes,,Amélanchier,3,0
+Bois de Vincennes,,Arbre aux mouchoirs,3,0
+Bois de Vincennes,,Arbre à miel,3,0
+Bois de Vincennes,,Arbre à soie,3,0
+Bois de Vincennes,,Eleagnus - Chalef,3,0
+Bois de Vincennes,,Hiba,3,0
+Bois de Vincennes,,Lilas de Perse,3,0
+Bois de Vincennes,,Lilas des indes,3,0
+Bois de Vincennes,,Muscadier,3,0
+Bois de Vincennes,,Nothofagus,3,0
+Bois de Vincennes,Flowering pear,Poirier à fleurs,3,0
+Bois de Vincennes,,Poliothyrsis,3,0
+Bois de Vincennes,,Pêcher,3,0
+Bois de Vincennes,,Aubépine hybride,2,0
+Bois de Vincennes,,Cerisier à grappes,2,0
+Bois de Vincennes,,Cyprès de Lawson,2,0
+Bois de Vincennes,,Kalopanax,2,0
+Bois de Vincennes,,Nerprun,2,0
+Bois de Vincennes,,Néflier,2,0
+Bois de Vincennes,,Oranger des Osages,2,0
+Bois de Vincennes,,Parrotie,2,0
+Bois de Vincennes,,Podocarpus,2,0
+Bois de Vincennes,,Sterculier,2,0
+Bois de Vincennes,,Taiwania,2,0
+Bois de Vincennes,,Tsuga,2,0
+Bois de Vincennes,,Amandier,1,0
+Bois de Vincennes,,Angélique,1,0
+Bois de Vincennes,,Arbousier,1,0
+Bois de Vincennes,,Brucea javanica,1,0
+Bois de Vincennes,,Buis,1,0
+Bois de Vincennes,,Castanopsis,1,0
+Bois de Vincennes,,Chionanthe,1,0
+Bois de Vincennes,,Clerodendron,1,0
+Bois de Vincennes,,Cudranier,1,0
+Bois de Vincennes,,Daphniphyllum,1,0
+Bois de Vincennes,,Fontanesia,1,0
+Bois de Vincennes,,Fremontia,1,0
+Bois de Vincennes,,Garrya,1,0
+Bois de Vincennes,,Ginkgo,1,0
+Bois de Vincennes,,Grenadier,1,0
+Bois de Vincennes,,Heptacodion de Chine,1,0
+Bois de Vincennes,,Hybride Parrotia x Sycopsis,1,0
+Bois de Vincennes,,Hybride Poirier x Alisier blanc,1,0
+Bois de Vincennes,,Idesia,1,0
+Bois de Vincennes,,Kétéleeria,1,0
+Bois de Vincennes,,Laurier,1,0
+Bois de Vincennes,,Laurier sauce,1,0
+Bois de Vincennes,,Laurier-Cerise,1,0
+Bois de Vincennes,,Lilas,1,0
+Bois de Vincennes,,Lithocarpus,1,0
+Bois de Vincennes,,Maackie,1,0
+Bois de Vincennes,,Ormeau épineux,1,0
+Bois de Vincennes,,Ostryer,1,0
+Bois de Vincennes,,Paliurus,1,0
+Bois de Vincennes,,Parrotiopsis,1,0
+Bois de Vincennes,,Pistachier,1,0
+Bois de Vincennes,,Platycarya,1,0
+Bois de Vincennes,,Pteroceltis,1,0
+Bois de Vincennes,,Pterostyrax,1,0
+Bois de Vincennes,,Sophora flavescens,1,0
+Bois de Vincennes,,Sycopsis,1,0
+District 1,Plane,Platane,533,515
+District 1,Lime (linden),Tilleul,228,110
+District 1,Horse chestnut,Marronnier,178,51
+District 1,,Non spécifié,122,52
+District 1,Poplar,Peuplier,85,85
+District 1,Hornbeam,Charme,75,50
+District 1,Nettle tree,Micocoulier,69,66
+District 1,Maple,Erable,67,55
+District 1,Oak,Chêne,45,3
+District 1,Flowering pear,Poirier à fleurs,30,29
+District 1,Magnolia,Magnolia,22,1
+District 1,Elm,Orme,20,20
+District 1,,Arbre à caramel,18,0
+District 1,,Copalme,18,7
+District 1,,Savonnier,18,15
+District 1,Alder,Aulne,16,16
+District 1,,Lilas des indes,12,12
+District 1,,Parrotie de Perse - Arbre de fer,12,11
+District 1,,Prunus Fleur n. sp.,11,0
+District 1,,Catalpa,10,3
+District 1,Honey locust,Fevier,9,5
+District 1,Judas tree,Arbre de Judée,7,1
+District 1,Foxglove tree,Paulownia,7,0
+District 1,Flowering cherry,Cerisier à fleurs,5,3
+District 1,Hop hornbeam,Charme-Houblon,5,1
+District 1,Flowering crab apple,Pommier à fleurs,5,0
+District 1,,Amélanchier,4,0
+District 1,,Lilas de Perse,4,4
+District 1,Mulberry,Mûrier,4,1
+District 1,Pine,Pin,4,0
+District 1,,Cornouiller,3,0
+District 1,Ash,Frêne,3,1
+District 1,Turkish hazel,Noisetier de Byzance,3,0
+District 1,,Poirier,3,1
+District 1,,Prunus n. sp.,3,0
+District 1,Willow,Saule,3,3
+District 1,Pagoda tree,Sophora,3,0
+District 1,Tulip tree,Tulipier,3,0
+District 1,,Virgilier,3,0
+District 1,,Chitalpa,2,2
+District 1,Tree of heaven,Ailante,1,0
+District 1,,Alisier,1,0
+District 1,Ginkgo,Arbre aux quarante écus,1,0
+District 1,Walnut,Noyer,1,0
+District 1,,Orme de Sibérie,1,1
+District 1,,Parrotie de Perse,1,1
+District 1,,Poirier à fruits,1,1
+District 1,,Prunier à fleurs,1,0
+District 1,Black locust,Robinier,1,1
+District 10,Plane,Platane,1107,992
+District 10,Elm,Orme,321,316
+District 10,Maple,Erable,244,137
+District 10,Pagoda tree,Sophora,210,202
+District 10,Hornbeam,Charme,178,146
+District 10,Flowering cherry,Cerisier à fleurs,169,33
+District 10,Horse chestnut,Marronnier,132,22
+District 10,Mulberry,Mûrier,113,110
+District 10,Flowering pear,Poirier à fleurs,111,105
+District 10,Hop hornbeam,Charme-Houblon,85,82
+District 10,Lime (linden),Tilleul,85,35
+District 10,Poplar,Peuplier,80,78
+District 10,Birch,Bouleau,63,0
+District 10,Flowering crab apple,Pommier à fleurs,62,41
+District 10,Ash,Frêne,61,58
+District 10,Apple,Pommier à fruits,61,0
+District 10,,Non spécifié,58,14
+District 10,Magnolia,Magnolia,52,47
+District 10,,Savonnier,42,27
+District 10,,Poirier à fruits,38,0
+District 10,Foxglove tree,Paulownia,37,31
+District 10,Tree of heaven,Ailante,31,28
+District 10,Turkish hazel,Noisetier de Byzance,30,30
+District 10,,Cerisier à grappes,26,18
+District 10,Honey locust,Fevier,24,18
+District 10,Judas tree,Arbre de Judée,20,2
+District 10,,Palmier,20,0
+District 10,Oak,Chêne,19,15
+District 10,Ginkgo,Arbre aux quarante écus,17,16
+District 10,Nettle tree,Micocoulier,17,14
+District 10,Wild cherry,Merisier,14,1
+District 10,Pine,Pin,14,0
+District 10,Black locust,Robinier,14,1
+District 10,,Prunier à fleurs,13,0
+District 10,Cypress,Cyprès,11,0
+District 10,,Orme de Sibérie,11,5
+District 10,,Aubepine,10,0
+District 10,,Parrotie de Perse - Arbre de fer,10,4
+District 10,Manna ash,Frêne à fleurs,8,7
+District 10,,Prunier à fruits,8,0
+District 10,,Prunus n. sp.,8,0
+District 10,,Abricotier,7,0
+District 10,Alder,Aulne,7,3
+District 10,,Lilas des indes,7,5
+District 10,,Copalme,6,3
+District 10,,Cornouiller,6,1
+District 10,,Figuier,6,0
+District 10,,Thuya,6,0
+District 10,,Catalpa,5,0
+District 10,Cedar,Cèdre,5,0
+District 10,,Plaqueminier,5,4
+District 10,,Troene,5,0
+District 10,,Arbre à soie,4,0
+District 10,,Néflier commun,4,0
+District 10,,Amélanchier,3,2
+District 10,,Aubépine,3,0
+District 10,,Cerisier à fruits,3,0
+District 10,,Lilas de Perse,3,3
+District 10,,Poirier,3,0
+District 10,,Pommier,3,0
+District 10,,Amandier,2,0
+District 10,,Chicot du Canada,2,2
+District 10,,Cognassier,2,0
+District 10,,Eleagnus - Chalef,2,0
+District 10,,Fontanesia,2,0
+District 10,Beech,Hêtre,2,0
+District 10,,Noisetier,2,0
+District 10,Olive,Olivier,2,0
+District 10,,Parrotie,2,2
+District 10,,Pêcher,2,0
+District 10,Tulip tree,Tulipier,2,0
+District 10,,Alisier,1,1
+District 10,,Angélique,1,1
+District 10,,Aria edulis,1,0
+District 10,,Eucalyptus,1,0
+District 10,,Faux-cyprès,1,0
+District 10,,Filaire,1,0
+District 10,,Libocèdre,1,0
+District 10,,Mimosa,1,0
+District 10,,Néflier,1,0
+District 10,,Oranger des Osages,1,0
+District 10,,Photinia,1,0
+District 10,,Pterocarya,1,0
+District 10,Willow,Saule,1,0
+District 10,,Sequoia,1,0
+District 10,,Sorbier,1,1
+District 11,Plane,Platane,1784,1637
+District 11,Pagoda tree,Sophora,840,655
+District 11,Lime (linden),Tilleul,573,466
+District 11,Horse chestnut,Marronnier,310,162
+District 11,Flowering pear,Poirier à fleurs,299,211
+District 11,Nettle tree,Micocoulier,268,201
+District 11,Maple,Erable,264,74
+District 11,,Non spécifié,199,140
+District 11,Ash,Frêne,139,135
+District 11,Flowering cherry,Cerisier à fleurs,118,39
+District 11,,Cedrele,103,101
+District 11,Hornbeam,Charme,90,55
+District 11,Turkish hazel,Noisetier de Byzance,88,77
+District 11,Honey locust,Fevier,86,71
+District 11,,Pterocarya,73,69
+District 11,Black locust,Robinier,59,55
+District 11,Birch,Bouleau,56,0
+District 11,Pine,Pin,55,0
+District 11,,Chicot du Canada,54,53
+District 11,,Amélanchier,52,36
+District 11,Apple,Pommier à fruits,52,0
+District 11,Magnolia,Magnolia,49,27
+District 11,Walnut,Noyer,43,40
+District 11,Elm,Orme,43,30
+District 11,Flowering crab apple,Pommier à fleurs,34,8
+District 11,,Orme de Sibérie,33,22
+District 11,Foxglove tree,Paulownia,33,14
+District 11,,Poirier à fruits,30,0
+District 11,,Savonnier,27,2
+District 11,,Sapin,26,0
+District 11,Oak,Chêne,25,24
+District 11,Tree of heaven,Ailante,19,18
+District 11,Alder,Aulne,19,13
+District 11,,Parrotie de Perse,18,17
+District 11,,Cerisier à grappes,17,3
+District 11,Hop hornbeam,Charme-Houblon,17,16
+District 11,,Troene,17,15
+District 11,,Lilas des indes,16,0
+District 11,,Copalme,15,7
+District 11,,Cornouiller,15,0
+District 11,Judas tree,Arbre de Judée,14,9
+District 11,,Arbre à soie,14,3
+District 11,Ginkgo,Arbre aux quarante écus,13,2
+District 11,,Prunier à fleurs,13,2
+District 11,,Chitalpa,12,0
+District 11,Wild cherry,Merisier,12,1
+District 11,,Catalpa,11,0
+District 11,,Metaséquoia,10,6
+District 11,,Parrotie de Perse - Arbre de fer,10,2
+District 11,Cedar,Cèdre,9,0
+District 11,Olive,Olivier,8,1
+District 11,,Palmier,8,0
+District 11,Cypress,Cyprès,7,0
+District 11,Mulberry,Mûrier,7,6
+District 11,,Prunus n. sp.,7,2
+District 11,Manna ash,Frêne à fleurs,6,0
+District 11,,Cabrillet,5,0
+District 11,,Mimosa,5,5
+District 11,,Mélèze,5,0
+District 11,,Noisetier,5,0
+District 11,,Thuya,5,0
+District 11,,Eucalyptus,4,0
+District 11,,Fontanesia,4,0
+District 11,,Gainier,4,0
+District 11,,Laurier-Cerise,4,0
+District 11,,Pommier,4,1
+District 11,,Sequoia,4,0
+District 11,,Aubépine,3,0
+District 11,Yew,If,3,0
+District 11,Poplar,Peuplier,3,0
+District 11,,Poirier,3,2
+District 11,,Abricotier,2,0
+District 11,,Alisier,2,0
+District 11,,Amandier,2,0
+District 11,,Arbre à caramel,2,0
+District 11,,Cerisier à fruits,2,0
+District 11,,Cytise,2,0
+District 11,,Epicéa,2,0
+District 11,,Faux-cyprès,2,0
+District 11,,Laurier sauce,2,0
+District 11,,Oranger des Osages,2,0
+District 11,,Pêcher,2,0
+District 11,Willow,Saule,2,0
+District 11,Tulip tree,Tulipier,2,1
+District 11,,Araucaria,1,0
+District 11,,Arbousier,1,0
+District 11,,Arbre à miel,1,0
+District 11,,Aubepine,1,0
+District 11,,Clerodendron,1,0
+District 11,,Cognassier,1,0
+District 11,,Figuier,1,0
+District 11,Holly,Houx,1,0
+District 11,Beech,Hêtre,1,0
+District 11,,Libocèdre,1,0
+District 11,,Lilas de Perse,1,0
+District 11,,Néflier,1,0
+District 11,,Oranger de Chine,1,0
+District 11,,Plaqueminier,1,0
+District 11,,Prunus Fruit n. sp.,1,0
+District 11,,Sorbier,1,0
+District 12,Plane,Platane,3744,3427
+District 12,Lime (linden),Tilleul,1942,804
+District 12,Horse chestnut,Marronnier,1416,1134
+District 12,Maple,Erable,892,357
+District 12,Pagoda tree,Sophora,384,328
+District 12,Turkish hazel,Noisetier de Byzance,382,365
+District 12,,Non spécifié,318,80
+District 12,Pine,Pin,281,46
+District 12,Ash,Frêne,246,212
+District 12,Black locust,Robinier,246,111
+District 12,Nettle tree,Micocoulier,245,200
+District 12,Oak,Chêne,234,106
+District 12,Flowering cherry,Cerisier à fleurs,170,51
+District 12,Hornbeam,Charme,165,71
+District 12,Honey locust,Fevier,159,82
+District 12,Flowering pear,Poirier à fleurs,159,102
+District 12,Birch,Bouleau,133,0
+District 12,Elm,Orme,132,85
+District 12,Apple,Pommier à fruits,130,25
+District 12,Tulip tree,Tulipier,124,10
+District 12,Magnolia,Magnolia,106,39
+District 12,Wild cherry,Merisier,86,4
+District 12,Foxglove tree,Paulownia,84,20
+District 12,Willow,Saule,83,0
+District 12,Poplar,Peuplier,80,1
+District 12,,Copalme,73,4
+District 12,,Palmier,64,21
+District 12,,Cerisier à grappes,61,50
+District 12,Judas tree,Arbre de Judée,60,7
+District 12,,Savonnier,54,21
+District 12,,Poirier à fruits,51,1
+District 12,,Laurier du Portugal,49,48
+District 12,Flowering crab apple,Pommier à fleurs,47,19
+District 12,,Amélanchier,46,8
+District 12,Walnut,Noyer,43,36
+District 12,Hop hornbeam,Charme-Houblon,42,32
+District 12,,Lilas des indes,39,8
+District 12,,Prunus n. sp.,39,13
+District 12,Yew,If,38,0
+District 12,,Prunier à fleurs,38,0
+District 12,Cedar,Cèdre,37,4
+District 12,Tree of heaven,Ailante,35,4
+District 12,,Catalpa,35,5
+District 12,,Orme de Sibérie,32,20
+District 12,,Sorbier,30,16
+District 12,Beech,Hêtre,29,0
+District 12,Mulberry,Mûrier,29,7
+District 12,,Pommier,29,7
+District 12,,Parrotie de Perse,28,28
+District 12,,Arbre à soie,26,7
+District 12,,Cornouiller,26,5
+District 12,Cypress,Cyprès,25,1
+District 12,,Parrotie de Perse - Arbre de fer,23,4
+District 12,,Thuya,22,0
+District 12,,Cedrele,21,15
+District 12,,Troëne,21,2
+District 12,,Noisetier,19,1
+District 12,,Pterocarya,18,14
+District 12,,Arbre à caramel,17,6
+District 12,Alder,Aulne,17,1
+District 12,,Epicéa,17,3
+District 12,Ginkgo,Arbre aux quarante écus,15,1
+District 12,,Aria edulis,15,7
+District 12,,Nothofagus,15,0
+District 12,,Prunier à fruits,15,5
+District 12,Manna ash,Frêne à fleurs,14,8
+District 12,,Aubépine,13,5
+District 12,,Eucalyptus,12,0
+District 12,,Poirier,12,8
+District 12,,Alisier,10,4
+District 12,,Amelanchier,10,0
+District 12,Olive,Olivier,10,1
+District 12,,Sapin,10,5
+District 12,,Cognassier,9,5
+District 12,Holly,Houx,8,5
+District 12,,Photinia,8,7
+District 12,,Abricotier,7,3
+District 12,,Laurier du caucase,7,0
+District 12,,Mimosa,7,2
+District 12,,Pêcher,7,2
+District 12,,Troene,7,7
+District 12,,Plaqueminier,6,2
+District 12,,Figuier,5,0
+District 12,,Aubepine,4,2
+District 12,,"Cerisier à fleurs, cerisier griotte",4,1
+District 12,,Eleagnus - Chalef,4,0
+District 12,,Gainier,4,0
+District 12,,Laurier-Cerise,4,0
+District 12,,Lilas de Perse,4,4
+District 12,,Virgilier,4,0
+District 12,,Amandier,3,2
+District 12,,Sureau,3,0
+District 12,,Arbousier,2,0
+District 12,,Cabrillet,2,0
+District 12,,Cerisier à fruits,2,2
+District 12,,Chitalpa,2,2
+District 12,Sweet chestnut,Châtaignier,2,0
+District 12,,Cytise,2,0
+District 12,,Libocèdre,2,0
+District 12,,Staphylier,2,0
+District 12,,Alangium,1,0
+District 12,,Arbre aux mouchoirs,1,0
+District 12,,Arbre à Gutta-Percha,1,0
+District 12,,Arbre à miel,1,0
+District 12,,Caraganier,1,0
+District 12,,Cormier,1,0
+District 12,,Faux-cyprès,1,0
+District 12,,Fremontia,1,0
+District 12,,Heptacodion de Chine,1,0
+District 12,,Laurier des Iroquois,1,0
+District 12,,Metaséquoia,1,0
+District 12,,Mélèze,1,0
+District 12,,Néflier commun,1,0
+District 12,,Oranger des Osages,1,0
+District 12,,Prunus Fleur n. sp.,1,0
+District 12,,Sequoia,1,0
+District 12,,Sterculier,1,0
+District 12,,Tamaris,1,0
+District 13,Plane,Platane,2420,2145
+District 13,Lime (linden),Tilleul,2178,1317
+District 13,Horse chestnut,Marronnier,1491,1172
+District 13,Maple,Erable,1355,709
+District 13,Nettle tree,Micocoulier,953,704
+District 13,Pagoda tree,Sophora,906,784
+District 13,,Non spécifié,699,462
+District 13,Flowering pear,Poirier à fleurs,577,437
+District 13,Ash,Frêne,551,498
+District 13,Flowering cherry,Cerisier à fleurs,515,199
+District 13,Oak,Chêne,403,150
+District 13,Hornbeam,Charme,385,181
+District 13,Ginkgo,Arbre aux quarante écus,363,331
+District 13,Pine,Pin,348,0
+District 13,Poplar,Peuplier,327,147
+District 13,Elm,Orme,274,253
+District 13,Hop hornbeam,Charme-Houblon,251,228
+District 13,Birch,Bouleau,232,0
+District 13,Honey locust,Fevier,227,177
+District 13,Foxglove tree,Paulownia,220,150
+District 13,Turkish hazel,Noisetier de Byzance,214,197
+District 13,Flowering crab apple,Pommier à fleurs,210,130
+District 13,Magnolia,Magnolia,205,137
+District 13,Judas tree,Arbre de Judée,166,65
+District 13,Tulip tree,Tulipier,154,105
+District 13,Black locust,Robinier,139,45
+District 13,Yew,If,135,0
+District 13,,Lilas des indes,133,76
+District 13,Manna ash,Frêne à fleurs,131,116
+District 13,,Cedrele,125,120
+District 13,,Savonnier,125,42
+District 13,,Cerisier à grappes,109,54
+District 13,Apple,Pommier à fruits,103,0
+District 13,Mulberry,Mûrier,100,59
+District 13,,Copalme,97,61
+District 13,,Arbre à soie,92,63
+District 13,,Orme de Sibérie,90,33
+District 13,,Prunier à fleurs,87,40
+District 13,,Poirier à fruits,82,0
+District 13,,Cornouiller,71,27
+District 13,,Amélanchier,68,9
+District 13,Alder,Aulne,66,37
+District 13,Wild cherry,Merisier,64,10
+District 13,,Prunus n. sp.,60,13
+District 13,,Troene,60,34
+District 13,Cypress,Cyprès,58,16
+District 13,,Parrotie de Perse - Arbre de fer,55,29
+District 13,Willow,Saule,50,13
+District 13,,Pommier,49,2
+District 13,,Aubépine,46,6
+District 13,Beech,Hêtre,45,5
+District 13,Cedar,Cèdre,42,0
+District 13,Tree of heaven,Ailante,40,18
+District 13,,Aria edulis,38,8
+District 13,,Catalpa,33,9
+District 13,,Aubepine,24,6
+District 13,,Metaséquoia,22,17
+District 13,,Poirier,21,0
+District 13,,Arbre à caramel,20,11
+District 13,,Noisetier,20,5
+District 13,,Lilas de Perse,19,6
+District 13,,Pterocarya,19,0
+District 13,,Thuya,19,0
+District 13,,Troëne,18,0
+District 13,,Cognassier,17,0
+District 13,,Parrotie de Perse,17,13
+District 13,,Arbre à miel,16,8
+District 13,,Epicéa,16,0
+District 13,,Amandier,15,0
+District 13,,Sorbier,15,6
+District 13,,Abricotier,14,0
+District 13,,Eleagnus - Chalef,14,0
+District 13,,Néflier commun,14,0
+District 13,,Figuier,13,0
+District 13,Olive,Olivier,13,0
+District 13,,Phellodendron,12,7
+District 13,Walnut,Noyer,11,6
+District 13,,Néflier,11,0
+District 13,,Prunier à fruits,11,3
+District 13,,Althéa,10,10
+District 13,,Filaire,9,0
+District 13,Holly,Houx,9,0
+District 13,,Palmier,9,0
+District 13,,Plaqueminier,8,0
+District 13,,Sapin,8,0
+District 13,,Laurier du Portugal,7,6
+District 13,,Libocèdre,6,0
+District 13,,Pêcher,6,0
+District 13,,Sequoia,6,0
+District 13,,Cytise,5,0
+District 13,,Laurier sauce,5,0
+District 13,,Prunus Fleur n. sp.,5,2
+District 13,,Alisier,4,1
+District 13,,Arbousier,4,0
+District 13,,Clerodendron,4,1
+District 13,,Cryptomeria,4,0
+District 13,,Faux-cyprès,4,0
+District 13,,Mimosa,4,0
+District 13,,Mélèze,4,0
+District 13,,Orme de Samarie,4,0
+District 13,,Sureau,4,0
+District 13,,Angélique,3,0
+District 13,,Arbre aux mouchoirs,3,0
+District 13,,Cerisier à fruits,3,0
+District 13,,Chicot du Canada,3,1
+District 13,,Chitalpa,3,0
+District 13,,Laurier-Cerise,3,0
+District 13,,Aria edulis ''Majestica'',2,0
+District 13,,"Cerisier à fleurs, cerisier griotte",2,0
+District 13,Sweet chestnut,Châtaignier,2,0
+District 13,,Cyprès Chauve,2,0
+District 13,,Photinia,2,0
+District 13,,Prunus Fruit n. sp.,2,0
+District 13,,Sterculier,2,0
+District 13,,Araucaria,1,0
+District 13,,Bischofia,1,0
+District 13,,Buis,1,0
+District 13,,Caryer,1,0
+District 13,,Cormier,1,0
+District 13,,Cotoneaster,1,0
+District 13,,Eucalyptus,1,0
+District 13,,Fustet d'' Amérique,1,0
+District 13,,Muscadier,1,0
+District 13,,Olivier odorant,1,0
+District 13,,Papayer,1,0
+District 14,Plane,Platane,2587,2382
+District 14,Lime (linden),Tilleul,1402,660
+District 14,Pagoda tree,Sophora,1374,1149
+District 14,Maple,Erable,1342,746
+District 14,Horse chestnut,Marronnier,959,683
+District 14,Oak,Chêne,337,71
+District 14,Ash,Frêne,336,128
+District 14,Pine,Pin,322,6
+District 14,Nettle tree,Micocoulier,234,197
+District 14,,Non spécifié,229,61
+District 14,Judas tree,Arbre de Judée,205,13
+District 14,Flowering pear,Poirier à fleurs,182,125
+District 14,Yew,If,165,0
+District 14,Manna ash,Frêne à fleurs,157,118
+District 14,Hornbeam,Charme,148,51
+District 14,Ginkgo,Arbre aux quarante écus,136,113
+District 14,Flowering cherry,Cerisier à fleurs,135,57
+District 14,Wild cherry,Merisier,123,41
+District 14,Elm,Orme,107,46
+District 14,Black locust,Robinier,99,5
+District 14,Honey locust,Fevier,97,16
+District 14,,Pterocarya,92,86
+District 14,Birch,Bouleau,84,0
+District 14,Cedar,Cèdre,82,1
+District 14,Hop hornbeam,Charme-Houblon,79,45
+District 14,,Prunier à fleurs,79,24
+District 14,Magnolia,Magnolia,78,44
+District 14,,Lilas des indes,65,14
+District 14,Walnut,Noyer,64,47
+District 14,,Cedrele,63,60
+District 14,Turkish hazel,Noisetier de Byzance,56,35
+District 14,,Prunus n. sp.,53,8
+District 14,,Orme de Sibérie,52,18
+District 14,,Cerisier à grappes,51,32
+District 14,,Arbre à soie,49,1
+District 14,Beech,Hêtre,48,0
+District 14,,Savonnier,47,16
+District 14,Flowering crab apple,Pommier à fleurs,46,34
+District 14,Apple,Pommier à fruits,44,0
+District 14,,Cornouiller,43,19
+District 14,Mulberry,Mûrier,38,18
+District 14,Foxglove tree,Paulownia,38,16
+District 14,,Copalme,36,5
+District 14,Poplar,Peuplier,30,0
+District 14,,Arbousier,28,0
+District 14,,Noisetier,27,10
+District 14,,Parrotie de Perse - Arbre de fer,27,2
+District 14,Holly,Houx,26,0
+District 14,,Metaséquoia,26,0
+District 14,Tree of heaven,Ailante,25,7
+District 14,Alder,Aulne,23,13
+District 14,,Chicot du Canada,23,13
+District 14,,Poirier à fruits,23,0
+District 14,,Lilas de Perse,21,14
+District 14,Cypress,Cyprès,20,0
+District 14,,Troene,20,9
+District 14,,Catalpa,17,3
+District 14,Willow,Saule,16,1
+District 14,,Sequoia,16,0
+District 14,,Thuya,16,0
+District 14,Tulip tree,Tulipier,15,3
+District 14,,Eleagnus - Chalef,14,0
+District 14,,Sorbier,14,0
+District 14,,Pommier,13,2
+District 14,,Amandier,12,0
+District 14,,Amélanchier,12,10
+District 14,,Aria edulis,11,0
+District 14,,Faux-cyprès,11,0
+District 14,,Figuier,11,0
+District 14,,Virgilier,10,9
+District 14,,Abricotier,8,0
+District 14,,Palmier,8,0
+District 14,,Cognassier,7,0
+District 14,,Epicéa,7,0
+District 14,,Eucalyptus,7,0
+District 14,Olive,Olivier,7,0
+District 14,,Parrotie de Perse,7,7
+District 14,,Pêcher,7,0
+District 14,,Alisier,6,1
+District 14,,Aubepine,6,0
+District 14,,Plaqueminier,6,0
+District 14,,Prunier à fruits,6,0
+District 14,,Aubépine,5,0
+District 14,,Néflier,5,0
+District 14,,Oranger des Osages,5,0
+District 14,,Sureau,5,0
+District 14,,Tamaris,5,0
+District 14,,Céphalotaxe,4,0
+District 14,,Libocèdre,4,0
+District 14,,Sapin,4,0
+District 14,,Arbre à caramel,3,0
+District 14,,Cabrillet,3,0
+District 14,,Caryer,3,0
+District 14,Sweet chestnut,Châtaignier,3,0
+District 14,,Néflier commun,3,0
+District 14,,Phellodendron,3,1
+District 14,,Poirier,3,0
+District 14,,Arbre à miel,2,1
+District 14,,Arbre à savon,2,1
+District 14,,Citronnier,2,0
+District 14,,Laurier sauce,2,0
+District 14,,Laurier-Cerise,2,0
+District 14,,Mélèze,2,0
+District 14,,Poivrier,2,0
+District 14,,Prunus Fleur n. sp.,2,0
+District 14,,Troëne,2,0
+District 14,,Alangium,1,0
+District 14,,Arbre aux mouchoirs,1,0
+District 14,,Arbre à Gutta-Percha,1,0
+District 14,,Arbre à perruque,1,0
+District 14,,Arbre à soie Summer Chocolate,1,0
+District 14,,Buddleja,1,0
+District 14,,Camphrier,1,0
+District 14,,Cerisier à fruits,1,0
+District 14,,Chimonanthe,1,0
+District 14,,Cunninghamia,1,0
+District 14,,Cyprès Chauve,1,0
+District 14,,Hybride Parrotia x Sycopsis,1,0
+District 14,,Laurier des Iroquois,1,0
+District 14,,Mimosa,1,0
+District 14,,Muscadier,1,0
+District 14,,Nothofagus,1,0
+District 14,,Prunus Fruit n. sp.,1,0
+District 14,,Sapin Douglas,1,0
+District 14,,Sterculier,1,0
+District 14,,Tupélo,1,0
+District 15,Lime (linden),Tilleul,2244,1344
+District 15,Plane,Platane,2194,1820
+District 15,Horse chestnut,Marronnier,1624,1110
+District 15,Maple,Erable,1587,566
+District 15,Pagoda tree,Sophora,908,675
+District 15,Beech,Hêtre,813,10
+District 15,Flowering cherry,Cerisier à fleurs,669,139
+District 15,Pine,Pin,658,2
+District 15,Flowering pear,Poirier à fleurs,579,397
+District 15,Turkish hazel,Noisetier de Byzance,428,408
+District 15,Oak,Chêne,421,127
+District 15,Ash,Frêne,402,209
+District 15,,Non spécifié,397,192
+District 15,Nettle tree,Micocoulier,339,246
+District 15,Birch,Bouleau,326,24
+District 15,Magnolia,Magnolia,312,31
+District 15,Hornbeam,Charme,235,31
+District 15,Walnut,Noyer,220,203
+District 15,Judas tree,Arbre de Judée,213,69
+District 15,Ginkgo,Arbre aux quarante écus,181,97
+District 15,,Parrotie de Perse - Arbre de fer,161,32
+District 15,Flowering crab apple,Pommier à fleurs,156,35
+District 15,Poplar,Peuplier,149,22
+District 15,Manna ash,Frêne à fleurs,144,60
+District 15,,Prunus n. sp.,135,0
+District 15,,Lilas des indes,134,27
+District 15,,Orme de Sibérie,130,98
+District 15,Mulberry,Mûrier,129,36
+District 15,Hop hornbeam,Charme-Houblon,121,87
+District 15,Honey locust,Fevier,120,65
+District 15,,Cornouiller,119,12
+District 15,Foxglove tree,Paulownia,117,64
+District 15,Yew,If,116,0
+District 15,,Copalme,115,62
+District 15,Black locust,Robinier,108,9
+District 15,,Cerisier à grappes,94,33
+District 15,Apple,Pommier à fruits,93,0
+District 15,Elm,Orme,89,38
+District 15,,Amélanchier,86,12
+District 15,,Savonnier,86,19
+District 15,Wild cherry,Merisier,78,7
+District 15,,Prunier à fleurs,73,25
+District 15,Cedar,Cèdre,71,1
+District 15,,Arbre à soie,60,1
+District 15,,Pommier,56,0
+District 15,Alder,Aulne,55,21
+District 15,,Poirier à fruits,46,0
+District 15,Tree of heaven,Ailante,41,3
+District 15,Willow,Saule,40,4
+District 15,,Aubépine,35,1
+District 15,Tulip tree,Tulipier,34,0
+District 15,,Aria edulis,32,2
+District 15,,Catalpa,32,6
+District 15,,Sorbier,32,1
+District 15,,Aubepine,31,0
+District 15,,Cedrele,30,20
+District 15,,Pterocarya,30,4
+District 15,,Faux-cyprès,29,0
+District 15,,Prunier à fruits,27,0
+District 15,,Sureau,27,0
+District 15,Cypress,Cyprès,25,2
+District 15,,Figuier,23,0
+District 15,,Cognassier,22,0
+District 15,,Epicéa,22,1
+District 15,,Arbre à caramel,20,2
+District 15,,Argousier,20,0
+District 15,,Abricotier,19,0
+District 15,,Noisetier,19,0
+District 15,Olive,Olivier,19,1
+District 15,,Alisier,18,7
+District 15,,Clerodendron,18,8
+District 15,,Plaqueminier,17,3
+District 15,,Virgilier,17,1
+District 15,,Cerisier à fruits,16,0
+District 15,,Pêcher,16,0
+District 15,,Chitalpa,15,0
+District 15,,Amelanchier,14,0
+District 15,,Néflier commun,14,4
+District 15,,Troene,14,7
+District 15,,Troëne,14,3
+District 15,,Eucalyptus,13,0
+District 15,,Parrotie de Perse,13,0
+District 15,Holly,Houx,12,0
+District 15,,Poirier,11,0
+District 15,,Alangium,10,0
+District 15,,Lilas de Perse,10,8
+District 15,,Amandier,9,0
+District 15,,Sequoia,9,0
+District 15,,Tupélo,9,6
+District 15,,Arbre à miel,8,1
+District 15,,Gainier,8,0
+District 15,,Photinia,8,4
+District 15,,Arbre aux mouchoirs,7,0
+District 15,,Mimosa,7,1
+District 15,,Sapin,7,0
+District 15,,Cyprès Chauve,6,0
+District 15,,Heptacodion de Chine,6,0
+District 15,,Mélèze,6,0
+District 15,,Oranger des Osages,6,0
+District 15,,"Cerisier à fleurs, cerisier griotte",5,0
+District 15,,Eleagnus - Chalef,5,0
+District 15,,Prunus Fleur n. sp.,5,0
+District 15,,Pterostyrax,5,0
+District 15,,Rhododendron,5,0
+District 15,,Thuya,5,0
+District 15,,Cabrillet,4,1
+District 15,,Chicot du Canada,4,3
+District 15,,Cytise,4,0
+District 15,,Filaire,4,0
+District 15,,Ginkgo,4,4
+District 15,,Grenadier,4,0
+District 15,,Metaséquoia,4,0
+District 15,,Araucaria,3,0
+District 15,,Cormier,3,0
+District 15,,Laurier des Iroquois,3,0
+District 15,,Laurier sauce,3,0
+District 15,,Libocèdre,3,0
+District 15,,Néflier,3,0
+District 15,,Prunus Fruit n. sp.,3,0
+District 15,Sweet chestnut,Châtaignier,2,0
+District 15,,Laurier-Cerise,2,0
+District 15,,Orme de Samarie,2,0
+District 15,,Palmier,2,0
+District 15,,Poivrier,2,0
+District 15,,Arbousier,1,0
+District 15,,Aria edulis ''Majestica'',1,0
+District 15,,Aubépine lisse Rosea (simple),1,0
+District 15,,Buddleja,1,0
+District 15,,Buis,1,0
+District 15,,Camphrier,1,0
+District 15,,Caraganier,1,0
+District 15,,Cognassier du Japon,1,0
+District 15,,Laurier,1,0
+District 15,,Laurier du Portugal,1,0
+District 15,,Lilas,1,1
+District 15,,Phellodendron,1,0
+District 15,,Pistachier,1,0
+District 15,,Stachyurus,1,0
+District 15,,Viorne,1,0
+District 16,Plane,Platane,3873,3683
+District 16,Horse chestnut,Marronnier,3506,3021
+District 16,Maple,Erable,1635,892
+District 16,Lime (linden),Tilleul,1438,1086
+District 16,Pagoda tree,Sophora,1336,1139
+District 16,,Non spécifié,437,249
+District 16,Oak,Chêne,428,39
+District 16,Yew,If,301,0
+District 16,Flowering cherry,Cerisier à fleurs,290,83
+District 16,Pine,Pin,288,3
+District 16,Ash,Frêne,245,5
+District 16,Black locust,Robinier,243,3
+District 16,Hornbeam,Charme,199,15
+District 16,Cypress,Cyprès,195,0
+District 16,Manna ash,Frêne à fleurs,174,4
+District 16,Tree of heaven,Ailante,150,108
+District 16,Judas tree,Arbre de Judée,148,5
+District 16,Nettle tree,Micocoulier,142,64
+District 16,Poplar,Peuplier,141,34
+District 16,,Lilas des indes,138,33
+District 16,Cedar,Cèdre,112,1
+District 16,Honey locust,Fevier,109,22
+District 16,Flowering pear,Poirier à fleurs,103,15
+District 16,Elm,Orme,96,16
+District 16,Beech,Hêtre,90,0
+District 16,Apple,Pommier à fruits,90,0
+District 16,Birch,Bouleau,89,0
+District 16,Foxglove tree,Paulownia,85,0
+District 16,Flowering crab apple,Pommier à fleurs,78,12
+District 16,Magnolia,Magnolia,72,11
+District 16,,Poirier à fruits,69,0
+District 16,Walnut,Noyer,62,6
+District 16,Olive,Olivier,62,1
+District 16,,Prunier à fleurs,59,0
+District 16,Ginkgo,Arbre aux quarante écus,58,4
+District 16,,Palmier,55,0
+District 16,,Savonnier,53,17
+District 16,,Orme de Sibérie,50,19
+District 16,Turkish hazel,Noisetier de Byzance,49,25
+District 16,,Cornouiller,48,1
+District 16,,Copalme,46,17
+District 16,,Catalpa,45,22
+District 16,,Arbre à soie,43,1
+District 16,,Parrotie de Perse - Arbre de fer,41,3
+District 16,Wild cherry,Merisier,38,5
+District 16,Mulberry,Mûrier,36,7
+District 16,,Pterocarya,36,0
+District 16,,Epicéa,33,0
+District 16,,Aubepine,30,0
+District 16,,Aubépine,29,0
+District 16,Hop hornbeam,Charme-Houblon,29,0
+District 16,,Cerisier à grappes,28,11
+District 16,Holly,Houx,28,0
+District 16,,Amélanchier,25,1
+District 16,Alder,Aulne,25,10
+District 16,,Prunus n. sp.,25,0
+District 16,Tulip tree,Tulipier,25,6
+District 16,,Amandier,24,0
+District 16,,Cedrele,23,10
+District 16,,Faux-cyprès,22,0
+District 16,,Photinia,22,17
+District 16,,Aria edulis,20,2
+District 16,,Chicot du Canada,20,10
+District 16,,Eucalyptus,19,0
+District 16,,Lilas de Perse,18,6
+District 16,,Alisier,17,4
+District 16,,Libocèdre,17,0
+District 16,,Plaqueminier,17,0
+District 16,,Sorbier,17,0
+District 16,,Pommier,16,0
+District 16,,Sequoia,16,0
+District 16,,Troëne,16,1
+District 16,,Buis,15,0
+District 16,,Thuya,15,0
+District 16,,Arbre à miel,14,0
+District 16,,Néflier,14,0
+District 16,,Figuier,13,0
+District 16,,Oranger des Osages,13,0
+District 16,,Chitalpa,12,0
+District 16,,Cabrillet,11,1
+District 16,,Troene,11,3
+District 16,,Fontanesia,10,0
+District 16,,Metaséquoia,10,3
+District 16,Willow,Saule,10,0
+District 16,,Abricotier,9,0
+District 16,,Sapin,9,0
+District 16,,Virgilier,9,0
+District 16,,Arbre à caramel,8,0
+District 16,,Cognassier,8,0
+District 16,,Laurier sauce,8,0
+District 16,,Mimosa,8,0
+District 16,,Arbousier,7,0
+District 16,,Parrotie de Perse,7,3
+District 16,,Prunier à fruits,7,0
+District 16,,Pêcher,7,0
+District 16,,Caryer,6,1
+District 16,,Araucaria,5,0
+District 16,,Arbre à Gutta-Percha,5,0
+District 16,Sweet chestnut,Châtaignier,5,0
+District 16,,Céphalotaxe,5,0
+District 16,,Phellodendron,5,0
+District 16,,Cryptomeria,4,0
+District 16,,Sureau,4,0
+District 16,,Arbre aux mouchoirs,3,0
+District 16,,Camphrier,3,0
+District 16,,"Cerisier à fleurs, cerisier griotte",3,0
+District 16,,Cerisier à fruits,3,0
+District 16,,Chimonanthe,3,0
+District 16,,Cormier,3,0
+District 16,,Filaire,3,0
+District 16,,Gainier,3,1
+District 16,,Laurier du Portugal,3,2
+District 16,,Laurier du caucase,3,0
+District 16,,Laurier-Cerise,3,0
+District 16,,Néflier commun,3,0
+District 16,,Pistachier,3,0
+District 16,,Poivrier,3,0
+District 16,,Abricotier fruit,2,0
+District 16,,Alangium,2,0
+District 16,,Clerodendron,2,0
+District 16,,Cytise,2,0
+District 16,,Eleagnus - Chalef,2,0
+District 16,,Fusain,2,0
+District 16,,Genévrier,2,0
+District 16,,Maackie,2,0
+District 16,,Noisetier,2,0
+District 16,,Olivier odorant,2,0
+District 16,,Prunellier,2,0
+District 16,,Staphylier,2,0
+District 16,,Sterculier,2,1
+District 16,,Styrax,2,0
+District 16,,Sycopsis,2,0
+District 16,,Tamaris,2,0
+District 16,,Tupélo,2,0
+District 16,,Amelanchier,1,0
+District 16,,Arbre à perruque,1,0
+District 16,,Argousier,1,0
+District 16,,Asiminier,1,0
+District 16,,Caragana,1,0
+District 16,,Cyprès Chauve,1,0
+District 16,,Euscaphis,1,0
+District 16,,Exochorde,1,0
+District 16,,Faux dattier,1,0
+District 16,,Faux-poivrier,1,0
+District 16,,Fremontia,1,0
+District 16,,Grenadier,1,0
+District 16,,Hiba,1,0
+District 16,,Hybride Parrotia x Sycopsis,1,0
+District 16,,Laurier des Açores,1,0
+District 16,,Laurier des Iroquois,1,0
+District 16,,Lilas,1,0
+District 16,,Muscadier,1,0
+District 16,,Mélèze,1,0
+District 16,,Nothofagus,1,0
+District 16,,Paliurus,1,0
+District 16,,Poliothyrsis,1,0
+District 16,,Pterostyrax,1,0
+District 16,,Raisinier,1,0
+District 16,,Sapin Douglas,1,0
+District 16,,Sumac,1,0
+District 17,Plane,Platane,3024,2744
+District 17,Maple,Erable,1198,482
+District 17,Horse chestnut,Marronnier,1072,422
+District 17,Lime (linden),Tilleul,920,564
+District 17,Flowering cherry,Cerisier à fleurs,422,99
+District 17,Pagoda tree,Sophora,421,353
+District 17,Oak,Chêne,407,61
+District 17,Pine,Pin,400,8
+District 17,Nettle tree,Micocoulier,309,287
+District 17,Flowering pear,Poirier à fleurs,276,148
+District 17,Hornbeam,Charme,225,12
+District 17,,Non spécifié,222,98
+District 17,Elm,Orme,214,123
+District 17,Ash,Frêne,212,32
+District 17,Turkish hazel,Noisetier de Byzance,210,153
+District 17,Birch,Bouleau,207,1
+District 17,Honey locust,Fevier,180,112
+District 17,,Cedrele,168,166
+District 17,Cedar,Cèdre,146,0
+District 17,Black locust,Robinier,133,19
+District 17,,Orme de Sibérie,127,44
+District 17,Poplar,Peuplier,123,65
+District 17,Hop hornbeam,Charme-Houblon,113,41
+District 17,Magnolia,Magnolia,110,37
+District 17,,Lilas des indes,101,0
+District 17,Judas tree,Arbre de Judée,99,12
+District 17,Foxglove tree,Paulownia,99,80
+District 17,,Savonnier,93,47
+District 17,Apple,Pommier à fruits,83,4
+District 17,,Amélanchier,76,9
+District 17,,Arbre à caramel,67,0
+District 17,,Poirier à fruits,60,0
+District 17,,Chicot du Canada,58,54
+District 17,,Cornouiller,49,4
+District 17,Manna ash,Frêne à fleurs,49,19
+District 17,Wild cherry,Merisier,48,24
+District 17,Tulip tree,Tulipier,46,0
+District 17,Alder,Aulne,44,8
+District 17,,Parrotie de Perse - Arbre de fer,44,4
+District 17,Willow,Saule,41,0
+District 17,,Prunier à fleurs,40,0
+District 17,Flowering crab apple,Pommier à fleurs,35,7
+District 17,,Aubepine,31,4
+District 17,,Arbre à soie,29,5
+District 17,,Aubépine,29,0
+District 17,Mulberry,Mûrier,28,14
+District 17,,Cerisier à grappes,25,10
+District 17,Walnut,Noyer,25,1
+District 17,,Catalpa,22,0
+District 17,,Arbre à miel,21,0
+District 17,,Copalme,21,10
+District 17,Cypress,Cyprès,21,0
+District 17,,Troëne,21,3
+District 17,,Alisier,20,0
+District 17,Yew,If,19,0
+District 17,Beech,Hêtre,18,0
+District 17,,Metaséquoia,18,3
+District 17,Olive,Olivier,18,0
+District 17,,Prunus n. sp.,18,5
+District 17,Ginkgo,Arbre aux quarante écus,17,1
+District 17,,Sorbier,16,10
+District 17,,Troene,16,3
+District 17,Tree of heaven,Ailante,15,7
+District 17,,Lilas de Perse,15,3
+District 17,,Parrotie de Perse,14,9
+District 17,,Eleagnus - Chalef,11,0
+District 17,,Virgilier,11,0
+District 17,,Aria edulis,9,7
+District 17,,Pterocarya,9,1
+District 17,,Abricotier,8,1
+District 17,,Chèvrefeuille,8,0
+District 17,,Eucalyptus,8,0
+District 17,,Heptacodion de Chine,7,0
+District 17,,Néflier,7,0
+District 17,,Sapin,7,0
+District 17,,Arbre aux mouchoirs,6,0
+District 17,,Chitalpa,6,0
+District 17,,Fontanesia,6,0
+District 17,,Gainier,6,0
+District 17,Holly,Houx,6,0
+District 17,,Laurier sauce,6,0
+District 17,,Palmier,6,0
+District 17,,Sureau,6,0
+District 17,,Amandier,5,0
+District 17,,Cabrillet,5,1
+District 17,,Figuier,5,0
+District 17,,Plaqueminier,5,0
+District 17,,Poirier,5,0
+District 17,,Prunier à fruits,5,0
+District 17,,Caryer,4,0
+District 17,,Faux-cyprès,4,0
+District 17,,Poivrier,4,0
+District 17,,Thuya,4,0
+District 17,,Clerodendron,3,0
+District 17,,Epicéa,3,0
+District 17,,Grenadier,3,0
+District 17,,Pommier,3,0
+District 17,,Prunus Fleur n. sp.,3,3
+District 17,,Pêcher,3,0
+District 17,,Camphrier,2,0
+District 17,,Cerisier à fruits,2,0
+District 17,,Chimonanthe,2,0
+District 17,,Cognassier,2,0
+District 17,,Cytise,2,0
+District 17,,Filaire,2,0
+District 17,,Gainier de Chine Shirobana,2,0
+District 17,,Genévrier,2,0
+District 17,,Mimosa,2,0
+District 17,,Nerprun,2,0
+District 17,,Photinia,2,0
+District 17,,Sequoia,2,0
+District 17,,Alangium,1,0
+District 17,,Althéa,1,0
+District 17,,Amelanchier,1,0
+District 17,,Araucaria,1,0
+District 17,,Arbousier,1,0
+District 17,,Arbre à soie Summer Chocolate,1,0
+District 17,,Buis,1,0
+District 17,,"Cerisier à fleurs, cerisier griotte",1,0
+District 17,,Cordyline,1,0
+District 17,,Cormier,1,0
+District 17,,Cryptomeria,1,0
+District 17,,Faux-poivrier,1,0
+District 17,,Gatillier,1,0
+District 17,,Kaki,1,0
+District 17,,Laurier des Iroquois,1,0
+District 17,,Laurier-Cerise,1,0
+District 17,,Mélèze,1,0
+District 17,,Néflier commun,1,0
+District 17,,Pistachier,1,0
+District 18,Plane,Platane,1933,1422
+District 18,Maple,Erable,1584,513
+District 18,Lime (linden),Tilleul,898,575
+District 18,Horse chestnut,Marronnier,714,376
+District 18,Pagoda tree,Sophora,561,419
+District 18,Flowering pear,Poirier à fleurs,394,318
+District 18,Hornbeam,Charme,383,126
+District 18,Black locust,Robinier,308,160
+District 18,Turkish hazel,Noisetier de Byzance,249,204
+District 18,Flowering cherry,Cerisier à fleurs,237,117
+District 18,Nettle tree,Micocoulier,227,116
+District 18,Ash,Frêne,218,137
+District 18,Honey locust,Fevier,217,175
+District 18,Pine,Pin,217,6
+District 18,Hop hornbeam,Charme-Houblon,214,193
+District 18,Oak,Chêne,210,32
+District 18,Apple,Pommier à fruits,203,0
+District 18,,Non spécifié,186,73
+District 18,Elm,Orme,173,40
+District 18,Wild cherry,Merisier,149,47
+District 18,,Poirier à fruits,133,0
+District 18,Manna ash,Frêne à fleurs,130,66
+District 18,Poplar,Peuplier,113,29
+District 18,,Amélanchier,100,19
+District 18,Flowering crab apple,Pommier à fleurs,98,37
+District 18,Tree of heaven,Ailante,85,40
+District 18,Yew,If,83,0
+District 18,Cypress,Cyprès,79,0
+District 18,Magnolia,Magnolia,74,50
+District 18,Alder,Aulne,66,13
+District 18,,Cerisier à grappes,60,44
+District 18,Mulberry,Mûrier,55,20
+District 18,Foxglove tree,Paulownia,55,10
+District 18,Birch,Bouleau,53,0
+District 18,Judas tree,Arbre de Judée,52,17
+District 18,,Savonnier,46,22
+District 18,,Prunier à fleurs,45,0
+District 18,,Orme de Sibérie,44,20
+District 18,Beech,Hêtre,42,3
+District 18,,Lilas des indes,42,8
+District 18,Ginkgo,Arbre aux quarante écus,41,4
+District 18,,Alisier,39,22
+District 18,,Catalpa,29,2
+District 18,,Copalme,26,15
+District 18,,Cornouiller,26,11
+District 18,,Arbre à soie,25,0
+District 18,,Chicot du Canada,25,10
+District 18,Olive,Olivier,25,0
+District 18,,Pterocarya,24,0
+District 18,Willow,Saule,24,0
+District 18,Tulip tree,Tulipier,23,8
+District 18,,Parrotie de Perse - Arbre de fer,22,1
+District 18,,Eleagnus - Chalef,20,0
+District 18,,Aubépine,17,10
+District 18,,Figuier,15,0
+District 18,Holly,Houx,15,0
+District 18,,Pommier,15,1
+District 18,,Prunus n. sp.,15,8
+District 18,,Sorbier,15,0
+District 18,,Aria edulis ''Magnifica'',14,9
+District 18,,Amandier,12,0
+District 18,,Prunier à fruits,12,0
+District 18,Cedar,Cèdre,11,0
+District 18,,Cedrele,10,0
+District 18,,Cerisier à fruits,9,0
+District 18,,Cognassier,9,0
+District 18,,Fontanesia,9,0
+District 18,,Palmier,9,0
+District 18,,"Cerisier à fleurs, cerisier griotte",8,0
+District 18,,Noisetier,8,0
+District 18,,Thuya,8,0
+District 18,,Aria edulis,7,0
+District 18,,Aubepine,7,0
+District 18,Walnut,Noyer,7,0
+District 18,,Plaqueminier,7,0
+District 18,,Abricotier,6,0
+District 18,,Althéa,6,0
+District 18,,Camphrier,6,0
+District 18,,Epicéa,6,0
+District 18,,Pêcher,6,0
+District 18,,Troëne,6,1
+District 18,,Arbre à miel,5,0
+District 18,,Chitalpa,5,0
+District 18,,Grenadier,5,0
+District 18,,Lilas de Perse,5,1
+District 18,,Néflier,5,0
+District 18,,Tsuga,5,0
+District 18,,Arbre à caramel,4,0
+District 18,,Faux-cyprès,4,0
+District 18,,Laurier du Portugal,4,0
+District 18,,Laurier-Cerise,4,0
+District 18,,Libocèdre,4,0
+District 18,,Orme de Samarie,4,3
+District 18,,Phellodendron,4,0
+District 18,,Sterculier,4,0
+District 18,,Sureau,4,0
+District 18,,Arbousier,3,2
+District 18,,Cytise,3,0
+District 18,,Fremontia,3,0
+District 18,,Néflier commun,3,0
+District 18,,Oranger des Osages,3,0
+District 18,,Poivrier,3,0
+District 18,,Sapin,3,0
+District 18,,Arbre aux mouchoirs,2,0
+District 18,,Bourdaine,2,0
+District 18,,Callistemon,2,0
+District 18,,Caryer,2,0
+District 18,,Filaire,2,0
+District 18,,Fusain,2,0
+District 18,,Genêt,2,0
+District 18,,Hybride Parrotia x Sycopsis,2,0
+District 18,,Laurier sauce,2,0
+District 18,,Lilas,2,0
+District 18,,Metaséquoia,2,0
+District 18,,Myrte du Chili,2,0
+District 18,,Nerprun,2,0
+District 18,,Prunus Fleur n. sp.,2,1
+District 18,,Troene,2,2
+District 18,,Virgilier,2,0
+District 18,,Abricotier fruit,1,0
+District 18,,Amandier à fleurs,1,0
+District 18,,Araucaria,1,0
+District 18,,Argousier,1,0
+District 18,,Aria edulis ''Majestica'',1,0
+District 18,,Asiminier,1,0
+District 18,,Bischofia,1,0
+District 18,,Buis,1,0
+District 18,,Cabrillet,1,0
+District 18,,Clerodendron,1,0
+District 18,,Cryptomeria,1,0
+District 18,,Eucalyptus,1,0
+District 18,,Gainier,1,0
+District 18,,Glycine,1,1
+District 18,,Goyavier,1,0
+District 18,,Heptacodion de Chine,1,0
+District 18,,Laurier des Iroquois,1,0
+District 18,,Laurier du caucase,1,0
+District 18,,Noisetier fruit,1,0
+District 18,,Olivier odorant,1,0
+District 18,,Ostryer,1,1
+District 18,,Parrotie de Perse,1,1
+District 18,,Photinia,1,0
+District 18,,Viorne,1,0
+District 19,Plane,Platane,2874,2567
+District 19,Maple,Erable,1344,440
+District 19,Lime (linden),Tilleul,1213,789
+District 19,Pagoda tree,Sophora,927,786
+District 19,Horse chestnut,Marronnier,888,414
+District 19,Pine,Pin,796,28
+District 19,Nettle tree,Micocoulier,584,431
+District 19,Yew,If,552,2
+District 19,Poplar,Peuplier,499,381
+District 19,Flowering cherry,Cerisier à fleurs,393,63
+District 19,Oak,Chêne,360,211
+District 19,Turkish hazel,Noisetier de Byzance,312,241
+District 19,Flowering pear,Poirier à fleurs,265,197
+District 19,Black locust,Robinier,257,131
+District 19,,Non spécifié,219,107
+District 19,Honey locust,Fevier,195,105
+District 19,Hornbeam,Charme,192,94
+District 19,Ash,Frêne,190,32
+District 19,Birch,Bouleau,180,18
+District 19,Apple,Pommier à fruits,170,32
+District 19,Foxglove tree,Paulownia,138,104
+District 19,Elm,Orme,137,77
+District 19,,Poirier à fruits,122,22
+District 19,Magnolia,Magnolia,120,82
+District 19,Wild cherry,Merisier,116,44
+District 19,,Catalpa,115,43
+District 19,Mulberry,Mûrier,109,18
+District 19,Tulip tree,Tulipier,99,86
+District 19,,Prunier à fleurs,96,2
+District 19,Ginkgo,Arbre aux quarante écus,90,41
+District 19,Alder,Aulne,78,55
+District 19,Cedar,Cèdre,76,0
+District 19,Judas tree,Arbre de Judée,69,12
+District 19,Tree of heaven,Ailante,67,4
+District 19,,Cornouiller,62,5
+District 19,Manna ash,Frêne à fleurs,61,41
+District 19,,Savonnier,57,5
+District 19,,Sureau,57,0
+District 19,,Copalme,52,26
+District 19,,Lilas des indes,52,40
+District 19,,Palmier,51,51
+District 19,Holly,Houx,50,0
+District 19,,Pommier,46,12
+District 19,Flowering crab apple,Pommier à fleurs,46,6
+District 19,Hop hornbeam,Charme-Houblon,45,29
+District 19,,Troene,45,35
+District 19,,Cerisier à grappes,43,19
+District 19,,Prunus n. sp.,41,4
+District 19,,Parrotie de Perse - Arbre de fer,40,18
+District 19,,Arbre à soie,39,19
+District 19,,Chicot du Canada,37,35
+District 19,Beech,Hêtre,37,13
+District 19,Walnut,Noyer,37,27
+District 19,,Orme de Sibérie,37,22
+District 19,,Troëne,37,18
+District 19,,Faux-cyprès,36,0
+District 19,,Sumac,36,0
+District 19,Willow,Saule,30,5
+District 19,,Aubépine,28,9
+District 19,,Filaire,25,0
+District 19,,Sorbier,25,5
+District 19,,Cedrele,22,9
+District 19,,Aria edulis,21,9
+District 19,,Pterocarya,21,4
+District 19,,Sequoia,19,0
+District 19,,Eleagnus - Chalef,17,0
+District 19,,Oranger des Osages,16,0
+District 19,,Tamaris,16,0
+District 19,,Parrotie de Perse,15,11
+District 19,,Epicéa,13,1
+District 19,,Thuya,13,0
+District 19,,Alisier,11,9
+District 19,,Prunier à fruits,11,2
+District 19,,Amélanchier,9,1
+District 19,,Arbre à caramel,9,3
+District 19,Cypress,Cyprès,9,0
+District 19,,Pêcher,9,4
+District 19,,Aubepine,8,0
+District 19,,Cytise,8,0
+District 19,,Céphalotaxe,8,0
+District 19,,Plaqueminier,8,0
+District 19,,Abricotier,7,1
+District 19,,Fontanesia,7,0
+District 19,,Poirier,7,1
+District 19,,Halesia,6,6
+District 19,,Metaséquoia,6,5
+District 19,Olive,Olivier,6,4
+District 19,,Cyprès Chauve,5,2
+District 19,,Arbre à miel,4,4
+District 19,,Buis,4,0
+District 19,,Laurier-Cerise,4,0
+District 19,,Nothofagus,4,0
+District 19,,"Cerisier à fleurs, cerisier griotte",3,0
+District 19,,Cognassier,3,0
+District 19,,Erable de Freeman Armstrong,3,0
+District 19,,Libocèdre,3,0
+District 19,,Noisetier,3,0
+District 19,,Sapin,3,0
+District 19,,Amandier,2,0
+District 19,,Cabrillet,2,0
+District 19,,Citronnier,2,0
+District 19,,Clerodendron,2,0
+District 19,,Néflier,2,0
+District 19,,Phellodendron,2,0
+District 19,,Photinia,2,0
+District 19,,Prunus Fruit n. sp.,2,0
+District 19,,Viorne,2,0
+District 19,,Virgilier,2,0
+District 19,,Abricotier fruit,1,0
+District 19,,Amelanchier,1,0
+District 19,,Angélique,1,0
+District 19,,Araucaria,1,0
+District 19,,Arbousier,1,1
+District 19,,Arbre aux mouchoirs,1,0
+District 19,,Arbre à perruque,1,0
+District 19,,Cerisier à fruits,1,0
+District 19,Sweet chestnut,Châtaignier,1,0
+District 19,,Cryptomeria,1,0
+District 19,,Eucalyptus,1,0
+District 19,,Figuier,1,0
+District 19,,Laurier du Portugal,1,0
+District 19,,Laurier sauce,1,0
+District 19,,Lilas,1,0
+District 19,,Lilas de Perse,1,0
+District 19,,Mimosa,1,0
+District 19,,Platycarya,1,1
+District 19,,Seringat,1,0
+District 19,,Tsuga,1,0
+District 2,Plane,Platane,139,139
+District 2,Pagoda tree,Sophora,70,67
+District 2,Maple,Erable,49,43
+District 2,,Pterocarya,39,39
+District 2,Lime (linden),Tilleul,36,30
+District 2,Horse chestnut,Marronnier,35,1
+District 2,,Troene,31,31
+District 2,Nettle tree,Micocoulier,25,25
+District 2,Hop hornbeam,Charme-Houblon,15,14
+District 2,Flowering cherry,Cerisier à fleurs,13,1
+District 2,Oak,Chêne,13,12
+District 2,,Non spécifié,12,4
+District 2,,Palmier,11,0
+District 2,,Cerisier à grappes,10,10
+District 2,,Photinia,10,10
+District 2,,Savonnier,10,9
+District 2,Honey locust,Fevier,8,8
+District 2,Judas tree,Arbre de Judée,6,0
+District 2,Apple,Pommier à fruits,6,0
+District 2,Mulberry,Mûrier,5,2
+District 2,Turkish hazel,Noisetier de Byzance,5,5
+District 2,Elm,Orme,5,3
+District 2,Ash,Frêne,4,4
+District 2,Pine,Pin,4,0
+District 2,Flowering pear,Poirier à fleurs,4,3
+District 2,,Poirier à fruits,4,0
+District 2,Black locust,Robinier,4,4
+District 2,,Amélanchier,3,3
+District 2,Birch,Bouleau,3,0
+District 2,,Parrotie de Perse - Arbre de fer,3,3
+District 2,,Lilas de Perse,2,2
+District 2,Poplar,Peuplier,2,0
+District 2,Flowering crab apple,Pommier à fleurs,2,0
+District 2,,Arbre à soie,1,0
+District 2,,Cedrele,1,1
+District 2,Hornbeam,Charme,1,1
+District 2,,Copalme,1,1
+District 2,Magnolia,Magnolia,1,1
+District 2,Olive,Olivier,1,1
+District 2,,Orme de Sibérie,1,0
+District 2,,Pommier,1,0
+District 2,,Prunier à fleurs,1,0
+District 2,,Sorbier,1,1
+District 20,Maple,Erable,2313,408
+District 20,Lime (linden),Tilleul,1762,865
+District 20,Plane,Platane,1752,1333
+District 20,Horse chestnut,Marronnier,1419,336
+District 20,Pagoda tree,Sophora,1136,890
+District 20,Ash,Frêne,814,186
+District 20,Hornbeam,Charme,347,128
+District 20,,Non spécifié,346,93
+District 20,Black locust,Robinier,339,76
+District 20,Flowering cherry,Cerisier à fleurs,330,137
+District 20,Yew,If,310,0
+District 20,Nettle tree,Micocoulier,293,160
+District 20,Oak,Chêne,291,78
+District 20,Pine,Pin,278,11
+District 20,Poplar,Peuplier,262,2
+District 20,,Thuya,234,0
+District 20,Flowering pear,Poirier à fleurs,232,108
+District 20,Flowering crab apple,Pommier à fleurs,220,174
+District 20,Wild cherry,Merisier,218,26
+District 20,Elm,Orme,207,83
+District 20,Holly,Houx,197,0
+District 20,Turkish hazel,Noisetier de Byzance,156,89
+District 20,,Cerisier à grappes,132,78
+District 20,Judas tree,Arbre de Judée,119,4
+District 20,Beech,Hêtre,119,27
+District 20,,Savonnier,116,59
+District 20,,Copalme,115,66
+District 20,Birch,Bouleau,114,1
+District 20,Magnolia,Magnolia,113,43
+District 20,Apple,Pommier à fruits,109,3
+District 20,,Faux-cyprès,99,0
+District 20,Honey locust,Fevier,92,19
+District 20,Manna ash,Frêne à fleurs,91,16
+District 20,Tree of heaven,Ailante,89,1
+District 20,,Amélanchier,85,29
+District 20,Cedar,Cèdre,81,2
+District 20,Ginkgo,Arbre aux quarante écus,78,34
+District 20,Cypress,Cyprès,76,0
+District 20,,Orme de Sibérie,75,18
+District 20,Hop hornbeam,Charme-Houblon,74,28
+District 20,Mulberry,Mûrier,73,29
+District 20,,Prunier à fleurs,70,16
+District 20,Alder,Aulne,67,27
+District 20,,Prunus n. sp.,65,0
+District 20,,Catalpa,63,6
+District 20,Foxglove tree,Paulownia,61,22
+District 20,,Poirier à fruits,59,2
+District 20,Walnut,Noyer,55,0
+District 20,Willow,Saule,50,5
+District 20,,Lilas des indes,44,10
+District 20,,Cornouiller,43,7
+District 20,,Troëne,43,23
+District 20,,Parrotie de Perse - Arbre de fer,40,13
+District 20,,Aubepine,39,6
+District 20,,Pterocarya,38,0
+District 20,Tulip tree,Tulipier,38,4
+District 20,,Aria edulis,36,0
+District 20,,Eleagnus - Chalef,35,0
+District 20,,Sorbier,34,19
+District 20,,Arbre à soie,33,5
+District 20,,Pommier,32,0
+District 20,Olive,Olivier,26,3
+District 20,,Parrotie de Perse,25,22
+District 20,,Poirier,25,0
+District 20,,Figuier,22,0
+District 20,,Aubépine,20,8
+District 20,,Epicéa,20,0
+District 20,,Sureau,20,0
+District 20,,Buis,18,0
+District 20,,Prunier à fruits,18,0
+District 20,,Noisetier,17,4
+District 20,,Plaqueminier,17,0
+District 20,,Chicot du Canada,16,7
+District 20,,Fusain,14,0
+District 20,,Sequoia,13,0
+District 20,,Cedrele,12,1
+District 20,,Mimosa,12,0
+District 20,,Amandier,11,8
+District 20,,Alisier,10,0
+District 20,,Lilas de Perse,10,8
+District 20,,Metaséquoia,10,1
+District 20,,Sapin,10,0
+District 20,,Photinia,9,5
+District 20,,Pêcher,9,0
+District 20,,Amelanchier,8,0
+District 20,,Cognassier,8,0
+District 20,,Genévrier,8,0
+District 20,,Prunus Fleur n. sp.,8,0
+District 20,,Troene,8,0
+District 20,,Arbre à caramel,7,3
+District 20,,Clerodendron,7,3
+District 20,,Cotoneaster,7,0
+District 20,,Laurier sauce,7,0
+District 20,,Laurier-Cerise,7,0
+District 20,,Oranger des Osages,7,0
+District 20,,Chitalpa,6,0
+District 20,,Cytise,6,0
+District 20,,Eucalyptus,6,0
+District 20,,Laurier du Portugal,6,0
+District 20,,Abricotier,5,0
+District 20,,Fontanesia,5,5
+District 20,,Libocèdre,5,0
+District 20,,Néflier commun,5,0
+District 20,,Palmier,5,0
+District 20,,Parrotie,5,5
+District 20,,Arbre à miel,4,0
+District 20,,Cerisier à fruits,4,1
+District 20,,Cormier,4,0
+District 20,,Arbre à perruque,3,0
+District 20,,Néflier,3,1
+District 20,,Araucaria,2,0
+District 20,,Arbousier,2,0
+District 20,,Argousier,2,0
+District 20,,Caroubier,2,0
+District 20,,"Cerisier à fleurs, cerisier griotte",2,0
+District 20,Sweet chestnut,Châtaignier,2,0
+District 20,,Ficus,2,0
+District 20,,Laurier,2,0
+District 20,,Mélèze,2,0
+District 20,,Nothofagus,2,0
+District 20,,Prunus Fruit n. sp.,2,0
+District 20,,Virgilier,2,0
+District 20,,Arbre à Gutta-Percha,1,0
+District 20,,Arbre à savon,1,0
+District 20,,Aria edulis ''Magnifica'',1,0
+District 20,,Aria edulis ''Majestica'',1,0
+District 20,,Buddleja,1,0
+District 20,,Cabrillet,1,0
+District 20,,Caryer,1,0
+District 20,,Chimonanthe,1,0
+District 20,,Faux dattier,1,0
+District 20,,Gainier,1,0
+District 20,,Idesia,1,0
+District 20,,Lilas,1,0
+District 20,,Poivrier,1,0
+District 20,,Prunellier,1,0
+District 20,,Sapin Douglas,1,0
+District 20,,Styphnolobium microphylla ''Hilsop'',1,0
+District 20,,Tamaris,1,0
+District 20,,Tupélo,1,0
+District 20,,Viorne,1,0
+District 3,Plane,Platane,400,383
+District 3,Nettle tree,Micocoulier,153,150
+District 3,Oak,Chêne,137,134
+District 3,Horse chestnut,Marronnier,112,35
+District 3,Lime (linden),Tilleul,68,28
+District 3,Maple,Erable,42,11
+District 3,Hornbeam,Charme,36,27
+District 3,Pagoda tree,Sophora,35,30
+District 3,,Orme de Sibérie,30,27
+District 3,Flowering cherry,Cerisier à fleurs,25,0
+District 3,,Lilas des indes,25,21
+District 3,,Pterocarya,23,19
+District 3,Alder,Aulne,19,19
+District 3,Magnolia,Magnolia,17,12
+District 3,,Poirier à fruits,16,0
+District 3,,Laurier du Portugal,12,7
+District 3,Walnut,Noyer,12,12
+District 3,Apple,Pommier à fruits,11,0
+District 3,,Sorbier,10,0
+District 3,,Alisier,8,0
+District 3,Judas tree,Arbre de Judée,8,0
+District 3,Yew,If,8,0
+District 3,Honey locust,Fevier,7,6
+District 3,Flowering crab apple,Pommier à fleurs,7,0
+District 3,,Non spécifié,6,4
+District 3,Ginkgo,Arbre aux quarante écus,5,3
+District 3,,Savonnier,5,2
+District 3,,Aria edulis,4,0
+District 3,,Troene,4,0
+District 3,,Cedrele,3,0
+District 3,Ash,Frêne,3,0
+District 3,Beech,Hêtre,3,0
+District 3,Mulberry,Mûrier,3,0
+District 3,Turkish hazel,Noisetier de Byzance,3,0
+District 3,,Parrotie de Perse - Arbre de fer,3,0
+District 3,Poplar,Peuplier,3,0
+District 3,,Prunier à fruits,3,0
+District 3,,Prunus n. sp.,3,0
+District 3,,Pêcher,3,0
+District 3,Hop hornbeam,Charme-Houblon,2,2
+District 3,,Figuier,2,0
+District 3,Pine,Pin,2,0
+District 3,,Poirier,2,0
+District 3,Black locust,Robinier,2,0
+District 3,,Abricotier,1,0
+District 3,,Amandier,1,0
+District 3,,Amélanchier,1,0
+District 3,,Arbre à miel,1,0
+District 3,,Arbre à soie,1,0
+District 3,Birch,Bouleau,1,0
+District 3,,Cabrillet,1,0
+District 3,,Catalpa,1,0
+District 3,,Copalme,1,0
+District 3,Cedar,Cèdre,1,0
+District 3,,Gainier,1,0
+District 3,Elm,Orme,1,0
+District 3,Flowering pear,Poirier à fleurs,1,0
+District 3,,Prunier à fleurs,1,0
+District 3,,Tamaris,1,0
+District 3,,Thuya,1,0
+District 3,,Troëne,1,0
+District 3,,Virgilier,1,0
+District 4,Plane,Platane,828,767
+District 4,Lime (linden),Tilleul,404,121
+District 4,Horse chestnut,Marronnier,223,135
+District 4,Pagoda tree,Sophora,196,194
+District 4,Poplar,Peuplier,99,94
+District 4,Ash,Frêne,89,87
+District 4,Nettle tree,Micocoulier,77,57
+District 4,,Non spécifié,69,47
+District 4,Flowering pear,Poirier à fleurs,69,45
+District 4,Maple,Erable,68,26
+District 4,Oak,Chêne,57,17
+District 4,Honey locust,Fevier,56,31
+District 4,,Pterocarya,51,51
+District 4,Flowering cherry,Cerisier à fleurs,46,10
+District 4,Foxglove tree,Paulownia,46,37
+District 4,,Arbousier,45,0
+District 4,Black locust,Robinier,43,38
+District 4,Birch,Bouleau,31,0
+District 4,Elm,Orme,30,23
+District 4,,Catalpa,29,26
+District 4,Hornbeam,Charme,28,4
+District 4,,Lilas des indes,28,13
+District 4,Alder,Aulne,26,26
+District 4,Mulberry,Mûrier,26,13
+District 4,,Copalme,22,17
+District 4,,Cerisier à grappes,19,11
+District 4,,Poirier à fruits,19,0
+District 4,Judas tree,Arbre de Judée,17,5
+District 4,,Orme de Sibérie,17,16
+District 4,,Savonnier,17,7
+District 4,Apple,Pommier à fruits,14,0
+District 4,Flowering crab apple,Pommier à fleurs,13,9
+District 4,Walnut,Noyer,12,12
+District 4,,Cedrele,10,9
+District 4,Pine,Pin,10,0
+District 4,,Figuier,9,0
+District 4,Yew,If,9,0
+District 4,Turkish hazel,Noisetier de Byzance,9,6
+District 4,Olive,Olivier,7,0
+District 4,,Argousier,6,0
+District 4,,Cognassier,6,0
+District 4,Magnolia,Magnolia,6,0
+District 4,,Aubépine,5,0
+District 4,,Eleagnus - Chalef,5,0
+District 4,Beech,Hêtre,5,0
+District 4,Willow,Saule,5,0
+District 4,,Troëne,5,2
+District 4,,Cerisier à fruits,4,0
+District 4,Manna ash,Frêne à fleurs,4,0
+District 4,,Prunus n. sp.,4,1
+District 4,,Arbre à soie,3,0
+District 4,,Photinia,3,3
+District 4,Tree of heaven,Ailante,2,1
+District 4,Ginkgo,Arbre aux quarante écus,2,0
+District 4,,Faux-cyprès,2,0
+District 4,,Fontanesia,2,0
+District 4,,Néflier commun,2,0
+District 4,,Plaqueminier,2,0
+District 4,,Poirier,2,0
+District 4,,Pommier,2,0
+District 4,,Arbre aux mouchoirs,1,0
+District 4,,Arbre à caramel,1,0
+District 4,,Arbre à miel,1,0
+District 4,,Buis,1,0
+District 4,,Chitalpa,1,0
+District 4,Cypress,Cyprès,1,0
+District 4,Cedar,Cèdre,1,0
+District 4,,Epicéa,1,0
+District 4,Holly,Houx,1,0
+District 4,,Laurier-Cerise,1,0
+District 4,,Mimosa,1,1
+District 4,,Parrotie de Perse,1,0
+District 4,,Parrotie de Perse - Arbre de fer,1,0
+District 4,,Prunier à fleurs,1,0
+District 4,,Prunier à fruits,1,0
+District 4,,Sequoia,1,0
+District 4,,Sorbier,1,0
+District 4,,Tamaris,1,0
+District 4,,Troene,1,0
+District 4,Tulip tree,Tulipier,1,0
+District 4,,Virgilier,1,0
+District 5,Plane,Platane,1059,979
+District 5,Lime (linden),Tilleul,261,71
+District 5,Horse chestnut,Marronnier,249,136
+District 5,Maple,Erable,191,30
+District 5,,Cedrele,138,138
+District 5,Foxglove tree,Paulownia,76,70
+District 5,,Chicot du Canada,75,75
+District 5,,Non spécifié,68,18
+District 5,Poplar,Peuplier,67,59
+District 5,Pagoda tree,Sophora,66,54
+District 5,Yew,If,56,0
+District 5,Flowering cherry,Cerisier à fleurs,42,13
+District 5,Birch,Bouleau,37,0
+District 5,Flowering pear,Poirier à fleurs,34,19
+District 5,Tree of heaven,Ailante,32,21
+District 5,Oak,Chêne,32,0
+District 5,Magnolia,Magnolia,30,3
+District 5,,Prunier à fleurs,28,0
+District 5,Black locust,Robinier,24,2
+District 5,Ash,Frêne,20,0
+District 5,Flowering crab apple,Pommier à fleurs,20,15
+District 5,Nettle tree,Micocoulier,19,10
+District 5,Hornbeam,Charme,18,9
+District 5,Ginkgo,Arbre aux quarante écus,17,5
+District 5,Elm,Orme,17,9
+District 5,Pine,Pin,17,1
+District 5,Judas tree,Arbre de Judée,16,0
+District 5,Mulberry,Mûrier,16,5
+District 5,,Savonnier,15,12
+District 5,,Troene,15,10
+District 5,,Troëne,15,12
+District 5,,Aubépine,13,2
+District 5,,Copalme,13,8
+District 5,Apple,Pommier à fruits,13,0
+District 5,,Arbre à soie,11,0
+District 5,,Catalpa,11,10
+District 5,Hop hornbeam,Charme-Houblon,10,1
+District 5,Honey locust,Fevier,10,3
+District 5,Beech,Hêtre,8,0
+District 5,,Lilas des indes,8,3
+District 5,Turkish hazel,Noisetier de Byzance,8,5
+District 5,,Alisier,7,0
+District 5,Holly,Houx,7,0
+District 5,Wild cherry,Merisier,7,2
+District 5,,Poirier à fruits,7,0
+District 5,Alder,Aulne,6,2
+District 5,,Pommier,6,0
+District 5,,Prunellier,6,0
+District 5,Willow,Saule,6,0
+District 5,,Sorbier,6,0
+District 5,,Cornouiller,5,0
+District 5,Cypress,Cyprès,5,0
+District 5,Olive,Olivier,5,0
+District 5,,Orme de Sibérie,5,1
+District 5,,Parrotie de Perse - Arbre de fer,5,0
+District 5,Tulip tree,Tulipier,5,2
+District 5,,Cerisier à grappes,4,2
+District 5,,Epicéa,4,0
+District 5,,Lilas de Perse,4,0
+District 5,,Amélanchier,3,0
+District 5,,Buis,3,0
+District 5,,Palmier,3,0
+District 5,,Prunier à fruits,3,0
+District 5,,Prunus n. sp.,3,0
+District 5,,Sureau,3,0
+District 5,,Abricotier,2,0
+District 5,,Aubepine,2,0
+District 5,,Cognassier,2,0
+District 5,,Cytise,2,0
+District 5,Cedar,Cèdre,2,0
+District 5,,Eucalyptus,2,0
+District 5,Manna ash,Frêne à fleurs,2,0
+District 5,,Néflier commun,2,0
+District 5,,Poirier,2,2
+District 5,,Sumac,2,0
+District 5,,Araucaria,1,0
+District 5,,Arbre à caramel,1,0
+District 5,,Arbre à miel,1,0
+District 5,,Cabrillet,1,1
+District 5,,Caryer,1,0
+District 5,,Chitalpa,1,1
+District 5,,Clerodendron,1,0
+District 5,,Figuier,1,0
+District 5,,Filaire,1,0
+District 5,,Laurier des Iroquois,1,1
+District 5,,Metaséquoia,1,0
+District 5,Walnut,Noyer,1,0
+District 5,,Oranger des Osages,1,0
+District 5,,Parrotie de Perse,1,0
+District 5,,Photinia,1,0
+District 5,,Plaqueminier,1,0
+District 5,,Prunus Fleur n. sp.,1,0
+District 5,,Pterocarya,1,0
+District 5,,Tamaris,1,0
+District 6,Plane,Platane,784,772
+District 6,Horse chestnut,Marronnier,664,360
+District 6,Lime (linden),Tilleul,93,79
+District 6,Poplar,Peuplier,48,45
+District 6,Oak,Chêne,30,29
+District 6,Magnolia,Magnolia,21,15
+District 6,,Non spécifié,17,8
+District 6,Foxglove tree,Paulownia,13,13
+District 6,Flowering crab apple,Pommier à fleurs,11,11
+District 6,,Catalpa,10,10
+District 6,Flowering cherry,Cerisier à fleurs,10,2
+District 6,Maple,Erable,10,1
+District 6,Nettle tree,Micocoulier,8,7
+District 6,Flowering pear,Poirier à fleurs,8,5
+District 6,Judas tree,Arbre de Judée,7,0
+District 6,,Troene,7,2
+District 6,Elm,Orme,6,6
+District 6,,Palmier,6,0
+District 6,,Poirier à fruits,6,0
+District 6,Hornbeam,Charme,4,1
+District 6,,Pommier,4,0
+District 6,Ginkgo,Arbre aux quarante écus,3,0
+District 6,,Arbre à caramel,3,0
+District 6,Alder,Aulne,3,3
+District 6,,Cedrele,3,3
+District 6,Holly,Houx,3,0
+District 6,Turkish hazel,Noisetier de Byzance,3,3
+District 6,Honey locust,Fevier,2,2
+District 6,Wild cherry,Merisier,2,0
+District 6,,Prunus n. sp.,2,0
+District 6,,Arbre à soie,1,0
+District 6,Hop hornbeam,Charme-Houblon,1,1
+District 6,,Cornouiller,1,0
+District 6,Cypress,Cyprès,1,0
+District 6,,Eleagnus - Chalef,1,0
+District 6,,Faux-cyprès,1,0
+District 6,Beech,Hêtre,1,0
+District 6,Yew,If,1,0
+District 6,,Laurier sauce,1,1
+District 6,Mulberry,Mûrier,1,0
+District 6,,Orme de Sibérie,1,0
+District 6,,Parrotie de Perse,1,1
+District 6,,Poirier,1,0
+District 6,,Prunier à fleurs,1,0
+District 6,,Savonnier,1,1
+District 6,,Sorbier,1,0
+District 6,,Thuya,1,0
+District 7,Plane,Platane,4052,3527
+District 7,Lime (linden),Tilleul,1772,1019
+District 7,Horse chestnut,Marronnier,889,758
+District 7,Pagoda tree,Sophora,376,23
+District 7,Maple,Erable,212,109
+District 7,Nettle tree,Micocoulier,147,131
+District 7,Foxglove tree,Paulownia,133,119
+District 7,Poplar,Peuplier,96,91
+District 7,Yew,If,91,0
+District 7,Elm,Orme,85,78
+District 7,Beech,Hêtre,59,0
+District 7,Pine,Pin,47,0
+District 7,Hornbeam,Charme,44,0
+District 7,Oak,Chêne,43,14
+District 7,Flowering pear,Poirier à fleurs,43,11
+District 7,Walnut,Noyer,41,29
+District 7,,Non spécifié,29,18
+District 7,Ash,Frêne,28,21
+District 7,Flowering crab apple,Pommier à fleurs,28,0
+District 7,,Palmier,26,0
+District 7,Mulberry,Mûrier,25,1
+District 7,Judas tree,Arbre de Judée,22,2
+District 7,Flowering cherry,Cerisier à fleurs,20,4
+District 7,,Prunier à fleurs,20,0
+District 7,Honey locust,Fevier,18,4
+District 7,,Lilas des indes,17,15
+District 7,,Orme de Sibérie,17,10
+District 7,Alder,Aulne,16,2
+District 7,Apple,Pommier à fruits,16,0
+District 7,,Catalpa,15,13
+District 7,Ginkgo,Arbre aux quarante écus,14,0
+District 7,,Cedrele,14,13
+District 7,Black locust,Robinier,13,4
+District 7,,Savonnier,13,0
+District 7,Tulip tree,Tulipier,13,10
+District 7,,Cerisier à grappes,11,2
+District 7,Birch,Bouleau,10,0
+District 7,Magnolia,Magnolia,10,1
+District 7,Cedar,Cèdre,9,0
+District 7,,"Cerisier à fleurs, cerisier griotte",8,0
+District 7,,Noisetier,8,0
+District 7,,Parrotie de Perse - Arbre de fer,8,0
+District 7,Willow,Saule,8,1
+District 7,,Troene,8,0
+District 7,,Arbre à soie,7,2
+District 7,,Copalme,7,0
+District 7,Manna ash,Frêne à fleurs,7,2
+District 7,Wild cherry,Merisier,7,0
+District 7,,Prunus n. sp.,7,0
+District 7,,Araucaria,6,0
+District 7,,Arbre à miel,6,0
+District 7,,Aubepine,6,0
+District 7,,Cornouiller,6,0
+District 7,,Prunier à fruits,6,0
+District 7,,Alisier,5,0
+District 7,Hop hornbeam,Charme-Houblon,5,0
+District 7,,Parrotie de Perse,5,4
+District 7,,Poirier à fruits,5,0
+District 7,,Pommier,5,0
+District 7,,Sureau,5,0
+District 7,,Cerisier à fruits,4,0
+District 7,,Filaire,4,0
+District 7,,Hybride Parrotia x Sycopsis,4,0
+District 7,,Oranger des Osages,4,0
+District 7,,Sorbier,4,1
+District 7,,Thuya,4,0
+District 7,,Troëne,4,0
+District 7,Tree of heaven,Ailante,3,1
+District 7,,Aria edulis,3,0
+District 7,,Chicot du Canada,3,1
+District 7,,Cognassier,3,0
+District 7,,Lilas de Perse,3,0
+District 7,Olive,Olivier,3,0
+District 7,,Photinia,3,0
+District 7,,Plaqueminier,3,0
+District 7,,Poirier,3,0
+District 7,,Sequoia,3,0
+District 7,,Abricotier,2,0
+District 7,,Arbre aux mouchoirs,2,0
+District 7,,Arbre à Gutta-Percha,2,0
+District 7,,Arbre à caramel,2,0
+District 7,,Cabrillet,2,0
+District 7,Cypress,Cyprès,2,0
+District 7,,Faux-cyprès,2,0
+District 7,,Ginkgo,2,0
+District 7,Turkish hazel,Noisetier de Byzance,2,0
+District 7,,Orme de Samarie,2,0
+District 7,,Pterocarya,2,0
+District 7,,Abelia,1,0
+District 7,,Amélanchier,1,0
+District 7,,Arbousier,1,0
+District 7,,Aubépine,1,0
+District 7,,Camphrier,1,0
+District 7,,Caraganier,1,0
+District 7,,Chitalpa,1,0
+District 7,,Clerodendron,1,0
+District 7,,Cordyline,1,0
+District 7,,Cunninghamia,1,0
+District 7,,Cyprès Chauve,1,0
+District 7,,Cytise,1,0
+District 7,,Céphalotaxe,1,0
+District 7,,Epicéa,1,0
+District 7,,Eucalyptus,1,0
+District 7,,Faux dattier,1,0
+District 7,,Figuier,1,0
+District 7,,Gainier,1,0
+District 7,Holly,Houx,1,0
+District 7,,Laurier des Iroquois,1,1
+District 7,,Laurier sauce,1,0
+District 7,,Libocèdre,1,0
+District 7,,Muscadier,1,0
+District 7,,Néflier,1,0
+District 7,,Néflier commun,1,0
+District 7,,Pêcher,1,0
+District 7,,Staphylier,1,0
+District 7,,Sterculier,1,0
+District 7,,Virgilier,1,0
+District 8,Horse chestnut,Marronnier,3767,3481
+District 8,Plane,Platane,2080,2022
+District 8,Maple,Erable,223,82
+District 8,Nettle tree,Micocoulier,142,130
+District 8,Lime (linden),Tilleul,142,79
+District 8,Yew,If,72,0
+District 8,Flowering cherry,Cerisier à fleurs,68,3
+District 8,Magnolia,Magnolia,62,2
+District 8,,Non spécifié,61,37
+District 8,Elm,Orme,56,41
+District 8,,Prunier à fleurs,47,0
+District 8,,Amélanchier,45,11
+District 8,Hornbeam,Charme,44,0
+District 8,Oak,Chêne,44,0
+District 8,Pine,Pin,44,0
+District 8,Ash,Frêne,40,22
+District 8,,Lilas des indes,38,11
+District 8,Ginkgo,Arbre aux quarante écus,37,24
+District 8,Pagoda tree,Sophora,36,16
+District 8,Judas tree,Arbre de Judée,33,0
+District 8,Birch,Bouleau,27,0
+District 8,,Savonnier,27,13
+District 8,Beech,Hêtre,23,0
+District 8,Flowering pear,Poirier à fleurs,19,14
+District 8,Tulip tree,Tulipier,17,5
+District 8,,Copalme,16,0
+District 8,,Cornouiller,16,0
+District 8,,Parrotie de Perse - Arbre de fer,16,5
+District 8,Foxglove tree,Paulownia,16,4
+District 8,Mulberry,Mûrier,15,0
+District 8,Flowering crab apple,Pommier à fleurs,15,1
+District 8,Turkish hazel,Noisetier de Byzance,14,0
+District 8,Honey locust,Fevier,13,3
+District 8,Black locust,Robinier,13,0
+District 8,,Troene,13,0
+District 8,Walnut,Noyer,12,0
+District 8,Poplar,Peuplier,12,0
+District 8,Manna ash,Frêne à fleurs,11,0
+District 8,,Plaqueminier,11,0
+District 8,,Orme de Sibérie,10,4
+District 8,,Catalpa,9,0
+District 8,,Chitalpa,9,3
+District 8,,Fontanesia,9,0
+District 8,,Cytise,8,0
+District 8,Cedar,Cèdre,8,0
+District 8,,Figuier,8,0
+District 8,,Lilas de Perse,8,3
+District 8,Apple,Pommier à fruits,8,0
+District 8,,Sequoia,8,0
+District 8,,Arbre à miel,7,0
+District 8,Alder,Aulne,7,0
+District 8,,Clerodendron,7,5
+District 8,Cypress,Cyprès,7,0
+District 8,Holly,Houx,7,0
+District 8,,Laurier du Portugal,7,0
+District 8,Wild cherry,Merisier,7,0
+District 8,,Sureau,7,0
+District 8,,Troëne,7,2
+District 8,,Céphalotaxe,6,0
+District 8,,Faux-cyprès,6,0
+District 8,Olive,Olivier,6,0
+District 8,,Pommier,6,0
+District 8,,Sorbier,6,0
+District 8,,Virgilier,6,0
+District 8,,Aubépine,5,0
+District 8,,Noisetier,5,0
+District 8,,Prunus n. sp.,5,0
+District 8,Willow,Saule,5,0
+District 8,,Arbre à caramel,4,0
+District 8,,Cabrillet,4,0
+District 8,Hop hornbeam,Charme-Houblon,4,0
+District 8,,Palmier,4,0
+District 8,,Poirier à fruits,4,1
+District 8,Tree of heaven,Ailante,3,0
+District 8,,Alisier,3,0
+District 8,,Arbousier,3,0
+District 8,,Cedrele,3,0
+District 8,,"Cerisier à fleurs, cerisier griotte",3,0
+District 8,,Cerisier à grappes,3,0
+District 8,,Chicot du Canada,3,1
+District 8,Sweet chestnut,Châtaignier,3,0
+District 8,,Metaséquoia,3,0
+District 8,,Néflier,3,0
+District 8,,Oranger des Osages,3,0
+District 8,,Prunier à fruits,3,0
+District 8,,Sapin,3,0
+District 8,,Thuya,3,0
+District 8,,Tupélo,3,0
+District 8,,Amandier,2,0
+District 8,,Arbre à soie,2,0
+District 8,,Aubepine,2,0
+District 8,,Cognassier,2,0
+District 8,,Heptacodion de Chine,2,0
+District 8,,Laurier des Iroquois,2,0
+District 8,,Laurier sauce,2,0
+District 8,,Laurier-Cerise,2,0
+District 8,,Libocèdre,2,0
+District 8,,Photinia,2,0
+District 8,,Viorne,2,0
+District 8,,Abricotier fruit,1,0
+District 8,,Arbre aux mouchoirs,1,0
+District 8,,Arbre aux perles,1,0
+District 8,,Arbre à Gutta-Percha,1,0
+District 8,,Buis,1,0
+District 8,,Eleagnus - Chalef,1,0
+District 8,,Epicéa,1,0
+District 8,,Eucalyptus,1,0
+District 8,,Filaire,1,0
+District 8,,Hamamélis,1,0
+District 8,,Idesia,1,0
+District 8,,Maackie,1,0
+District 8,,Mimosa,1,0
+District 8,,Néflier commun,1,0
+District 8,,Oranger de Chine,1,0
+District 8,,Parrotie de Perse,1,0
+District 8,,Phellodendron,1,0
+District 8,,Pterocarya,1,0
+District 8,,Pêcher,1,0
+District 8,,Staphylier,1,0
+District 8,,Sterculier,1,0
+District 8,,Sycopsis,1,0
+District 9,Plane,Platane,457,447
+District 9,Nettle tree,Micocoulier,158,157
+District 9,Horse chestnut,Marronnier,81,48
+District 9,Pagoda tree,Sophora,68,62
+District 9,Maple,Erable,67,30
+District 9,,Lilas des indes,60,2
+District 9,Flowering cherry,Cerisier à fleurs,47,12
+District 9,,Non spécifié,44,10
+District 9,Oak,Chêne,42,40
+District 9,Lime (linden),Tilleul,34,11
+District 9,Flowering crab apple,Pommier à fleurs,33,11
+District 9,,Pterocarya,30,27
+District 9,Honey locust,Fevier,28,25
+District 9,,Poirier à fruits,26,2
+District 9,Hornbeam,Charme,25,21
+District 9,Apple,Pommier à fruits,23,0
+District 9,,Amélanchier,18,2
+District 9,Flowering pear,Poirier à fleurs,18,11
+District 9,,Prunier à fleurs,16,7
+District 9,Judas tree,Arbre de Judée,12,6
+District 9,Magnolia,Magnolia,10,3
+District 9,,Cerisier à grappes,9,9
+District 9,,Aubépine,7,0
+District 9,Manna ash,Frêne à fleurs,7,7
+District 9,,Parrotie de Perse,7,0
+District 9,Black locust,Robinier,6,2
+District 9,,Arbre à soie,5,0
+District 9,Pine,Pin,5,0
+District 9,,Aria edulis,4,3
+District 9,,Cornouiller,4,0
+District 9,Ash,Frêne,4,4
+District 9,Mulberry,Mûrier,4,4
+District 9,,Savonnier,4,0
+District 9,,Sorbier,4,1
+District 9,Tulip tree,Tulipier,4,4
+District 9,,Amandier,3,0
+District 9,,Cedrele,3,0
+District 9,,Copalme,3,0
+District 9,,Fontanesia,3,0
+District 9,,Orme de Sibérie,3,0
+District 9,Foxglove tree,Paulownia,3,1
+District 9,,Photinia,3,3
+District 9,,Alisier,2,2
+District 9,,Althéa,2,0
+District 9,,Arbre à caramel,2,0
+District 9,,Aria edulis ''Majestica'',2,0
+District 9,Alder,Aulne,2,0
+District 9,Birch,Bouleau,2,0
+District 9,,Cytise,2,0
+District 9,,Figuier,2,0
+District 9,,Laurier du Portugal,2,0
+District 9,,Néflier,2,0
+District 9,,Parrotie de Perse - Arbre de fer,2,0
+District 9,,Troene,2,0
+District 9,Tree of heaven,Ailante,1,0
+District 9,Ginkgo,Arbre aux quarante écus,1,0
+District 9,,Camphrier,1,0
+District 9,,Catalpa,1,0
+District 9,Hop hornbeam,Charme-Houblon,1,1
+District 9,,Clerodendron,1,0
+District 9,,Gainier,1,0
+District 9,Holly,Houx,1,0
+District 9,Beech,Hêtre,1,0
+District 9,Yew,If,1,0
+District 9,Olive,Olivier,1,0
+District 9,Poplar,Peuplier,1,0
+District 9,,Poirier,1,0
+District 9,,Pommier,1,0
+District 9,,Prunus n. sp.,1,0
+District 9,,Troëne,1,0
+Hauts-de-Seine,Maple,Erable,1393,0
+Hauts-de-Seine,Plane,Platane,650,0
+Hauts-de-Seine,Lime (linden),Tilleul,583,0
+Hauts-de-Seine,Cypress,Cyprès,400,0
+Hauts-de-Seine,Turkish hazel,Noisetier de Byzance,241,0
+Hauts-de-Seine,Pagoda tree,Sophora,233,0
+Hauts-de-Seine,Alder,Aulne,225,0
+Hauts-de-Seine,Horse chestnut,Marronnier,211,0
+Hauts-de-Seine,Walnut,Noyer,195,0
+Hauts-de-Seine,Ash,Frêne,159,0
+Hauts-de-Seine,Nettle tree,Micocoulier,152,0
+Hauts-de-Seine,Elm,Orme,146,0
+Hauts-de-Seine,Birch,Bouleau,121,0
+Hauts-de-Seine,,Copalme,119,0
+Hauts-de-Seine,Pine,Pin,97,0
+Hauts-de-Seine,Tulip tree,Tulipier,90,0
+Hauts-de-Seine,Flowering pear,Poirier à fleurs,89,0
+Hauts-de-Seine,Manna ash,Frêne à fleurs,73,0
+Hauts-de-Seine,Honey locust,Fevier,44,0
+Hauts-de-Seine,,Non spécifié,28,0
+Hauts-de-Seine,Poplar,Peuplier,19,0
+Hauts-de-Seine,Hop hornbeam,Charme-Houblon,9,0
+Hauts-de-Seine,Flowering cherry,Cerisier à fleurs,8,0
+Hauts-de-Seine,Black locust,Robinier,4,0
+Hauts-de-Seine,,Faux-cyprès,3,0
+Hauts-de-Seine,Yew,If,2,0
+Hauts-de-Seine,Wild cherry,Merisier,2,0
+Hauts-de-Seine,,Parrotie de Perse - Arbre de fer,2,0
+Hauts-de-Seine,,Thuya,2,0
+Hauts-de-Seine,,"Cerisier à fleurs, cerisier griotte",1,0
+Hauts-de-Seine,Cedar,Cèdre,1,0
+Hauts-de-Seine,Beech,Hêtre,1,0
+Hauts-de-Seine,Flowering crab apple,Pommier à fleurs,1,0
+Hauts-de-Seine,,Pterocarya,1,0
+Hauts-de-Seine,,Sophora flavescens,1,0
+Seine-Saint-Denis,Horse chestnut,Marronnier,1897,0
+Seine-Saint-Denis,Maple,Erable,1816,0
+Seine-Saint-Denis,Lime (linden),Tilleul,1205,0
+Seine-Saint-Denis,Plane,Platane,808,0
+Seine-Saint-Denis,,Faux-cyprès,756,0
+Seine-Saint-Denis,Ash,Frêne,643,0
+Seine-Saint-Denis,Hornbeam,Charme,448,0
+Seine-Saint-Denis,Pagoda tree,Sophora,296,0
+Seine-Saint-Denis,Flowering pear,Poirier à fleurs,255,0
+Seine-Saint-Denis,Cypress,Cyprès,250,0
+Seine-Saint-Denis,Poplar,Peuplier,245,0
+Seine-Saint-Denis,Nettle tree,Micocoulier,242,0
+Seine-Saint-Denis,Elm,Orme,225,0
+Seine-Saint-Denis,Turkish hazel,Noisetier de Byzance,217,0
+Seine-Saint-Denis,Oak,Chêne,208,0
+Seine-Saint-Denis,Tulip tree,Tulipier,197,0
+Seine-Saint-Denis,,Non spécifié,188,0
+Seine-Saint-Denis,Flowering cherry,Cerisier à fleurs,176,0
+Seine-Saint-Denis,Beech,Hêtre,160,0
+Seine-Saint-Denis,Walnut,Noyer,144,0
+Seine-Saint-Denis,Mulberry,Mûrier,103,0
+Seine-Saint-Denis,Honey locust,Fevier,94,0
+Seine-Saint-Denis,Yew,If,88,0
+Seine-Saint-Denis,,Prunier à fleurs,88,0
+Seine-Saint-Denis,Tree of heaven,Ailante,83,0
+Seine-Saint-Denis,,Lilas de Perse,67,0
+Seine-Saint-Denis,,Cerisier à grappes,64,0
+Seine-Saint-Denis,,Cornouiller,59,0
+Seine-Saint-Denis,,Laurier du caucase,47,0
+Seine-Saint-Denis,,Prunus n. sp.,45,0
+Seine-Saint-Denis,Black locust,Robinier,45,0
+Seine-Saint-Denis,Cedar,Cèdre,44,0
+Seine-Saint-Denis,,Copalme,41,0
+Seine-Saint-Denis,Magnolia,Magnolia,41,0
+Seine-Saint-Denis,Judas tree,Arbre de Judée,37,0
+Seine-Saint-Denis,Holly,Houx,37,0
+Seine-Saint-Denis,,Lilas des indes,37,0
+Seine-Saint-Denis,Pine,Pin,37,0
+Seine-Saint-Denis,,Catalpa,31,0
+Seine-Saint-Denis,,Orme de Sibérie,31,0
+Seine-Saint-Denis,,Troene,31,0
+Seine-Saint-Denis,,Parrotie de Perse - Arbre de fer,30,0
+Seine-Saint-Denis,,Savonnier,30,0
+Seine-Saint-Denis,,Aubépine,29,0
+Seine-Saint-Denis,,Prunier à fruits,27,0
+Seine-Saint-Denis,Ginkgo,Arbre aux quarante écus,22,0
+Seine-Saint-Denis,Alder,Aulne,21,0
+Seine-Saint-Denis,Wild cherry,Merisier,21,0
+Seine-Saint-Denis,,Thuya,21,0
+Seine-Saint-Denis,,Pommier,20,0
+Seine-Saint-Denis,,Noisetier,19,0
+Seine-Saint-Denis,,Arbre à soie,17,0
+Seine-Saint-Denis,Birch,Bouleau,16,0
+Seine-Saint-Denis,,Buis,16,0
+Seine-Saint-Denis,Manna ash,Frêne à fleurs,16,0
+Seine-Saint-Denis,Flowering crab apple,Pommier à fleurs,16,0
+Seine-Saint-Denis,,Sapin,16,0
+Seine-Saint-Denis,,Sorbier,16,0
+Seine-Saint-Denis,,Aria edulis,15,0
+Seine-Saint-Denis,,Laurier du Portugal,15,0
+Seine-Saint-Denis,,Epicéa,12,0
+Seine-Saint-Denis,,Fontanesia,12,0
+Seine-Saint-Denis,Hop hornbeam,Charme-Houblon,10,0
+Seine-Saint-Denis,,Alisier,9,0
+Seine-Saint-Denis,Olive,Olivier,8,0
+Seine-Saint-Denis,Apple,Pommier à fruits,8,0
+Seine-Saint-Denis,,Sureau,8,0
+Seine-Saint-Denis,,Prunellier,6,0
+Seine-Saint-Denis,,Aubepine,5,0
+Seine-Saint-Denis,,Palmier,5,0
+Seine-Saint-Denis,,Cerisier à fruits,4,0
+Seine-Saint-Denis,,Cytise,4,0
+Seine-Saint-Denis,,Troëne,4,0
+Seine-Saint-Denis,,Amandier,3,0
+Seine-Saint-Denis,,Arbre à miel,3,0
+Seine-Saint-Denis,,Arbre à perruque,3,0
+Seine-Saint-Denis,,Caryer,3,0
+Seine-Saint-Denis,,"Cerisier à fleurs, cerisier griotte",3,0
+Seine-Saint-Denis,,Chicot du Canada,3,0
+Seine-Saint-Denis,,Figuier,3,0
+Seine-Saint-Denis,,Laurier sauce,3,0
+Seine-Saint-Denis,,Néflier commun,3,0
+Seine-Saint-Denis,,Olivier odorant,3,0
+Seine-Saint-Denis,,Orme de Samarie,3,0
+Seine-Saint-Denis,Foxglove tree,Paulownia,3,0
+Seine-Saint-Denis,,Viorne,3,0
+Seine-Saint-Denis,,Abricotier,2,0
+Seine-Saint-Denis,,Alangium,2,0
+Seine-Saint-Denis,,Amélanchier,2,0
+Seine-Saint-Denis,,Arbousier,2,0
+Seine-Saint-Denis,,Clerodendron,2,0
+Seine-Saint-Denis,,Cognassier,2,0
+Seine-Saint-Denis,,Eleagnus - Chalef,2,0
+Seine-Saint-Denis,,Gainier,2,0
+Seine-Saint-Denis,,Parrotie de Perse,2,0
+Seine-Saint-Denis,Willow,Saule,2,0
+Seine-Saint-Denis,,Tamaris,2,0
+Seine-Saint-Denis,,Arbre aux mouchoirs,1,0
+Seine-Saint-Denis,,Arbre à caramel,1,0
+Seine-Saint-Denis,,Cabrillet,1,0
+Seine-Saint-Denis,,Chitalpa,1,0
+Seine-Saint-Denis,,Cormier,1,0
+Seine-Saint-Denis,,Genévrier,1,0
+Seine-Saint-Denis,,Metaséquoia,1,0
+Seine-Saint-Denis,,Pistachier,1,0
+Seine-Saint-Denis,,Plaqueminier,1,0
+Seine-Saint-Denis,,Poirier à fruits,1,0
+Seine-Saint-Denis,,Pêcher,1,0
+Seine-Saint-Denis,,Sequoia,1,0
+Seine-Saint-Denis,,Staphylier,1,0
+Seine-Saint-Denis,,Tupélo,1,0
+Seine-Saint-Denis,,Virgilier,1,0
+Val-de-Marne,Plane,Platane,1521,0
+Val-de-Marne,Maple,Erable,1191,0
+Val-de-Marne,Lime (linden),Tilleul,815,0
+Val-de-Marne,Horse chestnut,Marronnier,443,0
+Val-de-Marne,Ash,Frêne,361,0
+Val-de-Marne,Poplar,Peuplier,286,0
+Val-de-Marne,Pagoda tree,Sophora,274,0
+Val-de-Marne,Nettle tree,Micocoulier,265,0
+Val-de-Marne,,Pterocarya,230,0
+Val-de-Marne,,Non spécifié,187,0
+Val-de-Marne,Flowering cherry,Cerisier à fleurs,162,0
+Val-de-Marne,Turkish hazel,Noisetier de Byzance,160,0
+Val-de-Marne,Hornbeam,Charme,136,0
+Val-de-Marne,Yew,If,136,0
+Val-de-Marne,Manna ash,Frêne à fleurs,121,0
+Val-de-Marne,Walnut,Noyer,116,0
+Val-de-Marne,,Troene,102,0
+Val-de-Marne,,Cedrele,96,0
+Val-de-Marne,Tulip tree,Tulipier,96,0
+Val-de-Marne,Flowering pear,Poirier à fleurs,77,0
+Val-de-Marne,Beech,Hêtre,69,0
+Val-de-Marne,,Metaséquoia,60,0
+Val-de-Marne,Oak,Chêne,57,0
+Val-de-Marne,,Faux-cyprès,49,0
+Val-de-Marne,,Prunier à fleurs,45,0
+Val-de-Marne,Honey locust,Fevier,36,0
+Val-de-Marne,Elm,Orme,34,0
+Val-de-Marne,Tree of heaven,Ailante,33,0
+Val-de-Marne,,Parrotie de Perse - Arbre de fer,27,0
+Val-de-Marne,,Savonnier,26,0
+Val-de-Marne,Judas tree,Arbre de Judée,23,0
+Val-de-Marne,,Orme de Sibérie,23,0
+Val-de-Marne,Foxglove tree,Paulownia,23,0
+Val-de-Marne,Alder,Aulne,21,0
+Val-de-Marne,,Plaqueminier,21,0
+Val-de-Marne,Holly,Houx,17,0
+Val-de-Marne,,Cornouiller,16,0
+Val-de-Marne,Wild cherry,Merisier,16,0
+Val-de-Marne,,Prunier à fruits,15,0
+Val-de-Marne,,Laurier du caucase,11,0
+Val-de-Marne,Pine,Pin,11,0
+Val-de-Marne,Cedar,Cèdre,10,0
+Val-de-Marne,Flowering crab apple,Pommier à fleurs,8,0
+Val-de-Marne,Willow,Saule,8,0
+Val-de-Marne,,Thuya,8,0
+Val-de-Marne,Birch,Bouleau,7,0
+Val-de-Marne,,Laurier du Portugal,7,0
+Val-de-Marne,,Arbre à soie,6,0
+Val-de-Marne,Hop hornbeam,Charme-Houblon,6,0
+Val-de-Marne,Cypress,Cyprès,6,0
+Val-de-Marne,Apple,Pommier à fruits,6,0
+Val-de-Marne,,Aubépine,5,0
+Val-de-Marne,,Aubepine,4,0
+Val-de-Marne,,Copalme,4,0
+Val-de-Marne,,Cytise,4,0
+Val-de-Marne,,Lilas des indes,4,0
+Val-de-Marne,Black locust,Robinier,4,0
+Val-de-Marne,,Amélanchier,3,0
+Val-de-Marne,,Epicéa,3,0
+Val-de-Marne,,Photinia,3,0
+Val-de-Marne,,Sureau,3,0
+Val-de-Marne,,Amandier,2,0
+Val-de-Marne,,Arbousier,2,0
+Val-de-Marne,,Catalpa,2,0
+Val-de-Marne,,Cotoneaster,2,0
+Val-de-Marne,,Filaire,2,0
+Val-de-Marne,,Fusain,2,0
+Val-de-Marne,,Laurier sauce,2,0
+Val-de-Marne,,Laurier-Cerise,2,0
+Val-de-Marne,Mulberry,Mûrier,2,0
+Val-de-Marne,,Noisetier,2,0
+Val-de-Marne,Olive,Olivier,2,0
+Val-de-Marne,,Sapin,2,0
+Val-de-Marne,,Sorbier,2,0
+Val-de-Marne,,Virgilier,2,0
+Val-de-Marne,Ginkgo,Arbre aux quarante écus,1,0
+Val-de-Marne,,Arbre à perruque,1,0
+Val-de-Marne,,Aria edulis,1,0
+Val-de-Marne,,"Cerisier à fleurs, cerisier griotte",1,0
+Val-de-Marne,,Cerisier à fruits,1,0
+Val-de-Marne,,Cormier,1,0
+Val-de-Marne,Magnolia,Magnolia,1,0
+Val-de-Marne,,Néflier commun,1,0
+Val-de-Marne,,Poirier,1,0
+Val-de-Marne,,Pommier,1,0
+Val-de-Marne,,Sequoia,1,0
+Val-de-Marne,,Viorne,1,0

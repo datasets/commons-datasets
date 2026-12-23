@@ -1,0 +1,192 @@
+{
+  "name": "new-york-street-trees",
+  "title": "New York street trees: 652,000 counted by species",
+  "description": "What grows along the streets of New York, by species and neighbourhood, from the count of every street tree in 2015 and 2016. One in eight is a London plane. Queens has the most trees.",
+  "image": "screenshot.png",
+  "homepage": "https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh",
+  "licenses": [
+    {
+      "name": "other-open",
+      "title": "NYC Open Data, no restrictions on use",
+      "path": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-204577"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NYC Parks, 2015 Street Tree Census, NYC Open Data",
+      "path": "https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh"
+    }
+  ],
+  "keywords": [
+    "NYC street tree census",
+    "New York trees dataset",
+    "street trees by species",
+    "urban forest data",
+    "2015 tree census",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json",
+      "path": "data/trees-by-species.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "trees-by-species",
+      "title": "Trees by species",
+      "path": "data/trees-by-species.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Living street trees of each species, in all and in each borough.",
+      "schema": {
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Common name"
+          },
+          {
+            "name": "latin_name",
+            "type": "string",
+            "description": "Scientific name; blank where not recorded"
+          },
+          {
+            "name": "trees",
+            "type": "integer",
+            "description": "Living trees"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of living trees"
+          },
+          {
+            "name": "bronx",
+            "type": "integer",
+            "description": "Living trees in the Bronx"
+          },
+          {
+            "name": "brooklyn",
+            "type": "integer",
+            "description": "Living trees in Brooklyn"
+          },
+          {
+            "name": "manhattan",
+            "type": "integer",
+            "description": "Living trees in Manhattan"
+          },
+          {
+            "name": "queens",
+            "type": "integer",
+            "description": "Living trees in Queens"
+          },
+          {
+            "name": "staten_island",
+            "type": "integer",
+            "description": "Living trees in Staten Island"
+          }
+        ],
+        "primaryKey": "species"
+      }
+    },
+    {
+      "name": "trees-by-neighbourhood",
+      "title": "Trees by neighbourhood",
+      "path": "data/trees-by-neighbourhood.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Street trees in each of 188 neighbourhood areas the city uses for statistics.",
+      "schema": {
+        "fields": [
+          {
+            "name": "neighbourhood",
+            "type": "string",
+            "description": "Neighbourhood area"
+          },
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "City code for the area, as of 2010"
+          },
+          {
+            "name": "borough",
+            "type": "string",
+            "description": "Borough; for the few areas across a border, the one with most of the trees"
+          },
+          {
+            "name": "alive",
+            "type": "integer",
+            "description": "Living trees"
+          },
+          {
+            "name": "dead",
+            "type": "integer",
+            "description": "Dead trees still standing"
+          },
+          {
+            "name": "stumps",
+            "type": "integer",
+            "description": "Stumps"
+          }
+        ],
+        "primaryKey": "area_code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-species",
+      "title": "One in eight street trees in New York is a London plane",
+      "description": "Living trees along the streets of New York, for the 12 most common species, counted in 2015 and 2016. It does not cover trees inside parks or on private land.",
+      "resourceName": "trees-by-species",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 130,
+        "x": {
+          "label": "Living trees",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            97000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "trees",
+            "y": "species",
+            "fill": "#111827",
+            "sort": "trees"
+          },
+          {
+            "type": "text",
+            "x": "trees",
+            "y": "species",
+            "text": "trees",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "trees",
+          "gte": 16000
+        }
+      }
+    }
+  ]
+}

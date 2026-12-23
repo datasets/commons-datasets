@@ -1,0 +1,52 @@
+point,column,direction,longitude,latitude,soldiers
+1,main,to Moscow,24.0,54.9,340000
+2,main,to Moscow,24.5,55.0,340000
+3,main,to Moscow,25.5,54.5,340000
+4,main,to Moscow,26.0,54.7,320000
+5,main,to Moscow,27.0,54.8,300000
+6,main,to Moscow,28.0,54.9,280000
+7,main,to Moscow,28.5,55.0,240000
+8,main,to Moscow,29.0,55.1,210000
+9,main,to Moscow,30.0,55.2,180000
+10,main,to Moscow,30.3,55.3,175000
+11,main,to Moscow,32.0,54.8,145000
+12,main,to Moscow,33.2,54.9,140000
+13,main,to Moscow,34.4,55.5,127100
+14,main,to Moscow,35.5,55.4,100000
+15,main,to Moscow,36.0,55.5,100000
+16,main,to Moscow,37.6,55.8,100000
+17,main,back,37.7,55.7,100000
+18,main,back,37.5,55.7,98000
+19,main,back,37.0,55.0,97000
+20,main,back,36.8,55.0,96000
+21,main,back,35.4,55.3,87000
+22,main,back,34.3,55.2,55000
+23,main,back,33.3,54.8,37000
+24,main,back,32.0,54.6,24000
+25,main,back,30.4,54.4,20000
+26,main,back,29.2,54.3,20000
+27,main,back,28.5,54.2,20000
+28,main,back,28.3,54.3,20000
+29,main,back,27.5,54.5,20000
+30,main,back,26.8,54.3,12000
+31,main,back,26.4,54.4,14000
+32,main,back,25.0,54.4,8000
+33,main,back,24.4,54.4,4000
+34,main,back,24.2,54.4,4000
+35,main,back,24.1,54.4,4000
+36,second,to Moscow,24.0,55.1,60000
+37,second,to Moscow,24.5,55.2,60000
+38,second,to Moscow,25.5,54.7,60000
+39,second,to Moscow,26.6,55.7,40000
+40,second,to Moscow,27.4,55.6,33000
+41,second,to Moscow,28.7,55.5,33000
+42,second,back,28.7,55.5,33000
+43,second,back,29.2,54.2,30000
+44,second,back,28.5,54.1,30000
+45,second,back,28.3,54.2,28000
+46,third,to Moscow,24.0,55.2,22000
+47,third,to Moscow,24.5,55.3,22000
+48,third,to Moscow,24.6,55.8,6000
+49,third,back,24.6,55.8,6000
+50,third,back,24.2,54.4,6000
+51,third,back,24.1,54.4,6000

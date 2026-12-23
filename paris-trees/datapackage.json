@@ -1,0 +1,203 @@
+{
+  "name": "paris-trees",
+  "title": "Paris trees: 220,000 counted by kind and district",
+  "description": "The trees the city of Paris looks after, along streets and in parks, schools and cemeteries, by kind, species and district. Planes, horse chestnuts, limes and maples make up half.",
+  "image": "screenshot.png",
+  "homepage": "https://opendata.paris.fr/explore/dataset/les-arbres/information/",
+  "licenses": [
+    {
+      "name": "ODbL-1.0",
+      "title": "Open Database License (ODbL)",
+      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ville de Paris, Les arbres, Paris Data",
+      "path": "https://opendata.paris.fr/explore/dataset/les-arbres/information/"
+    }
+  ],
+  "keywords": [
+    "Paris trees dataset",
+    "arbres de Paris",
+    "street trees Paris",
+    "urban trees by species",
+    "Paris open data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://opendata.paris.fr/explore/dataset/les-arbres/",
+      "path": "data/trees-by-district.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "trees-by-kind",
+      "title": "Trees by kind",
+      "path": "data/trees-by-kind.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Trees of each kind in the whole list.",
+      "schema": {
+        "fields": [
+          {
+            "name": "english_name",
+            "type": "string",
+            "description": "English name, added by us for the common kinds"
+          },
+          {
+            "name": "french_name",
+            "type": "string",
+            "description": "Name in the source"
+          },
+          {
+            "name": "trees",
+            "type": "integer",
+            "description": "Trees"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of all trees"
+          }
+        ],
+        "primaryKey": "french_name"
+      }
+    },
+    {
+      "name": "trees-by-district",
+      "title": "Trees by district",
+      "path": "data/trees-by-district.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Trees of each kind in each of the 20 districts, the two big woods, and sites the city owns outside Paris.",
+      "schema": {
+        "fields": [
+          {
+            "name": "district",
+            "type": "string",
+            "description": "District, wood or neighbouring area"
+          },
+          {
+            "name": "english_name",
+            "type": "string",
+            "description": "English name, added by us for the common kinds"
+          },
+          {
+            "name": "french_name",
+            "type": "string",
+            "description": "Name in the source"
+          },
+          {
+            "name": "trees",
+            "type": "integer",
+            "description": "Trees"
+          },
+          {
+            "name": "on_streets",
+            "type": "integer",
+            "description": "Those along streets, and not in parks, cemeteries, schools and the like"
+          }
+        ],
+        "primaryKey": [
+          "district",
+          "french_name"
+        ]
+      }
+    },
+    {
+      "name": "trees-by-species",
+      "title": "Trees by species",
+      "path": "data/trees-by-species.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Trees of each species.",
+      "schema": {
+        "fields": [
+          {
+            "name": "latin_name",
+            "type": "string",
+            "description": "Scientific name; blank for about 700 trees"
+          },
+          {
+            "name": "english_name",
+            "type": "string",
+            "description": "English name of the kind, added by us for the common ones"
+          },
+          {
+            "name": "french_name",
+            "type": "string",
+            "description": "Name of the kind in the source"
+          },
+          {
+            "name": "trees",
+            "type": "integer",
+            "description": "Trees"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-kind",
+      "title": "One in five of the trees that Paris looks after is a plane",
+      "description": "The 12 most common kinds among the 220,000 trees on the city's list, in December 2026. Woods, thickets and private trees are not on it, and 4,400 trees with no common name are left out here.",
+      "resourceName": "trees-by-kind",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 120,
+        "x": {
+          "label": "Trees",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            47000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "trees",
+            "y": "english_name",
+            "fill": "#111827",
+            "sort": "trees"
+          },
+          {
+            "type": "text",
+            "x": "trees",
+            "y": "english_name",
+            "text": "trees",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": [
+          {
+            "field": "trees",
+            "gte": 3700
+          },
+          {
+            "field": "english_name",
+            "notNull": true
+          }
+        ]
+      }
+    }
+  ]
+}

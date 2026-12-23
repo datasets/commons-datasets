@@ -1,0 +1,206 @@
+{
+  "name": "crimean-war-deaths",
+  "title": "Florence Nightingale's figures: deaths in the Crimean War",
+  "description": "The numbers behind Florence Nightingale's famous rose diagram: British soldiers who died each month from April 1854 to March 1856, by cause. In hospital, disease killed eight times as many as wounds.",
+  "image": "screenshot.png",
+  "homepage": "https://friendly.github.io/HistData/reference/Nightingale.html",
+  "licenses": [
+    {
+      "name": "GPL",
+      "title": "GNU General Public License (version 2 or 3)",
+      "path": "https://www.gnu.org/licenses/gpl-3.0.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Friendly et al., HistData package for R",
+      "path": "https://friendly.github.io/HistData/reference/Nightingale.html"
+    },
+    {
+      "title": "Nightingale (1858), Notes on Matters Affecting the Health, Efficiency, and Hospital Administration of the British Army",
+      "path": "https://archive.org/details/b20387118"
+    }
+  ],
+  "keywords": [
+    "Florence Nightingale data",
+    "rose diagram dataset",
+    "coxcomb chart data",
+    "Crimean War deaths",
+    "history of statistics data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/HistData/Nightingale.csv",
+      "path": "data/deaths-by-month.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "deaths-by-month",
+      "title": "Deaths by month",
+      "path": "data/deaths-by-month.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Deaths in the hospitals of the British army by month and cause, with yearly rates.",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "First day of the month"
+          },
+          {
+            "name": "soldiers",
+            "type": "integer",
+            "description": "Average number of soldiers in the army that month"
+          },
+          {
+            "name": "disease",
+            "type": "integer",
+            "description": "Deaths from diseases thought preventable, such as cholera, typhus and dysentery"
+          },
+          {
+            "name": "wounds",
+            "type": "integer",
+            "description": "Deaths from wounds and injuries"
+          },
+          {
+            "name": "other_causes",
+            "type": "integer",
+            "description": "Deaths from all other causes"
+          },
+          {
+            "name": "disease_rate",
+            "type": "number",
+            "description": "Deaths from disease per 1,000 soldiers, as if the month lasted a year"
+          },
+          {
+            "name": "wounds_rate",
+            "type": "number",
+            "description": "Deaths from wounds per 1,000 soldiers, as if the month lasted a year"
+          },
+          {
+            "name": "other_rate",
+            "type": "number",
+            "description": "Deaths from other causes per 1,000 soldiers, as if the month lasted a year"
+          }
+        ],
+        "primaryKey": "month"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "deaths",
+      "title": "Disease killed 14,500 British soldiers in hospital in the Crimean War, eight times as many as wounds",
+      "description": "Deaths a month in British army hospitals, so men killed in battle are not counted. Another 1,700 died of other causes, not shown. January 1855 was the worst, with 2,761 deaths from disease. A Sanitary Commission arrived in March 1855 and began to clean up the camps and hospitals.",
+      "resourceName": "deaths-by-month",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 60,
+        "marginRight": 30,
+        "dateFields": [
+          "month"
+        ],
+        "x": {
+          "label": null,
+          "tickFormat": "%b %Y"
+        },
+        "y": {
+          "grid": true,
+          "label": "Deaths a month",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            3000
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "month": "1855-03-01"
+              }
+            ],
+            "x": "month",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "month",
+            "y": "disease",
+            "stroke": "#111827"
+          },
+          {
+            "type": "line",
+            "x": "month",
+            "y": "wounds",
+            "stroke": "#E17C05"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "1855-01-01",
+                "disease": 2761,
+                "label": "Disease"
+              }
+            ],
+            "x": "month",
+            "y": "disease",
+            "text": "label",
+            "dx": -10,
+            "dy": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "1854-11-01",
+                "wounds": 287,
+                "label": "Wounds"
+              }
+            ],
+            "x": "month",
+            "y": "wounds",
+            "text": "label",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "month": "1855-03-01",
+                "disease": 2850,
+                "label": "Sanitary Commission arrives"
+              }
+            ],
+            "x": "month",
+            "y": "disease",
+            "text": "label",
+            "dx": 8,
+            "dy": 0,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

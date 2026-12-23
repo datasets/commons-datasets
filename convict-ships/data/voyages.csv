@@ -1,0 +1,835 @@
+voyage_id,ship,colony,arrived,year,sailed_from,sailed_from_region,departed,voyage_days,embarked,landed,convicts,deaths,overseas,same_voyage_as,notes,article
+nsw001,Active,New South Wales,26 September 1791,1791,Plymouth,England,27 Mar 1791,183,175,154,154,21,true,,Part of Third Fleet,Active (1764 ship)
+nsw002,Adamant,New South Wales,8 September 1821,1821,England,England,,,,,,,true,,,Adamant (1811 ship)
+nsw003,Adelaide,New South Wales,24 December 1849,1849,London,England,,,,,,,true,,,
+nsw004,Admiral Barrington,New South Wales,16 October 1791,1791,Portsmouth,England,27 Mar 1791,203,300,264,264,36,true,,Part of Third Fleet,Admiral Barrington (1781 ship)
+nsw005,Admiral Gambier,New South Wales,20 December 1808,1808,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Admiral Gambier (1807 ship)
+nsw006,Admiral Gambier,New South Wales,29 September 1811,1811,England,England,,,,,,,true,,Second convict voyage to NSW,Admiral Gambier (1807 ship)
+nsw007,Adrian,New South Wales,20 August 1830,1830,Portsmouth,England,,,,,,,true,,,Adrian (1819 ship)
+nsw008,Aeolus,New South Wales,26 January 1809,1809,London,England,,,,,,,true,,,Æolus (1783 ship)
+nsw009,Agamemnon,New South Wales,22 September 1820,1820,Portsmouth,England,,,,,,,true,,,Agamemnon (1811 ship)
+nsw010,Albemarle,New South Wales,13 October 1791,1791,Portsmouth,England,27 Mar 1791,200,288,256,256,32,true,,Part of Third Fleet,Albemarle (1776)
+nsw011,Albion,New South Wales,14 February 1827,1827,Plymouth,England,,,,,,,true,,First convict voyage to NSW,Albion (1813 ship)
+nsw012,Albion,New South Wales,3 November 1828,1828,Sheerness,England,,,,,,,true,,Second convict voyage to NSW,Albion (1813 ship)
+nsw013,Alexander,New South Wales,26 January 1788,1788,Spithead,England,13 May 1787,251,,210,210,,true,,Part of First Fleet,Alexander (1783 ship)
+nsw014,Alexander,New South Wales,20 August 1806,1806,Portsmouth,England,,,,,,,true,,,Alexander (1801 ship)
+nsw015,Alexander,New South Wales,4 April 1816,1816,Ireland,Ireland,1815-11-04,152,84,,84,3,true,,,Alexander (1811 ship)
+nsw016,Alice,New South Wales,1 March 1835,1835,Hobart Town,Within Australia,,,,,,,false,,,
+nsw017,Almorah,New South Wales,29 August 1817,1817,Downs,England,,,,,,,true,,First convict voyage to NSW,Almorah (1817)
+nsw018,Almorah,New South Wales,22 December 1820,1820,Waterford,Ireland,,,,,,,true,,Second convict voyage to NSW,Almorah (1817)
+nsw019,Almorah,New South Wales,20 August 1824,1824,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Almorah (1817)
+nsw020,Amboyna,New South Wales,1 January 1822,1822,India,India and the Indian Ocean,,,,,,,true,,,Amboyna (1807 ship)
+nsw021,America,New South Wales,18 August 1829,1829,Woolwich,England,,,,,,,true,,,
+nsw022,Amphitrite,New South Wales,Wrecked at outset of voyage,,Woolwich,England,,,,,,,false,,108 female convicts and 12 children drowned,Amphitrite (1802 ship)
+nsw023,Andromeda,New South Wales,18 December 1830,1830,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Andromeda (1819)
+nsw024,Andromeda,New South Wales,11 March 1833,1833,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Andromeda (1819)
+nsw025,Andromeda,New South Wales,17 September 1834,1834,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Andromeda (1819)
+nsw026,Ann and Amelia,New South Wales,2 January 1825,1825,Cork,Ireland,,,,,,,true,,,Ann and Amelia (1816 ship)
+nsw027,Ann,New South Wales,30 June 1825,1825,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw028,Anne,New South Wales,21 February 1801,1801,Cork,Ireland,,,,,,,true,,,Anne (1799 ship)
+nsw029,Ann,New South Wales,27 February 1810,1810,Spithead,England,,,,,,,true,,,Ann (1797 ship)
+nsw030,Arab,New South Wales,15 August 1834,1834,Hobart Town,Within Australia,,,,,,,false,,,
+nsw031,Archduke Charles,New South Wales,16 February 1813,1813,Cork,Ireland,,,,,,,true,,,Archduke Charles (1809 ship)
+nsw032,Asia,New South Wales,28 December 1820,1820,England,England,,,,,,,true,,First convict voyage to NSW,Asia (1818 ship)
+nsw033,Asia,New South Wales,24 July 1822,1822,England,England,,,,,,,true,,Second convict voyage to NSW,Asia (1818 ship)
+nsw034,Asia,New South Wales,22 February 1825,1825,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Asia (1818 ship)
+nsw035,Asia,New South Wales,13 March 1828,1828,London,England,,,,,,,true,,Fourth convict voyage to NSW,Asia (1818 ship)
+nsw036,Asia,New South Wales,13 January 1830,1830,Cork,Ireland,,,,,,,true,,Fifth convict voyage to NSW,Asia (1818 ship)
+nsw037,Asia,New South Wales,13 February 1832,1832,Portsmouth,England,,,,,,,true,,Sixth convict voyage to NSW,Asia (1818 ship)
+nsw038,Asia,New South Wales,27 June 1833,1833,Downs,England,,,,,,,true,,Seventh convict voyage to NSW,Asia (1818 ship)
+nsw039,Asia,New South Wales,22 March 1836,1836,Hobart Town,Within Australia,,,,,,,false,,Eighth convict voyage to NSW,Asia (1818 ship)
+nsw040,Asia,New South Wales,29 April 1825,1825,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Asia (1815 ship)
+nsw041,Asia,New South Wales,7 December 1827,1827,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Asia (1815 ship)
+nsw042,Asia,New South Wales,2 December 1831,1831,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Asia (1815 ship)
+nsw043,Asia,New South Wales,2 December 1836,1836,Torbay,England,,,,,,,true,,Fourth convict voyage to NSW,Asia (1815 ship)
+nsw044,Atlantic,New South Wales,20 August 1791,1791,Plymouth,England,27 Mar 1791,147,220,202,202,18,true,,Part of Third Fleet,Atlantic (1783 ship)
+nsw045,Atlas,New South Wales,7 July 1802,1802,Ireland,Ireland,,,,,,,true,,First convict voyage to NSW,Atlas (1801 South Shields ship)
+nsw046,Atlas,New South Wales,19 October 1819,1819,Gravesend,England,,,,,,,true,,Second convict voyage to NSW,Atlas (1801 South Shields ship)
+nsw047,Atlas,New South Wales,30 October 1802,1802,Cork,Ireland,,,,,,,true,,,Atlas (1801 Quebec City ship)
+nsw048,Atlas,New South Wales,22 July 1816,1816,Portsmouth,England,,,,,,,true,,,Atlas (1811 ship)
+nsw049,Aurora,New South Wales,3 November 1833,1833,Portsmouth,England,,,,,,,true,,,Aurora (1816 ship)
+nsw050,Bardaster,New South Wales,3 February 1836,1836,Hobart Town,Within Australia,,,,,,,false,,One convict transported from Hobart,Bardaster (1833 ship)
+nsw051,Baring,New South Wales,7 September 1815,1815,England,England,,,,,,,true,,First convict voyage to NSW,Baring (1801 Indiaman)
+nsw052,Baring,New South Wales,26 June 1819,1819,Downs,England,,,,,,,true,,Second convict voyage to NSW,Baring (1801 Indiaman)
+nsw053,Barrosa,New South Wales,8 December 1839,1839,Sheerness,England,,,,,,,true,,,Barrosa (1811 ship)
+nsw054,Barwell,New South Wales,18 May 1798,1798,Portsmouth,England,,,,,,,true,,,Barwell (1782 ship)
+nsw055,Batavia,New South Wales,5 April 1818,1818,Plymouth,England,,,,,,,true,,,Batavia (1802 ship)
+nsw056,Bellona,New South Wales,16 January 1793,1793,Gravesend,England,,,,,,,true,,,Bellona (1782 ship)
+nsw057,Bencoolen,New South Wales,25 August 1819,1819,Cork,Ireland,,,,,,,true,,,Bencoolen (1818 ship)
+nsw058,Bengal Merchant,New South Wales,30 January 1835,1835,London,England,,,,,,,true,,First convict voyage to NSW,Bengal Merchant (1812 ship)
+nsw059,Bengal Merchant,New South Wales,9 December 1836,1836,Downs,England,,,,,,,true,,Second convict voyage to NSW,Bengal Merchant (1812 ship)
+nsw060,Bengal Merchant,New South Wales,21 July 1838,1838,Sheerness,England,,,,,,,true,,Third convict voyage to NSW,Bengal Merchant (1812 ship)
+nsw061,Blackwell,New South Wales,29 September 1835,1835,Cork,Ireland,,,,,,,true,,,
+nsw062,Blenheim,New South Wales,14 November 1834,1834,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Blenheim (1834 ship)
+nsw063,Blenheim,New South Wales,5 August 1837,1837,Hobart Town,Within Australia,,,,,,,false,,Second convict voyage to NSW,Blenheim (1834 ship)
+nsw064,Blenhiem,New South Wales,27 September 1839,1839,Dublin,Ireland,,,,,,,true,,Third convict voyage to NSW,
+nsw065,Boddington,New South Wales,7 August 1793,1793,Cork,Ireland,,,,,,,true,,,Boddington (1781 ship)
+nsw066,Boddingtons,New South Wales,22 April 1828,1828,Hobart Town,Within Australia,,,,,,,false,,Not clear that she actually carried convicts,
+nsw067,Borodino,New South Wales,12 July 1828,1828,Cork,Ireland,,,,,,,true,,,Borodino (1826 ship)
+nsw068,Bombay,New South Wales,26 July 1830,1830,Calcutta,India and the Indian Ocean,,,,,,,true,,10 prisoners from Calcutta,Bombay (1801 ship)
+nsw069,Boyd,New South Wales,14 August 1809,1809,Cork,Ireland,,,,,,,true,,,Boyd (1783 ship)
+nsw070,Boyne,New South Wales,28 October 1826,1826,Cork,Ireland,,,,,,,true,,,
+nsw071,Brampton,New South Wales,22 April 1823,1823,Cork,Ireland,,,,,,,true,,,
+nsw072,Bridgewater,New South Wales,11 May 1816,1816,Bengal,India and the Indian Ocean,,,,,,,true,,,
+nsw073,Britannia,New South Wales,14 February 1814,1814,Bengal,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,
+nsw074,Britannia,New South Wales,14 October 1791,1791,Portsmouth,England,27 Mar 1791,201,150,129,129,21,true,,First convict voyage to NSW. Part of Third Fleet,Britannia (1783 whaler)
+nsw075,Britannia,New South Wales,18 July 1798,1798,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Britannia (1783 whaler)
+nsw076,Britannia,New South Wales,27 May 1797,1797,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Britannia (1774 ship)
+nsw077,Brothers,New South Wales,7 May 1824,1824,Downs,England,,,,,,,false,vdl018,First convict voyage to NSW,Brothers (1815 ship)
+nsw078,Brothers,New South Wales,2 February 1827,1827,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Brothers (1815 ship)
+nsw079,Broxbornebury,New South Wales,28 July 1814,1814,England,England,,,,,,,true,,,Broxbornebury (1812 ship)
+nsw080,Buffalo,New South Wales,5 October 1833,1833,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,HMS Buffalo (1813)
+nsw081,Buffalo,New South Wales,27 June 1837,1837,Adelaide,Within Australia,,,,,,,false,,Second convict voyage to NSW,HMS Buffalo (1813)
+nsw082,Buffalo,New South Wales,25 February 1840,1840,Quebec,Other colonies,,,,,,,true,,Third convict voyage to NSW,HMS Buffalo (1813)
+nsw083,Burrell,New South Wales,19 December 1830,1830,Plymouth,England,,,,,,,true,,First convict voyage to NSW,Burrell (1825 ship)
+nsw084,Burrell,New South Wales,20 May 1832,1832,Woolwich,England,,,,,,,true,,Second convict voyage to NSW,Burrell (1825 ship)
+nsw085,Bussorah Merchant,New South Wales,26 July 1828,1828,London,England,,,,,,,true,,First convict voyage to NSW,Bussorah Merchant (1818 ship)
+nsw086,Bussorah Merchant,New South Wales,14 December 1831,1831,Dublin,Ireland,,,,,,,true,,Second convict voyage to NSW,Bussorah Merchant (1818 ship)
+nsw087,Calcutta,New South Wales,5 August 1837,1837,Dublin,Ireland,,,,,,,true,,,
+nsw088,Calder,New South Wales,20 November 1822,1822,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw089,Caledonia,New South Wales,17 December 1838,1838,Madras,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,Caledonia (1829 ship)
+nsw090,Caledonia,New South Wales,30 April 1840,1840,Swan River,Within Australia,,,,,,,false,,Second convict voyage to NSW,Caledonia (1829 ship)
+nsw091,Calista,New South Wales,13 April 1828,1828,Hobart Town,Within Australia,,,,,,,false,,,
+nsw092,Cambridge,New South Wales,17 September 1827,1827,Dublin,Ireland,,,,,,,true,,,Cambridge (1825 ship)
+nsw093,Camden,New South Wales,25 July 1831,1831,London,England,,,,,,,true,,First convict voyage to NSW,Camden (1799 ship)
+nsw094,Camden,New South Wales,18 February 1833,1833,Sheerness,England,,,,,,,true,,Second convict voyage to NSW,Camden (1799 ship)
+nsw095,Campbell Macquarie,New South Wales,17 January 1812,1812,Calcutta,India and the Indian Ocean,,,,,,,true,,,Campbell Macquarie (1812 shipwreck)
+nsw096,Canada,New South Wales,14 December 1801,1801,Spithead,England,,,,,,,true,,First convict voyage to NSW,Canada (1800 ship)
+nsw097,Canada,New South Wales,8 September 1810,1810,England,England,,,,,,,true,,Second convict voyage to NSW,Canada (1800 ship)
+nsw098,Canada,New South Wales,5 August 1815,1815,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Canada (1800 ship)
+nsw099,Canada,New South Wales,6 August 1817,1817,Cork,Ireland,,,,,,,true,,Fourth convict voyage to NSW,Canada (1800 ship)
+nsw100,Canada,New South Wales,1 September 1819,1819,London,England,,,,,,,true,,Fifth convict voyage to NSW,Canada (1800 ship)
+nsw101,Captain Cook,New South Wales,2 April 1832,1832,Dublin,Ireland,,,,,,,true,,First convict voyage to NSW,Captain Cook (1826 ship)
+nsw102,Captain Cook,New South Wales,26 August 1833,1833,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Captain Cook (1826 ship)
+nsw103,Captain Cook,New South Wales,13 November 1836,1836,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Captain Cook (1826 ship)
+nsw104,Caroline,New South Wales,31 July 1831,1831,Madras & Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw105,Caroline,New South Wales,6 August 1833,1833,Cork,Ireland,,,,,,,true,,,Caroline (1825 ship)
+nsw106,Castle Forbes,New South Wales,27 January 1820,1820,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Castle Forbes (1818 ship)
+nsw107,Castle Forbes,New South Wales,15 January 1824,1824,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Castle Forbes (1818 ship)
+nsw108,Catherine,New South Wales,4 May 1814,1814,Falmouth,England,,,,,,,true,,,Catherine (1811 ship)
+nsw109,Cawdry,New South Wales,1 January 1826,1826,India & Ceylon,India and the Indian Ocean,,,,,,,true,,,
+nsw110,Celia,New South Wales,14 October 1828,1828,Mauritius,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,
+nsw111,Celia,New South Wales,11 March 1831,1831,Mauritius,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW,
+nsw112,Ceylon,New South Wales,21 August 1830,1830,Ceylon,India and the Indian Ocean,,,,,,,true,,,
+nsw113,Champion,New South Wales,17 October 1827,1827,London,England,,,,,,,true,,,
+nsw114,Chapman,New South Wales,26 July 1817,1817,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Chapman (1777 ship)
+nsw115,Chapman,New South Wales,3 November 1826,1826,Hobart Town,Within Australia,,,,,,,false,,Second convict voyage to NSW,Chapman (1777 ship)
+nsw116,Charles Dumergue,New South Wales,16 July 1837,1837,Madras,India and the Indian Ocean,,,,,,,true,,,
+nsw117,Charles Kerr,New South Wales,9 October 1837,1837,Spithead,England,,,,,,,true,,,
+nsw118,Charlotte,New South Wales,26 January 1788,1788,Spithead,England,13 May 1787,252,,124,124,,true,,Part of First Fleet,Charlotte (1784 ship)
+nsw119,Christina,New South Wales,29 August 1840,1840,Adelaide,Within Australia,,,,,,,false,,,
+nsw120,City of Edinburgh,New South Wales,12 November 1828,1828,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,City of Edinburgh (1813 ship)
+nsw121,City of Edinburgh,New South Wales,27 June 1832,1832,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,City of Edinburgh (1813 ship)
+nsw122,Claudine,New South Wales,6 December 1829,1829,London,England,,,,,,,true,,,Claudine (1811 ship)
+nsw123,Clorinda,New South Wales,12 May 1835,1835,Ceylon,India and the Indian Ocean,,,,,,,true,,,
+nsw124,Clyde,New South Wales,27 August 1832,1832,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Clyde (1820 ship)
+nsw125,Clyde,New South Wales,10 September 1838,1838,Dublin,Ireland,,,,,,,true,,Second convict voyage to NSW,Clyde (1820 ship)
+nsw126,Competitor,New South Wales,10 October 1828,1828,London,England,,,,,,,true,,,Competitor (ship)
+nsw127,Coromandel,New South Wales,13 June 1802,1802,Spithead,England,,,,,,,true,,First convict voyage to NSW,Coromandel (1793 ship)
+nsw128,Coromandel,New South Wales,7 May 1804,1804,England,England,,,,,,,true,,Second convict voyage to NSW,Coromandel (1793 ship)
+nsw129,HMS Coromandel,New South Wales,4 April 1820,1820,Spithead,England,,,,,,,true,,,HMS Malabar (1804)
+nsw130,Countess of Harcourt,New South Wales,21 December 1823,1823,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Countess of Harcourt (1811 ship)
+nsw131,Countess of Harcourt,New South Wales,12 July 1824,1824,Downs,England,,,,,,,true,,Second convict voyage to NSW,Countess of Harcourt (1811 ship)
+nsw132,Countess of Harcourt,New South Wales,28 June 1827,1827,Dublin,Ireland,,,,,,,true,,Third convict voyage to NSW,Countess of Harcourt (1811 ship)
+nsw133,Countess of Harcourt,New South Wales,8 September 1828,1828,London,England,,,,,,,true,,Fourth convict voyage to NSW,Countess of Harcourt (1811 ship)
+nsw134,Courier,New South Wales,23 March 1833,1833,Port Louis,India and the Indian Ocean,,,,,,,true,,,
+nsw135,Currency Lass,New South Wales,11 October 1834,1834,Hobart Town,Within Australia,,,,,,,false,,First convict voyage to NSW,Currency Lass (1826 schooner)
+nsw136,Currency Lass,New South Wales,29 July 1835,1835,Hobart Town,Within Australia,,,,,,,false,,Second convict voyage to NSW,Currency Lass (1826 schooner)
+nsw137,HMS Daphne,New South Wales,21 September 1819,1819,Cork,Ireland,,,,,,,true,,,HMS Daphne (1806)
+nsw138,Dart,New South Wales,26 June 1831,1831,Mauritius,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW - Transported 1 military convict,Dart (1818 ship)
+nsw139,Dart,New South Wales,31 December 1833,1833,Mauritius,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW - Transported a number of military convicts,Dart (1818 ship)
+nsw140,Dart,New South Wales,9 July 1834,1834,Mauritius,India and the Indian Ocean,,,,,,,true,,Third convict voyage to NSW - Transported a number of military convicts,Dart (1818 ship)
+nsw141,Diamond,New South Wales,28 March 1838,1838,Cork,Ireland,,,,,,,true,,,Diamond (1835 ship)
+nsw142,Diana,New South Wales,25 May 1833,1833,Woolwich,England,,,,,,,true,,,Diana (1824 ship)
+nsw143,Dick,New South Wales,12 March 1821,1821,England,England,,,,,,,true,,,Dick (1788 ship)
+nsw144,Dorothy,New South Wales,19 September 1820,1820,Cork,Ireland,,,,,,,true,,,Dorothy (1815 ship)
+nsw145,Dorset,New South Wales,1 December 1840,1840,Adelaide,Within Australia,,,,,,,false,,Transported 9 male convicts,Dorset (1838 ship)
+nsw146,HMS Dromedary,New South Wales,28 January 1820,1820,England,England,,,,,,,false,vdl034,,HMS Howe (1805)
+nsw147,Drummore,New South Wales,12 September 1831,1831,Mauritius,India and the Indian Ocean,,,,,,,true,,Transported 1 military convict,Drummore (1830 ship)
+nsw148,HMS Duchess of York,New South Wales,4 April 1807,1807,India,India and the Indian Ocean,,,,,,,true,,Transported 2 military convicts,HMS Duchess of York (1801)
+nsw149,Duke of Portland,New South Wales,27 July 1807,1807,England,England,,,,,,,true,,First convict voyage to NSW,Duke of Portland (1794 ship)
+nsw150,Duke of Portland,New South Wales,25 January 1809,1809,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Duke of Portland (1794 ship)
+nsw151,Dunvegan Castle,New South Wales,30 March 1830,1830,Sherness,England,,,,,,,true,,First convict voyage to NSW,Dunvegan Castle (1819 ship)
+nsw152,Dunvegan Castle,New South Wales,16 October 1832,1832,Dublin,Ireland,,,,,,,true,,Second convict voyage to NSW,Dunvegan Castle (1819 ship)
+nsw153,Eagle,New South Wales,17 February 1811,1811,Calcutta,India and the Indian Ocean,,,,,,,true,,Transported military convicts,
+nsw154,Earl Cornwallis,New South Wales,12 June 1801,1801,England,England,,,,,,,true,,,Earl Cornwallis (1783 ship)
+nsw155,Earl Grey,New South Wales,31 December 1836,1836,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Earl Grey (1835 ship)
+nsw156,Earl Grey,New South Wales,21 November 1838,1838,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Earl Grey (1835 ship)
+nsw157,Earl of Liverpool,New South Wales,5 April 1831,1831,London,England,,,,,,,true,,,
+nsw158,Earl Spencer,New South Wales,9 October 1813,1813,England,England,,,,,,,true,,,Earl Spencer (1795 EIC ship)
+nsw159,Earl St. Vincent,New South Wales,16 December 1818,1818,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Earl St. Vincent (1800 ship)
+nsw160,Earl St. Vincent,New South Wales,16 August 1820,1820,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Earl St. Vincent (1800 ship)
+nsw161,Earl St. Vincent,New South Wales,9 September 1823,1823,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Earl St. Vincent (1800 ship)
+nsw162,Eden,New South Wales,14 January 1837,1837,Hobart Town,Within Australia,,,,,,,false,,First convict voyage to NSW,Eden (1826 ship)
+nsw163,Eden,New South Wales,18 November 1840,1840,Sheerness,England,,,,,,,true,,Second convict voyage to NSW,Eden (1826 ship)
+nsw164,Edward,New South Wales,26 April 1829,1829,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Edward (1804 ship)
+nsw165,Edward,New South Wales,22 February 1831,1831,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Edward (1804 ship)
+nsw166,Edward Lombes,New South Wales,6 January 1833,1833,India,India and the Indian Ocean,,,,,,,true,,Transported military convicts,
+nsw167,Eleanor,New South Wales,25 June 1831,1831,Portsmouth,England,,,,,,,true,,,Eleanor (1821 ship)
+nsw168,Eliza,New South Wales,5 July 1813,1813,Calcutta,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,Eliza (1811 ship)
+nsw169,Eliza,New South Wales,16 May 1815,1815,Calcutta,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW,Eliza (1811 ship)
+nsw170,Eliza,New South Wales,16 May 1828,1828,Hobart,Within Australia,,,,,,,false,,,Eliza (1811 ship)
+nsw171,Eliza,New South Wales,21 January 1820,1820,England,England,1819-10-16,97,160,,160,,true,,First convict voyage to NSW,Eliza (1804 ship)
+nsw172,Eliza,New South Wales,22 November 1822,1822,Sheerness,England,1822-07-20,125,160,,160,0,true,,Second convict voyage to NSW,Eliza (1804 ship)
+nsw173,Eliza,New South Wales,8 November 1827,1827,Cork,Ireland,1827-07-19,112,192,,192,0,true,,Third convict voyage to NSW,Eliza (1804 ship)
+nsw174,Eliza,New South Wales,20 June 1829,1829,Cork,Ireland,1829-03-02,110,171,,171,3,true,,Fourth convict voyage to NSW,Eliza (1804 ship)
+nsw175,Eliza,New South Wales,6 September 1832,1832,Cork,Ireland,,,,,,,true,,Fifth convict voyage to NSW,Eliza (1804 ship)
+nsw176,Eliza,New South Wales,18 November 1828,1828,London,England,,,,,,,true,,,Eliza (1815 ship)
+nsw177,Elizabeth,New South Wales,20 December 1830,1830,Hobart,Within Australia,,,,,,,false,,,Elizabeth (1825 Yarmouth brig)
+nsw178,Elizabeth (1825 New Brunswick barque),New South Wales,20 May 1833,1833,Singapore,India and the Indian Ocean,,,,,,,true,,,Elizabeth (1825 New Brunswick barque)
+nsw179,Elizabeth,New South Wales,17 December 1838,1838,Singapore & Swan River,India and the Indian Ocean,,,,,,,true,,Transported military convicts,Elizabeth (1830 ship)
+nsw180,Elizabeth,New South Wales,5 October 1816,1816,England,England,,,,,,,true,,First convict voyage to NSW,Elizabeth (1809 ship)
+nsw181,Elizabeth,New South Wales,19 November 1818,1818,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Elizabeth (1809 ship)
+nsw182,Elizabeth,New South Wales,31 December 1820,1820,The Downs,England,,,,,,,true,,Third convict voyage to NSW,Elizabeth (1809 ship)
+nsw183,Elizabeth,New South Wales,12 January 1828,1828,Cork,Ireland,,,,,,,true,,,Elizabeth (1809 ship)
+nsw184,Elizabeth,New South Wales,12 October 1836,1836,London,England,,,,,,,true,,,Elizabeth (1805 ship)
+nsw185,Ellen,New South Wales,5 January 1837,1837,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw186,Elphinstone,New South Wales,29 December 1838,1838,Dublin,Ireland,,,,,,,true,,,
+nsw187,Emma Eugenia,New South Wales,9 February 1838,1838,Portsmouth,England,,,,,,,true,,,
+nsw188,Enchantress,New South Wales,16 January 1834,1834,Mauritius,India and the Indian Ocean,,,,,,,true,,Transported a military convict,Enchantress (1825 ship)
+nsw189,England,New South Wales,18 September 1826,1826,Downs,England,,,,,,,true,,First convict voyage to NSW,England (1813 ship)
+nsw190,England,New South Wales,1835,1835,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,England (1813 ship)
+nsw191,Eudora,New South Wales,22 November 1840,1840,Bombay,India and the Indian Ocean,,,,,,,true,,Transported military convicts,
+nsw192,Exmouth,New South Wales,28 July 1831,1831,Woolwich,England,,,,,,,true,,,
+nsw193,Experiment,New South Wales,24 June 1804,1804,Cowes,England,,,,,,,true,,,Experiment (1798 ship)
+nsw194,Experiment,New South Wales,25 June 1809,1809,Cork,Ireland,,,,,,,true,,,Experiment (1802 ship)
+nsw195,Fairlie,New South Wales,15 February 1834,1834,England,England,,,,,,,true,,,Fairlie (1810 ship)
+nsw196,Fame,New South Wales,8 March 1817,1817,Spithead,England,,,,,,,true,,,Fame (1812 ship)
+nsw197,Fanny,New South Wales,18 January 1816,1816,The Downs,England,,,,,,,true,,,Fanny (1810 ship)
+nsw198,Fanny,New South Wales,2 February 1833,1833,The Downs,England,,,,,,,true,,,Fanny (1829 ship)
+nsw199,Fergusson,New South Wales,26 March 1829,1829,Spithead,England,,,,,,,true,,,
+nsw200,Flora,New South Wales,8 November 1829,1829,Spithead,England,,,,,,,true,,,
+nsw201,Florentia,New South Wales,3 January 1828,1828,England,England,,,,,,,true,,First convict voyage to NSW,Florentia (1821 ship)
+nsw202,Florentia,New South Wales,15 December 1830,1830,Ireland,Ireland,,,,,,,true,,Second convict voyage to NSW,Florentia (1821 ship)
+nsw203,Forth,New South Wales,26 April 1830,1830,Cork,Ireland,,,,,,,true,,,Forth (1814 ship)
+nsw204,Forth,New South Wales,12 October 1830,1830,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Forth (1826 ship)
+nsw205,Forth,New South Wales,3 February 1835,1835,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Forth (1826 ship)
+nsw206,Fortune,New South Wales,12 July 1806,1806,England,England,,,,,,,true,,First convict voyage to NSW,Fortune (1805 ship)
+nsw207,Fortune,New South Wales,11 June 1813,1813,England,England,,,,,,,true,,Second convict voyage to NSW,Fortune (1805 ship)
+nsw208,Francis & Eliza,New South Wales,8 August 1815,1815,Cork,Ireland,,,,,,,true,,,Francis and Eliza (1782 ship)
+nsw209,Freak,New South Wales,23 June 1839,1839,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw210,Frederick,New South Wales,18 June 1814,1814,Calcutta,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,Frederick (1807 ship)
+nsw211,Frederick,New South Wales,24 April 1815,1815,Calcutta,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW,Frederick (1807 ship)
+nsw212,Frederick,New South Wales,22 November 1817,1817,Calcutta,India and the Indian Ocean,,,,,,,true,,Third convict voyage to NSW,Frederick (1807 ship)
+nsw213,Frederick & Maria,New South Wales,19 June 1811,1811,Calcutta,India and the Indian Ocean,,,,,,,true,,Transported a number of military convicts from Bengal,Frederick and Maria (1810 ship)
+nsw214,Friends,New South Wales,10 October 1811,1811,England,England,1811-01-21,262,100,,100,,true,,,Friends (1799 ship)
+nsw215,Friendship,New South Wales,26 January 1788,1788,Spithead,England,13 May 1787,251,,104,104,,true,,Part of First Fleet,Friendship (1784 ship)
+nsw216,Friendship,New South Wales,16 February 1800,1800,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Friendship (1793 ship)
+nsw217,Friendship,New South Wales,14 January 1818,1818,England,England,,,,,,,true,,Second convict voyage to NSW,Friendship (1793 ship)
+nsw218,Gaillardon,New South Wales,30 March 1838,1838,Calcutta,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,Gaillardon (1833 ship)
+nsw219,Gaillardon,New South Wales,27 December 1838,1838,Madras,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW,Gaillardon (1833 ship)
+nsw220,Gaillardon,New South Wales,22 October 1839,1839,Calcutta,India and the Indian Ocean,,,,,,,true,,Third convict voyage to NSW,Gaillardon (1833 ship)
+nsw221,Ganges,New South Wales,2 June 1797,1797,Portsmouth,England,,,,,,,true,,,Ganges (1792 ship)
+nsw222,General Hewett,New South Wales,7 February 1814,1814,England,England,,,,,,,true,,,General Hewett (1811 ship)
+nsw223,General Stuart (or General Stewart ),New South Wales,31 December 1818,1818,Portsmouth,England,,,,,,,true,,,General Stuart (1801 ship)
+nsw224,George Hibbert,New South Wales,1 December 1834,1834,Downs,England,,,,,,,true,,,
+nsw225,Georgiana,New South Wales,12 June 1829,1829,Hobart Town,Within Australia,,,,,,,false,,First convict voyage to NSW,Georgiana (1826 ship)
+nsw226,Georgiana,New South Wales,27 July 1831,1831,London,England,,,,,,,true,,Second convict voyage to NSW,Georgiana (1826 ship)
+nsw227,Gilmore,New South Wales,21 April 1832,1832,Hobart Town,Within Australia,,,,,,,false,,First convict voyage to NSW,Gilmore (1824 ship)
+nsw228,Gilmore,New South Wales,4 March 1839,1839,Hobart Town,Within Australia,,,,,,,false,,Second convict voyage to NSW,Gilmore (1824 ship)
+nsw229,Giraffe,New South Wales,24 February 1836,1836,Swan River,Within Australia,,,,,,,false,,,
+nsw230,HMS Glatton,New South Wales,11 March 1803,1803,England,England,,,,,,,true,,,HMS Glatton (1795)
+nsw231,Globe,New South Wales,8 January 1819,1819,Portsmouth,England,,,,,,,true,,,Globe (1810 ship)
+nsw232,Glory,New South Wales,14 September 1818,1818,Sheerness,England,,,,,,,true,,,Glory (1811 ship)
+nsw233,HMS Gorgon,New South Wales,21 September 1791,1791,England,England,15 Mar 1791,190,31,30,30,1,true,,Part of Third Fleet,HMS Gorgon (1785)
+nsw234,Governor Bourke,New South Wales,21 February 1833,1833,Swan River,Within Australia,,,,,,,false,,,
+nsw235,Governor Phillip,New South Wales,4 July 1826,1826,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw236,Governor Ready,New South Wales,16 January 1829,1829,Cork,Ireland,,,,,,,true,,,Governor Ready (1825 ship)
+nsw237,Grenada,New South Wales,21 October 1819,1819,Sheerness,England,,,,,,,true,,First convict voyage to NSW,Grenada (1810 ship)
+nsw238,Grenada,New South Wales,16 September 1821,1821,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Grenada (1810 ship)
+nsw239,Grenada,New South Wales,23 January 1825,1825,London,England,,,,,,,true,,Third convict voyage to NSW,Grenada (1810 ship)
+nsw240,Grenada,New South Wales,23 January 1827,1827,Downs,England,,,,,,,false,vdl054,Fourth convict voyage to NSW,Grenada (1810 ship)
+nsw241,Greyhound,New South Wales,14 April 1819,1819,Calcutta,India and the Indian Ocean,,,,,,,true,,,Greyhound (1816 ship)
+nsw242,HMS Guardian,New South Wales,,,Spithead,England,,,,,,,false,,Hit iceberg and was beached at Cape of Good Hope,HMS Guardian (1784)
+nsw243,Guide,New South Wales,9 November 1818,1818,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw244,Guildford,New South Wales,18 January 1812,1812,London,England,,,,,,,true,,First convict voyage to NSW,Guildford (1810 ship)
+nsw245,Guildford,New South Wales,8 April 1816,1816,Ireland,Ireland,,,,,,,true,,Second convict voyage to NSW,Guildford (1810 ship)
+nsw246,Guildford,New South Wales,1 April 1818,1818,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Guildford (1810 ship)
+nsw247,Guildford,New South Wales,30 September 1820,1820,Portsmouth,England,,,,,,,true,,Fourth convict voyage to NSW,Guildford (1810 ship)
+nsw248,Guildford,New South Wales,15 July 1822,1822,London,England,,,,,,,true,,Fifth convict voyage to NSW,Guildford (1810 ship)
+nsw249,Guildford,New South Wales,5 March 1824,1824,Portsmouth,England,,,,,,,true,,Sixth convict voyage to NSW,Guildford (1810 ship)
+nsw250,Guildford,New South Wales,25 July 1827,1827,Plymouth,England,,,,,,,true,,Seventh convict voyage to NSW,Guildford (1810 ship)
+nsw251,Guildford,New South Wales,4 November 1829,1829,Dublin,Ireland,,,,,,,true,,Eight convict voyage to NSW,Guildford (1810 ship)
+nsw252,Hadlow,New South Wales,24 December 1818,1818,England,England,,,,,,,true,,First convict voyage to NSW,Hadlow (1814 ship)
+nsw253,Hadlow,New South Wales,5 August 1820,1820,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Hadlow (1814 ship)
+nsw254,Haldane,New South Wales,18 December 1820,1820,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw255,Harmony,New South Wales,27 September 1827,1827,London,England,,,,,,,true,,,
+nsw256,Harvey,New South Wales,27 August 1827,1827,Hobart,Within Australia,,,,,,,false,,,
+nsw257,Hashemy,New South Wales,9 June 1849,1849,Portsmouth,England,,,,,,,true,,,Hashemy (1817 ship)
+nsw258,Havering,New South Wales,8 November 1849,1849,Dublin,Ireland,,,,,,,true,,,
+nsw259,Hayeston,New South Wales,13 March 1816,1816,Madras,India and the Indian Ocean,,,,,,,true,,,
+nsw260,Hebe,New South Wales,31 December 1820,1820,England,England,,,,,,,true,,,Hebe (1810 ship)
+nsw261,Heber,New South Wales,12 July 1837,1837,Dublin,Ireland,,,,,,,true,,,
+nsw262,Helen,New South Wales,13 October 1832,1832,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw263,Henry,New South Wales,26 August 1823,1823,London,England,,,,,,,true,,First convict voyage to NSW,Henry (1819 ship)
+nsw264,Henry,New South Wales,27 February 1825,1825,London,England,,,,,,,false,vdl056,Second convict voyage to NSW,Henry (1819 ship)
+nsw265,Henry,New South Wales,26 February 1839,1839,Mauritius,India and the Indian Ocean,,,,,,,true,,,Henry (1826 ship)
+nsw266,Henry Porcher,New South Wales,3 December 1825,1825,Dublin,Ireland,,,,,,,true,,First convict voyage to NSW,Henry Porcher (1817 ship)
+nsw267,Henry Porcher,New South Wales,1 January 1835,1835,Downs,England,,,,,,,true,,Second convict voyage to NSW,Henry Porcher (1817 ship)
+nsw268,Henry Tanner,New South Wales,26 October 1834,1834,London,England,,,,,,,true,,,
+nsw269,Henry Wellesley,New South Wales,7 February 1836,1836,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Henry Wellesley (1804 ship)
+nsw270,Henry Wellesley,New South Wales,22 December 1837,1837,Woolwich,England,,,,,,,true,,Second convict voyage to NSW,Henry Wellesley (1804 ship)
+nsw271,Hercules,New South Wales,26 June 1801,1801,Ireland,Ireland,,,,,,,true,,,Hercules (1801 ship)
+nsw272,Hercules,New South Wales,7 May 1825,1825,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Hercules (1822 ship)
+nsw273,Hercules,New South Wales,1 November 1830,1830,Dublin,Ireland,,,,,,,true,,Second convict voyage to NSW,Hercules (1822 ship)
+nsw274,Hercules,New South Wales,16 October 1832,1832,Downs,England,,,,,,,true,,Third convict voyage to NSW,Hercules (1822 ship)
+nsw275,Hero,New South Wales,31 August 1835,1835,Dublin,Ireland,,,,,,,true,,,
+nsw276,Heroine,New South Wales,19 September 1833,1833,Portsmouth,England,,,,,,,true,,,
+nsw277,Hillsborough,New South Wales,26 July 1799,1799,Portsmouth,England,,,,,,,true,,Death toll among her convicts of almost one-third,Hillsborough (1783 EIC ship)
+nsw278,Hind,New South Wales,16 October 1838,1838,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw279,Hindostan,New South Wales,24 November 1821,1821,Portsmouth,England,,,,,,,true,,,Hindostan (1819 ship)
+nsw280,Hive,New South Wales,11 June 1834,1834,Portsmouth,England,1834-01-29,133,250,,250,2,true,,First convict voyage to NSW,Hive (1820)
+nsw281,Hive,New South Wales,10 December 1835,1835,Ireland,Ireland,,,,,,,true,,"Second convict voyage to NSW, Wrecked south of Jervis Bay",Hive (1820)
+nsw282,Hooghly,New South Wales,22 April 1825,1825,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Hooghly (1819 ship)
+nsw283,Hooghly,New South Wales,24 February 1828,1828,London,England,,,,,,,true,,Second convict voyage to NSW,Hooghly (1819 ship)
+nsw284,Hooghly,New South Wales,27 September 1831,1831,Cork,Ireland,1831-06-24,95,184,,184,0,true,,Third convict voyage to NSW,Hooghly (1819 ship)
+nsw285,Hooghly,New South Wales,18 November 1834,1834,Portsmouth,England,,,,,,,true,,Fourth convict voyage to NSW,Hooghly (1819 ship)
+nsw286,Hunter,New South Wales,20 August 1810,1810,India,India and the Indian Ocean,,,,,,,true,,,
+nsw287,Hunter,New South Wales,14 April 1817,1817,Bengal,India and the Indian Ocean,,,,,,,true,,,
+nsw288,Indefatigable,New South Wales,26 April 1815,1815,England,England,,,,,,,true,,,Indefatigable (1799)
+nsw289,Indian,New South Wales,16 December 1810,1810,England,England,,,,,,,true,,,Indian (1810 ship)
+nsw290,Indispensable,New South Wales,30 April 1796,1796,England,England,,,,,,,true,,First convict voyage to NSW,Indispensable (1791 ship)
+nsw291,Indispensable,New South Wales,18 August 1809,1809,England,England,,,,,,,true,,Second convict voyage to NSW,Indispensable (1791 ship)
+nsw292,Integrity,New South Wales,17 August 1837,1837,Mauritius,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,Integrity (1824 ship)
+nsw293,Integrity,New South Wales,5 July 1838,1838,Mauritius,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW,Integrity (1824 ship)
+nsw294,Isabella,New South Wales,14 September 1818,1818,Spithead,England,1818-04-03,164,230,,230,3,true,,First convict voyage to NSW,Isabella (1818 ship)
+nsw295,Isabella,New South Wales,9 March 1822,1822,Cork,Ireland,1821-11-04,125,200,,200,0,true,,Second convict voyage to NSW,Isabella (1818 ship)
+nsw296,Isabella,New South Wales,16 December 1823,1823,Ireland,Ireland,,,,,,,true,,Third convict voyage to NSW,Isabella (1818 ship)
+nsw297,Isabella,New South Wales,15 March 1832,1832,Plymouth,England,1831-11-27,109,224,,224,0,true,,Fourth convict voyage to NSW,Isabella (1818 ship)
+nsw298,Isabella,New South Wales,6 May 1837,1837,Mauritius,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,Isabella (1823 ship)
+nsw299,Isabella,New South Wales,24 July 1840,1840,Dublin,Ireland,,,,,,,true,,First convict voyage to NSW,Isabella (1827 ship)
+nsw300,James Laing,New South Wales,29 June 1834,1834,Dublin,Ireland,,,,,,,true,,,
+nsw301,James Pattison,New South Wales,20 January 1830,1830,Dublin,Ireland,,,,,,,true,,First convict voyage to NSW,James Pattison (1828 ship)
+nsw302,James Pattison,New South Wales,25 October 1837,1837,Sheerness,England,,,,,,,true,,Second convict voyage to NSW,James Pattison (1828 ship)
+nsw303,Jane,New South Wales,5 November 1831,1831,Cork,Ireland,,,,,,,true,,,
+nsw304,Janus,New South Wales,3 May 1820,1820,Cork,Ireland,1819-12-18,137,105,104,104,,true,,,Janus (1810 ship)
+nsw305,Java,New South Wales,18 November 1833,1833,Cork,Ireland,,,,,,,true,,,Java (1813 ship)
+nsw306,Jeune Ferdinand,New South Wales,17 December 1816,1816,Isle de France,India and the Indian Ocean,,,,,,,true,,,
+nsw307,John,New South Wales,25 November 1827,1827,London,England,,,,,,,true,,First convict voyage to NSW,John (1809 ship)
+nsw308,John,New South Wales,13 September 1829,1829,Sheerness,England,,,,,,,true,,Second convict voyage to NSW,John (1809 ship)
+nsw309,John,New South Wales,8 June 1832,1832,Downs,England,,,,,,,true,,Third convict voyage to NSW,John (1809 ship)
+nsw310,John,New South Wales,7 February 1837,1837,Sheerness,England,,,,,,,true,,,John (1809 ship)
+nsw311,John Barry,New South Wales,26 September 1819,1819,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,John Barry (1814 ship)
+nsw312,John Barry,New South Wales,7 November 1821,1821,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,John Barry (1814 ship)
+nsw313,John Barry,New South Wales,16 September 1834,1834,Hobart Town,Within Australia,,,,,,,false,,Third convict voyage to NSW,John Barry (1814 ship)
+nsw314,John Barry,New South Wales,17 January 1836,1836,Torbay,England,,,,,,,true,,Fourth convict voyage to NSW,John Barry (1814 ship)
+nsw315,John Barry,New South Wales,22 March 1839,1839,Sheerness,England,,,,,,,true,,Fifth convict voyage to NSW,John Barry (1814 ship)
+nsw316,John Bull,New South Wales,18 December 1821,1821,Cork,Ireland,,,,,,,true,,,John Bull (1799 ship)
+nsw317,John Bull,New South Wales,5 December 1822,1822,Calcutta,India and the Indian Ocean,,,,,,,true,,,John Bull (1815 ship)
+nsw318,John Denniston,New South Wales,16 July 1835,1835,,Not given,,,,,,,true,,,
+nsw319,John Renwick,New South Wales,27 August 1838,1838,Downs,England,,,,,,,true,,,
+nsw320,Jolly Rambler,New South Wales,19 May 1833,1833,Swan River,Within Australia,,,,,,,false,,Transported one convict,Jolly Rambler (1813 sloop)
+nsw321,Kains,New South Wales,11 March 1831,1831,London,England,,,,,,,true,,,
+nsw322,Kangaroo,New South Wales,5 February 1816,1816,Ceylon,India and the Indian Ocean,,,,,,,true,,,HM Colonial brig Kangaroo (1812)
+nsw323,Kate,New South Wales,2 December 1839,1839,Adelaide,Within Australia,,,,,,,false,,,
+nsw324,Katherine Stewart Forbes,New South Wales,18 February 1830,1830,Spithead,England,,,,,,,true,,,Katherine Stewart Forbes (1818 ship)
+nsw325,Killmours,New South Wales,18 August 1838,1838,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw326,King William,New South Wales,17 August 1840,1840,Dublin,Ireland,,,,,,,true,,,
+nsw327,Kitty,New South Wales,18 November 1792,1792,England,England,,,,,,,true,,,Kitty (1787 ship)
+nsw328,Lady Castlereagh,New South Wales,30 April 1818,1818,England,England,,,,,,,true,,,Lady Castlereagh (1803 EIC ship)
+nsw329,Lady Feversham,New South Wales,29 July 1830,1830,Portsmouth,England,,,,,,,true,,,
+nsw330,Lady Harewood,New South Wales,4 March 1831,1831,Sheerness,England,,,,,,,true,,First convict voyage to NSW,Lady Harewood (1791 ship)
+nsw331,Lady Harewood,New South Wales,5 August 1832,1832,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Lady Harewood (1791 ship)
+nsw332,Lady Juliana,New South Wales,3 June 1790,1790,Plymouth,England,29 July 1789,309,226,222,222,,true,,Part of Second Fleet,Lady Juliana (1777 ship)
+nsw333,Lady Kennaway,New South Wales,4 March 1835,1835,Portsmouth and Cork,England,,,,,,,false,vdl073,First convict voyage to NSW,Lady Kennaway (1816 ship)
+nsw334,Lady Kennaway,New South Wales,12 October 1836,1836,The Downs,England,,,,,,,true,,Second convict voyage to NSW,Lady Kennaway (1816 ship)
+nsw335,Lady Macnaghten,New South Wales,26 October 1835,1835,Dublin,Ireland,,,,,,,true,,,
+nsw336,Lady Nugent,New South Wales,9 April 1835,1835,Sheerness,England,,,,,,,true,,,Lady Nugent (1814 ship)
+nsw337,Lady Nugent,New South Wales,2 December 1836,1836,London,England,,,,,,,false,vdl076,,Lady Nugent (1814 ship)
+nsw338,Lady Penrhyn,New South Wales,26 January 1788,1788,Spithead,England,13 May 1787,252,,101,101,,true,,Part of First Fleet,Lady Penrhyn (1786 ship)
+nsw339,Lady Rowena,New South Wales,17 May 1826,1826,Cork,Ireland,,,,,,,true,,,
+nsw340,Larkins,New South Wales,22 November 1817,1817,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Larkins (1808 ship)
+nsw341,Larkins,New South Wales,12 December 1829,1829,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Larkins (1808 ship)
+nsw342,Larkins,New South Wales,24 November 1831,1831,,Not given,,,,,,,false,vdl078,Convict voyage to Van Dieman's Land,Larkins (1808 ship)
+nsw343,Layton,New South Wales,8 November 1829,1829,London,England,,,,,,,true,,Also made three convict voyages to Van Diemen's Land,Layton (1814 ship)
+nsw344,Layton,New South Wales,27 January 1840,1840,Mauritius,India and the Indian Ocean,,,,,,,true,,,Layton (1814 ship)
+nsw345,Little Mary,New South Wales,13 May 1819,1819,Isle de France,India and the Indian Ocean,,,,,,,true,,,
+nsw346,Lloyds,New South Wales,18 December 1833,1833,The Downs,England,,,,,,,true,,First convict voyage to NSW,
+nsw347,Lloyds,New South Wales,17 July 1837,1837,The Downs,England,,,,,,,true,,Second convict voyage to NSW,
+nsw348,Lochiel,New South Wales,4 May 1835,1835,,Not given,,,,,,,true,,,
+nsw349,Lonarch,New South Wales,4 September 1825,1825,Cork,Ireland,,,,,,,true,,,
+nsw350,Lord Eldon,New South Wales,30 September 1817,1817,England,England,,,,,,,true,,,Lord Eldon (1802 EIC ship)
+nsw351,Lord Lyndoch,New South Wales,18 October 1833,1833,Sheerness,England,,,,,,,true,,First convict voyage to NSW,Lord Lyndoch (1814 ship)
+nsw352,Lord Lyndoch,New South Wales,8 August 1838,1838,England,England,,,,,,,true,,Second convict voyage to NSW,Lord Lyndoch (1814 ship)
+nsw353,Lord Melville,New South Wales,24 February 1817,1817,England,England,,,,,,,true,,,HMS Porpoise (1804)
+nsw354,Lord Melville,New South Wales,6 May 1829,1829,London,England,,,,,,,true,,First convict voyage to NSW,Lord Melville (1825 ship)
+nsw355,Lord Melville,New South Wales,21 October 1830,1830,The Downs,England,,,,,,,true,,Second convict voyage to NSW,Lord Melville (1825 ship)
+nsw356,Lord Sidmouth,New South Wales,11 March 1819,1819,Sheerness,England,,,,,,,true,,First convict voyage to NSW,
+nsw357,Lord Sidmouth,New South Wales,19 February 1821,1821,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,
+nsw358,Lord Sidmouth,New South Wales,27 February 1823,1823,Woolwich,England,,,,,,,true,,Third convict voyage to NSW,
+nsw359,Lord Wellington,New South Wales,20 January 1820,1820,England and Ireland,England,,,,,,,true,,,Lord Wellington (1810 ship)
+nsw360,Louisa,New South Wales,3 December 1827,1827,Woolwich,England,,,,,,,true,,,
+nsw361,Lucy Davidson,New South Wales,2 November 1829,1829,London,England,,,,,,,true,,,
+nsw362,Maitland,New South Wales,14 July 1840,1840,Sheerness,England,,,,,,,true,,,Maitland (1811 ship)
+nsw363,Malabar,New South Wales,30 October 1819,1819,Spithead,England,,,,,,,true,,,Malabar (1804 ship)
+nsw364,Mangalore,New South Wales,2 November 1811,1811,Calcutta,India and the Indian Ocean,,,,,,,true,,,Mangalore (1811 ship)
+nsw365,Mangles,New South Wales,7 August 1820,1820,Falmouth,England,1820-04-11,118,190,,190,1,true,,First convict voyage to NSW,Mangles (1803 ship)
+nsw366,Mangles,New South Wales,8 November 1822,1822,Cork,Ireland,1822-06-21,140,190,,190,0,true,,Second convict voyage to NSW,Mangles (1803 ship)
+nsw367,Mangles,New South Wales,27 October 1824,1824,Portsmouth,England,1824-07-07,112,190,,190,0,true,,Third convict voyage to NSW,Mangles (1803 ship)
+nsw368,Mangles,New South Wales,18 February 1826,1826,Cork,Ireland,,,,,,,true,,Fourth convict voyage to NSW,Mangles (1803 ship)
+nsw369,Mangles,New South Wales,2 June 1828,1828,Dublin,Ireland,1828-02-23,100,200,,200,3,true,,Fifth convict voyage to NSW,Mangles (1803 ship)
+nsw370,Mangles,New South Wales,19 April 1833,1833,London,England,,,,,,,true,,Sixth convict voyage to NSW,Mangles (1803 ship)
+nsw371,Mangles,New South Wales,10 July 1837,1837,Portsmouth,England,1837-03-23,109,310,,310,,true,,Seventh convict voyage to NSW,Mangles (1803 ship)
+nsw372,Mangles,New South Wales,27 April 1840,1840,Portsmouth,England,1839-11-28,151,290,,290,1,false,nfk022,Eighth convict voyage to NSW,Mangles (1803 ship)
+nsw373,Manlius,New South Wales,11 August 1827,1827,The Downs,England,,,,,,,true,,,Manlius (1826 ship)
+nsw374,Margaret,New South Wales,30 May 1837,1837,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,
+nsw375,Margaret,New South Wales,5 January 1839,1839,Dublin,Ireland,,,,,,,true,,Second convict voyage to NSW,
+nsw376,Margaret,New South Wales,17 August 1840,1840,Dublin,Ireland,,,,,,,true,,Third convict voyage to NSW,
+nsw377,Maria,New South Wales,17 September 1818,1818,Deptford,England,,,,,,,true,,,Maria (1798 ship)
+nsw378,Mariner,New South Wales,11 October 1816,1816,England,England,,,,,,,true,,First convict voyage to NSW,Mariner (1807 ship)
+nsw379,Mariner,New South Wales,10 July 1825,1825,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Mariner (1807 ship)
+nsw380,Mariner,New South Wales,23 May 1827,1827,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Mariner (1807 ship)
+nsw381,Marquis Cornwallis,New South Wales,12 February 1796,1796,Cork,Ireland,,,,,,,true,,,Marquis Cornwallis (1789 ship)
+nsw382,Marquis of Hastings,New South Wales,3 January 1826,1826,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,
+nsw383,Marquis of Hastings,New South Wales,31 July 1827,1827,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,
+nsw384,Marquis of Hastings,New South Wales,12 October 1828,1828,London,England,,,,,,,true,,Third convict voyage to NSW,
+nsw385,Marquis of Hastings,New South Wales,20 August 1839,1839,Hobart Town,Within Australia,,,,,,,false,,Fourth convict voyage to NSW,
+nsw386,Marquis of Huntley,New South Wales,13 September 1826,1826,Sheerness,England,,,,,,,true,,First convict voyage to NSW,Marquis of Huntley (1804 ship)
+nsw387,Marquis of Huntley,New South Wales,30 January 1828,1828,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Marquis of Huntley (1804 ship)
+nsw388,Marquis of Huntley,New South Wales,21 August 1830,1830,Sheerness,England,,,,,,,true,,Third convict voyage to NSW,Marquis of Huntley (1804 ship)
+nsw389,Marquis of Huntley,New South Wales,5 July 1835,1835,The Downs,England,,,,,,,true,,Fourth convict voyage to NSW,Marquis of Huntley (1804 ship)
+nsw390,Marquis of Lansdown,New South Wales,12 January 1827,1827,Calcutta,India and the Indian Ocean,,,,,,,true,,Two runaway convicts and four military prisoners from Calcutta,Marquis of Lansdown (1824 ship)
+nsw391,Marquis of Wellington,New South Wales,27 January 1815,1815,Portsmouth,England,,,,,,,true,,,Betsey (1801 ship)
+nsw392,Martha,New South Wales,24 December 1818,1818,Cork,Ireland,,,,,,,true,,,Martha (1810 ship)
+nsw393,Mary,New South Wales,6 June 1817,1817,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw394,Mary,New South Wales,29 May 1819,1819,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw395,Mary,New South Wales,4 June 1836,1836,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw396,Mary,New South Wales,26 August 1819,1819,Cork,Ireland,,,,,,,true,,,Mary (1811 Bideford ship)
+nsw397,Mary,New South Wales,23 January 1822,1822,Portsmouth,England,,,,,,,true,,,Mary (1811 Bideford ship)
+nsw398,Mary,New South Wales,18 October 1823,1823,London,England,,,,,,,false,vdl100,First convict voyage to NSW,Mary (1811 Ipswich ship)
+nsw399,Mary,New South Wales,5 January 1833,1833,London,England,1832-09-04,123,170,168,168,2,true,,Second convict voyage to NSW,Mary (1811 Ipswich ship)
+nsw400,Mary,New South Wales,6 September 1835,1835,London,England,1835-04-16,143,180,177,177,2,true,,Third convict voyage to NSW,Mary (1811 Ipswich ship)
+nsw401,Mary Ann,New South Wales,2 July 1791,1791,England,England,16 Feb 1791,143,150,141,141,9,true,,,Mary Ann (1772 ship)
+nsw402,Mary Ann (or Mary Anne ),New South Wales,19 January 1816,1816,,Not given,,,,,,,true,,First convict voyage,Mary Ann (1808 Batavia ship)
+nsw403,Mary Anne (or Mary Ann ),New South Wales,20 May 1821,1821,Portsmouth,England,,,,,,,true,,Second convict voyage,
+nsw404,Mary Anne,New South Wales,26 October 1835,1835,Sheerness,England,,,,,,,true,,,
+nsw405,Mary Anne,New South Wales,10 November 1839,1839,Woolwich,England,,,,,,,true,,,
+nsw406,Mary Ridgeway,New South Wales,19 April 1840,1840,Adelaide,Within Australia,,,,,,,false,,,
+nsw407,Matilda,New South Wales,1 August 1791,1791,Portsmouth,England,27 Mar 1791,127,250,225,225,25,true,,Part of Third Fleet,Matilda (1790 ship)
+nsw408,Medina,New South Wales,29 December 1823,1823,Cork,Ireland,,,,,,,true,,,Medina (1811 ship)
+nsw409,Medway,New South Wales,24 May 1822,1822,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw410,Mellish,New South Wales,18 April 1829,1829,Falmouth,England,,,,,,,true,,,Mellish (1819 ship)
+nsw411,Mermaid,New South Wales,6 May 1830,1830,Sheerness,England,,,,,,,true,,,
+nsw412,Midas,New South Wales,17 December 1825,1825,London,England,,,,,,,true,,,
+nsw413,Midas,New South Wales,15 February 1825,1825,Plymouth,England,,,,,,,true,,,
+nsw414,Middlesex,New South Wales,25 January 1840,1840,Dublin,Ireland,,,,,,,true,,,
+nsw415,Minerva,New South Wales,11 January 1800,1800,"the Downs, & Cork",England,,,,,,,true,,,Minerva (1773 ship)
+nsw416,Minerva,New South Wales,30 April 1818,1818,Ireland,Ireland,,,,,,,true,,First convict voyage to NSW,Minerva (1805 ship)
+nsw417,Minerva,New South Wales,17 December 1819,1819,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Minerva (1805 ship)
+nsw418,Minerva,New South Wales,16 December 1821,1821,Sheerness,England,,,,,,,true,,Third convict voyage to NSW,Minerva (1805 ship)
+nsw419,Minerva,New South Wales,19 November 1824,1824,London,England,,,,,,,true,,Fourth convict voyage to NSW,Minerva (1805 ship)
+nsw420,Minerva,New South Wales,26 December 1839,1839,Dublin,Ireland,,,,,,,true,,,Minerva (1805 ship)
+nsw421,Minorca,New South Wales,14 December 1801,1801,Spithead,England,,,,,,,true,,,Minorca (1799 ship)
+nsw422,Minstrel,New South Wales,25 October 1812,1812,England,England,,,,,,,true,,,Minstrel (1811 ship)
+nsw423,Minstrel,New South Wales,22 August 1825,1825,Portsmouth,England,,,,,,,true,,Second convict voyage to NSW,Minstrel (1811 ship)
+nsw424,Moffat,New South Wales,31 August 1836,1836,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Boyne (1807 ship)
+nsw425,Moffat,New South Wales,25 April 1838,1838,Hobart,Within Australia,,,,,,,false,,Second convict voyage to NSW,Boyne (1807 ship)
+nsw426,Morley,New South Wales,10 April 1817,1817,England,England,,,,,,,true,,First convict voyage to NSW,Morley (1811 ship)
+nsw427,Morley,New South Wales,7 November 1818,1818,Downs,England,,,,,,,true,,Second convict voyage to NSW,Morley (1811 ship)
+nsw428,Morley,New South Wales,30 September 1820,1820,London,England,,,,,,,false,vdl111,Third convict voyage to NSW,Morley (1811 ship)
+nsw429,Morley,New South Wales,3 March 1828,1828,Dublin,Ireland,,,,,,,true,,Fourth convict voyage to NSW,Morley (1811 ship)
+nsw430,Morley,New South Wales,3 December 1829,1829,London,England,,,,,,,true,,Fifth convict voyage to NSW,Morley (1811 ship)
+nsw431,Nautilus,New South Wales,9 February 1840,1840,Dublin,Ireland,,,,,,,true,,,
+nsw432,Neptune,New South Wales,28 June 1790,1790,Portsmouth,England,19 January 1790,159,499,,499,,true,,Part of Second Fleet,Neptune (1780 ship)
+nsw433,Neptune,New South Wales,5 May 1818,1818,The Downs,England,,,,,,,true,,First convict voyage to NSW,Neptune (1810 ship)
+nsw434,Neptune,New South Wales,16 July 1820,1820,The Downs,England,,,,,,,true,,Second voyage to NSW,Neptune (1810 ship)
+nsw435,Neptune,New South Wales,2 January 1838,1838,Dublin,Ireland,,,,,,,true,,,Neptune (1836 ship)
+nsw436,Neva,New South Wales,21 November 1833,1833,Plymouth,England,,,,,,,true,,First convict voyage to NSW,Neva (1813 ship)
+nsw437,Neva,New South Wales,Wrecked in Bass Sraits with the loss of 224 lives,,Cork,Ireland,,,,,,,false,,Second convict voyage to NSW,Neva (1813 ship)
+nsw438,New York Packet,New South Wales,20 August 1835,1835,Hobart Town,Within Australia,,,,,,,false,,,New York Packet (1823 ship)
+nsw439,Nile,New South Wales,14 December 1801,1801,Spithead,England,,,,,,,true,,,Nile (1798 ship)
+nsw440,Nithsdale,New South Wales,12 May 1830,1830,Sheerness,England,,,,,,,true,,,
+nsw441,Norfolk,New South Wales,18 August 1825,1825,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,Norfolk (1814 ship)
+nsw442,Norfolk,New South Wales,27 August 1829,1829,Spithead,England,,,,,,,true,,Second convict voyage to NSW,Norfolk (1814 ship)
+nsw443,Norfolk,New South Wales,9 February 1832,1832,Cork,Ireland,,,,,,,true,,Third convict voyage to NSW,Norfolk (1814 ship)
+nsw444,Norfolk,New South Wales,30 December 1832,1832,Madras & Mauritius,India and the Indian Ocean,,,,,,,true,,Fourth convict voyage to NSW,Norfolk (1814 ship)
+nsw445,Norfolk,New South Wales,12 February 1837,1837,Portsmouth,England,,,,,,,true,,Fifth convict voyage to NSW,Norfolk (1814 ship)
+nsw446,Northampton,New South Wales,18 June 1815,1815,Portsmouth,England,,,,,,,true,,,Northampton (1801 ship)
+nsw447,Numa,New South Wales,13 June 1834,1834,Portsmouth,England,,,,,,,true,,,Numa (1811 ship)
+nsw448,Ocean,New South Wales,30 January 1816,1816,England,England,,,,,,,true,,,Ocean (1802 ship)
+nsw449,Ocean,New South Wales,10 January 1818,1818,Spithead,England,1817-08-21,142,180,,180,1,true,,First convict voyage to NSW,Ocean (1808 ship)
+nsw450,Ocean,New South Wales,27 August 1823,1823,Portsmouth,England,1823-04-24,125,173,,173,6,true,,Second convict voyage to NSW,Ocean (1808 ship)
+nsw451,Palambam,New South Wales,31 July 1831,1831,Cork,Ireland,,,,,,,true,,,
+nsw452,Parkfield,New South Wales,1 September 1839,1839,Sheerness,England,,,,,,,true,,,
+nsw453,Parmelia,New South Wales,16 November 1832,1832,Sheerness,England,,,,,,,true,,First convict voyage to NSW,Parmelia (barque)
+nsw454,Parmelia,New South Wales,2 March 1834,1834,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Parmelia (barque)
+nsw455,Patriot,New South Wales,5 March 1835,1835,Mauritius,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW,
+nsw456,Patriot,New South Wales,1 February 1838,1838,Madras & Mauritius,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW,
+nsw457,Pegasus,New South Wales,26 April 1833,1833,Bombay,India and the Indian Ocean,,,,,,,true,,,
+nsw458,Pekoe,New South Wales,6 November 1840,1840,Dublin,Ireland,,,,,,,true,,,
+nsw459,Perseus,New South Wales,4 August 1802,1802,Spithead,England,,,,,,,true,,,Perseus (1799 ship)
+nsw460,Perseverance,New South Wales,22 December 1838,1838,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw461,Phoenix,New South Wales,25 December 1826,1826,Dublin,Ireland,,,,,,,true,,First convict voyage to NSW,Phoenix (1810 ship)
+nsw462,Phoenix,New South Wales,14 July 1828,1828,Spithead,England,1828-03-28,108,190,,190,,true,,Second convict voyage to NSW,Phoenix (1810 ship)
+nsw463,Phoenix Union,New South Wales,14 April 1815,1815,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw464,Pilot,New South Wales,29 July 1817,1817,Cork,Ireland,,,,,,,true,,,Pilot (1813 ship)
+nsw465,Pitt,New South Wales,14 February 1792,1792,Yarmouth Roads,England,,,,,,,true,,,Fortitude (1780 EIC ship)
+nsw466,Planter,New South Wales,15 October 1832,1832,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,
+nsw467,Planter,New South Wales,9 March 1839,1839,Portland,England,,,,,,,true,,Second convict voyage to NSW,
+nsw468,Portland,New South Wales,11 September 1826,1826,,Not given,,,,,,,true,,,
+nsw469,Portland,New South Wales,26 March 1832,1832,Portsmouth,England,,,,,,,true,,First convict voyage to NSW,
+nsw470,Portland,New South Wales,26 June 1833,1833,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,
+nsw471,Portsea,New South Wales,18 December 1838,1838,Portsmouth,England,,,,,,,true,,,Portsea (1807 ship)
+nsw472,Prentice,New South Wales,20 September 1834,1834,Bombay & Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw473,Prince George,New South Wales,8 May 1837,1837,Torbay,England,,,,,,,true,,,Prince George (1830 ship)
+nsw474,Prince of Orange,New South Wales,12 February 1821,1821,The Downs,England,,,,,,,true,,,
+nsw475,Prince Regent,New South Wales,21 January 1820,1820,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,Prince Regent (1811 Shields ship)
+nsw476,Prince Regent,New South Wales,15 July 1824,1824,Cork,Ireland,,,,,,,true,,Second convict voyage to NSW,Prince Regent (1811 Shields ship)
+nsw477,Prince Regent,New South Wales,27 September 1827,1827,,Not given,,,,,,,true,,Third convict voyage to NSW,Prince Regent (1811 Shields ship)
+nsw478,Prince Regent,New South Wales,9 January 1821,1821,Cork,Ireland,,,,,,,true,,,Prince Regent (1811 Rochester ship)
+nsw479,Princess Charlotte,New South Wales,6 August 1827,1827,Woolwich,England,,,,,,,true,,,Princess Charlotte (1813 Sunderland ship)
+nsw480,Princess Royal,New South Wales,9 February 1823,1823,England,England,,,,,,,true,,First convict voyage to NSW,Princess Royal (1794 ship)
+nsw481,Princess Royal,New South Wales,9 May 1829,1829,London,England,,,,,,,true,,Second convict voyage to NSW,Princess Royal (1794 ship)
+nsw482,Princess Victoria,New South Wales,28 November 1834,1834,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw483,Providence,New South Wales,2 July 1811,1811,Falmouth,England,,,,,,,true,,,Providence (1807 ship)
+nsw484,Providence,New South Wales,7 January 1822,1822,England,England,,,,,,,true,,,Providence (1807 ship)
+nsw485,Pyramus,New South Wales,5 March 1832,1832,Cork,Ireland,,,,,,,true,,First convict voyage to NSW,
+nsw486,Pyramus,New South Wales,14 December,,Cork,Ireland,,,,,,,false,,Second convict voyage to NSW,
+nsw487,Queen,New South Wales,26 September 1791,1791,Cork,Ireland,19 Apr 1791,160,155,148,148,7,true,,Part of Third Fleet,Queen (1773 ship)
+nsw488,Queen Charlotte,New South Wales,17 April 1829,1829,Calcutta,India and the Indian Ocean,,,,,,,true,,First convict voyage to NSW - Transported 1 military convict,Queen Charlotte (1813 ship)
+nsw489,Queen Charlotte,New South Wales,26 April 1830,1830,Mauritius,India and the Indian Ocean,,,,,,,true,,Second convict voyage to NSW - Transported 1 military convict,Queen Charlotte (1813 ship)
+nsw490,Randolph,New South Wales,20 August 1849,1849,London,England,,,,,,,true,,,
+nsw491,Recovery,New South Wales,18 December 1819,1819,Woolwich,England,,,,,,,true,,First convict voyage to New South Wales,Recovery (1811 ship)
+nsw492,Recovery,New South Wales,30 July 1823,1823,Cork,Ireland,,,,,,,true,,Second convict voyage to New South Wales,Recovery (1811 ship)
+nsw493,Recovery,New South Wales,25 February 1836,1836,London,England,,,,,,,true,,Third convict voyage to New South Wales,Recovery (1811 ship)
+nsw494,Red Rover,New South Wales,28 April 1831,1831,Hobart Town,Within Australia,,,,,,,false,,,
+nsw495,Regalia,New South Wales,5 August 1826,1826,Dublin,Ireland,,,,,,,true,,,Regalia (1811 ship)
+nsw496,Regia,New South Wales,13 September 1838,1838,Singapore,India and the Indian Ocean,,,,,,,true,,,
+nsw497,Reliance,New South Wales,22 January 1829,1829,Calcutta,India and the Indian Ocean,,,,,,,true,,First convict voyage to New South Wales,Reliance (1815 ship)
+nsw498,Reliance,New South Wales,27 March 1829,1829,Île de France (Mauritius),India and the Indian Ocean,,,,,,,true,,Second convict voyage to New South Wales,Reliance (1815 ship)
+nsw499,Research,New South Wales,10 January 1832,1832,Calcutta & Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw500,Resource,New South Wales,21 May 1835,1835,Hobart Town,Within Australia,,,,,,,false,,,
+nsw501,Rolla,New South Wales,12 May 1803,1803,Cork,Ireland,,,,,,,true,,,Rolla (1800 ship)
+nsw502,Roslin Castle,New South Wales,29 June 1830,1830,The Downs,England,,,,,,,true,,First convict voyage to New South Wales,Roslin Castle (1819 ship)
+nsw503,Roslin Castle,New South Wales,5 February 1833,1833,Cork,Ireland,,,,,,,true,,Second convict voyage to New South Wales,Roslin Castle (1819 ship)
+nsw504,Roslin Castle,New South Wales,15 September 1834,1834,London,England,,,,,,,true,,Third convict voyage to New South Wales,Roslin Castle (1819 ship)
+nsw505,Roslin Castle,New South Wales,25 February 1836,1836,Cork,Ireland,,,,,,,true,,Fourth convict voyage to New South Wales,Roslin Castle (1819 ship)
+nsw506,Royal Admiral,New South Wales,7 October 1792,1792,England,England,,,,,,,true,,First convict voyage to New South Wales,Royal Admiral (1777 ship)
+nsw507,Royal Admiral,New South Wales,20 November 1800,1800,England,England,,,,,,,true,,Second convict voyage to New South Wales,Royal Admiral (1777 ship)
+nsw508,Royal Admiral,New South Wales,8 November 1830,1830,Portsmouth,England,,,,,,,true,,First convict voyage to New South Wales,Royal Admiral (1828 ship)
+nsw509,Royal Admiral,New South Wales,26 October 1833,1833,Dublin,Ireland,,,,,,,true,,Second convict voyage to New South Wales,Royal Admiral (1828 ship)
+nsw510,Royal Admiral,New South Wales,22 January 1835,1835,Dublin,Ireland,,,,,,,true,,Third convict voyage to New South Wales,Royal Admiral (1828 ship)
+nsw511,Royal Charlotte,New South Wales,29 April 1825,1825,Portsmouth,England,,,,,,,true,,,Royal Charlotte (1819 ship)
+nsw512,Royal George,New South Wales,24 December 1828,1828,Spithead,England,,,,,,,true,,First convict voyage to New South Wales,Royal George (1820 ship)
+nsw513,Royal George,New South Wales,19 April 1835,1835,Hobart Town,Within Australia,,,,,,,false,,Second convict voyage to New South Wales,Royal George (1820 ship)
+nsw514,Royal Sovereign,New South Wales,19 January 1834,1834,Dublin,Ireland,,,,,,,true,,First convict voyage to New South Wales,Royal Sovereign (1829 ship)
+nsw515,Royal Sovereign,New South Wales,12 December 1835,1835,England,England,,,,,,,true,,Second convict voyage to New South Wales,Royal Sovereign (1829 ship)
+nsw516,Ruby,New South Wales,28 September 1811,1811,Calcutta,India and the Indian Ocean,,,,,,,true,,,Ruby (1800 ship)
+nsw517,Salamander,New South Wales,21 August 1791,1791,Plymouth,England,27 Mar 1791,148,160,155,155,5,true,,,HMS Shark (1776)
+nsw518,Sarah,New South Wales,7 December 1829,1829,London,England,,,,,,,true,,,Sarah (1819 ship)
+nsw519,Sarah & Elizabeth,New South Wales,23 April 1837,1837,Woolwich,England,,,,,,,true,,,
+nsw520,Scarborough,New South Wales,26 January 1788,1788,Spithead,England,13 May 1787,251,,208,208,,true,,Part of First Fleet – First voyage to New South Wales,Scarborough (1782 ship)
+nsw521,Scarborough,New South Wales,28 June 1790,1790,Portsmouth,England,19 January 1790,160,253,180,180,,true,,Part of Second Fleet – Second voyage to New South Wales,Scarborough (1782 ship)
+nsw522,Sea Flower,New South Wales,30 April 1820,1820,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw523,Seppings,New South Wales,22 April 1840,1840,Calcutta & Port Phillip,India and the Indian Ocean,,,,,,,true,,,
+nsw524,Sesostris,New South Wales,21 March 1826,1826,Portsmouth,England,,,,,,,true,,,Sesostris (1818 ship)
+nsw525,Shipley,New South Wales,24 April 1817,1817,England,England,,,,,,,true,,First convict voyage to New South Wales,Shipley (1805 ship)
+nsw526,Shipley,New South Wales,18 November 1818,1818,Woolwich,England,,,,,,,true,,Second convict voyage to New South Wales,Shipley (1805 ship)
+nsw527,Shipley,New South Wales,26 September 1820,1820,The Downs,England,,,,,,,true,,Third convict voyage to New South Wales,Shipley (1805 ship)
+nsw528,Shipley,New South Wales,11 March 1822,1822,London,England,,,,,,,true,,Fourth convict voyage to New South Wales,Shipley (1805 ship)
+nsw529,Sir Charles Forbes,New South Wales,25 December 1837,1837,Dublin,Ireland,,,,,,,true,,,Sir Charles Forbes (1824 ship)
+nsw530,Sir Godfrey Webster,New South Wales,3 January 1826,1826,Cork,Ireland,,,,,,,true,,,Sir Godfrey Webster (1799 ship)
+nsw531,Sir John Byng,New South Wales,21 January 1842,1842,Cape of Good Hope,Other colonies,,,,,,,true,,,
+nsw532,Sir William Bensley,New South Wales,10 March 1817,1817,England,England,,,,,,,true,,,Sir William Bensley (1802 Indiaman)
+nsw533,Siren,New South Wales,9 April 1835,1835,,Not given,,,,,,,true,,,
+nsw534,Siren,New South Wales,14 October 1836,1836,Bengal,India and the Indian Ocean,,,,,,,true,,,
+nsw535,Somersetshire,New South Wales,16 October 1813,1813,Spithead,England,,,,,,,true,,,Somersetshire (1810 ship)
+nsw536,Sophia,New South Wales,17 January 1829,1829,Dublin,Ireland,,,,,,,true,,,
+nsw537,Southworth,New South Wales,9 March 1822,1822,Cork,Ireland,,,,,,,true,,,
+nsw538,Southworth,New South Wales,14 June 1832,1832,Cork,Ireland,,,,,,,true,,,
+nsw539,Sovereign,New South Wales,5 November 1795,1795,The Downs,England,,,,,,,true,,,Sovereign (1793 ship)
+nsw540,Sovereign,New South Wales,3 August 1829,1829,The Downs,England,,,,,,,true,,,Sovereign (1793 ship)
+nsw541,Sovereign,New South Wales,20 January 1833,1833,Mauritius,India and the Indian Ocean,,,,,,,true,,,Sovereign (1793 ship)
+nsw542,Sovereign,New South Wales,20 November 1834,1834,Mauritius,India and the Indian Ocean,,,,,,,true,,,Sovereign (1793 ship)
+nsw543,Speedy,New South Wales,15 April 1800,1800,London,England,,,,,,,true,,,Speedy (1779 ship)
+nsw544,Speke,New South Wales,16 November 1808,1808,Falmouth,England,,,,,,,true,,First convict voyage to NSW,Warren Hastings (1789 ship)
+nsw545,Speke,New South Wales,18 May 1821,1821,England,England,,,,,,,true,,Second convict voyage to NSW,Warren Hastings (1789 ship)
+nsw546,Speke,New South Wales,26 November 1826,1826,Sheerness,England,,,,,,,true,,Third convict voyage to NSW,Warren Hastings (1789 ship)
+nsw547,Spence,New South Wales,21 June 1835,1835,,Not given,,,,,,,true,,,
+nsw548,St. Michael,New South Wales,29 November 1819,1819,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw549,St. Michael,New South Wales,30 October 1820,1820,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw550,St. Vincent,New South Wales,5 January 1837,1837,Cork,Ireland,,,,,,,true,,,
+nsw551,Stirling Castle,New South Wales,21 March 1836,1836,,Not given,,,,,,,true,,,
+nsw552,Strathfieldsay,New South Wales,19 December 1831,1831,,Not given,,,,,,,true,,,
+nsw553,Strathfieldsay,New South Wales,15 June 1836,1836,Portsmouth,England,,,,,,,true,,,
+nsw554,Strathisla,New South Wales,16 May 1837,1837,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw555,Success,New South Wales,28 November 1826,1826,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw556,Sugar Cane,New South Wales,17 September 1793,1793,Cork,Ireland,,,,,,,true,,,Sugar Cane (1786 ship)
+nsw557,Surprize,New South Wales,26 June 1790,1790,Portsmouth England,England,19 January 1790,158,254,218,218,,true,,Part of Second Fleet,Surprize (1780 ship)
+nsw558,Surprize,New South Wales,25 November 1794,1794,England,England,,,,,,,true,,Second convict voyage to New South Wales,Surprize (1780 ship)
+nsw559,Surry ( Surrey ),New South Wales,28 July 1814,1814,England,England,,,,,,,true,,First convict voyage to New South Wales,Surry (1811 ship)
+nsw560,Surrey,New South Wales,20 December 1816,1816,Cork,Ireland,,,,,,,true,,Second convict voyage to New South Wales,
+nsw561,Surrey,New South Wales,4 March 1819,1819,Sheerness,England,,,,,,,true,,Third convict voyage to New South Wales,
+nsw562,Surrey,New South Wales,4 March 1823,1823,Portsmouth,England,,,,,,,true,,Fourth convict voyage to New South Wales,
+nsw563,Surrey,New South Wales,26 November 1831,1831,Portsmouth,England,,,,,,,true,,Fifth convict voyage to New South Wales,
+nsw564,Surrey,New South Wales,17 August 1834,1834,Plymouth,England,,,,,,,true,,Sixth convict voyage to New South Wales,
+nsw565,Surrey,New South Wales,17 May 1836,1836,Cork,Ireland,,,,,,,true,,Seventh convict voyage to New South Wales,
+nsw566,Surrey,New South Wales,13 July 1840,1840,The Downs,England,,,,,,,true,,Eighth convict voyage to New South Wales,
+nsw567,Surrey,New South Wales,9 March 1833,1833,Cork,Ireland,,,,,,,true,,,
+nsw568,Susan,New South Wales,8 July 1834,1834,London,England,,,,,,,true,,First convict voyage to New South Wales,Susan (1813 ship)
+nsw569,Susan,New South Wales,7 February 1836,1836,Portsmouth,England,,,,,,,true,,Second convict voyage to New South Wales,Susan (1813 ship)
+nsw570,Susannah,New South Wales,7 September 1837,1837,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw571,Susannah,New South Wales,10 January 1839,1839,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw572,Swallow,New South Wales,23 October 1836,1836,India,India and the Indian Ocean,,,,,,,true,,,
+nsw573,Sydney Cove,New South Wales,18 June 1807,1807,Falmouth,England,,,,,,,true,,,Sydney Cove (1803 ship)
+nsw574,Symmetry,New South Wales,28 May 1838,1838,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw575,Tellicherry,New South Wales,15 February 1806,1806,Cork,Ireland,1805-08-31,168,166,,166,6,true,,,Tellicherry (1796 ship)
+nsw576,Theresa,New South Wales,31 January 1839,1839,Sheerness,England,,,,,,,true,,,
+nsw577,Thomas Harrison,New South Wales,9 June 1836,1836,Cork,Ireland,,,,,,,true,,,Thomas Harrison (ship)
+nsw578,Three Bees,New South Wales,6 May 1814,1814,Falmouth,England,,,,,,,true,,,Three Bees (1813 ship)
+nsw579,Tottenham,New South Wales,14 October 1818,1818,Spithead,England,,,,,,,true,,,Tottenham (1802 Indiaman)
+nsw580,Tranmere,New South Wales,19 December 1829,1829,London,England,,,,,,,true,,No evidence that Tranmere carried convicts,Tranmere (1819 ship)
+nsw581,Tyne,New South Wales,4 January 1819,1819,Ireland,Ireland,,,,,,,true,,,Tyne (1807 ship)
+nsw582,Union,New South Wales,14 April 1815,1815,Madras,India and the Indian Ocean,,,,,,,true,,Transported 1 military convict,
+nsw583,Vittoria,New South Wales,17 January 1829,1829,Devonport,England,,,,,,,true,,,Vittoria (1813 Gainsborough ship)
+nsw584,Wanstead,New South Wales,9 January 1814,1814,Spithead,England,,,,,,,true,,,Wanstead (1813 ship)
+nsw585,Warrior,New South Wales,20 November 1835,1835,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw586,Waterloo,New South Wales,9 July 1829,1829,London,England,,,,,,,true,,First convict voyage to NSW,Waterloo (1815 ship)
+nsw587,Waterloo,New South Wales,30 April 1831,1831,Dublin,Ireland,,,,,,,true,,Second convict voyage to NSW,Waterloo (1815 ship)
+nsw588,Waterloo,New South Wales,3 August 1833,1833,Sheerness,England,,,,,,,true,,Third convict voyage to NSW,Waterloo (1815 ship)
+nsw589,Waterloo,New South Wales,6 September 1836,1836,London,England,,,,,,,true,,Fourth convict voyage to NSW,Waterloo (1815 ship)
+nsw590,Waterloo,New South Wales,8 February 1838,1838,Sheerness,England,,,,,,,true,,Fifth convict voyage to NSW,Waterloo (1815 ship)
+nsw591,Wave,New South Wales,2 April 1832,1832,Hobart Town,Within Australia,,,,,,,false,,,
+nsw592,Waverley,New South Wales,17 June 1839,1839,Dublin,Ireland,,,,,,,true,,,
+nsw593,Westbrook,New South Wales,12 February 1840,1840,Mauritius,India and the Indian Ocean,,,,,,,true,,,
+nsw594,Westmoreland,New South Wales,15 July 1835,1835,London,England,,,,,,,true,,First convict voyage to NSW,Westmoreland (1832 ship)
+nsw595,Westmoreland,New South Wales,22 August 1838,1838,Dublin,Ireland,,,,,,,true,,Second convict voyage to NSW,Westmoreland (1832 ship)
+nsw596,Whitby,New South Wales,23 June 1839,1839,Dublin,Ireland,,,,,,,true,,,Whitby (barque)
+nsw597,William and Ann,New South Wales,28 August 1791,1791,Plymouth,England,27 Mar 1791,154,188,181,181,7,true,,,William and Ann (1759)
+nsw598,William Jardine,New South Wales,11 April 1838,1838,Dublin,Ireland,,,,,,,true,,,
+nsw599,William Pitt,New South Wales,11 April 1806,1806,Cork,Ireland,,,,,,,true,,,William Pitt (1803 ship)
+nsw600,William Young,New South Wales,31 October 1829,1829,Calcutta,India and the Indian Ocean,,,,,,,true,,,
+nsw601,Woodbridge,New South Wales,26 February 1840,1840,London,England,,,,,,,true,,,Bheemoolah (1808 ship)
+nsw602,Woodman,New South Wales,25 June 1823,1823,Cork,Ireland,,,,,,,true,,,Woodman (1808 ship)
+nsw603,York,New South Wales,7 February 1831,1831,Sheerness,England,,,,,,,true,,,York (1819 ship)
+vdl001,Admiral Cockburn,Van Diemen's Land (Tasmania),,,Port Jackson,Within Australia,,,,,,,false,,,Admiral Cockburn (1814 ship)
+vdl002,Albion,Van Diemen's Land (Tasmania),21 October 1823,1823,England,England,,,,,,,true,,,Albion (1813 ship)
+vdl003,Andromeda,Van Diemen's Land (Tasmania),28 February 1827,1827,London,England,,,,,,,true,,,Andromeda (1819)
+vdl004,Asia,Van Diemen's Land (Tasmania),30 November 1827,1827,London,England,,,,,,,true,,,Asia (1813 ship)
+vdl005,Asia,Van Diemen's Land (Tasmania),17 August 1827,1827,Portsmouth,England,,,,,,,true,,,Asia (1815 ship)
+vdl006,Asia,Van Diemen's Land (Tasmania),19 January 1824,1824,The Downs,England,,,,,,,true,,,Asia (1817 ship)
+vdl007,Asia,Van Diemen's Land (Tasmania),21 February 1836,1836,Sheerness,England,,,,,,,true,,,Asia (1818 ship)
+vdl008,Aurora,Van Diemen's Land (Tasmania),7 October 1835,1835,The Downs,England,,,,,,,true,,,Aurora (1816 ship)
+vdl009,Augusta Jessie,Van Diemen's Land (Tasmania),27 September 1834,1834,Portsmouth,England,,,,,,,true,,First convict voyage to Van Diemen's Land (VDL),
+vdl010,Augusta Jessie,Van Diemen's Land (Tasmania),6 December 1838,1838,,Not given,,,,,,,true,,Second convict voyage to VDL,
+vdl011,Bardaster,Van Diemen's Land (Tasmania),13 January 1836,1836,Portsmouth,England,,,,,,,true,,,Bardaster (1833 ship)
+vdl012,Barrosa,Van Diemen's Land (Tasmania),13 January 1842,1842,Sheerness,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Barrosa (1811 ship)
+vdl013,Barrosa,Van Diemen's Land (Tasmania),5 September 1844,1844,Dublin,Ireland,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Barrosa (1811 ship)
+vdl014,Bengal Merchant,Van Diemen's Land (Tasmania),10 August 1828,1828,Plymouth,England,,,,,,,true,,,Bengal Merchant (1812 ship)
+vdl015,Bheemoolah,Van Diemen's Land (Tasmania),23 December 1843,1843,London,England,,,,,,,true,,,Bheemoolah (1808 ship)
+vdl016,Blenheim,Van Diemen's Land (Tasmania),16 July 1837,1837,Woolwich,England,,,,,,,true,,,Blenheim (1834 ship)
+vdl017,Borneo,Van Diemen's Land (Tasmania),8 October 1828,1828,,Not given,,,,,,,true,,,Borneo (1817 ship)
+vdl018,Brothers,Van Diemen's Land (Tasmania),15 April 1824,1824,The Downs,England,,,,,,,true,,,Brothers (1815 ship)
+vdl019,Bussorah Merchant,Van Diemen's Land (Tasmania),18 January 1830,1830,The Downs,England,,,,,,,true,,,Bussorah Merchant (1818 ship)
+vdl020,Caledonia,Van Diemen's Land (Tasmania),17 November 1820,1820,Portsmouth,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Caledonia (1815 ship)
+vdl021,Caledonia,Van Diemen's Land (Tasmania),6 November 1822,1822,Portsmouth,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Caledonia (1815 ship)
+vdl022,Castle Forbes,Van Diemen's Land (Tasmania),29 February 1820,1820,Port Jackson,Within Australia,,,,,,,false,,,Castle Forbes (1818 ship)
+vdl023,Chapman,Van Diemen's Land (Tasmania),27 July 1824,1824,England,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Chapman (1777 ship)
+vdl024,Chapman,Van Diemen's Land (Tasmania),7 October 1826,1826,London,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Chapman (1777 ship)
+vdl025,Claudine,Van Diemen's Land (Tasmania),15 December 1821,1821,Woolwich,England,,,,,,,true,,,Claudine (1811 ship)
+vdl026,Clyde,Van Diemen's Land (Tasmania),18 December 1830,1830,Portsmouth,England,,,,,,,true,,,Clyde (1820 ship)
+vdl027,Competitor,Van Diemen's Land (Tasmania),3 August 1823,1823,England,England,,,,,,,true,,,Competitor (ship)
+vdl028,Cornwall,Van Diemen's Land (Tasmania),11 June 1851,1851,Ireland,Ireland,,,,,,,true,,,Cornwall (1810 ship)
+vdl029,HMS Coromandel,Van Diemen's Land (Tasmania),12 March 1823,1823,England,England,,,,,,,true,,,HMS Malabar (1804)
+vdl030,Coromandel,Van Diemen's Land (Tasmania),26 October 1838,1838,,Not given,,,,,,,true,,,Coromandel (1820 ship)
+vdl031,Countess of Harcourt,Van Diemen's Land (Tasmania),27 July 1821,1821,Portsmouth,England,,,,,,,true,,,Countess of Harcourt (1811 ship)
+vdl032,Currency Lass,Van Diemen's Land (Tasmania),,,,Not given,,,,,,,false,,Moved convicts between Hobart and Sydney in the 1830s,Currency Lass (1826 schooner)
+vdl033,David Clark,Van Diemen's Land (Tasmania),4 October 1841,1841,Plymouth,England,1841-06-07,119,308,,308,1,true,,,David Clark (ship)
+vdl034,HMS Dromedary,Van Diemen's Land (Tasmania),10 January 1820,1820,,Not given,,,,,,,true,,,HMS Howe (1805)
+vdl035,Earl Grey,Van Diemen's Land (Tasmania),14 January 1843,1843,Plymouth,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Earl Grey (1835 ship)
+vdl036,Earl Grey,Van Diemen's Land (Tasmania),9 May 1850,1850,Dublin,Ireland,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Earl Grey (1835 ship)
+vdl037,Eden,Van Diemen's Land (Tasmania),22 December 1836,1836,Portsmouth,England,,,,,,,true,,,Eden (1826 ship)
+vdl038,Egyptian,Van Diemen's Land (Tasmania),24 August 1839,1839,Sheerness,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Egyptian (1825 ship)
+vdl039,Egyptian,Van Diemen's Land (Tasmania),12 December 1840,1840,Dublin,Ireland,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Egyptian (1825 ship)
+vdl040,Eliza,Van Diemen's Land (Tasmania),29 May 1831,1831,Portsmouth,England,1831-02-06,112,224,,224,0,true,,,Eliza (1804 ship)
+vdl041,Eliza,Van Diemen's Land (Tasmania),24 February 1830,1830,London,England,,,,,,,true,,,Eliza (1815 ship)
+vdl042,Emperor Alexander,Van Diemen's Land (Tasmania),12 August 1833,1833,Sheerness,England,,,,,,,true,,,Emperor Alexander (1813 Chepstow ship)
+vdl043,Emu,Van Diemen's Land (Tasmania),,,,Not given,,,,,,,false,,Captured on way to Van Diemen's Land before she could land her convicts,Emu (1812 ship)
+vdl044,Enchantress,Van Diemen's Land (Tasmania),31 July 1833,1833,Portsmouth,England,,,,,,,true,,,Enchantress (1828 ship)
+vdl045,England,Van Diemen's Land (Tasmania),18 July 1832,1832,Sheerness,England,,,,,,,true,,,England (1813 ship)
+vdl046,Fairlie,Van Diemen's Land (Tasmania),3 July 1852,1852,"Dublin, via the Cape",Ireland,,,,,,,true,,,Fairlie (1810 ship)
+vdl047,George III,Van Diemen's Land (Tasmania),12 March 1835,1835,Woolwich,England,,,,,,,true,,Wrecked with heavy loss of live before she could disembark her convicts,George III (ship)
+vdl048,George Hibbert,Van Diemen's Land (Tasmania),1 December 1834,1834,The Downs,England,,,,,,,false,nsw224,,George Hibbert (1803 ship)
+vdl049,Georgiana,Van Diemen's Land (Tasmania),20 April 1829,1829,Plymouth,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Georgiana (1826 ship)
+vdl050,Georgiana,Van Diemen's Land (Tasmania),1 February 1833,1833,Portsmouth,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Georgiana (1826 ship)
+vdl051,Gilmore,Van Diemen's Land (Tasmania),22 March 1832,1832,London,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Gilmore (1824 ship)
+vdl052,Gilmore,Van Diemen's Land (Tasmania),24 January 1839,1839,Spithead,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Gilmore (1824 ship)
+vdl053,Governor Ready,Van Diemen's Land (Tasmania),31 March 1827,1827,Plymouth,England,,,,,,,true,,,Governor Ready (1825 ship)
+vdl054,Grenada,Van Diemen's Land (Tasmania),9 January 1827,1827,Portsmouth,England,,,,,,,true,,,Grenada (1810 ship)
+vdl055,Guildford,Van Diemen's Land (Tasmania),28 October 1820,1820,Portsmouth,England,,,,,,,false,nsw247,,Guildford (1810 ship)
+vdl056,Henry,Van Diemen's Land (Tasmania),9 February 1825,1825,London,England,,,,,,,true,,,Henry (1819 ship)
+vdl057,Henry Porcher,Van Diemen's Land (Tasmania),24 April 1833,1833,London,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Henry Porcher (1817 ship)
+vdl058,Henry Porcher,Van Diemen's Land (Tasmania),15 November 1836,1836,Portsmouth,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Henry Porcher (1817 ship)
+vdl059,Hibernia,Van Diemen's Land (Tasmania),11 May 1819,1819,Portsmouth,England,,,,,,,true,,,Hibernia (1810 ship)
+vdl060,Hooghly,Van Diemen's Land (Tasmania),,,,Not given,,,,,,,false,,,Hooghly (1819 ship)
+vdl061,Hindostan,Van Diemen's Land (Tasmania),7 December 1839,1839,London,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Hindostan (1819 ship)
+vdl062,Hindostan,Van Diemen's Land (Tasmania),19 January 1841,1841,London,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Hindostan (1819 ship)
+vdl063,HMS Howe,Van Diemen's Land (Tasmania),10 January 1820,1820,England,England,,,,,,,true,,,HMS Howe (1805)
+vdl064,Indefatigable,Van Diemen's Land (Tasmania),19 October 1812,1812,England,England,,,,,,,true,,First ship to bring convicts to VDL,Indefatigable (1799)
+vdl065,Isabella,Van Diemen's Land (Tasmania),14 November 1833,1833,Plymouth,England,1833-07-28,109,300,,300,0,true,,,Isabella (1818 ship)
+vdl066,John,Van Diemen's Land (Tasmania),28 January 1831,1831,London,England,,,,,,,true,,First voyage to VDL,John (1809 ship)
+vdl067,John,Van Diemen's Land (Tasmania),1 December 1833,1833,Spithead,England,,,,,,,true,,Second voyage to VDL,John (1809 ship)
+vdl068,John Barry,Van Diemen's Land (Tasmania),11 August 1834,1834,England,England,,,,,,,true,,,John Barry (1814 ship)
+vdl069,Katherine Stewart Forbes,Van Diemen's Land (Tasmania),16 July 1832,1832,England,England,,,,,,,true,,,Katherine Stewart Forbes (1818 ship)
+vdl070,Lady Castlereagh,Van Diemen's Land (Tasmania),11 June 1818,1818,England via Port Jackson,England,,,,,,,false,nsw328,Landed some convicts at Port Jackson and took the bulk of them on to Hobart,Lady Castlereagh (1803 EIC ship)
+vdl071,Lady Denison,Van Diemen's Land (Tasmania),,,,Not given,,,,,,,false,,Transferred convicts between Australian penal colonies,Lady Denison
+vdl072,Lady Harewood,Van Diemen's Land (Tasmania),28 July 1829,1829,London,England,,,,,,,true,,,Lady Harewood (1791 ship)
+vdl073,Lady Kennaway,Van Diemen's Land (Tasmania),13 February 1835,1835,Portsmouth & Cork,England,,,,,,,true,,First convict voyage to Tasmania,Lady Kennaway (1816 ship)
+vdl074,Lady Kennaway,Van Diemen's Land (Tasmania),28 May 1851,1851,Portsmouth,England,,,,,,,true,,Second convict voyage to Tasmania,Lady Kennaway (1816 ship)
+vdl075,HMS Lady Nelson,Van Diemen's Land (Tasmania),,,,Not given,,,,,,,false,,Transferred convicts and former convicts between Australian ports,HMS Lady Nelson
+vdl076,Lady Nugent,Van Diemen's Land (Tasmania),11 November 1836,1836,Sheerness,England,,,,,,,true,,,Lady Nugent (1814 ship)
+vdl077,Lady Ridley,Van Diemen's Land (Tasmania),27 June 1821,1821,England,England,,,,,,,true,,,Lady Ridley (1813 ship)
+vdl078,Larkins,Van Diemen's Land (Tasmania),19 October 1831,1831,The Downs,England,,,,,,,true,,,Larkins (1808 ship)
+vdl079,Layton,Van Diemen's Land (Tasmania),9 October 1827,1827,Plymouth,England,,,,,,,true,,First convict voyage to VDL,Layton (1814 ship)
+vdl080,Layton,Van Diemen's Land (Tasmania),10 December 1835,1835,Sheerness,England,,,,,,,true,,Second convict voyage to VDL,Layton (1814 ship)
+vdl081,Layton,Van Diemen's Land (Tasmania),1 September 1841,1841,Lonson,England,,,,,,,true,,Third convict voyage to VDL,Layton (1814 ship)
+vdl082,London,Van Diemen's Land (Tasmania),1 May 1842,1842,London,England,,,,,,,true,,First convict voyage,London (1832 ship)
+vdl083,London,Van Diemen's Land (Tasmania),10 March 1851,1851,Dublin,Ireland,,,,,,,true,,Second convict voyage to Tasmania,London (1832 ship)
+vdl084,Lord Melville,Van Diemen's Land (Tasmania),17 December 1818,1818,,Not given,,,,,,,true,,,HMS Porpoise (1804)
+vdl085,Lord Hungerford,Van Diemen's Land (Tasmania),26 December 1821,1821,England,England,,,,,,,true,,,Lord Hungerford (1814 ship)
+vdl086,Lord Lyndoch,Van Diemen's Land (Tasmania),18 November 1831,1831,Sheerness,England,,,,,,,true,,First convict voyage to Tasmania,Lord Lyndoch (1814 ship)
+vdl087,Lord Lyndoch,Van Diemen's Land (Tasmania),20 August 1836,1836,London,England,,,,,,,true,,Second convict voyage to Tasmania,Lord Lyndoch (1814 ship)
+vdl088,Lord Lyndoch,Van Diemen's Land (Tasmania),5 February 1841,1841,London,England,,,,,,,true,,Third convict voyage to Tasmania,Lord Lyndoch (1814 ship)
+vdl089,Lord William Bentinck,Van Diemen's Land (Tasmania),26 August 1838,1838,Portsmouth,England,,,,,,,true,,,Lord William Bentinck (1828 Bristol ship)
+vdl090,Lord William Bentinck,Van Diemen's Land (Tasmania),28 August 1832,1832,Portsmouth,England,,,,,,,true,,,Lord William Bentinck (1828 Yarmouth ship)
+vdl091,Lotus,Van Diemen's Land (Tasmania),16 May 1833,1833,London,England,,,,,,,true,,,Lotus (1826 ship)
+vdl092,Maitland,Van Diemen's Land (Tasmania),3 March 1844,1844,Norfolk Island,Within Australia,,,,,,,false,,Her first convict voyage to Tasmania,Maitland (1811 ship)
+vdl093,Maitland,Van Diemen's Land (Tasmania),27 October 1846,1846,London,England,,,,,,,true,,Her second convict voyage to Tasmania,Maitland (1811 ship)
+vdl094,Majestic,Van Diemen's Land (Tasmania),22 January 1829,1829,London,England,,,,,,,true,,,Majestic (1829 ship)
+vdl095,Malabar,Van Diemen's Land (Tasmania),21 October 1821,1821,Gravesend,England,,,,,,,true,,,Malabar (1804 ship)
+vdl096,Mangles,Van Diemen's Land (Tasmania),2 August 1835,1835,Portsmouth,England,,,,,,,true,,,Mangles (1803 ship)
+vdl097,Manlius,Van Diemen's Land (Tasmania),9 November 1828,1828,London,England,,,,,,,true,,Her first convict voyage to Tasmania,Manlius (1826 ship)
+vdl098,Manlius,Van Diemen's Land (Tasmania),12 August 1830,1830,Sheerness,England,,,,,,,true,,Her second convict voyage to Tasmania,Manlius (1826 ship)
+vdl099,Maria,Van Diemen's Land (Tasmania),1 December 1820,1820,London,England,,,,,,,true,,,Maria (1798 ship)
+vdl100,Mary,Van Diemen's Land (Tasmania),5 October 1823,1823,London,England,1823-06-10,117,127,,127,,true,,Her first convict voyage to Tasmania,Mary (1811 Ipswich ship)
+vdl101,Mary,Van Diemen's Land (Tasmania),10 April 1830,1830,London,England,1829-12-18,113,168,167,167,1,true,,Her second convict voyage to Tasmania,Mary (1811 Ipswich ship)
+vdl102,Mary,Van Diemen's Land (Tasmania),19 October 1831,1831,London,England,1831-06-12,129,151,149,149,2,true,,Her third convict voyage to Tasmania,Mary (1811 Ipswich ship)
+vdl103,Mary Ann,Van Diemen's Land (Tasmania),2 May 1822,1822,Dartmouth,England,,,,,,,true,,,Mary Ann (1808 Batavia ship)
+vdl104,Medina,Van Diemen's Land (Tasmania),14 September 1825,1825,The Downs,England,,,,,,,true,,,Medina (1811 ship)
+vdl105,Medway,Van Diemen's Land (Tasmania),21 October 1821,1821,Land's End,England,,,,,,,true,,,Medway (1810 ship)
+vdl106,Mellish,Van Diemen's Land (Tasmania),22 September 1830,1830,Spithead,England,,,,,,,true,,,Mellish (1819 ship)
+vdl107,Minerva,Van Diemen's Land (Tasmania),7 June 1818,1818,Cork,Ireland,,,,,,,false,nsw416,Second ship to bring convicts to VDL,Minerva (1805 ship)
+vdl108,Moffat,Van Diemen's Land (Tasmania),9 May 1834,1834,Plymouth,England,,,,,,,true,,Her first convict voyage to Tasmania,Boyne (1807 ship)
+vdl109,Moffat,Van Diemen's Land (Tasmania),1 April 1838,1838,Portsmouth,England,,,,,,,true,,Her second convict voyage to Tasmania,Boyne (1807 ship)
+vdl110,Moffat,Van Diemen's Land (Tasmania),20 November 1842,1842,Portsmouth,England,,,,,,,true,,Her third convict voyage to Tasmania,Boyne (1807 ship)
+vdl111,Morley,Van Diemen's Land (Tasmania),28 August 1820,1820,London,England,,,,,,,true,,,Morley (1811 ship)
+vdl112,Neptune,Van Diemen's Land (Tasmania),18 January 1838,1838,Sheerness,England,,,,,,,true,,Her first convict voyage to Tasmania,Neptune (1815 ship)
+vdl113,Neptune,Van Diemen's Land (Tasmania),5 April 1850,1850,England & Bermuda,England,,,,,,,true,,Her second convict voyage to Tasmania,Neptune (1815 ship)
+vdl114,Norfolk,Van Diemen's Land (Tasmania),28 August 1835,1835,Sheerness,England,,,,,,,true,,,Norfolk (1814 ship)
+vdl115,Ocean,Van Diemen's Land (Tasmania),1804,1804,Port Phillip,Within Australia,,,,,,,false,,,Ocean (1794 ship)
+vdl116,Phoenix,Van Diemen's Land (Tasmania),20 May 1822,1822,Portsmouth,England,1822-01-05,135,184,,184,,true,,,Phoenix (1810 ship)
+vdl117,Phoenix,Van Diemen's Land (Tasmania),21 July 1824,1824,England,England,,,,,,,true,,,Phoenix (1798 ship)
+vdl118,Princess Charlotte,Van Diemen's Land (Tasmania),8 November 1824,1824,London,England,,,,,,,true,,,Princess Charlotte (1813 Sunderland ship)
+vdl119,Prince Regent,Van Diemen's Land (Tasmania),10 January 1830,1830,Sheerness,England,,,,,,,true,,,Prince Regent (1811 Shields ship)
+vdl120,Prince Regent,Van Diemen's Land (Tasmania),2 January 1842,1842,Kingstown (Dublin),Ireland,,,,,,,true,,,Prince Regent (1811 Rochester ship)
+vdl121,Roslin Castle,Van Diemen's Land (Tasmania),16 December 1828,1828,The Downs,England,,,,,,,true,,,Roslin Castle (1819 ship)
+vdl122,Royal George,Van Diemen's Land (Tasmania),18 October 1830,1830,Portsmouth,England,,,,,,,true,,,Royal George (1820 ship)
+vdl123,Ruby,Van Diemen's Land (Tasmania),c.March 1812,1812,Port Jackson,Within Australia,,,,,,,false,,,Ruby (1800 ship)
+vdl124,Runnymede,Van Diemen's Land (Tasmania),28 March 1840,1840,London,England,,,,,,,true,,,Runnymede (1825 ship)
+vdl125,Sarah,Van Diemen's Land (Tasmania),29 March 1837,1837,London,England,,,,,,,true,,,Sarah (1819 ship)
+vdl126,Sir Charles Forbes,Van Diemen's Land (Tasmania),18 April 1825,1825,Portsmouth,England,,,,,,,true,,First convict voyage to Tasmania,Sir Charles Forbes (1824 ship)
+vdl127,Sir Charles Forbes,Van Diemen's Land (Tasmania),3 January 1827,1827,London,England,,,,,,,true,,Second convict voyage to Tasmania,Sir Charles Forbes (1824 ship)
+vdl128,Sir Charles Forbes,Van Diemen's Land (Tasmania),27 July 1830,1830,Plymouth,England,,,,,,,true,,Third convict voyage to Tasmania,Sir Charles Forbes (1824 ship)
+vdl129,Sir Godfrey Webster,Van Diemen's Land (Tasmania),30 December 1823,1823,London,England,,,,,,,true,,,Sir Godfrey Webster (1799 ship)
+vdl130,Sir Robert Seppings,Van Diemen's Land (Tasmania),8 July 1852,1852,Woolwich,England,,,,,,,true,,220 female convicts (1 died at sea),Sir Robert Seppings (ship)
+vdl131,Somersetshire,Van Diemen's Land (Tasmania),30 May 1842,1842,Plymouth,England,,,,,,,true,,,Somersetshire (1810 ship)
+vdl132,Stakesby,Van Diemen's Land (Tasmania),4 September 1833,1833,Spithead,England,,,,,,,true,,,Stakesby (1814 ship)
+vdl133,Surry,Van Diemen's Land (Tasmania),14 December 1829,1829,London,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Surry (1811 ship)
+vdl134,Surrey,Van Diemen's Land (Tasmania),17 May 1836,1836,Cork,Ireland,,,,,,,false,nsw565,Her second convict voyage to Van Diemen's Land,
+vdl135,Surrey,Van Diemen's Land (Tasmania),11 August 1842,1842,The Downs,England,,,,,,,true,,Her third convict voyage to Van Diemen's Land,
+vdl136,Susan,Van Diemen's Land (Tasmania),21 November 1837,1837,London,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Susan (1813 ship)
+vdl137,Susan,Van Diemen's Land (Tasmania),25 July 1842,1842,Plymouth,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Susan (1813 ship)
+vdl138,Thames,Van Diemen's Land (Tasmania),1 November 1829,1829,London,England,,,,,,,true,,,Thames (1818 ship)
+vdl139,HMS Tortoise,Van Diemen's Land (Tasmania),19 February 1842,1842,Plymouth,England,,,,,,,true,,,Sir Edward Hughes (1784 EIC ship)
+vdl140,Waterloo,Van Diemen's Land (Tasmania),20 November 1834,1834,Portsmouth,England,,,,,,,true,,,Waterloo (1815 ship)
+vdl141,Westmoreland,Van Diemen's Land (Tasmania),3 December 1836,1836,Woolwich,England,,,,,,,true,,,Westmoreland (1832 ship)
+vdl142,William Miles,Van Diemen's Land (Tasmania),29 July 1828,1828,The Downs,England,,,,,,,true,,,William Miles (1808 ship)
+vdl143,Woodford,Van Diemen's Land (Tasmania),22 November 1826,1826,London,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,Woodford (1819 ship)
+vdl144,Woodford,Van Diemen's Land (Tasmania),25 August 1828,1828,Portsmouth,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,Woodford (1819 ship)
+vdl145,Woodman,Van Diemen's Land (Tasmania),29 April 1826,1826,Sheerness,England,,,,,,,true,,,Woodman (1808 ship)
+vdl146,York,Van Diemen's Land (Tasmania),28 August 1829,1829,London,England,,,,,,,true,,Her first convict voyage to Van Diemen's Land,York (1819 ship)
+vdl147,York,Van Diemen's Land (Tasmania),29 December 1832,1832,Plymouth,England,,,,,,,true,,Her second convict voyage to Van Diemen's Land,York (1819 ship)
+nfk001,HMS Supply,Norfolk Island,6 March 1788,1788,Sydney,Within Australia,,,15,15,15,,false,,,HMS Supply (1759)
+nfk002,Golden Grove,Norfolk Island,October 1788,1788,Sydney,Within Australia,,,32,32,32,,false,,,Golden Grove (1782 ship)
+nfk003,HMS Supply,Norfolk Island,2 March 1789,1789,Sydney,Within Australia,,,27,27,27,,false,,,
+nfk004,HMS Supply,Norfolk Island,3 December 1789,1789,Sydney,Within Australia,,,14,14,14,,false,,,
+nfk005,HMS Supply,Norfolk Island,29 January 1790,1790,Sydney,Within Australia,,,24,24,24,,false,,,
+nfk006,HMS Sirius,Norfolk Island,13 March 1790,1790,Sydney,Within Australia,,,161,161,161,,false,,,HMS Sirius (1786)
+nfk007,HMS Supply,Norfolk Island,13 March 1790,1790,Sydney,Within Australia,,,,,,,false,,,
+nfk008,Surprize,Norfolk Island,7 August 1790,1790,Sydney,Within Australia,,,,,,,false,,,Surprize (1780 ship)
+nfk009,HMS Supply,Norfolk Island,15 April 1791,1791,Sydney,Within Australia,,,4,4,4,,false,,,
+nfk010,Mary Ann,Norfolk Island,15 August 1791,1791,Sydney,Within Australia,,,134,134,134,,false,,,Mary Ann (1772 ship)
+nfk011,Salamander,Norfolk Island,16 September 1791,1791,Sydney,Within Australia,,,160,160,160,,false,,,HMS Shark (1776)
+nfk012,Atlantic,Norfolk Island,2 November 1791,1791,Sydney,Within Australia,,,3,3,3,,false,,,Atlantic (1783 ship)
+nfk013,Queen,Norfolk Island,2 November 1791,1791,Sydney,Within Australia,,,,,,,false,,,Queen (1773 ship)
+nfk014,HMS Reliance,Norfolk Island,13 February 1796,1796,Sydney,Within Australia,,,24,24,24,,false,,,HMS Reliance (1793)
+nfk015,HMS Supply,Norfolk Island,April 1796,1796,Sydney,Within Australia,,,,,,,false,,,HMS Supply (1793)
+nfk016,HMS Reliance,Norfolk Island,November 1799,1799,Sydney,Within Australia,,,5,5,5,,false,,,
+nfk017,HMS Porpoise,Norfolk Island,7 Jan 1801,1801,Sydney,Within Australia,,,,,,,false,,,HMS Porpoise (1799)
+nfk018,HMS Buffalo,Norfolk Island,9 May 1803,1803,Sydney,Within Australia,,,9,9,9,,false,,,HMS Buffalo (1797)
+nfk019,HMS Lady Nelson,Norfolk Island,24 June 1804,1804,Sydney,Within Australia,,,11,11,11,,false,,,HMS Lady Nelson (1798)
+nfk020,Nautilus,Norfolk Island,1840,1840,Dublin,Ireland,,,200,178,178,,true,,landed 178 + 21 Sydney,
+nfk021,Augusta Jessie,Norfolk Island,27 March 1840,1840,Dublin,Ireland,,,161,129,129,,true,,landed 129 + 34 Sydney,
+nfk022,Mangles,Norfolk Island,18 May 1840,1840,Plymouth,England,,,290,236,236,,true,,landed 236 + 53 Sydney,Mangles (1803 ship)
+nfk023,Maitland,Norfolk Island,7 February 1844,1844,Portsmouth,England,,,199,199,199,,true,,,Maitland (1811 ship)
+nfk024,Blundell,Norfolk Island,5 July 1844,1844,Woolwich,England,,,210,210,210,,true,,,
+nfk025,Agincourt,Norfolk Island,9 November 1844,1844,Woolwich,England,,,224,220,220,,true,,,Agincourt (1844 ship)
+nfk026,Hydrabad,Norfolk Island,19 February 1845,1845,The Downs,England,,,260,259,259,,true,,,
+nfk027,David Malcolm,Norfolk Island,25 August 1845,1845,The Downs,England,,,220,220,220,,true,,,
+nfk028,Hyderabad,Norfolk Island,2 September 1845,1845,,Not given,,,250,250,250,,true,,,
+nfk029,Mayda,Norfolk Island,8 January 1846,1846,London,England,,,199,195,195,,true,,,
+nfk030,China,Norfolk Island,16 May 1846,1846,Woolwich,England,,,200,199,199,,true,,,
+nfk031,John Calvin,Norfolk Island,21 September 1846,1846,Woolwich,England,,,200,199,199,,true,,,
+nfk032,Tory,Norfolk Island,1847,1847,Dublin,Ireland,,,200,195,195,,true,,,
+nfk033,Eliza,Norfolk Island,30 April 1850,1850,London,England,,,60,56,56,,true,,landed 56 + 4 Hobart,
+wa001,Simon Taylor,Western Australia,August 1842,1842,England,England,,,,18,18,,false,,"Parkhurst apprentices (juvenile prisoners, pardoned on arrival and apprenticed)",Simon Taylor (ship)
+wa002,Shepherd,Western Australia,October 1843,1843,England,England,,,,28,28,,false,,"Parkhurst apprentices (juvenile prisoners, pardoned on arrival and apprenticed)",
+wa003,Halifax,Western Australia,December 1844,1844,England,England,,,,18,18,,false,,"Parkhurst apprentices (juvenile prisoners, pardoned on arrival and apprenticed)",
+wa004,Cumberland,Western Australia,January 1846,1846,England,England,,,,16,16,,false,,"Parkhurst apprentices (juvenile prisoners, pardoned on arrival and apprenticed)",Cumberland (1826 ship)
+wa005,Orient,Western Australia,March 1848,1848,England,England,,,,51,51,,false,,"Parkhurst apprentices (juvenile prisoners, pardoned on arrival and apprenticed)",
+wa006,Ameer,Western Australia,February 1849,1849,England,England,,,,50,50,,false,,"Parkhurst apprentices (juvenile prisoners, pardoned on arrival and apprenticed)",
+wa007,Mary,Western Australia,October 1849,1849,England,England,,,,53,53,,false,,"Parkhurst apprentices (juvenile prisoners, pardoned on arrival and apprenticed)",
+wa008,Scindian,Western Australia,1 June 1850,1850,Portsmouth,England,1850-03-04,89,75,75,75,,true,,,Scindian
+wa009,Hashemy,Western Australia,25 October 1850,1850,Portland,England,,,,100,100,,true,,,Hashemy (1817 ship)
+wa010,Mermaid,Western Australia,13 May 1851,1851,Portsmouth,England,,,,208,208,,true,,,
+wa011,Pyrenees,Western Australia,28 June 1851,1851,Torbay,England,,,,293,293,,true,,,
+wa012,Minden,Western Australia,14 October 1851,1851,Plymouth,England,,,,301,301,,true,,,Minden (ship)
+wa013,Marion,Western Australia,2 November 1851,1851,Portland,England,,,,279,279,,true,,,
+wa014,William Jardine,Western Australia,1 August 1852,1852,Plymouth,England,,,,212,212,,true,,,
+wa015,Dudbrook,Western Australia,7 February 1853,1853,Plymouth,England,,,,228,228,,true,,,
+wa016,Pyrenees,Western Australia,30 April 1853,1853,Torbay,England,,,,293,293,,true,,,
+wa017,Robert Small,Western Australia,19 August 1853,1853,London,England,,,,303,303,,true,,,
+wa018,Phoebe Dunbar,Western Australia,30 August 1853,1853,Kingstown,Ireland,,,,285,285,,true,,,
+wa019,General Godwin,Western Australia,28 March 1854,1854,Calcutta,India and the Indian Ocean,,,,15,15,,true,,,General Godwin
+wa020,Sea Park,Western Australia,5 April 1854,1854,London,England,,,,304,304,,true,,,
+wa021,Ramillies,Western Australia,7 August 1854,1854,London,England,,,,277,277,,true,,,
+wa022,Guide,Western Australia,9 January 1855,1855,Calcutta,India and the Indian Ocean,,,,6,6,,true,,,Guide (ship)
+wa023,Stag,Western Australia,23 May 1855,1855,London,England,,,,224,224,,true,,,
+wa024,Adelaide,Western Australia,18 July 1855,1855,Portland,England,,,,259,259,,true,,,
+wa025,William Hammond,Western Australia,29 March 1856,1856,Plymouth,England,,,,249,249,,true,,,William Hammond (ship)
+wa026,Runnymede,Western Australia,7 September 1856,1856,Plymouth,England,,,,248,248,,true,,,Runnymede (1854 ship)
+wa027,Clara,Western Australia,3 July 1857,1857,London,England,,,,262,262,,true,,,
+wa028,City of Palaces,Western Australia,8 August 1857,1857,Singapore,India and the Indian Ocean,,,,4,4,,true,,,City of Palaces (ship)
+wa029,Nile,Western Australia,1 January 1858,1858,Plymouth,England,,,,270,270,,true,,,Nile (ship)
+wa030,Caducius,Western Australia,5 February 1858,1858,Bombay,India and the Indian Ocean,,,,1,1,,true,,,
+wa031,Lord Raglan,Western Australia,1 June 1858,1858,Plymouth,England,,,,268,268,,true,,,
+wa032,Albuera,Western Australia,28 October 1858,1858,Calcutta,India and the Indian Ocean,,,,11,11,,true,,,Albuera (1854 ship)
+wa033,Edwin Fox,Western Australia,20 November 1858,1858,Plymouth,England,,,,280,280,,true,,,Edwin Fox (ship)
+wa034,Sultana,Western Australia,19 August 1859,1859,Plymouth,England,,,,224,224,,true,,,
+wa035,Frances,Western Australia,19 November 1859,1859,Madras,India and the Indian Ocean,,,,1,1,,true,,,Frances (1859 convict ship)
+wa036,Palmerston,Western Australia,11 February 1861,1861,Portland,England,,,,293,293,,true,,,
+wa037,Lincelles,Western Australia,28 January 1862,1862,Portland,England,,,,304,304,,true,,,
+wa038,Norwood,Western Australia,9 June 1862,1862,Portland,England,,,,290,290,,true,,,
+wa039,York,Western Australia,31 December 1862,1862,Portland,England,,,,299,299,,true,,,York (ship)
+wa040,Merchantman,Western Australia,14 February 1863,1863,London,England,,,,191,191,,true,,,
+wa041,Clyde,Western Australia,29 May 1863,1863,Portland,England,,,,320,320,,true,,,
+wa042,Lord Dalhousie,Western Australia,28 December 1863,1863,Portland,England,,,,270,270,,true,,,
+wa043,Clara,Western Australia,13 April 1864,1864,London,England,,,,301,301,,true,,,
+wa044,Merchantman,Western Australia,12 September 1864,1864,Portland,England,,,,257,257,,true,,,
+wa045,Racehorse,Western Australia,10 August 1865,1865,Portland,England,,,,278,278,,true,,,
+wa046,Vimeira,Western Australia,22 December 1865,1865,Portland,England,,,,278,278,,true,,,
+wa047,Belgravia,Western Australia,4 July 1866,1866,Portland,England,,,,276,276,,true,,,
+wa048,Corona,Western Australia,22 December 1866,1866,Portland,England,,,,305,305,,true,,,
+wa049,Norwood,Western Australia,13 July 1867,1867,Portland,England,,,,253,253,,true,,,
+wa050,Hougoumont,Western Australia,9 January 1868,1868,London,England,1867-10-12,90,280,279,279,1,true,,,Hougoumont (ship)
+nswx833,Prince of Wales,New South Wales,26 January 1788,1788,Portsmouth,England,13 May 1787,252,,49,49,,true,,Part of First Fleet (not in the New South Wales list; added from the First Fleet article),

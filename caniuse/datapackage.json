@@ -1,0 +1,173 @@
+{
+  "name": "caniuse",
+  "title": "Can I use: which web features work in which browsers",
+  "description": "554 features of the web, such as image formats and layout tools, with the share of people whose browser supports each one. Two out of three work for at least 95% of people.",
+  "image": "screenshot.png",
+  "homepage": "https://caniuse.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alexis Deveria, Can I use",
+      "path": "https://caniuse.com/"
+    },
+    {
+      "title": "Can I use data on GitHub",
+      "path": "https://github.com/Fyrd/caniuse"
+    }
+  ],
+  "keywords": [
+    "caniuse data",
+    "browser support dataset",
+    "web features support table",
+    "browser compatibility data",
+    "CSS HTML JavaScript support",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/Fyrd/caniuse/main/data.json",
+      "path": "data/features.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "features-by-support",
+      "title": "Features by support",
+      "path": "data/features-by-support.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Features by the share of people whose browser supports them in full.",
+      "schema": {
+        "fields": [
+          {
+            "name": "works_for",
+            "type": "string",
+            "description": "Share of people whose browser has full support"
+          },
+          {
+            "name": "features",
+            "type": "integer",
+            "description": "Features"
+          }
+        ],
+        "primaryKey": "works_for"
+      }
+    },
+    {
+      "name": "features",
+      "title": "Every feature",
+      "path": "data/features.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 554 features, best supported first, as of 17 December 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "feature_id",
+            "type": "string",
+            "description": "Name of the feature in the address of its page, as in caniuse.com/webp"
+          },
+          {
+            "name": "feature",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Kind of feature: CSS, HTML5, JS and so on; some have several"
+          },
+          {
+            "name": "stage",
+            "type": "string",
+            "description": "How far the standard behind it has got"
+          },
+          {
+            "name": "percent_full",
+            "type": "number",
+            "description": "Percent of people whose browser supports it in full"
+          },
+          {
+            "name": "percent_partial",
+            "type": "number",
+            "description": "Percent of people whose browser supports it in part"
+          },
+          {
+            "name": "what_it_is",
+            "type": "string",
+            "description": "What it does; some have links or code marks in them"
+          },
+          {
+            "name": "specification",
+            "type": "string",
+            "description": "Link to the standard"
+          }
+        ],
+        "primaryKey": "feature_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-support",
+      "title": "Two out of three web features work for at least 95% of people",
+      "description": "The 554 features on Can I use by the share of people whose browser supports them in full, in December 2026. Those under 20% are a mix of new ideas, features browsers have dropped and ones that work only in part: about 20 of the 72 work in part for most people.",
+      "resourceName": "features-by-support",
+      "specType": "plot",
+      "spec": {
+        "height": 280,
+        "marginLeft": 140,
+        "x": {
+          "label": "Features",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            410
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "95% or more of users",
+            "80 to 95%",
+            "50 to 80%",
+            "20 to 50%",
+            "Under 20%"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "features",
+            "y": "works_for",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "features",
+            "y": "works_for",
+            "text": "features",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+cup,year,matches,goals,goals_per_match,host,winner,teams
+Men,1930,18,70,3.89,Uruguay,Uruguay,13
+Men,1934,17,70,4.12,Italy,Italy,16
+Men,1938,18,84,4.67,France,Italy,15
+Men,1950,22,88,4.0,Brazil,Uruguay,13
+Men,1954,26,140,5.38,Switzerland,West Germany,16
+Men,1958,35,126,3.6,Sweden,Brazil,16
+Men,1962,32,89,2.78,Chile,Brazil,16
+Men,1966,32,89,2.78,England,England,16
+Men,1970,32,95,2.97,Mexico,Brazil,16
+Men,1974,38,97,2.55,West Germany,West Germany,16
+Men,1978,38,102,2.68,Argentina,Argentina,16
+Men,1982,52,146,2.81,Spain,Italy,24
+Men,1986,52,132,2.54,Mexico,Argentina,24
+Men,1990,52,115,2.21,Italy,West Germany,24
+Men,1994,52,141,2.71,United States,Brazil,24
+Men,1998,64,171,2.67,France,France,32
+Men,2002,64,161,2.52,"Korea, Japan",Brazil,32
+Men,2006,64,147,2.3,Germany,Italy,32
+Men,2010,64,145,2.27,South Africa,Spain,32
+Men,2014,64,171,2.67,Brazil,Germany,32
+Men,2018,64,169,2.64,Russia,France,32
+Men,2022,64,172,2.69,Qatar,Argentina,32
+Women,1991,26,99,3.81,China,United States,12
+Women,1995,26,99,3.81,Sweden,Norway,12
+Women,1999,32,123,3.84,United States,United States,16
+Women,2003,32,107,3.34,United States,Germany,16
+Women,2007,32,111,3.47,China,Germany,16
+Women,2011,32,86,2.69,Germany,Japan,16
+Women,2015,52,146,2.81,Canada,United States,24
+Women,2019,52,146,2.81,France,United States,24
