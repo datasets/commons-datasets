@@ -1,7 +1,7 @@
 {
   "name": "openaddresses",
   "title": "OpenAddresses: open address points from around the world",
-  "description": "A free collection of street addresses with coordinates, gathered from thousands of official sources and rebuilt every week, with building outlines, parcels and street centrelines alongside. On 18 December 2026 it held about 840 million address points from about 3,300 sources in 73 countries.",
+  "description": "A free collection of street addresses with coordinates, gathered from thousands of official sources and rebuilt every week, with building outlines, parcels and street centrelines alongside. On 23 December 2026 it held about 850 million address points, many of them repeats, in 73 countries and territories.",
   "image": "screenshot.png",
   "homepage": "https://openaddresses.io/",
   "licenses": [
@@ -39,8 +39,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-18",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://batch.openaddresses.io/api/data",
+      "path": "data/layers.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -49,7 +53,7 @@
       "title": "Download page: collections and individual sources",
       "path": "https://batch.openaddresses.io/data",
       "format": "html",
-      "description": "Weekly collections built 14 December 2026: Global (78,440,801,423 bytes zipped), US Northeast, US South, US West, US Midwest and Canada, each also as a deduplicated processed file, plus per-source downloads. Downloads need a free account. Not itself a data file."
+      "description": "Weekly collections built 21 December 2026: Global (79,184,582,848 bytes zipped), US Northeast, US South, US West, US Midwest and Canada, each also as a deduplicated processed file, plus per-source downloads. Downloads need a free account. Not itself a data file."
     },
     {
       "name": "source-index",
@@ -57,7 +61,7 @@
       "path": "https://batch.openaddresses.io/api/data",
       "format": "json",
       "mediatype": "application/json",
-      "description": "One record per source layer with source path, layer (addresses, buildings, parcels, centerlines), feature count, size and last update. On 18 December 2026: 5,354 layers from 3,235 sources in 73 countries; 3,155 address layers with 841,337,986 address points. No account needed. About 1.5 MB."
+      "description": "One record per source layer with source path, layer (addresses, buildings, parcels, centerlines), feature count, size and last update. On 23 December 2026: 5,396 layers from 3,257 sources; 3,195 address layers in 73 countries and territories with 846,342,543 address points. No account needed. About 1.5 MB."
     },
     {
       "name": "source-definitions",
@@ -65,6 +69,143 @@
       "path": "https://github.com/openaddresses/openaddresses/tree/master/sources",
       "format": "html",
       "description": "One JSON file per source giving where the data comes from, how its fields map to the OpenAddresses schema, and a summary of its licence and attribution. Not itself a data file."
+    },
+    {
+      "name": "address-points-by-country",
+      "title": "Address points by country",
+      "path": "data/address-points-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Address points held for each country or territory on 23 December 2026. Many addresses are counted more than once where sources overlap.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code"
+          },
+          {
+            "name": "address_points",
+            "type": "integer",
+            "description": "Address points"
+          },
+          {
+            "name": "millions",
+            "type": "number",
+            "description": "Address points in millions"
+          },
+          {
+            "name": "layers",
+            "type": "integer",
+            "description": "Address layers, one or more for each source"
+          }
+        ],
+        "primaryKey": "country_code"
+      }
+    },
+    {
+      "name": "layers",
+      "title": "Every layer",
+      "path": "data/layers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 5,396 layers in the index, from 3,257 sources: addresses, buildings, land parcels and street centrelines.",
+      "schema": {
+        "fields": [
+          {
+            "name": "layer_id",
+            "type": "integer",
+            "description": "OpenAddresses number for the layer"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Source file, as country/region/place"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the layer within the source, often the level of government"
+          },
+          {
+            "name": "layer",
+            "type": "string",
+            "description": "addresses, buildings, parcels or centerlines"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code"
+          },
+          {
+            "name": "features",
+            "type": "integer",
+            "description": "Points, outlines or lines in the layer"
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "Day it was last rebuilt"
+          }
+        ],
+        "primaryKey": "layer_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-country",
+      "title": "The US has a third of the 846 million address points in OpenAddresses, counting repeats",
+      "description": "Address points held for the top 15 countries, in millions, on 23 December 2026. Read it as records held, not addresses: where a national and a local source overlap, both count, and France is in there twice. Mainland UK and India have no address data here at all.",
+      "resourceName": "address-points-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 110,
+        "x": {
+          "label": "Address points (millions)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            320
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "millions",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "millions"
+          },
+          {
+            "type": "text",
+            "x": "millions",
+            "y": "country",
+            "text": "millions",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "address_points",
+          "gte": 9900000
+        }
+      }
     }
   ]
 }

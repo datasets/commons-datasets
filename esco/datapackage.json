@@ -40,8 +40,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-09",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://ec.europa.eu/esco/api/search?type=occupation&language=en&selectedVersion=v1.2.1",
+      "path": "data/occupations.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -58,6 +62,249 @@
       "path": "https://ec.europa.eu/esco/api/search?type=occupation&language=en&selectedVersion=v1.2.1",
       "format": "json",
       "description": "Free JSON API with no key: search and fetch occupations and skills with preferred and alternative labels in every ESCO language."
+    },
+    {
+      "name": "occupations-by-group",
+      "title": "Occupations by group",
+      "path": "data/occupations-by-group.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Occupations in each of the ten major groups of the international standard, ISCO-08. Group names are shortened.",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Major group"
+          },
+          {
+            "name": "occupations",
+            "type": "integer",
+            "description": "Occupations"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share, in percent"
+          }
+        ],
+        "primaryKey": "group"
+      }
+    },
+    {
+      "name": "occupations",
+      "title": "Every occupation in 28 languages",
+      "path": "data/occupations.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 3,039 occupations in version 1.2.1, with code and preferred title in each language.",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "ESCO code; the part before the first dot is the ISCO-08 code. Read it as text: as numbers, 0110.1 and 0110.10 become the same"
+          },
+          {
+            "name": "isco_code",
+            "type": "string",
+            "description": "Four-digit ISCO-08 code"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Major group"
+          },
+          {
+            "name": "uri",
+            "type": "string",
+            "description": "Permanent address of the occupation in ESCO"
+          },
+          {
+            "name": "en",
+            "type": "string",
+            "description": "Title in English"
+          },
+          {
+            "name": "ar",
+            "type": "string",
+            "description": "Title in Arabic"
+          },
+          {
+            "name": "bg",
+            "type": "string",
+            "description": "Title in Bulgarian"
+          },
+          {
+            "name": "cs",
+            "type": "string",
+            "description": "Title in Czech"
+          },
+          {
+            "name": "da",
+            "type": "string",
+            "description": "Title in Danish"
+          },
+          {
+            "name": "de",
+            "type": "string",
+            "description": "Title in German"
+          },
+          {
+            "name": "el",
+            "type": "string",
+            "description": "Title in Greek"
+          },
+          {
+            "name": "es",
+            "type": "string",
+            "description": "Title in Spanish"
+          },
+          {
+            "name": "et",
+            "type": "string",
+            "description": "Title in Estonian"
+          },
+          {
+            "name": "fi",
+            "type": "string",
+            "description": "Title in Finnish"
+          },
+          {
+            "name": "fr",
+            "type": "string",
+            "description": "Title in French"
+          },
+          {
+            "name": "ga",
+            "type": "string",
+            "description": "Title in Irish"
+          },
+          {
+            "name": "hr",
+            "type": "string",
+            "description": "Title in Croatian"
+          },
+          {
+            "name": "hu",
+            "type": "string",
+            "description": "Title in Hungarian"
+          },
+          {
+            "name": "is",
+            "type": "string",
+            "description": "Title in Icelandic"
+          },
+          {
+            "name": "it",
+            "type": "string",
+            "description": "Title in Italian"
+          },
+          {
+            "name": "lt",
+            "type": "string",
+            "description": "Title in Lithuanian"
+          },
+          {
+            "name": "lv",
+            "type": "string",
+            "description": "Title in Latvian"
+          },
+          {
+            "name": "mt",
+            "type": "string",
+            "description": "Title in Maltese"
+          },
+          {
+            "name": "nl",
+            "type": "string",
+            "description": "Title in Dutch"
+          },
+          {
+            "name": "no",
+            "type": "string",
+            "description": "Title in Norwegian"
+          },
+          {
+            "name": "pl",
+            "type": "string",
+            "description": "Title in Polish"
+          },
+          {
+            "name": "pt",
+            "type": "string",
+            "description": "Title in Portuguese"
+          },
+          {
+            "name": "ro",
+            "type": "string",
+            "description": "Title in Romanian"
+          },
+          {
+            "name": "sk",
+            "type": "string",
+            "description": "Title in Slovak"
+          },
+          {
+            "name": "sl",
+            "type": "string",
+            "description": "Title in Slovenian"
+          },
+          {
+            "name": "sv",
+            "type": "string",
+            "description": "Title in Swedish"
+          },
+          {
+            "name": "uk",
+            "type": "string",
+            "description": "Title in Ukrainian"
+          }
+        ],
+        "primaryKey": "code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-group",
+      "title": "Half of the 3,000 occupations in ESCO are professional or technical jobs",
+      "description": "Occupations in each major group of the international standard. This counts kinds of job, not workers: about 200 titles are kinds of engineer, while farming, forestry and fishing together have 44.",
+      "resourceName": "occupations-by-group",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 230,
+        "x": {
+          "label": "Occupations",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            960
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "occupations",
+            "y": "group",
+            "fill": "#111827",
+            "sort": "occupations"
+          },
+          {
+            "type": "text",
+            "x": "occupations",
+            "y": "group",
+            "text": "occupations",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
     }
   ]
 }

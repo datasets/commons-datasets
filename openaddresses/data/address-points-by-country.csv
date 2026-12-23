@@ -1,0 +1,74 @@
+country,country_code,address_points,millions,layers
+US,US,289855055,289.9,2362
+Brazil,BR,96581547,96.6,39
+France,FR,52164089,52.2,107
+Japan,JP,41573285,41.6,48
+Canada,CA,39959390,40.0,217
+Italy,IT,37522455,37.5,43
+Mexico,MX,36162883,36.2,33
+Australia,AU,30403146,30.4,22
+Spain,ES,30374782,30.4,6
+Germany,DE,19850957,19.9,23
+South Africa,ZA,17242058,17.2,7
+Belgium,BE,16486635,16.5,7
+Taiwan,TW,14722383,14.7,41
+Colombia,CO,9983398,10.0,4
+Netherlands,NL,9935156,9.9,1
+Poland,PL,8623437,8.6,16
+Finland,FI,7712584,7.7,2
+Saudi Arabia,SA,7636057,7.6,3
+Norway,NO,7211109,7.2,17
+South Korea,KR,6812271,6.8,41
+Portugal,PT,6198972,6.2,4
+Austria,AT,5481489,5.5,6
+Switzerland,CH,4741896,4.7,14
+Chile,CL,4219988,4.2,1
+Denmark,DK,3933406,3.9,1
+Bulgaria,BG,3173522,3.2,2
+Czechia,CZ,2998722,3.0,1
+Egypt,EG,2969909,3.0,1
+New Zealand,NZ,2864942,2.9,7
+Belarus,BY,2823117,2.8,5
+Serbia,RS,2724376,2.7,1
+Uruguay,UY,2496287,2.5,21
+Estonia,EE,2455286,2.5,1
+Greece,GR,2303866,2.3,2
+Russia,RU,2302700,2.3,14
+Thailand,TH,2091349,2.1,1
+Slovakia,SK,1739536,1.7,1
+Croatia,HR,1684338,1.7,1
+Kazakhstan,KZ,1248951,1.2,3
+Lithuania,LT,1216796,1.2,2
+Sweden,SE,628514,0.6,18
+Latvia,LV,600182,0.6,2
+Slovenia,SI,580782,0.6,1
+Kuwait,KW,515770,0.5,2
+Argentina,AR,448285,0.4,2
+Kosovo,XK,446296,0.4,1
+Hong Kong,HK,364244,0.4,2
+United Arab Emirates,AE,313216,0.3,3
+Qatar,QA,284275,0.3,2
+Ukraine,UA,228524,0.2,3
+Bahamas,BS,199817,0.2,3
+Jamaica,JM,188867,0.2,2
+Luxembourg,LU,179849,0.2,1
+Singapore,SG,142231,0.1,1
+Iceland,IS,140126,0.1,1
+Trinidad & Tobago,TT,96099,0.1,5
+Israel,IL,81595,0.1,2
+Cyprus,CY,80934,0.1,1
+Curaçao,CW,79034,0.1,1
+New Caledonia,NC,52085,0.1,1
+Guernsey,GG,35435,0.0,1
+Peru,PE,28318,0.0,1
+Faroe Islands,FO,26593,0.0,1
+Romania,RO,25056,0.0,1
+Cayman Islands,KY,20774,0.0,1
+Greenland,GL,20342,0.0,1
+Bermuda,BM,19114,0.0,1
+Liechtenstein,LI,12966,0.0,1
+French Polynesia,PF,7648,0.0,1
+U.S. Virgin Islands,VI,5509,0.0,1
+China,CN,3428,0.0,1
+British Virgin Islands,VG,2700,0.0,1
+Monaco,MC,1810,0.0,1

@@ -43,8 +43,12 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-12-09",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://bulk-data.iatistandard.org/reporting-orgs",
+      "path": "data/publishers.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -93,6 +97,138 @@
       "path": "https://datastore.iatistandard.org/",
       "format": "html",
       "description": "Search activities in the browser and export results as IATI XML, JSON or CSV; an API with a free key is also available. Not itself a data file."
+    },
+    {
+      "name": "publishers-by-country",
+      "title": "Publishers by country",
+      "path": "data/publishers-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Organisations registered to publish to IATI, by the country of their head office.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory of the head office"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code; blank where not given"
+          },
+          {
+            "name": "publishers",
+            "type": "integer",
+            "description": "Organisations"
+          }
+        ],
+        "primaryKey": "country"
+      }
+    },
+    {
+      "name": "publishers",
+      "title": "Every publisher",
+      "path": "data/publishers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 2,176 organisations on the list on 23 December 2026, with the number and size of their files.",
+      "schema": {
+        "fields": [
+          {
+            "name": "iati_identifier",
+            "type": "string",
+            "description": "IATI identifier of the organisation"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of organisation"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory of the head office"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code; blank where not given"
+          },
+          {
+            "name": "first_published",
+            "type": "date",
+            "description": "First publication date recorded by IATI; some started earlier"
+          },
+          {
+            "name": "files",
+            "type": "integer",
+            "description": "Files registered"
+          },
+          {
+            "name": "megabytes",
+            "type": "number",
+            "description": "Size of the copies of its files held by IATI, in megabytes. Files IATI could not fetch are not counted; blank where it has none"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-country",
+      "title": "Nearly 500 of the 2,200 organisations that publish aid data to IATI are in the UK",
+      "description": "Organisations on IATI's list by country of head office, for the 17 countries with the most, on 23 December 2026. The UK and Dutch governments require many of the organisations they fund to publish, which helps explain why both have more than the United States. Another 49, such as UNICEF and the World Bank, give no country.",
+      "resourceName": "publishers-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 110,
+        "x": {
+          "label": "Organisations",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            540
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "publishers",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "publishers"
+          },
+          {
+            "type": "text",
+            "x": "publishers",
+            "y": "country",
+            "text": "publishers",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": [
+          {
+            "field": "publishers",
+            "gte": 26
+          },
+          {
+            "field": "country_code",
+            "notNull": true
+          }
+        ]
+      }
     }
   ]
 }

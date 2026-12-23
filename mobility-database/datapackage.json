@@ -1,0 +1,207 @@
+{
+  "name": "mobility-database",
+  "title": "Mobility Database: 8,200 feeds of bus, train and bike data",
+  "description": "A catalogue of public transport timetables, live updates and shared bikes around the world, with a link to each feed. About 6,200 are active. The US has 920 active timetable feeds, Japan 600 and France 510.",
+  "image": "screenshot.png",
+  "homepage": "https://mobilitydatabase.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MobilityData, Mobility Database",
+      "path": "https://mobilitydatabase.org/"
+    }
+  ],
+  "keywords": [
+    "Mobility Database",
+    "GTFS feeds list",
+    "public transport data",
+    "transit feeds catalogue",
+    "GBFS bike share feeds",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://files.mobilitydatabase.org/feeds_v2.csv",
+      "path": "data/feeds.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "timetable-feeds-by-country",
+      "title": "Timetable feeds by country",
+      "path": "data/timetable-feeds-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Timetable feeds marked as active in each country, on 22 December 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code"
+          },
+          {
+            "name": "feeds",
+            "type": "integer",
+            "description": "Feeds"
+          }
+        ],
+        "primaryKey": "country_code"
+      }
+    },
+    {
+      "name": "feeds",
+      "title": "Every feed",
+      "path": "data/feeds.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 8,206 feeds in the catalogue, with those that have stopped.",
+      "schema": {
+        "fields": [
+          {
+            "name": "feed_id",
+            "type": "string",
+            "description": "Mobility Database number"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Timetables (GTFS), live updates (GTFS Realtime) or shared bikes and scooters (GBFS)"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "active, inactive, deprecated, future or development"
+          },
+          {
+            "name": "provider",
+            "type": "string",
+            "description": "Who runs the service"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the feed, where given"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code"
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "State or region, where given"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City, where given"
+          },
+          {
+            "name": "is_official",
+            "type": "string",
+            "description": "True if the operator or its agent publishes it; blank where not known"
+          },
+          {
+            "name": "needs_key",
+            "type": "boolean",
+            "description": "Whether the catalogue says you need a key from the operator"
+          },
+          {
+            "name": "link_removed",
+            "type": "boolean",
+            "description": "Whether we took out the download link because it carries an access key"
+          },
+          {
+            "name": "download_url",
+            "type": "string",
+            "description": "Link to the feed"
+          },
+          {
+            "name": "copy_url",
+            "type": "string",
+            "description": "Link to the latest copy kept by the Mobility Database, where there is one"
+          },
+          {
+            "name": "licence_url",
+            "type": "string",
+            "description": "Link to the licence of the feed, where given"
+          }
+        ],
+        "primaryKey": "feed_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-country",
+      "title": "Japan has 600 public transport timetable feeds, more than any country in Europe",
+      "description": "Active timetable feeds in the catalogue, for the 16 countries with the most. More feeds does not mean more transport: some countries have one feed for each bus company, while Denmark puts the whole country in one.",
+      "resourceName": "timetable-feeds-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 110,
+        "x": {
+          "label": "Active timetable feeds",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            1010
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "feeds",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "feeds"
+          },
+          {
+            "type": "text",
+            "x": "feeds",
+            "y": "country",
+            "text": "feeds",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "feeds",
+          "gte": 22
+        }
+      }
+    }
+  ]
+}

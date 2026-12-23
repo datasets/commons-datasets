@@ -1,0 +1,234 @@
+city,state,breweries
+Denver,Colorado,82
+San Diego,California,80
+Portland,Oregon,77
+Seattle,Washington,59
+Chicago,Illinois,58
+Austin,Texas,43
+San Francisco,California,38
+Minneapolis,Minnesota,37
+Albuquerque,New Mexico,32
+Indianapolis,Indiana,32
+Cincinnati,Ohio,31
+Columbus,Ohio,31
+Houston,Texas,31
+Asheville,North Carolina,27
+Cleveland,Ohio,27
+Charlotte,North Carolina,26
+Colorado Springs,Colorado,26
+Grand Rapids,Michigan,26
+Milwaukee,Wisconsin,26
+Boulder,Colorado,24
+Saint Louis,Missouri,24
+Richmond,Virginia,23
+Fort Collins,Colorado,22
+Los Angeles,California,22
+Pittsburgh,Pennsylvania,22
+Raleigh,North Carolina,22
+Bend,Oregon,21
+Brooklyn,New York,21
+Saint Paul,Minnesota,21
+Salt Lake City,Utah,21
+Atlanta,Georgia,20
+Boston,Massachusetts,20
+Nashville,Tennessee,20
+Philadelphia,Pennsylvania,20
+Spokane,Washington,20
+Baltimore,Maryland,19
+Kansas City,Missouri,19
+Louisville,Kentucky,19
+Portland,Maine,19
+Tucson,Arizona,19
+Reno,Nevada,18
+Sacramento,California,18
+Boise,Idaho,17
+Tampa,Florida,17
+Buffalo,New York,16
+Dallas,Texas,16
+Knoxville,Tennessee,16
+San Antonio,Texas,16
+Anaheim,California,15
+Anchorage,Alaska,15
+Oakland,California,15
+San Jose,California,15
+Vista,California,15
+Washington,District of Columbia,15
+Eugene,Oregon,14
+Madison,Wisconsin,14
+Rochester,New York,14
+Santa Rosa,California,14
+Tacoma,Washington,14
+Vancouver,Washington,14
+Wilmington,North Carolina,14
+Bellingham,Washington,13
+Charleston,South Carolina,13
+Frederick,Maryland,13
+Kalamazoo,Michigan,13
+Orlando,Florida,13
+Tulsa,Oklahoma,13
+Lexington,Kentucky,12
+New York,New York,12
+Oklahoma City,Oklahoma,12
+Omaha,Nebraska,12
+Phoenix,Arizona,12
+Saint Petersburg,Florida,12
+Sioux Falls,South Dakota,12
+Torrance,California,12
+Traverse City,Michigan,12
+Chattanooga,Tennessee,11
+Detroit,Michigan,11
+Durham,North Carolina,11
+Holland,Michigan,11
+Lincoln,Nebraska,11
+New Orleans,Louisiana,11
+Wichita,Kansas,11
+Ann Arbor,Michigan,10
+Bozeman,Montana,10
+Carlsbad,California,10
+Fort Worth,Texas,10
+Las Vegas,Nevada,10
+Leesburg,Virginia,10
+Little Rock,Arkansas,10
+Littleton,Colorado,10
+Long Beach,California,10
+Longmont,Colorado,10
+Memphis,Tennessee,10
+Miami,Florida,10
+Plymouth,Massachusetts,10
+Virginia Beach,Virginia,10
+Woodinville,Washington,10
+Akron,Ohio,9
+Aurora,Colorado,9
+Dayton,Ohio,9
+Flagstaff,Arizona,9
+Fredericksburg,Virginia,9
+Greeley,Colorado,9
+Jacksonville,Florida,9
+Loveland,Colorado,9
+North Charleston,South Carolina,9
+Oceanside,California,9
+Salem,Oregon,9
+Santa Fe,New Mexico,9
+Scottsdale,Arizona,9
+Syracuse,New York,9
+Tempe,Arizona,9
+Birmingham,Alabama,8
+Burlington,Vermont,8
+Casper,Wyoming,8
+Duluth,Minnesota,8
+Fort Wayne,Indiana,8
+Golden,Colorado,8
+Green Bay,Wisconsin,8
+Greensboro,North Carolina,8
+Honolulu,Hawaii,8
+Manchester,New Hampshire,8
+Medford,Oregon,8
+Napa,California,8
+San Luis Obispo,California,8
+Springfield,Missouri,8
+Berkeley,California,7
+Billings,Montana,7
+Bloomington,Indiana,7
+Bremerton,Washington,7
+Cedar Rapids,Iowa,7
+Corvallis,Oregon,7
+Des Moines,Iowa,7
+Fayetteville,Arkansas,7
+Fresno,California,7
+Huntsville,Alabama,7
+Lafayette,Colorado,7
+Long Island City,New York,7
+Manassas,Virginia,7
+Missoula,Montana,7
+Rapid City,South Dakota,7
+Riverside,California,7
+Saint Charles,Illinois,7
+Santa Barbara,California,7
+South Lake Tahoe,California,7
+Ventura,California,7
+Worcester,Massachusetts,7
+Yakima,Washington,7
+Arvada,Colorado,6
+Auburn,California,6
+Castle Rock,Colorado,6
+Centennial,Colorado,6
+Charlottesville,Virginia,6
+Dunedin,Florida,6
+Durango,Colorado,6
+Fargo,North Dakota,6
+Fort Myers,Florida,6
+Geneva,New York,6
+Harrisburg,Pennsylvania,6
+Henderson,Nevada,6
+La Crosse,Wisconsin,6
+Lees Summit,Missouri,6
+Nashua,New Hampshire,6
+New Paltz,New York,6
+Norfolk,Virginia,6
+Pensacola,Florida,6
+Purcellville,Virginia,6
+Redmond,Oregon,6
+Roseburg,Oregon,6
+San Marcos,California,6
+Santa Cruz,California,6
+Somerville,Massachusetts,6
+Tallahassee,Florida,6
+Williamsburg,Virginia,6
+Winston Salem,North Carolina,6
+Astoria,Oregon,5
+Athens,Georgia,5
+Bangor,Maine,5
+Beaverton,Oregon,5
+Beverly,Massachusetts,5
+Bradenton,Florida,5
+Burbank,California,5
+Canandaigua,New York,5
+Chandler,Arizona,5
+Cheyenne,Wyoming,5
+Chula Vista,California,5
+Clearwater,Florida,5
+Concord,North Carolina,5
+Corpus Christi,Texas,5
+Easthampton,Massachusetts,5
+Erie,Pennsylvania,5
+Everett,Washington,5
+Farmingdale,New York,5
+Fort Lauderdale,Florida,5
+Gainesville,Florida,5
+Garden City,Idaho,5
+Grand Haven,Michigan,5
+Helena,Montana,5
+Hillsboro,Oregon,5
+Jackson,Michigan,5
+Lakewood,Colorado,5
+Lancaster,Pennsylvania,5
+Laramie,Wyoming,5
+Lawrence,Kansas,5
+Livermore,California,5
+Marquette,Michigan,5
+McMinnville,Oregon,5
+Mesa,Arizona,5
+Naples,Florida,5
+Oregon City,Oregon,5
+Pasadena,California,5
+Phoenixville,Pennsylvania,5
+Poulsbo,Washington,5
+Providence,Rhode Island,5
+Rancho Cucamonga,California,5
+Rehoboth Beach,Delaware,5
+Richland,Washington,5
+Riverhead,New York,5
+Rogers,Arkansas,5
+Royal Oak,Michigan,5
+Sarasota,Florida,5
+Savannah,Georgia,5
+Snohomish,Washington,5
+Spokane Valley,Washington,5
+Temecula,California,5
+Toledo,Ohio,5
+Walla Walla,Washington,5
+Waterbury,Vermont,5
+Westfield,Massachusetts,5
+Westminster,Colorado,5
+Williamsport,Pennsylvania,5
+York,Pennsylvania,5

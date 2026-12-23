@@ -1,0 +1,213 @@
+{
+  "name": "open-brewery-db",
+  "title": "Open Brewery DB: 12,800 breweries with place, kind and website",
+  "description": "A free list of breweries kept up by volunteers, most of them in the United States. Denver, San Diego and Portland, Oregon each have about 80 working ones.",
+  "image": "screenshot.png",
+  "homepage": "https://www.openbrewerydb.org/",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License",
+      "path": "https://github.com/openbrewerydb/openbrewerydb/blob/master/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open Brewery DB",
+      "path": "https://github.com/openbrewerydb/openbrewerydb"
+    }
+  ],
+  "keywords": [
+    "Open Brewery DB",
+    "list of breweries",
+    "breweries by city",
+    "craft beer dataset",
+    "brewery locations",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/openbrewerydb/openbrewerydb/master/breweries.csv",
+      "path": "data/breweries.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "us-breweries-by-city",
+      "title": "US breweries by city",
+      "path": "data/us-breweries-by-city.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Breweries in US cities that have at least five on the list. Leaves out those marked closed or planned, and includes firms that brew on others' equipment.",
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State"
+          },
+          {
+            "name": "breweries",
+            "type": "integer",
+            "description": "Breweries"
+          }
+        ],
+        "primaryKey": [
+          "city",
+          "state"
+        ]
+      }
+    },
+    {
+      "name": "breweries-by-country",
+      "title": "Breweries by country",
+      "path": "data/breweries-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Breweries on the list in each country that are not marked closed or planned. England and Scotland are listed separately, as in the source; Wales and Northern Ireland have no entries.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country"
+          },
+          {
+            "name": "breweries",
+            "type": "integer",
+            "description": "Breweries"
+          }
+        ],
+        "primaryKey": "country"
+      }
+    },
+    {
+      "name": "breweries",
+      "title": "Every brewery",
+      "path": "data/breweries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 12,828 breweries, with those marked closed or planned.",
+      "schema": {
+        "fields": [
+          {
+            "name": "brewery_id",
+            "type": "string",
+            "description": "Open Brewery DB ID"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind in the source's own words, such as micro, brewpub, regional, large, closed or planning"
+          },
+          {
+            "name": "address",
+            "type": "string",
+            "description": "Street address"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City or town"
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State, province or region"
+          },
+          {
+            "name": "postal_code",
+            "type": "string",
+            "description": "Postcode"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude, where given"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude, where given"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Website, where given"
+          }
+        ],
+        "primaryKey": "brewery_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "us-cities",
+      "title": "Denver, San Diego and Portland each have about 80 breweries, more than any other US city listed",
+      "description": "Working breweries in the 15 US cities with the most on the list. Working means not marked closed or planned. Volunteers keep the list, so small gaps mean little. Suburbs count as their own cities, and New York is split into boroughs and neighbourhoods, about 50 breweries in all.",
+      "resourceName": "us-breweries-by-city",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 130,
+        "x": {
+          "label": "Breweries",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            90
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "breweries",
+            "y": "city",
+            "fill": "#111827",
+            "sort": "breweries"
+          },
+          {
+            "type": "text",
+            "x": "breweries",
+            "y": "city",
+            "text": "breweries",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "breweries",
+          "gte": 27
+        }
+      }
+    }
+  ]
+}
