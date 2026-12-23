@@ -1,0 +1,267 @@
+{
+  "name": "hyg-star-database",
+  "title": "HYG: 120,000 stars with distance, brightness and colour",
+  "description": "A star catalogue that joins three professional ones into a single table, made for star maps and amateur astronomy. Of the stars you can see with the naked eye, 99% give off more light than the Sun.",
+  "image": "screenshot.png",
+  "homepage": "https://codeberg.org/astronexus/hyg",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "David Nash, HYG Database v4.4, from the Hipparcos, Yale Bright Star and Gliese catalogues",
+      "path": "https://codeberg.org/astronexus/hyg"
+    }
+  ],
+  "keywords": [
+    "HYG star database",
+    "star catalogue CSV",
+    "visible stars list",
+    "Hipparcos stars",
+    "Hertzsprung-Russell diagram data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://codeberg.org/astronexus/hyg/media/branch/main/data/hyg/CURRENT/hyg_v44.csv.gz",
+      "path": "data/naked-eye-stars.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "colour-and-brightness",
+      "title": "Colour and brightness of 4,900 visible stars",
+      "path": "data/colour-and-brightness.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The stars on the chart: magnitude 6 or brighter, with a known distance and colour.",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Common name, where there is one"
+          },
+          {
+            "name": "colour_index",
+            "type": "number",
+            "description": "Colour: below 0 is blue, about 0.65 is like the Sun, above 1.4 is red"
+          },
+          {
+            "name": "absolute_magnitude",
+            "type": "number",
+            "description": "Brightness as seen from a standard distance of 33 light years; lower is brighter"
+          }
+        ]
+      }
+    },
+    {
+      "name": "naked-eye-stars",
+      "title": "The stars you can see without a telescope",
+      "path": "data/naked-eye-stars.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "8,921 stars of magnitude 6.5 or brighter, the Sun included, brightest first. 6.5 is the limit under a very dark sky.",
+      "schema": {
+        "fields": [
+          {
+            "name": "hyg_id",
+            "type": "integer",
+            "description": "HYG number; 0 is the Sun"
+          },
+          {
+            "name": "hipparcos_id",
+            "type": "integer",
+            "description": "Hipparcos number"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Common name, where there is one"
+          },
+          {
+            "name": "designation",
+            "type": "string",
+            "description": "Greek letter or Flamsteed number, with the constellation"
+          },
+          {
+            "name": "constellation",
+            "type": "string",
+            "description": "Constellation, as a three-letter code"
+          },
+          {
+            "name": "right_ascension_hours",
+            "type": "number",
+            "description": "Position on the sky: right ascension in hours, year 2000"
+          },
+          {
+            "name": "declination_degrees",
+            "type": "number",
+            "description": "Position on the sky: declination in degrees, year 2000"
+          },
+          {
+            "name": "distance_light_years",
+            "type": "number",
+            "description": "Distance in light years; blank where unknown"
+          },
+          {
+            "name": "magnitude",
+            "type": "number",
+            "description": "Brightness as seen from Earth; lower is brighter"
+          },
+          {
+            "name": "absolute_magnitude",
+            "type": "number",
+            "description": "Brightness as seen from a standard distance of 33 light years; lower is brighter"
+          },
+          {
+            "name": "times_sun_brightness",
+            "type": "number",
+            "description": "Light given off, compared with the Sun"
+          },
+          {
+            "name": "colour_index",
+            "type": "number",
+            "description": "Colour: below 0 is blue, about 0.65 is like the Sun, above 1.4 is red"
+          },
+          {
+            "name": "spectral_type",
+            "type": "string",
+            "description": "Spectral type"
+          }
+        ],
+        "primaryKey": "hyg_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "colour-brightness",
+      "title": "Of the stars you can see with the naked eye, 99% are brighter than the Sun",
+      "description": "Each dot is one of about 4,900 stars that good eyes can see on a dark night (magnitude 6 or brighter), by colour and by how much light it gives off (blue on the left, red on the right, brightest at the top). The Sun looks bright only because it is close. Most stars in the galaxy are dim red dwarfs, and none of those can be seen with the naked eye.",
+      "resourceName": "colour-and-brightness",
+      "specType": "plot",
+      "spec": {
+        "height": 520,
+        "marginLeft": 60,
+        "x": {
+          "label": "Colour, from blue to red (colour index)",
+          "tickFormat": ".1f",
+          "domain": [
+            -0.4,
+            3.4
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "↑ Brightness (absolute magnitude: lower numbers are brighter)",
+          "tickFormat": "d",
+          "domain": [
+            9,
+            -9
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "colour_index",
+            "y": "absolute_magnitude",
+            "fill": "#111827",
+            "fillOpacity": 0.25,
+            "stroke": "none",
+            "r": 1.6
+          },
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "absolute_magnitude": 4.85
+              }
+            ],
+            "y": "absolute_magnitude",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "colour_index": 3.35,
+                "absolute_magnitude": 4.85,
+                "label": "As bright as the Sun"
+              }
+            ],
+            "x": "colour_index",
+            "y": "absolute_magnitude",
+            "text": "label",
+            "dx": 0,
+            "dy": -8,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "colour_index": 0.009,
+                "absolute_magnitude": 1.45,
+                "label": "Sirius"
+              }
+            ],
+            "x": "colour_index",
+            "y": "absolute_magnitude",
+            "text": "label",
+            "dx": -8,
+            "dy": 4,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "colour_index": 1.5,
+                "absolute_magnitude": -5.47,
+                "label": "Betelgeuse"
+              }
+            ],
+            "x": "colour_index",
+            "y": "absolute_magnitude",
+            "text": "label",
+            "dx": 8,
+            "dy": 0,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "colour_index": -0.03,
+                "absolute_magnitude": -6.93,
+                "label": "Rigel"
+              }
+            ],
+            "x": "colour_index",
+            "y": "absolute_magnitude",
+            "text": "label",
+            "dx": -8,
+            "dy": 0,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

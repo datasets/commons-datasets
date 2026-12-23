@@ -1,0 +1,206 @@
+{
+  "name": "xkcd-colors",
+  "title": "xkcd colour names: 949 colours as people name them",
+  "description": "The names people most often gave to colours in an online survey by the webcomic xkcd in 2010, each with its hex code. One in five of the names has green in it.",
+  "image": "screenshot.png",
+  "homepage": "https://xkcd.com/color/rgb/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Randall Munroe, xkcd colour name survey, 2010",
+      "path": "https://xkcd.com/color/rgb/"
+    }
+  ],
+  "keywords": [
+    "xkcd colors",
+    "colour names with hex codes",
+    "color name dataset",
+    "xkcd color survey",
+    "named colors CSV",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://xkcd.com/color/rgb.txt",
+      "path": "data/colors.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "colors",
+      "title": "949 colours with names and codes",
+      "path": "data/colors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every colour in the list, most common name first, with red, green and blue values. We added hue, saturation and lightness.",
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Place in the list; 1 is the most common name"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Colour name"
+          },
+          {
+            "name": "hex",
+            "type": "string",
+            "description": "Hex code"
+          },
+          {
+            "name": "red",
+            "type": "integer",
+            "description": "Red, 0 to 255"
+          },
+          {
+            "name": "green",
+            "type": "integer",
+            "description": "Green, 0 to 255"
+          },
+          {
+            "name": "blue",
+            "type": "integer",
+            "description": "Blue, 0 to 255"
+          },
+          {
+            "name": "hue",
+            "type": "integer",
+            "description": "Hue, 0 to 360 degrees round the colour wheel"
+          },
+          {
+            "name": "saturation",
+            "type": "integer",
+            "description": "Saturation, in percent"
+          },
+          {
+            "name": "lightness",
+            "type": "integer",
+            "description": "Lightness, in percent"
+          }
+        ],
+        "primaryKey": "name"
+      }
+    },
+    {
+      "name": "words-in-names",
+      "title": "Colour words in the names",
+      "path": "data/words-in-names.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many of the 949 names contain each common colour word. A name such as \"blue green\" counts for both, and \"greenish\" counts as green.",
+      "schema": {
+        "fields": [
+          {
+            "name": "word",
+            "type": "string",
+            "description": "Colour word"
+          },
+          {
+            "name": "names",
+            "type": "integer",
+            "description": "Names that contain it"
+          }
+        ],
+        "primaryKey": "word"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "colour-wheel",
+      "title": "949 colours that people have a name for, laid out by hue and lightness",
+      "description": "Each dot is a colour from the survey, drawn in that colour. Hue runs from red through green and blue back to red, and lighter colours are higher up. They crowd together in the oranges, yellows and browns.",
+      "resourceName": "colors",
+      "specType": "plot",
+      "spec": {
+        "height": 480,
+        "marginLeft": 60,
+        "x": {
+          "label": "Hue (degrees round the colour wheel)",
+          "tickFormat": "d",
+          "domain": [
+            -5,
+            365
+          ]
+        },
+        "y": {
+          "label": "Lightness (%)",
+          "tickFormat": "d",
+          "domain": [
+            -3,
+            103
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "hue",
+            "y": "lightness",
+            "fill": "hex",
+            "stroke": "#d1d5db",
+            "strokeWidth": 0.5,
+            "r": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "words",
+      "title": "One in five colour names has green in it, half as many again as blue",
+      "description": "How many of the 949 names contain each colour word, among 12 common ones. There are names such as pea green, seafoam green and hospital green. A name such as blue green counts for both.",
+      "resourceName": "words-in-names",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 80,
+        "x": {
+          "label": "Names",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            220
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "names",
+            "y": "word",
+            "fill": "#111827",
+            "sort": "names"
+          },
+          {
+            "type": "text",
+            "x": "names",
+            "y": "word",
+            "text": "names",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

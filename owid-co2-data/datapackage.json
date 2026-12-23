@@ -1,0 +1,298 @@
+{
+  "name": "owid-co2-data",
+  "title": "Our World in Data CO2: emissions by country since 1750",
+  "description": "Carbon dioxide emissions for every country, in total, per person, by fuel and added up over time, from Our World in Data. China has now emitted almost as much as the European Union, and the United States half as much again.",
+  "image": "screenshot.png",
+  "homepage": "https://ourworldindata.org/datasets/emissions/owid-co2",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Our World in Data, CO2 and greenhouse gas emissions dataset",
+      "path": "https://ourworldindata.org/datasets/emissions/owid-co2"
+    },
+    {
+      "title": "Friedlingstein and others (2026), Global Carbon Budget 2026",
+      "path": "https://globalcarbonbudget.org/"
+    },
+    {
+      "title": "Andrew and Peters (2026), The Global Carbon Project's fossil CO2 emissions dataset",
+      "path": "https://doi.org/10.5281/zenodo.23667912"
+    }
+  ],
+  "keywords": [
+    "CO2 emissions by country",
+    "Our World in Data CO2",
+    "carbon emissions dataset",
+    "cumulative CO2 emissions",
+    "CO2 per capita",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv",
+      "path": "data/co2-by-country.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "cumulative-co2",
+      "title": "Total CO2 so far: US, EU, China and India",
+      "path": "data/cumulative-co2.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "CO2 from fossil fuels and industry added up since 1750, for the four on the chart, up to 2025. China starts in 1907.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or group"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "cumulative_co2_billion_tonnes",
+            "type": "number",
+            "description": "CO2 emitted from 1750 to the end of that year, in billion tonnes"
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "year"
+        ]
+      }
+    },
+    {
+      "name": "co2-by-country",
+      "title": "CO2 by country and year",
+      "path": "data/co2-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "CO2 from fossil fuels and industry for 252 countries and groups, 1750 to 2025, in million tonnes unless it says otherwise. Ten of the 79 columns in the full file.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country, region or group"
+          },
+          {
+            "name": "iso_code",
+            "type": "string",
+            "description": "Three-letter country code; blank for groups, Kosovo, and international flights and shipping"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "co2",
+            "type": "number",
+            "description": "CO2 from fossil fuels and industry, million tonnes"
+          },
+          {
+            "name": "co2_per_capita",
+            "type": "number",
+            "description": "The same per person, in tonnes"
+          },
+          {
+            "name": "cumulative_co2",
+            "type": "number",
+            "description": "Total since 1750, million tonnes"
+          },
+          {
+            "name": "coal_co2",
+            "type": "number",
+            "description": "From coal, million tonnes"
+          },
+          {
+            "name": "oil_co2",
+            "type": "number",
+            "description": "From oil, million tonnes"
+          },
+          {
+            "name": "gas_co2",
+            "type": "number",
+            "description": "From gas, million tonnes"
+          },
+          {
+            "name": "cement_co2",
+            "type": "number",
+            "description": "From making cement, million tonnes"
+          },
+          {
+            "name": "flaring_co2",
+            "type": "number",
+            "description": "From burning off gas, million tonnes"
+          },
+          {
+            "name": "land_use_change_co2",
+            "type": "number",
+            "description": "From clearing land and other changes in land use, million tonnes; not included in the total. Below zero means land took in CO2"
+          },
+          {
+            "name": "consumption_co2",
+            "type": "number",
+            "description": "Adjusted for trade: emissions from making what the country consumes, million tonnes"
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "cumulative-co2",
+      "title": "China has now emitted almost as much CO2 as the EU, but the US has emitted half as much again",
+      "description": "CO2 from fossil fuels and industry added up since 1750, in billion tonnes. By the end of 2025 the US had reached 440 billion, the EU and China about 300 billion each and India 70 billion. The EU line adds up today's 27 members, so the UK is left out. Land use is not included.",
+      "resourceName": "cumulative-co2",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 60,
+        "marginRight": 130,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "CO2 since 1750 (billion tonnes)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            480
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "cumulative_co2_billion_tonnes",
+            "stroke": "#b6bcc6",
+            "filter": {
+              "field": "country",
+              "eq": "India"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "cumulative_co2_billion_tonnes",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "country",
+              "eq": "European Union"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "cumulative_co2_billion_tonnes",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "country",
+              "eq": "United States"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "cumulative_co2_billion_tonnes",
+            "stroke": "#111827",
+            "filter": {
+              "field": "country",
+              "eq": "China"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 439.3,
+                "label": "United States: 440"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": 0,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 303.4,
+                "label": "EU: 300"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": -8,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 298.5,
+                "label": "China: 300"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": 8,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 69.2,
+                "label": "India: 70"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": 0,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

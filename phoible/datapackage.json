@@ -1,0 +1,231 @@
+{
+  "name": "phoible",
+  "title": "PHOIBLE: the sounds of 2,200 languages",
+  "description": "Which consonants, vowels and tones each of 2,200 languages uses, collected from published descriptions. Almost every language has an m. The two th sounds of English are rare.",
+  "image": "screenshot.png",
+  "homepage": "https://phoible.org/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Moran and McCloy (eds) 2019, PHOIBLE 2.0, Max Planck Institute for the Science of Human History",
+      "path": "https://phoible.org/"
+    }
+  ],
+  "keywords": [
+    "PHOIBLE",
+    "sounds of the world's languages",
+    "phoneme inventory dataset",
+    "most common sounds in languages",
+    "consonants and vowels data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/cldf-datasets/phoible",
+      "path": "data/sounds.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "familiar-sounds",
+      "title": "How common 23 familiar sounds are",
+      "path": "data/familiar-sounds.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Share of 2,177 languages that use each sound on the chart. We picked the sounds and the example words.",
+      "schema": {
+        "fields": [
+          {
+            "name": "example",
+            "type": "string",
+            "description": "Sound, with an English example unless it says otherwise"
+          },
+          {
+            "name": "sound",
+            "type": "string",
+            "description": "The sound in the phonetic alphabet"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages that have it"
+          },
+          {
+            "name": "percent_of_languages",
+            "type": "number",
+            "description": "Share of languages, in percent"
+          },
+          {
+            "name": "percent_whole",
+            "type": "integer",
+            "description": "The same, rounded to a whole number"
+          }
+        ],
+        "primaryKey": "sound"
+      }
+    },
+    {
+      "name": "sounds",
+      "title": "Every sound and how many languages have it",
+      "path": "data/sounds.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "3,164 distinct consonants, vowels and tones, with the number of languages that use each. A language counts if any of its descriptions has the sound.",
+      "schema": {
+        "fields": [
+          {
+            "name": "sound",
+            "type": "string",
+            "description": "The sound in the phonetic alphabet"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Consonant, vowel or tone"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages that have it"
+          },
+          {
+            "name": "percent_of_languages",
+            "type": "number",
+            "description": "Share of the 2,177 languages, in percent"
+          }
+        ],
+        "primaryKey": "sound"
+      }
+    },
+    {
+      "name": "inventories",
+      "title": "Number of sounds in each language",
+      "path": "data/inventories.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per published description of a language, 3,020 in all, with its number of consonants, vowels and tones.",
+      "schema": {
+        "fields": [
+          {
+            "name": "inventory_id",
+            "type": "integer",
+            "description": "PHOIBLE inventory number"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language"
+          },
+          {
+            "name": "glottocode",
+            "type": "string",
+            "description": "Glottolog code"
+          },
+          {
+            "name": "iso_639_3",
+            "type": "string",
+            "description": "ISO 639-3 code"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Language family; blank where none is given"
+          },
+          {
+            "name": "macroarea",
+            "type": "string",
+            "description": "Part of the world"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "consonants",
+            "type": "integer",
+            "description": "Consonants"
+          },
+          {
+            "name": "vowels",
+            "type": "integer",
+            "description": "Vowels, including long, nasal and gliding ones"
+          },
+          {
+            "name": "tones",
+            "type": "integer",
+            "description": "Tones; 0 often means not recorded, not that there are none"
+          },
+          {
+            "name": "consonants_and_vowels",
+            "type": "integer",
+            "description": "Consonants and vowels together"
+          }
+        ],
+        "primaryKey": "inventory_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "familiar-sounds",
+      "title": "97% of languages have an m, but only 1 in 25 has the th in thin",
+      "description": "Share of 2,177 languages that use each sound. We picked 23 sounds, most of them familiar to English speakers. The match has to be exact, so a language with a slightly different t counts as not having it, which is why t is lower than you might expect.",
+      "resourceName": "familiar-sounds",
+      "specType": "plot",
+      "spec": {
+        "height": 600,
+        "marginLeft": 170,
+        "x": {
+          "label": "Share of languages (%)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            105
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_of_languages",
+            "y": "example",
+            "fill": "#111827",
+            "sort": "percent_of_languages"
+          },
+          {
+            "type": "text",
+            "x": "percent_of_languages",
+            "y": "example",
+            "text": "percent_whole",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

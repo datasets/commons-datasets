@@ -1,0 +1,369 @@
+area_code,area,region,continent,native_species,found_nowhere_else,introduced_species
+CLM,Colombia,Western South America,SOUTHERN AMERICA,25407,7877,691
+PER,Peru,Western South America,SOUTHERN AMERICA,21030,7541,516
+CHC,China South-Central,China,ASIA-TEMPERATE,20547,6986,504
+ECU,Ecuador,Western South America,SOUTHERN AMERICA,18690,5891,606
+BZL,Brazil Southeast,Brazil,SOUTHERN AMERICA,18314,7209,435
+VEN,Venezuela,Northern South America,SOUTHERN AMERICA,16307,3549,531
+CPP,Cape Provinces,Southern Africa,AFRICA,15719,10749,718
+BOL,Bolivia,Western South America,SOUTHERN AMERICA,14921,2889,551
+MXS,Mexico Southwest,Mexico,NORTHERN AMERICA,14200,2909,489
+BZN,Brazil North,Brazil,SOUTHERN AMERICA,13609,1968,202
+NWG,New Guinea,Papuasia,ASIA-TROPICAL,13532,9142,377
+VIE,Vietnam,Indo-China,ASIA-TROPICAL,12128,2714,648
+BOR,Borneo,Malesia,ASIA-TROPICAL,12087,6439,208
+MDG,Madagascar,Western Indian Ocean,AFRICA,11890,9870,370
+CHS,China Southeast,China,ASIA-TEMPERATE,11842,2956,723
+BZE,Brazil Northeast,Brazil,SOUTHERN AMERICA,11635,3112,285
+THA,Thailand,Indo-China,ASIA-TROPICAL,11420,1923,465
+MXE,Mexico Northeast,Mexico,NORTHERN AMERICA,11382,2168,331
+MYA,Myanmar,Indo-China,ASIA-TROPICAL,11083,928,686
+COS,Costa Rica,Central America,SOUTHERN AMERICA,10786,1850,549
+WAU,Western Australia,Australia,AUSTRALASIA,10735,7272,742
+PAN,Panamá,Central America,SOUTHERN AMERICA,10259,1705,299
+TUR,Türkiye,Western Asia,ASIA-TEMPERATE,10007,3472,222
+BZC,Brazil West-Central,Brazil,SOUTHERN AMERICA,9995,1631,237
+TAN,Tanzania,East Tropical Africa,AFRICA,9758,1579,524
+ZAI,DR Congo,West-Central Tropical Africa,AFRICA,9556,1313,413
+PHI,Philippines,Malesia,ASIA-TROPICAL,9430,4947,414
+MXT,Mexico Southeast,Mexico,NORTHERN AMERICA,9326,601,370
+MLY,Malaya,Malesia,ASIA-TROPICAL,8869,2042,552
+BZS,Brazil South,Brazil,SOUTHERN AMERICA,8611,1382,467
+QLD,Queensland,Australia,AUSTRALASIA,8370,2573,983
+GUA,Guatemala,Central America,SOUTHERN AMERICA,8336,693,391
+IRN,Iran,Western Asia,ASIA-TEMPERATE,8303,2732,119
+EHM,East Himalaya,Indian Subcontinent,ASIA-TROPICAL,8230,702,472
+IND,India,Indian Subcontinent,ASIA-TROPICAL,8157,3039,1160
+MXG,Mexico Gulf,Mexico,NORTHERN AMERICA,7917,329,265
+MXC,Mexico Central,Mexico,NORTHERN AMERICA,7537,310,400
+SUM,Sumatera,Malesia,ASIA-TROPICAL,7530,1957,227
+CHT,Tibet,China,ASIA-TEMPERATE,7212,996,104
+CMN,Cameroon,West-Central Tropical Africa,AFRICA,7124,808,370
+MXN,Mexico Northwest,Mexico,NORTHERN AMERICA,7042,952,401
+HON,Honduras,Central America,SOUTHERN AMERICA,6688,232,464
+ASS,Assam,Indian Subcontinent,ASIA-TROPICAL,6608,427,614
+KEN,Kenya,East Tropical Africa,AFRICA,6416,454,507
+GUY,Guyana,Northern South America,SOUTHERN AMERICA,6371,422,192
+NEP,Nepal,Indian Subcontinent,ASIA-TROPICAL,6344,330,344
+SPA,Spain,Southwestern Europe,EUROPE,6225,1320,921
+ANG,Angola,South Tropical Africa,AFRICA,6223,1164,321
+ZAM,Zambia,South Tropical Africa,AFRICA,6213,360,238
+CUB,Cuba,Caribbean,SOUTHERN AMERICA,6083,2780,868
+NSW,New South Wales,Australia,AUSTRALASIA,6007,1242,1047
+NIC,Nicaragua,Central America,SOUTHERN AMERICA,5883,75,285
+WHM,West Himalaya,Indian Subcontinent,ASIA-TROPICAL,5822,527,545
+CAL,California,Southwestern U.S.A.,NORTHERN AMERICA,5708,1509,1413
+ITA,Italy,Southeastern Europe,EUROPE,5623,594,842
+CHN,China North-Central,China,ASIA-TEMPERATE,5602,411,240
+TCS,Transcaucasus,Caucasus,ASIA-TEMPERATE,5565,676,339
+FRA,France,Southwestern Europe,EUROPE,5533,398,980
+MOZ,Mozambique,South Tropical Africa,AFRICA,5497,282,323
+JAW,Jawa,Malesia,ASIA-TROPICAL,5405,846,808
+AGW,Argentina Northwest,Southern South America,SOUTHERN AMERICA,5387,846,415
+AGE,Argentina Northeast,Southern South America,SOUTHERN AMERICA,5382,244,725
+LAO,Laos,Indo-China,ASIA-TROPICAL,5375,371,281
+TVL,Northern Provinces,Southern Africa,AFRICA,5368,630,535
+PAR,Paraguay,Southern South America,SOUTHERN AMERICA,5353,391,202
+KAZ,Kazakhstan,Central Asia,ASIA-TEMPERATE,5306,517,208
+ZIM,Zimbabwe,South Tropical Africa,AFRICA,5297,216,454
+YUG,NW. Balkan Pen.,Southeastern Europe,EUROPE,5207,374,288
+ETH,Ethiopia,Northeast Tropical Africa,AFRICA,5197,537,390
+GRC,Greece,Southeastern Europe,EUROPE,5173,770,345
+FRG,French Guiana,Northern South America,SOUTHERN AMERICA,5155,310,166
+NAT,KwaZulu-Natal,Southern Africa,AFRICA,5104,454,489
+GAB,Gabon,West-Central Tropical Africa,AFRICA,5085,512,218
+JAP,Japan,Eastern Asia,ASIA-TEMPERATE,4968,1418,760
+TAI,Taiwan,Eastern Asia,ASIA-TEMPERATE,4863,1304,622
+NGA,Nigeria,West Tropical Africa,AFRICA,4792,75,260
+TEX,Texas,South-Central U.S.A.,NORTHERN AMERICA,4754,260,824
+UGA,Uganda,East Tropical Africa,AFRICA,4752,71,300
+SUL,Sulawesi,Malesia,ASIA-TROPICAL,4729,1379,164
+MLW,Malawi,South Tropical Africa,AFRICA,4729,155,192
+PAK,Pakistan,Indian Subcontinent,ASIA-TROPICAL,4613,241,481
+AFG,Afghanistan,Western Asia,ASIA-TEMPERATE,4520,865,97
+SUR,Suriname,Northern South America,SOUTHERN AMERICA,4510,117,168
+TZK,Tadzhikistan,Central Asia,ASIA-TEMPERATE,4309,545,273
+BAN,Bangladesh,Indian Subcontinent,ASIA-TROPICAL,4271,40,798
+NTA,Northern Territory,Australia,AUSTRALASIA,4158,709,304
+MOR,Morocco,Northern Africa,AFRICA,4141,692,390
+NCS,North Caucasus,Caucasus,ASIA-TEMPERATE,4087,341,220
+LBS,Lebanon-Syria,Western Asia,ASIA-TEMPERATE,4045,303,183
+SUD,Sudan-South Sudan,Northeast Tropical Africa,AFRICA,4010,69,225
+CON,Congo,West-Central Tropical Africa,AFRICA,3996,46,163
+DOM,Dominican Republic,Caribbean,SOUTHERN AMERICA,3965,579,779
+CBD,Cambodia,Indo-China,ASIA-TROPICAL,3942,149,303
+UZB,Uzbekistan,Central Asia,ASIA-TEMPERATE,3936,328,355
+BUL,Bulgaria,Southeastern Europe,EUROPE,3916,197,417
+KGZ,Kirgizstan,Central Asia,ASIA-TEMPERATE,3888,336,137
+NAM,Namibia,Southern Africa,AFRICA,3817,665,157
+IVO,Ivory Coast,West Tropical Africa,AFRICA,3786,42,222
+GER,Germany,Middle Europe,EUROPE,3774,323,2763
+HAI,Haiti,Caribbean,SOUTHERN AMERICA,3711,612,624
+CAF,Central African Republic,West-Central Tropical Africa,AFRICA,3686,93,208
+BLZ,Belize,Central America,SOUTHERN AMERICA,3637,68,174
+ARI,Arizona,Southwestern U.S.A.,NORTHERN AMERICA,3624,148,457
+CHH,Hainan,China,ASIA-TEMPERATE,3620,443,273
+ELS,El Salvador,Central America,SOUTHERN AMERICA,3614,44,431
+SRL,Sri Lanka,Indian Subcontinent,ASIA-TROPICAL,3591,837,679
+GUI,Guinea,West Tropical Africa,AFRICA,3568,103,332
+ALG,Algeria,Northern Africa,AFRICA,3548,191,366
+SWE,Sweden,Northern Europe,EUROPE,3545,1242,694
+CHX,Xinjiang,China,ASIA-TEMPERATE,3480,361,104
+ALB,Albania,Southeastern Europe,EUROPE,3474,67,202
+NWM,New Mexico,South-Central U.S.A.,NORTHERN AMERICA,3467,97,487
+MOL,Maluku,Malesia,ASIA-TROPICAL,3373,629,99
+NWC,New Caledonia,Southwestern Pacific,PACIFIC,3354,2562,587
+VIC,Victoria,Australia,AUSTRALASIA,3347,309,809
+ROM,Romania,Southeastern Europe,EUROPE,3326,136,457
+AUT,Austria,Middle Europe,EUROPE,3303,114,747
+ORE,Oregon,Northwestern U.S.A.,NORTHERN AMERICA,3239,110,915
+KOR,Korea,Eastern Asia,ASIA-TEMPERATE,3213,248,655
+SOA,South Australia,Australia,AUSTRALASIA,3206,439,784
+UKR,Ukraine,Eastern Europe,EUROPE,3190,103,431
+GHA,Ghana,West Tropical Africa,AFRICA,3173,26,230
+SOM,Somalia,Northeast Tropical Africa,AFRICA,3168,699,101
+FLA,Florida,Southeastern U.S.A.,NORTHERN AMERICA,3117,242,1240
+IRQ,Iraq,Western Asia,ASIA-TEMPERATE,3112,148,166
+CZE,Czechia-Slovakia,Middle Europe,EUROPE,3105,160,995
+LSI,Lesser Sunda Is.,Malesia,ASIA-TROPICAL,3097,342,314
+JAM,Jamaica,Caribbean,SOUTHERN AMERICA,3061,813,652
+ALA,Alabama,Southeastern U.S.A.,NORTHERN AMERICA,3050,34,977
+GEO,Georgia,Southeastern U.S.A.,NORTHERN AMERICA,3039,21,714
+SWI,Switzerland,Middle Europe,EUROPE,3024,104,453
+MON,Mongolia,Mongolia,ASIA-TEMPERATE,3001,135,56
+CLC,Chile Central,Southern South America,SOUTHERN AMERICA,2996,943,457
+UTA,Utah,Southwestern U.S.A.,NORTHERN AMERICA,2984,217,497
+NOR,Norway,Northern Europe,EUROPE,2957,1089,567
+NCA,North Carolina,Southeastern U.S.A.,NORTHERN AMERICA,2908,22,818
+NEV,Nevada,Southwestern U.S.A.,NORTHERN AMERICA,2856,101,352
+BUR,Burundi,West-Central Tropical Africa,AFRICA,2831,38,142
+PAL,Palestine,Western Asia,ASIA-TEMPERATE,2795,119,263
+CHI,Inner Mongolia,China,ASIA-TEMPERATE,2785,103,164
+COL,Colorado,Northwestern U.S.A.,NORTHERN AMERICA,2773,113,525
+LBR,Liberia,West Tropical Africa,AFRICA,2728,72,131
+POL,Poland,Middle Europe,EUROPE,2724,59,549
+SIE,Sierra Leone,West Tropical Africa,AFRICA,2678,36,206
+TKM,Turkmenistan,Central Asia,ASIA-TEMPERATE,2659,169,165
+SCA,South Carolina,Southeastern U.S.A.,NORTHERN AMERICA,2641,6,679
+POR,Portugal,Southwestern Europe,EUROPE,2631,83,505
+RWA,Rwanda,West-Central Tropical Africa,AFRICA,2629,58,218
+SWZ,Eswatini,Southern Africa,AFRICA,2627,35,157
+ALT,Altay,Siberia,ASIA-TEMPERATE,2607,92,165
+OFS,Free State,Southern Africa,AFRICA,2603,24,358
+URU,Uruguay,Southern South America,SOUTHERN AMERICA,2589,138,376
+FIN,Finland,Northern Europe,EUROPE,2578,739,420
+VRG,Virginia,Southeastern U.S.A.,NORTHERN AMERICA,2575,10,796
+TRT,Trinidad-Tobago,Caribbean,SOUTHERN AMERICA,2556,85,1076
+BOT,Botswana,Southern Africa,AFRICA,2496,17,129
+SIC,Sicilia,Southeastern Europe,EUROPE,2493,212,302
+CHM,Manchuria,China,ASIA-TEMPERATE,2473,69,128
+GRB,Great Britain,Northern Europe,EUROPE,2465,586,2166
+RUE,East European Russia,Eastern Europe,EUROPE,2465,75,261
+WAS,Washington,Northwestern U.S.A.,NORTHERN AMERICA,2461,68,814
+TEN,Tennessee,Southeastern U.S.A.,NORTHERN AMERICA,2447,20,633
+IDA,Idaho,Northwestern U.S.A.,NORTHERN AMERICA,2415,59,476
+TUN,Tunisia,Northern Africa,AFRICA,2396,57,347
+WSB,West Siberia,Siberia,ASIA-TEMPERATE,2383,179,252
+PUE,Puerto Rico,Caribbean,SOUTHERN AMERICA,2382,241,934
+LOU,Louisiana,Southeastern U.S.A.,NORTHERN AMERICA,2326,0,757
+BEN,Benin,West Tropical Africa,AFRICA,2322,11,288
+OKL,Oklahoma,North-Central U.S.A.,NORTHERN AMERICA,2311,3,406
+SOL,Solomon Is.,Papuasia,ASIA-TROPICAL,2310,458,191
+MSI,Mississippi,Southeastern U.S.A.,NORTHERN AMERICA,2309,3,566
+BRC,British Columbia,Western Canada,NORTHERN AMERICA,2302,20,787
+WYO,Wyoming,Northwestern U.S.A.,NORTHERN AMERICA,2281,35,347
+HUN,Hungary,Middle Europe,EUROPE,2273,64,374
+NWY,New York,Northeastern U.S.A.,NORTHERN AMERICA,2244,4,1453
+KRY,Krym,Eastern Europe,EUROPE,2225,92,291
+ILL,Illinois,North-Central U.S.A.,NORTHERN AMERICA,2223,3,1013
+MNT,Montana,Northwestern U.S.A.,NORTHERN AMERICA,2222,15,452
+CHQ,Qinghai,China,ASIA-TEMPERATE,2219,168,50
+TUE,Türkiye-in-Europe,Southeastern Europe,EUROPE,2204,13,136
+MRY,Maryland,Southeastern U.S.A.,NORTHERN AMERICA,2180,0,1075
+KRA,Krasnoyarsk,Siberia,ASIA-TEMPERATE,2177,112,105
+ARK,Arkansas,Southeastern U.S.A.,NORTHERN AMERICA,2172,12,643
+COR,Corse,Southwestern Europe,EUROPE,2148,85,229
+CHA,Chad,Northeast Tropical Africa,AFRICA,2144,35,201
+RUS,South European Russia,Eastern Europe,EUROPE,2140,20,293
+PEN,Pennsylvania,Northeastern U.S.A.,NORTHERN AMERICA,2125,1,1021
+ONT,Ontario,Eastern Canada,NORTHERN AMERICA,2106,0,850
+SEN,Senegal,West Tropical Africa,AFRICA,2106,17,232
+PRM,Primorye,Russian Far East,ASIA-TEMPERATE,2091,91,559
+KTY,Kentucky,Southeastern U.S.A.,NORTHERN AMERICA,2091,2,669
+MSO,Missouri,North-Central U.S.A.,NORTHERN AMERICA,2083,2,660
+EAI,East Aegean Is.,Western Asia,ASIA-TEMPERATE,2082,64,186
+AGS,Argentina South,Southern South America,SOUTHERN AMERICA,2081,248,420
+LEE,Leeward Is.,Caribbean,SOUTHERN AMERICA,2073,70,735
+YEM,Yemen,Arabian Peninsula,ASIA-TEMPERATE,2070,193,168
+SAU,Saudi Arabia,Arabian Peninsula,ASIA-TEMPERATE,2068,72,162
+SAR,Sardegna,Southwestern Europe,EUROPE,2043,141,250
+TOG,Togo,West Tropical Africa,AFRICA,2027,17,181
+WIN,Windward Is.,Caribbean,SOUTHERN AMERICA,2025,113,670
+RUC,Central European Russia,Eastern Europe,EUROPE,2001,34,486
+INI,Indiana,Northeastern U.S.A.,NORTHERN AMERICA,1980,4,596
+OHI,Ohio,Northeastern U.S.A.,NORTHERN AMERICA,1956,1,784
+GGI,Gulf of Guinea Is.,West-Central Tropical Africa,AFRICA,1950,178,370
+MIC,Michigan,Northeastern U.S.A.,NORTHERN AMERICA,1945,6,751
+NWJ,New Jersey,Northeastern U.S.A.,NORTHERN AMERICA,1930,2,832
+KRI,Kriti,Southeastern Europe,EUROPE,1924,198,163
+BRY,Buryatiya,Siberia,ASIA-TEMPERATE,1904,30,165
+NZS,New Zealand South,New Zealand,AUSTRALASIA,1875,742,814
+KHA,Khabarovsk,Russian Far East,ASIA-TEMPERATE,1861,41,202
+MLI,Mali,West Tropical Africa,AFRICA,1859,13,142
+BKN,Burkina,West Tropical Africa,AFRICA,1844,2,193
+WIS,Wisconsin,North-Central U.S.A.,NORTHERN AMERICA,1841,3,692
+ERI,Eritrea,Northeast Tropical Africa,AFRICA,1838,21,195
+AND,Andaman Is.,Indo-China,ASIA-TROPICAL,1835,137,409
+RUN,North European Russia,Eastern Europe,EUROPE,1829,151,254
+YAK,Yakutiya,Siberia,ASIA-TEMPERATE,1828,57,68
+QUE,Québec,Eastern Canada,NORTHERN AMERICA,1818,10,648
+LBY,Libya,Northern Africa,AFRICA,1816,89,198
+NNS,Nansei-shoto,Eastern Asia,ASIA-TEMPERATE,1808,141,277
+MIN,Minnesota,North-Central U.S.A.,NORTHERN AMERICA,1807,2,506
+TAS,Tasmania,Australia,AUSTRALASIA,1792,447,829
+WVA,West Virginia,Northeastern U.S.A.,NORTHERN AMERICA,1784,0,551
+BGM,Belgium,Middle Europe,EUROPE,1784,21,844
+MAS,Massachusetts,Northeastern U.S.A.,NORTHERN AMERICA,1774,2,1031
+CLN,Chile North,Southern South America,SOUTHERN AMERICA,1756,415,150
+IRK,Irkutsk,Siberia,ASIA-TEMPERATE,1723,39,122
+BIS,Bismarck Archipelago,Papuasia,ASIA-TROPICAL,1719,253,84
+BLT,Baltic States,Eastern Europe,EUROPE,1712,49,756
+FIJ,Fiji,Southwestern Pacific,PACIFIC,1710,799,538
+KAN,Kansas,North-Central U.S.A.,NORTHERN AMERICA,1709,1,446
+TVA,Tuva,Siberia,ASIA-TEMPERATE,1704,17,92
+NET,Netherlands,Middle Europe,EUROPE,1700,44,475
+CNT,Connecticut,Northeastern U.S.A.,NORTHERN AMERICA,1682,2,798
+LES,Lesotho,Southern Africa,AFRICA,1643,33,192
+ABT,Alberta,Western Canada,NORTHERN AMERICA,1634,0,321
+DEN,Denmark,Northern Europe,EUROPE,1632,61,508
+CYP,Cyprus,Western Asia,ASIA-TEMPERATE,1631,116,189
+EQG,Equatorial Guinea,West-Central Tropical Africa,AFRICA,1606,34,71
+EGY,Egypt,Northern Africa,AFRICA,1599,24,241
+MAI,Maine,Northeastern U.S.A.,NORTHERN AMERICA,1574,1,634
+VER,Vermont,Northeastern U.S.A.,NORTHERN AMERICA,1573,2,727
+CNY,Canary Is.,Macaronesia,AFRICA,1564,590,841
+IOW,Iowa,North-Central U.S.A.,NORTHERN AMERICA,1562,0,436
+CTA,Chita,Siberia,ASIA-TEMPERATE,1525,8,54
+DEL,Delaware,Southeastern U.S.A.,NORTHERN AMERICA,1517,0,482
+NWH,New Hampshire,Northeastern U.S.A.,NORTHERN AMERICA,1491,0,523
+RUW,Northwest European Russia,Eastern Europe,EUROPE,1490,10,244
+BAL,Baleares,Southwestern Europe,EUROPE,1470,123,247
+NEB,Nebraska,North-Central U.S.A.,NORTHERN AMERICA,1460,0,377
+BLR,Belarus,Eastern Europe,EUROPE,1453,3,293
+SDA,South Dakota,North-Central U.S.A.,NORTHERN AMERICA,1443,0,303
+NZN,New Zealand North,New Zealand,AUSTRALASIA,1442,275,1079
+AMU,Amur,Russian Far East,ASIA-TEMPERATE,1433,15,162
+GNB,Guinea-Bissau,West Tropical Africa,AFRICA,1420,5,162
+ASK,Alaska,Subarctic America,NORTHERN AMERICA,1376,19,232
+CLS,Chile South,Southern South America,SOUTHERN AMERICA,1370,65,278
+VAN,Vanuatu,Southwestern Pacific,PACIFIC,1348,184,369
+MAN,Manitoba,Western Canada,NORTHERN AMERICA,1346,0,319
+RHO,Rhode I.,Northeastern U.S.A.,NORTHERN AMERICA,1315,1,506
+OMA,Oman,Arabian Peninsula,ASIA-TEMPERATE,1314,81,124
+SAS,Saskatchewan,Western Canada,NORTHERN AMERICA,1278,2,314
+SIN,Sinai,Western Asia,ASIA-TEMPERATE,1247,22,54
+SAK,Sakhalin,Russian Far East,ASIA-TEMPERATE,1242,55,203
+IRE,Ireland,Northern Europe,EUROPE,1239,20,913
+NCB,Nicobar Is.,Indo-China,ASIA-TROPICAL,1230,57,244
+MAG,Magadan,Russian Far East,ASIA-TEMPERATE,1227,70,125
+HAW,Hawaii,North-Central Pacific,PACIFIC,1164,991,1384
+KAM,Kamchatka,Russian Far East,ASIA-TEMPERATE,1139,48,116
+KUR,Kuril Is.,Russian Far East,ASIA-TEMPERATE,1132,28,88
+NDA,North Dakota,North-Central U.S.A.,NORTHERN AMERICA,1122,1,297
+YUK,Yukon,Subarctic America,NORTHERN AMERICA,1116,8,123
+NBR,New Brunswick,Eastern Canada,NORTHERN AMERICA,1114,0,432
+COM,Comoros,Western Indian Ocean,AFRICA,1107,214,383
+NSC,Nova Scotia,Eastern Canada,NORTHERN AMERICA,1078,0,478
+NGR,Niger,West Tropical Africa,AFRICA,1077,2,98
+WDC,District of Columbia,Southeastern U.S.A.,NORTHERN AMERICA,1072,0,444
+BAH,Bahamas,Caribbean,SOUTHERN AMERICA,1072,51,289
+NWT,Northwest Territories,Subarctic America,NORTHERN AMERICA,1041,4,93
+CRL,Caroline Is.,Northwestern Pacific,PACIFIC,1037,292,531
+MTN,Mauritania,West Tropical Africa,AFRICA,1011,3,116
+REU,Réunion,Western Indian Ocean,AFRICA,975,254,723
+CAB,Cabinda,West-Central Tropical Africa,AFRICA,945,43,13
+NFL,Newfoundland,Eastern Canada,NORTHERN AMERICA,934,4,398
+MAU,Mauritius,Western Indian Ocean,AFRICA,931,259,829
+SAM,Samoa,Southwestern Pacific,PACIFIC,859,216,341
+VNA,Venezuelan Antilles,Caribbean,SOUTHERN AMERICA,827,4,248
+MDR,Madeira,Macaronesia,AFRICA,807,131,660
+GAM,Gambia,West Tropical Africa,AFRICA,798,1,183
+SOC,Socotra,Northeast Tropical Africa,AFRICA,788,295,48
+DJI,Djibouti,Northeast Tropical Africa,AFRICA,777,11,58
+ICE,Iceland,Northern Europe,EUROPE,757,253,101
+GST,Gulf States,Arabian Peninsula,ASIA-TEMPERATE,732,0,141
+PEI,Prince Edward I.,Eastern Canada,NORTHERN AMERICA,700,0,279
+LAB,Labrador,Eastern Canada,NORTHERN AMERICA,699,0,119
+SCI,Society Is.,South-Central Pacific,PACIFIC,617,224,509
+NUN,Nunavut,Subarctic America,NORTHERN AMERICA,614,0,18
+CPV,Caprivi Strip,Southern Africa,AFRICA,604,0,8
+GAL,Galápagos,Western South America,SOUTHERN AMERICA,591,169,296
+CAY,Cayman Is.,Caribbean,SOUTHERN AMERICA,555,21,198
+AZO,Azores,Macaronesia,AFRICA,542,66,496
+CVI,Cape Verde,Macaronesia,AFRICA,534,91,228
+TON,Tonga,Southwestern Pacific,PACIFIC,520,29,252
+GNL,Greenland,Subarctic America,NORTHERN AMERICA,502,12,100
+NLA,Netherlands Antilles,Caribbean,SOUTHERN AMERICA,483,10,114
+MRN,Marianas,Northwestern Pacific,PACIFIC,471,61,591
+SEY,Seychelles,Western Indian Ocean,AFRICA,411,78,313
+TCI,Turks-Caicos Is.,Caribbean,SOUTHERN AMERICA,402,7,55
+WSA,Western Sahara,Northern Africa,AFRICA,391,2,21
+TUB,Tubuai Is.,South-Central Pacific,PACIFIC,372,91,255
+ALU,Aleutian Is.,Subarctic America,NORTHERN AMERICA,365,2,31
+MRQ,Marquesas,South-Central Pacific,PACIFIC,364,154,303
+CTM,Chatham Is.,New Zealand,AUSTRALASIA,363,42,165
+KUW,Kuwait,Arabian Peninsula,ASIA-TEMPERATE,360,1,24
+FOR,Føroyar,Northern Europe,EUROPE,358,8,84
+NFK,Norfolk Is.,Australia,AUSTRALASIA,356,128,367
+OGA,Ogasawara-shoto,Eastern Asia,ASIA-TEMPERATE,346,77,150
+WAL,Wallis-Futuna Is.,Southwestern Pacific,PACIFIC,303,4,123
+SCZ,Santa Cruz Is.,Southwestern Pacific,PACIFIC,303,12,26
+COO,Cook Is.,South-Central Pacific,PACIFIC,293,27,400
+ARU,Aruba,Caribbean,SOUTHERN AMERICA,283,3,70
+MXI,Mexican Pacific Is.,Mexico,NORTHERN AMERICA,269,54,82
+SWC,Southwest Caribbean,Caribbean,SOUTHERN AMERICA,264,1,90
+JNF,Juan Fernández Is.,Southern South America,SOUTHERN AMERICA,244,122,199
+NUE,Niue,Southwestern Pacific,PACIFIC,216,2,233
+XMS,Christmas I.,Malesia,ASIA-TROPICAL,214,16,180
+ATP,Antipodean Is.,New Zealand,AUSTRALASIA,211,31,50
+SCS,South China Sea,Indo-China,ASIA-TROPICAL,210,0,88
+CPI,Central American Pacific Is.,Central America,SOUTHERN AMERICA,207,40,49
+ALD,Aldabra,Western Indian Ocean,AFRICA,198,20,47
+BER,Bermuda,Caribbean,SOUTHERN AMERICA,193,11,339
+ROD,Rodrigues,Western Indian Ocean,AFRICA,191,37,210
+LDV,Laccadive Is.,Indian Subcontinent,ASIA-TROPICAL,184,0,70
+SVA,Svalbard,Northern Europe,EUROPE,183,5,16
+KZN,Kazan-retto,Eastern Asia,ASIA-TEMPERATE,181,8,74
+FAL,Falkland Is.,Subantarctic Islands,ANTARCTICA,181,14,146
+MDV,Maldives,Indian Subcontinent,ASIA-TROPICAL,154,0,101
+TUA,Tuamotu,South-Central Pacific,PACIFIC,149,12,239
+KER,Kermadec Is.,New Zealand,AUSTRALASIA,127,17,106
+MRS,Marshall Is.,Northwestern Pacific,PACIFIC,125,0,229
+PIT,Pitcairn Is.,South-Central Pacific,PACIFIC,119,16,82
+TDC,Tristan da Cunha,Subantarctic Islands,ANTARCTICA,99,46,127
+SEL,Selvagens,Macaronesia,AFRICA,98,4,15
+GIL,Gilbert Is.,Southwestern Pacific,PACIFIC,96,1,153
+STH,St.Helena,Middle Atlantic Ocean,AFRICA,78,43,345
+CKI,Cocos (Keeling) Is.,Malesia,ASIA-TROPICAL,75,0,58
+MCI,Mozambique Channel Is.,Western Indian Ocean,AFRICA,71,1,27
+TOK,Tokelau-Manihiki,Southwestern Pacific,PACIFIC,70,2,98
+NRU,Nauru,Southwestern Pacific,PACIFIC,57,0,159
+CGS,Chagos Archipelago,Western Indian Ocean,AFRICA,54,1,172
+TUV,Tuvalu,Southwestern Pacific,PACIFIC,53,0,40
+LIN,Line Is.,South-Central Pacific,PACIFIC,50,2,132
+MAQ,Macquarie Is.,Subantarctic Islands,ANTARCTICA,42,3,10
+EAS,Easter Is.,South-Central Pacific,PACIFIC,40,8,133
+ASP,Amsterdam-St.Paul Is.,Subantarctic Islands,ANTARCTICA,33,8,55
+ASC,Ascension,Middle Atlantic Ocean,AFRICA,32,9,169
+KEG,Kerguelen,Subantarctic Islands,ANTARCTICA,32,1,62
+DSV,Desventurados Is.,Southern South America,SOUTHERN AMERICA,28,13,31
+PHX,Phoenix Is.,Southwestern Pacific,PACIFIC,28,0,45
+MPE,Marion-Prince Edward Is.,Subantarctic Islands,ANTARCTICA,24,2,15
+SGE,South Georgia,Subantarctic Islands,ANTARCTICA,23,0,49
+WAK,Wake I.,Northwestern Pacific,PACIFIC,22,1,76
+CRZ,Crozet Is.,Subantarctic Islands,ANTARCTICA,22,0,50
+HBI,Howland-Baker Is.,Southwestern Pacific,PACIFIC,12,0,4
+HMD,Heard-McDonald Is.,Subantarctic Islands,ANTARCTICA,11,0,1
+MCS,Marcus I.,Northwestern Pacific,PACIFIC,10,0,17
+ANT,Antarctica,Antarctic Continent,ANTARCTICA,3,0,1
+SSA,South Sandwich Is.,Subantarctic Islands,ANTARCTICA,2,0,0

@@ -1,0 +1,169 @@
+{
+  "name": "wcvp",
+  "title": "Kew's World Checklist of Vascular Plants: 358,000 species",
+  "description": "Every accepted species of flowering plant, conifer and fern, with where it grows, kept by the Royal Botanic Gardens, Kew. Daisies and orchids make up nearly one in five.",
+  "image": "screenshot.png",
+  "homepage": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+  "licenses": [
+    {
+      "name": "CC-BY-3.0",
+      "title": "Creative Commons Attribution 3.0",
+      "path": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Govaerts (ed.) 2026, WCVP: World Checklist of Vascular Plants, version 16, Royal Botanic Gardens, Kew",
+      "path": "https://sftp.kew.org/pub/data-repositories/WCVP/"
+    }
+  ],
+  "keywords": [
+    "World Checklist of Vascular Plants",
+    "WCVP",
+    "plant species list",
+    "number of plant species",
+    "plant species by country",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip",
+      "path": "data/species-by-family.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "species-by-family",
+      "title": "Species in each plant family",
+      "path": "data/species-by-family.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Accepted species and genera in each of the 457 families, hybrids left out. The English names are ours, for the 15 biggest.",
+      "schema": {
+        "fields": [
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Family, scientific name"
+          },
+          {
+            "name": "common_name",
+            "type": "string",
+            "description": "Common name for the family, where we give one"
+          },
+          {
+            "name": "species",
+            "type": "integer",
+            "description": "Accepted species"
+          },
+          {
+            "name": "genera",
+            "type": "integer",
+            "description": "Genera with at least one of those species"
+          },
+          {
+            "name": "percent_of_species",
+            "type": "number",
+            "description": "Share of all species, in percent"
+          }
+        ],
+        "primaryKey": "family"
+      }
+    },
+    {
+      "name": "species-by-area",
+      "title": "Species in each part of the world",
+      "path": "data/species-by-area.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Native and introduced species in each of 368 areas. An area is a country, part of a large country, or an island group.",
+      "schema": {
+        "fields": [
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "Three-letter area code (TDWG level 3)"
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Area"
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Continent"
+          },
+          {
+            "name": "native_species",
+            "type": "integer",
+            "description": "Species native to the area and still there"
+          },
+          {
+            "name": "found_nowhere_else",
+            "type": "integer",
+            "description": "Native species found in no other area"
+          },
+          {
+            "name": "introduced_species",
+            "type": "integer",
+            "description": "Species brought in by people"
+          }
+        ],
+        "primaryKey": "area_code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-family",
+      "title": "Daisies and orchids make up nearly one in five of the world's plant species",
+      "description": "Accepted species in the 15 biggest plant families, out of 358,000. The names are short for whole families: the daisies include sunflowers and thistles, and the grasses include wheat, rice and bamboo. Many families have only a handful of species.",
+      "resourceName": "species-by-family",
+      "specType": "plot",
+      "spec": {
+        "height": 430,
+        "marginLeft": 120,
+        "x": {
+          "label": "Species",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            38000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "species",
+            "y": "common_name",
+            "fill": "#111827",
+            "sort": "species"
+          }
+        ],
+        "filter": {
+          "field": "species",
+          "gte": 4868
+        }
+      }
+    }
+  ]
+}

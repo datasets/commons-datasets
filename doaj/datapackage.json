@@ -1,0 +1,211 @@
+{
+  "name": "doaj",
+  "title": "DOAJ: 24,000 open access journals, their fees and licences",
+  "description": "The Directory of Open Access Journals lists journals that anyone can read free, with country, licence, fees and review process. Indonesia publishes more of them than any other country, and six in ten charge authors no publication fee.",
+  "image": "screenshot.png",
+  "homepage": "https://doaj.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Directory of Open Access Journals",
+      "path": "https://doaj.org/"
+    }
+  ],
+  "keywords": [
+    "Directory of Open Access Journals",
+    "DOAJ dataset",
+    "open access journals list",
+    "article processing charges",
+    "journals by country",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://doaj.org/csv",
+      "path": "data/journals.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "journals-by-country",
+      "title": "Journals by country",
+      "path": "data/journals-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Open access journals by the country of the publisher, and how many charge authors no fee.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the publisher"
+          },
+          {
+            "name": "journals",
+            "type": "integer",
+            "description": "Journals"
+          },
+          {
+            "name": "without_fee",
+            "type": "integer",
+            "description": "Journals that charge authors no publication fee"
+          },
+          {
+            "name": "percent_without_fee",
+            "type": "number",
+            "description": "Share that charge no fee, in percent"
+          }
+        ],
+        "primaryKey": "country"
+      }
+    },
+    {
+      "name": "journals",
+      "title": "Every journal",
+      "path": "data/journals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 23,767 journals in the directory on 20 November 2026, with 15 of the 52 columns in the source file.",
+      "schema": {
+        "fields": [
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Journal title"
+          },
+          {
+            "name": "issn_print",
+            "type": "string",
+            "description": "ISSN of the print edition"
+          },
+          {
+            "name": "issn_online",
+            "type": "string",
+            "description": "ISSN of the online edition"
+          },
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "Publisher"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the publisher, as DOAJ writes it"
+          },
+          {
+            "name": "languages",
+            "type": "string",
+            "description": "Languages the journal accepts"
+          },
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "Licence or licences for its articles"
+          },
+          {
+            "name": "open_since",
+            "type": "string",
+            "description": "Year all content became open"
+          },
+          {
+            "name": "authors_keep_copyright",
+            "type": "boolean",
+            "description": "Whether authors keep the copyright without restrictions"
+          },
+          {
+            "name": "charges_fee",
+            "type": "boolean",
+            "description": "Whether authors pay a publication fee"
+          },
+          {
+            "name": "fee",
+            "type": "string",
+            "description": "Fee and currency, where there is one"
+          },
+          {
+            "name": "review",
+            "type": "string",
+            "description": "How articles are reviewed"
+          },
+          {
+            "name": "subject_codes",
+            "type": "string",
+            "description": "Library of Congress subject codes"
+          },
+          {
+            "name": "articles_in_doaj",
+            "type": "integer",
+            "description": "Articles listed in DOAJ"
+          },
+          {
+            "name": "added",
+            "type": "date",
+            "description": "Date added to DOAJ"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-country",
+      "title": "Indonesia publishes the most open access journals: 2,700, ahead of the UK and Brazil",
+      "description": "Journals in the directory by the country of the publisher, top 15. In Spain, Türkiye and Colombia more than nine in ten charge no publication fee; in the UK and Switzerland, home to large commercial publishers, fewer than one in four. Journals have to apply to be listed.",
+      "resourceName": "journals-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 120,
+        "x": {
+          "label": "Open access journals",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            3000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "journals",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "journals"
+          },
+          {
+            "type": "text",
+            "x": "journals",
+            "y": "country",
+            "text": "journals",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "journals",
+          "gte": 465
+        }
+      }
+    }
+  ]
+}

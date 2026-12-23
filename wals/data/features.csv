@@ -1,0 +1,193 @@
+feature_id,feature,languages
+1A,Consonant Inventories,563
+2A,Vowel Quality Inventories,564
+3A,Consonant-Vowel Ratio,564
+4A,Voicing in Plosives and Fricatives,567
+5A,Voicing and Gaps in Plosive Systems,567
+6A,Uvular Consonants,567
+7A,Glottalized Consonants,567
+8A,Lateral Consonants,567
+9A,The Velar Nasal,469
+10A,Vowel Nasalization,244
+10B,Nasal Vowels in West Africa,40
+11A,Front Rounded Vowels,562
+12A,Syllable Structure,486
+13A,Tone,527
+14A,Fixed Stress Locations,502
+15A,Weight-Sensitive Stress,500
+16A,Weight Factors in Weight-Sensitive Stress Systems,500
+17A,Rhythm Types,323
+18A,Absence of Common Consonants,567
+19A,Presence of Uncommon Consonants,567
+20A,Fusion of Selected Inflectional Formatives,165
+21A,Exponence of Selected Inflectional Formatives,162
+21B,Exponence of Tense-Aspect-Mood Inflection,160
+22A,Inflectional Synthesis of the Verb,145
+23A,Locus of Marking in the Clause,236
+24A,Locus of Marking in Possessive Noun Phrases,236
+25A,Locus of Marking: Whole-language Typology,236
+25B,Zero Marking of A and P Arguments,235
+26A,Prefixing vs. Suffixing in Inflectional Morphology,969
+27A,Reduplication,368
+28A,Case Syncretism,198
+29A,Syncretism in Verbal Person/Number Marking,198
+30A,Number of Genders,257
+31A,Sex-based and Non-sex-based Gender Systems,257
+32A,Systems of Gender Assignment,257
+33A,Coding of Nominal Plurality,1066
+34A,Occurrence of Nominal Plurality,291
+35A,Plurality in Independent Personal Pronouns,261
+36A,The Associative Plural,236
+37A,Definite Articles,620
+38A,Indefinite Articles,534
+39A,Inclusive/Exclusive Distinction in Independent Pronouns,200
+39B,Inclusive/Exclusive Forms in Pama-Nyungan,71
+40A,Inclusive/Exclusive Distinction in Verbal Inflection,200
+41A,Distance Contrasts in Demonstratives,234
+42A,Pronominal and Adnominal Demonstratives,201
+43A,Third Person Pronouns and Demonstratives,225
+44A,Gender Distinctions in Independent Personal Pronouns,378
+45A,Politeness Distinctions in Pronouns,207
+46A,Indefinite Pronouns,326
+47A,Intensifiers and Reflexive Pronouns,168
+48A,Person Marking on Adpositions,378
+49A,Number of Cases,261
+50A,Asymmetrical Case-Marking,261
+51A,Position of Case Affixes,1031
+52A,Comitatives and Instrumentals,322
+53A,Ordinal Numerals,321
+54A,Distributive Numerals,251
+55A,Numeral Classifiers,400
+56A,Conjunctions and Universal Quantifiers,116
+57A,Position of Pronominal Possessive Affixes,902
+58A,Obligatory Possessive Inflection,244
+58B,Number of Possessive Nouns,243
+59A,Possessive Classification,243
+60A,"Genitives, Adjectives and Relative Clauses",138
+61A,Adjectives without Nouns,124
+62A,Action Nominal Constructions,168
+63A,Noun Phrase Conjunction,234
+64A,Nominal and Verbal Conjunction,301
+65A,Perfective/Imperfective Aspect,222
+66A,The Past Tense,222
+67A,The Future Tense,222
+68A,The Perfect,222
+69A,Position of Tense-Aspect Affixes,1131
+70A,The Morphological Imperative,548
+71A,The Prohibitive,496
+72A,Imperative-Hortative Systems,375
+73A,The Optative,319
+74A,Situational Possibility,234
+75A,Epistemic Possibility,240
+76A,Overlap between Situational and Epistemic Modal Marking,207
+77A,Semantic Distinctions of Evidentiality,418
+78A,Coding of Evidentiality,418
+79A,Suppletion According to Tense and Aspect,193
+79B,Suppletion in Imperatives and Hortatives,193
+80A,Verbal Number and Suppletion,193
+81A,"Order of Subject, Object and Verb",1376
+81B,"Languages with two Dominant Orders of Subject, Object, and Verb",67
+82A,Order of Subject and Verb,1496
+83A,Order of Object and Verb,1518
+84A,"Order of Object, Oblique, and Verb",500
+85A,Order of Adposition and Noun Phrase,1184
+86A,Order of Genitive and Noun,1249
+87A,Order of Adjective and Noun,1367
+88A,Order of Demonstrative and Noun,1225
+89A,Order of Numeral and Noun,1154
+90A,Order of Relative Clause and Noun,824
+90B,Prenominal relative clauses,191
+90C,Postnominal relative clauses,620
+90D,Internally-headed relative clauses,63
+90E,Correlative relative clauses,23
+90F,Adjoined relative clauses,10
+90G,Double-headed relative clauses,5
+91A,Order of Degree Word and Adjective,481
+92A,Position of Polar Question Particles,884
+93A,Position of Interrogative Phrases in Content Questions,902
+94A,Order of Adverbial Subordinator and Clause,659
+95A,Relationship between the Order of Object and Verb and the Order of Adposition and Noun Phrase,1142
+96A,Relationship between the Order of Object and Verb and the Order of Relative Clause and Noun,879
+97A,Relationship between the Order of Object and Verb and the Order of Adjective and Noun,1316
+98A,Alignment of Case Marking of Full Noun Phrases,190
+99A,Alignment of Case Marking of Pronouns,172
+100A,Alignment of Verbal Person Marking,380
+101A,Expression of Pronominal Subjects,711
+102A,Verbal Person Marking,378
+103A,Third Person Zero of Verbal Person Marking,380
+104A,Order of Person Markers on the Verb,379
+105A,Ditransitive Constructions: The Verb 'Give',378
+106A,Reciprocal Constructions,175
+107A,Passive Constructions,373
+108A,Antipassive Constructions,194
+108B,Productivity of the Antipassive Construction,186
+109A,Applicative Constructions,183
+109B,Other Roles of Applied Objects,183
+110A,Periphrastic Causative Constructions,118
+111A,Nonperiphrastic Causative Constructions,310
+112A,Negative Morphemes,1157
+113A,Symmetric and Asymmetric Standard Negation,297
+114A,Subtypes of Asymmetric Standard Negation,297
+115A,Negative Indefinite Pronouns and Predicate Negation,206
+116A,Polar Questions,955
+117A,Predicative Possession,240
+118A,Predicative Adjectives,386
+119A,Nominal and Locational Predication,386
+120A,Zero Copula for Predicate Nominals,386
+121A,Comparative Constructions,167
+122A,Relativization on Subjects,166
+123A,Relativization on Obliques,112
+124A,'Want' Complement Subjects,283
+125A,Purpose Clauses,170
+126A,'When' Clauses,174
+127A,Reason Clauses,169
+128A,Utterance Complement Clauses,143
+129A,Hand and Arm,617
+130A,Finger and Hand,593
+130B,Cultural Categories of Languages with Identity of 'Finger' and 'Hand',72
+131A,Numeral Bases,196
+132A,Number of Non-Derived Basic Colour Categories,119
+133A,Number of Basic Colour Categories,119
+134A,Green and Blue,120
+135A,Red and Yellow,120
+136A,M-T Pronouns,230
+136B,M in First Person Singular,230
+137A,N-M Pronouns,230
+137B,M in Second Person Singular,230
+138A,Tea,230
+139A,Irregular Negatives in Sign Languages,35
+140A,Question Particles in Sign Languages,38
+141A,Writing Systems,6
+142A,Para-Linguistic Usages of Clicks,143
+143A,Order of Negative Morpheme and Verb,1325
+143B,Obligatory Double Negation,119
+143C,Optional Double Negation,81
+143D,Optional Triple Negation,6
+143E,Preverbal Negative Morphemes,1325
+143F,Postverbal Negative Morphemes,1325
+143G,Minor morphological means of signaling negation,1325
+144A,"Position of Negative Word With Respect to Subject, Object, and Verb",1190
+144B,Position of negative words relative to beginning and end of clause and with respect to adjacency to verb,609
+144C,Languages with different word order in negative clauses,28
+144D,The Position of Negative Morphemes in SVO Languages,463
+144E,Multiple Negative Constructions in SVO Languages,48
+144F,Obligatory Double Negation in SVO languages,56
+144G,Optional Double Negation in SVO languages,35
+144H,NegSVO Order,420
+144I,SNegVO Order,421
+144J,SVNegO Order,446
+144K,SVONeg Order,446
+144L,The Position of Negative Morphemes in SOV Languages,573
+144M,Multiple Negative Constructions in SOV Languages,54
+144N,Obligatory Double Negation in SOV languages,45
+144O,Optional Double Negation in SOV languages,31
+144P,NegSOV Order,408
+144Q,SNegOV Order,408
+144R,SONegV Order,411
+144S,SOVNeg Order,490
+144T,The Position of Negative Morphemes in Verb-Initial Languages,152
+144U,Double negation in verb-initial languages,17
+144V,Verb-Initial with Preverbal Negative,152
+144W,Verb-Initial with Negative that is Immediately Postverbal or between Subject and Object,151
+144X,Verb-Initial with Clause-Final Negative,151
+144Y,The Position of Negative Morphemes in Object-Initial Languages,16

@@ -1,0 +1,247 @@
+{
+  "name": "wals",
+  "title": "WALS: how 2,660 languages differ in grammar and sound",
+  "description": "The World Atlas of Language Structures compares 2,660 languages on 192 features, from word order to the number of vowels. More languages put the verb at the end of a sentence than in the middle, as English does.",
+  "image": "screenshot.png",
+  "homepage": "https://wals.info/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dryer and Haspelmath (eds), WALS Online, Max Planck Institute for Evolutionary Anthropology",
+      "path": "https://wals.info/"
+    }
+  ],
+  "keywords": [
+    "World Atlas of Language Structures",
+    "WALS dataset",
+    "word order by language",
+    "language features data",
+    "linguistic typology",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/cldf-datasets/wals/tree/v2020.6",
+      "path": "data/values.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "word-order",
+      "title": "Languages by word order",
+      "path": "data/word-order.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many languages put subject, object and verb in each order, for the 1,376 languages compared on this feature (81A). It is judged on sentences where both are nouns, not pronouns.",
+      "schema": {
+        "fields": [
+          {
+            "name": "word_order",
+            "type": "string",
+            "description": "Usual order in a sentence, in words"
+          },
+          {
+            "name": "short_name",
+            "type": "string",
+            "description": "Short name used by linguists"
+          },
+          {
+            "name": "example",
+            "type": "string",
+            "description": "\"Dogs eat bones\" in that order, using English words; blank where there is no main order"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share of the languages compared, in percent"
+          }
+        ],
+        "primaryKey": "short_name"
+      }
+    },
+    {
+      "name": "values",
+      "title": "Value of every feature for every language",
+      "path": "data/values.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "76,475 rows: one language and one feature each, with the value as a number and in words.",
+      "schema": {
+        "fields": [
+          {
+            "name": "language_id",
+            "type": "string",
+            "description": "WALS language code; matches the languages file"
+          },
+          {
+            "name": "feature_id",
+            "type": "string",
+            "description": "Feature number; matches the features file"
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Value as a number"
+          },
+          {
+            "name": "value_name",
+            "type": "string",
+            "description": "Value in words"
+          }
+        ],
+        "primaryKey": [
+          "language_id",
+          "feature_id"
+        ]
+      }
+    },
+    {
+      "name": "languages",
+      "title": "Languages",
+      "path": "data/languages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 2,660 languages with at least one value, with family, part of the world and coordinates.",
+      "schema": {
+        "fields": [
+          {
+            "name": "language_id",
+            "type": "string",
+            "description": "WALS language code"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Language family; \"other\" is sign languages, creoles and pidgins"
+          },
+          {
+            "name": "genus",
+            "type": "string",
+            "description": "Smaller group of closely related languages"
+          },
+          {
+            "name": "macroarea",
+            "type": "string",
+            "description": "Part of the world"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "iso_639_3",
+            "type": "string",
+            "description": "ISO 639-3 code"
+          },
+          {
+            "name": "glottocode",
+            "type": "string",
+            "description": "Glottolog code"
+          }
+        ],
+        "primaryKey": "language_id"
+      }
+    },
+    {
+      "name": "features",
+      "title": "Features",
+      "path": "data/features.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 192 features, with how many languages have a value for each.",
+      "schema": {
+        "fields": [
+          {
+            "name": "feature_id",
+            "type": "string",
+            "description": "Feature number"
+          },
+          {
+            "name": "feature",
+            "type": "string",
+            "description": "Feature"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages with a value"
+          }
+        ],
+        "primaryKey": "feature_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "word-order",
+      "title": "More languages say \"dogs bones eat\" (564) than \"dogs eat bones\", as English does (488)",
+      "description": "Usual order of subject, object and verb in 1,376 languages. Hindi, Japanese and Turkish put the verb last. Only 4 languages normally start with the object and then the subject. These are counts of languages, not of the people who speak them.",
+      "resourceName": "word-order",
+      "specType": "plot",
+      "spec": {
+        "height": 300,
+        "marginLeft": 170,
+        "x": {
+          "label": "Languages",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            620
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "languages",
+            "y": "word_order",
+            "fill": "#111827",
+            "sort": "languages"
+          },
+          {
+            "type": "text",
+            "x": "languages",
+            "y": "word_order",
+            "text": "languages",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

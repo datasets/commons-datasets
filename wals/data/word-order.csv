@@ -1,0 +1,8 @@
+word_order,short_name,example,languages,percent
+"Subject, object, verb",SOV,Dogs bones eat,564,41.0
+"Subject, verb, object",SVO,Dogs eat bones,488,35.5
+No main order,No dominant order,,189,13.7
+"Verb, subject, object",VSO,Eat dogs bones,95,6.9
+"Verb, object, subject",VOS,Eat bones dogs,25,1.8
+"Object, verb, subject",OVS,Bones eat dogs,11,0.8
+"Object, subject, verb",OSV,Bones dogs eat,4,0.3

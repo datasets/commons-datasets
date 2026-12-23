@@ -1,0 +1,200 @@
+{
+  "name": "tallo",
+  "title": "Tallo: height, trunk and crown of 500,000 trees",
+  "description": "Measurements of 499,000 single trees of 5,200 species around the world, gathered by scientists from dozens of studies. The tallest is a 116-metre coast redwood; the tallest English oak is 43 metres.",
+  "image": "screenshot.png",
+  "homepage": "https://zenodo.org/records/6637599",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jucker and others (2022), Tallo v1.0.0, Zenodo",
+      "path": "https://zenodo.org/records/6637599"
+    },
+    {
+      "title": "Jucker and others (2022), Global Change Biology",
+      "path": "https://doi.org/10.1111/gcb.16302"
+    }
+  ],
+  "keywords": [
+    "Tallo",
+    "tree height dataset",
+    "tallest trees by species",
+    "tree allometry data",
+    "tree crown size",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://zenodo.org/api/records/6637599/files/Tallo.csv/content",
+      "path": "data/species.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "familiar-trees",
+      "title": "Tallest measured tree of 13 species",
+      "path": "data/familiar-trees.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The tallest tree in the data for each species on the chart. We picked the species; the English names are ours.",
+      "schema": {
+        "fields": [
+          {
+            "name": "tree",
+            "type": "string",
+            "description": "Common name"
+          },
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Scientific name"
+          },
+          {
+            "name": "heights_measured",
+            "type": "integer",
+            "description": "Trees with a height"
+          },
+          {
+            "name": "tallest_m",
+            "type": "integer",
+            "description": "Tallest tree, in metres, rounded"
+          },
+          {
+            "name": "median_height_m",
+            "type": "number",
+            "description": "Middle height, in metres"
+          },
+          {
+            "name": "thickest_trunk_cm",
+            "type": "number",
+            "description": "Thickest trunk, in centimetres across"
+          }
+        ],
+        "primaryKey": "species"
+      }
+    },
+    {
+      "name": "species",
+      "title": "Height, trunk and crown by species",
+      "path": "data/species.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row per species, 5,162 in all, counted from the single trees. Heights and crowns that Tallo flags as outliers are left out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Scientific name"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Plant family"
+          },
+          {
+            "name": "division",
+            "type": "string",
+            "description": "Flowering tree (Angiosperm) or conifer and relatives (Gymnosperm)"
+          },
+          {
+            "name": "trees",
+            "type": "integer",
+            "description": "Trees measured"
+          },
+          {
+            "name": "heights_measured",
+            "type": "integer",
+            "description": "Trees with a height"
+          },
+          {
+            "name": "median_height_m",
+            "type": "number",
+            "description": "Middle height, in metres"
+          },
+          {
+            "name": "tallest_m",
+            "type": "number",
+            "description": "Tallest, in metres"
+          },
+          {
+            "name": "median_trunk_cm",
+            "type": "number",
+            "description": "Middle trunk width, in centimetres; for trees with several stems, all of them together"
+          },
+          {
+            "name": "thickest_trunk_cm",
+            "type": "number",
+            "description": "Thickest trunk, in centimetres"
+          },
+          {
+            "name": "widest_crown_radius_m",
+            "type": "number",
+            "description": "Widest crown, in metres from the trunk"
+          }
+        ],
+        "primaryKey": [
+          "species",
+          "family"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "tallest",
+      "title": "The tallest redwood measured, at 116 metres, is nearly three times the height of the tallest English oak",
+      "description": "Height of the tallest tree in the data for 13 species we picked, in metres. The top four are famous record trees that Tallo took from a list on Wikipedia. The rest are the tallest in the studies it gathered, and may not be records.",
+      "resourceName": "familiar-trees",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 180,
+        "x": {
+          "label": "Height of the tallest tree (metres)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            125
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "tallest_m",
+            "y": "tree",
+            "fill": "#111827",
+            "sort": "tallest_m"
+          },
+          {
+            "type": "text",
+            "x": "tallest_m",
+            "y": "tree",
+            "text": "tallest_m",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

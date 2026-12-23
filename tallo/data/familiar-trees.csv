@@ -1,0 +1,14 @@
+tree,species,heights_measured,tallest_m,median_height_m,thickest_trunk_cm
+Coast redwood,Sequoia sempervirens,36,116,42.05,648.0
+Mountain ash (eucalyptus),Eucalyptus regnans,731,100,62.9,652.0
+Douglas fir,Pseudotsuga menziesii,5144,100,13.2,350.5
+Giant sequoia,Sequoiadendron giganteum,13,84,6.3,770.0
+Norway spruce,Picea abies,6687,49,18.8,109.0
+European ash,Fraxinus excelsior,1077,48,22.2,112.4
+Silver birch,Betula pendula,1608,43,17.5,84.0
+Sycamore,Acer pseudoplatanus,686,43,23.0,100.2
+English oak,Quercus robur,2440,43,13.0,171.8
+Scots pine,Pinus sylvestris,17957,42,12.0,98.7
+Walnut,Juglans regia,53,23,6.0,64.0
+Olive,Olea europaea,12,12,5.75,23.8
+Apple,Malus domestica,26,8,5.5,20.0
