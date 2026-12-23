@@ -1,0 +1,217 @@
+{
+  "name": "challenger-o-rings",
+  "title": "Challenger: O-ring damage and temperature on 23 shuttle flights",
+  "description": "What engineers knew before the space shuttle Challenger broke up in 1986: damage to the seals in its booster joints on 23 earlier flights, and the temperature. All four flights below 65°F had damage there. Of the 19 warmer ones, three did.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/92/challenger+usa+space+shuttle+o+ring",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Draper (1993), Challenger USA Space Shuttle O-Ring, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/92/challenger+usa+space+shuttle+o+ring"
+    }
+  ],
+  "keywords": [
+    "Challenger O-ring data",
+    "space shuttle dataset",
+    "logistic regression example",
+    "risk analysis data",
+    "statistics teaching data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/92/challenger+usa+space+shuttle+o+ring.zip",
+      "path": "data/flights.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "flights-by-temperature",
+      "title": "Flights by temperature and damage",
+      "path": "data/flights-by-temperature.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many flights had the same temperature and the same damage.",
+      "schema": {
+        "fields": [
+          {
+            "name": "temperature_f",
+            "type": "integer",
+            "description": "Temperature at launch, in °F"
+          },
+          {
+            "name": "damaged",
+            "type": "integer",
+            "description": "O-rings with damage"
+          },
+          {
+            "name": "flights",
+            "type": "integer",
+            "description": "Flights"
+          }
+        ],
+        "primaryKey": [
+          "temperature_f",
+          "damaged"
+        ]
+      }
+    },
+    {
+      "name": "flights",
+      "title": "Every flight",
+      "path": "data/flights.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "23 of the 24 flights before Challenger's last, in order. The boosters of the fourth flight were lost at sea.",
+      "schema": {
+        "fields": [
+          {
+            "name": "flight",
+            "type": "integer",
+            "description": "Order in this table, 1 to 23. From 4 on it is one behind the true number of the flight"
+          },
+          {
+            "name": "temperature_f",
+            "type": "integer",
+            "description": "Temperature at launch, in °F"
+          },
+          {
+            "name": "temperature_c",
+            "type": "number",
+            "description": "The same in °C"
+          },
+          {
+            "name": "test_pressure_psi",
+            "type": "integer",
+            "description": "Pressure used to test the joints for leaks, in pounds per square inch"
+          },
+          {
+            "name": "o_rings",
+            "type": "integer",
+            "description": "Main O-rings in the field joints, always 6"
+          },
+          {
+            "name": "damaged",
+            "type": "integer",
+            "description": "O-rings with erosion or gas blown past them"
+          },
+          {
+            "name": "eroded",
+            "type": "integer",
+            "description": "O-rings with erosion"
+          }
+        ],
+        "primaryKey": "flight"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "damage",
+      "title": "The four coldest shuttle flights all had O-ring damage. Challenger was launched in colder air still",
+      "description": "Each dot is one of 23 earlier flights, and bigger dots are two or three flights. It counts the six main seals in the main joints of the boosters. The night before the last launch the forecast was 31°F, just below freezing. The coldest flight until then was at 53°F.",
+      "resourceName": "flights-by-temperature",
+      "specType": "plot",
+      "spec": {
+        "height": 270,
+        "marginLeft": 45,
+        "marginRight": 30,
+        "x": {
+          "label": "Temperature of the joints at launch (°F)",
+          "tickFormat": "d",
+          "domain": [
+            28,
+            84
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Damaged O-rings, out of six",
+          "tickFormat": "d",
+          "domain": [
+            -0.3,
+            6
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "x": "t",
+            "stroke": "#E17C05",
+            "staticData": [
+              {
+                "t": 31
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "temperature_f",
+            "y": "damaged",
+            "fill": "#111827",
+            "r": 4,
+            "filter": {
+              "field": "flights",
+              "eq": 1
+            }
+          },
+          {
+            "type": "dot",
+            "x": "temperature_f",
+            "y": "damaged",
+            "fill": "#111827",
+            "r": 6,
+            "filter": {
+              "field": "flights",
+              "eq": 2
+            }
+          },
+          {
+            "type": "dot",
+            "x": "temperature_f",
+            "y": "damaged",
+            "fill": "#111827",
+            "r": 8,
+            "filter": {
+              "field": "flights",
+              "eq": 3
+            }
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#E17C05",
+            "fontSize": 12,
+            "textAnchor": "start",
+            "dx": 8,
+            "staticData": [
+              {
+                "x": 31,
+                "y": 5.2,
+                "t": "Forecast before the last launch: 31°F"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

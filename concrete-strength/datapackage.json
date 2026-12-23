@@ -1,0 +1,213 @@
+{
+  "name": "concrete-strength",
+  "title": "Concrete strength: 1,030 tests of 430 mixes",
+  "description": "What went into 430 mixes of concrete and how much pressure they took before breaking, in 1,030 tests. With little water for the cement they averaged 60 megapascals after four weeks. With a lot it was 26.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yeh (1998), Concrete Compressive Strength, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength"
+    }
+  ],
+  "keywords": [
+    "concrete strength dataset",
+    "concrete compressive strength",
+    "UCI concrete",
+    "regression dataset",
+    "civil engineering data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/165/concrete+compressive+strength.zip",
+      "path": "data/mixes.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "strength-by-water",
+      "title": "Strength by water",
+      "path": "data/strength-by-water.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average strength after 28 days by how much water there is for each kilo of cement.",
+      "schema": {
+        "fields": [
+          {
+            "name": "water_per_cement",
+            "type": "string",
+            "description": "Kilos of water for each kilo of cement"
+          },
+          {
+            "name": "tests",
+            "type": "integer",
+            "description": "Tests"
+          },
+          {
+            "name": "average_mpa",
+            "type": "number",
+            "description": "Average strength, in megapascals"
+          }
+        ],
+        "primaryKey": "water_per_cement"
+      }
+    },
+    {
+      "name": "strength-by-age",
+      "title": "Strength by age",
+      "path": "data/strength-by-age.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average strength by age. The mixes differ from age to age.",
+      "schema": {
+        "fields": [
+          {
+            "name": "age_days",
+            "type": "integer",
+            "description": "Days since it was mixed"
+          },
+          {
+            "name": "tests",
+            "type": "integer",
+            "description": "Tests"
+          },
+          {
+            "name": "average_mpa",
+            "type": "number",
+            "description": "Average strength, in megapascals"
+          }
+        ],
+        "primaryKey": "age_days"
+      }
+    },
+    {
+      "name": "mixes",
+      "title": "Every mix",
+      "path": "data/mixes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 1,030 tests.",
+      "schema": {
+        "fields": [
+          {
+            "name": "cement",
+            "type": "number",
+            "description": "Cement, in kg per cubic metre"
+          },
+          {
+            "name": "blast_furnace_slag",
+            "type": "number",
+            "description": "Slag from steel making, which can replace some cement, in kg per cubic metre"
+          },
+          {
+            "name": "fly_ash",
+            "type": "number",
+            "description": "Ash from coal power stations, which can replace some cement, in kg per cubic metre"
+          },
+          {
+            "name": "water",
+            "type": "number",
+            "description": "Water, in kg per cubic metre"
+          },
+          {
+            "name": "superplasticizer",
+            "type": "number",
+            "description": "Additive that makes it flow with less water, in kg per cubic metre"
+          },
+          {
+            "name": "coarse_aggregate",
+            "type": "number",
+            "description": "Gravel, in kg per cubic metre"
+          },
+          {
+            "name": "fine_aggregate",
+            "type": "number",
+            "description": "Sand, in kg per cubic metre"
+          },
+          {
+            "name": "age_days",
+            "type": "integer",
+            "description": "Days since it was mixed"
+          },
+          {
+            "name": "strength_mpa",
+            "type": "number",
+            "description": "Strength, in megapascals"
+          },
+          {
+            "name": "water_cement_ratio",
+            "type": "number",
+            "description": "Kilos of water for each kilo of cement, worked out by us"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-water",
+      "title": "The less water for the cement, the stronger the concrete: 60 megapascals against 26",
+      "description": "Average strength in 425 tests 28 days after mixing, by kilos of water for each kilo of cement. All of the mixes with the most water also have slag or ash in place of some cement, which does part of its work.",
+      "resourceName": "strength-by-water",
+      "specType": "plot",
+      "spec": {
+        "height": 320,
+        "marginLeft": 80,
+        "x": {
+          "label": "Average strength (megapascals)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            68
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "0.4 or less",
+            "0.4 to 0.5",
+            "0.5 to 0.6",
+            "0.6 to 0.7",
+            "0.7 to 0.8",
+            "0.8 to 1",
+            "Over 1"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "average_mpa",
+            "y": "water_per_cement",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "average_mpa",
+            "y": "water_per_cement",
+            "text": "average_mpa",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

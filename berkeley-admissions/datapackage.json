@@ -1,0 +1,187 @@
+{
+  "name": "berkeley-admissions",
+  "title": "Berkeley admissions, 1973: men and women by department",
+  "description": "The best known example of Simpson's paradox. In six departments of the University of California, Berkeley, 45% of men got in and 30% of women. Yet in four of the six, women did better.",
+  "image": "screenshot.png",
+  "homepage": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html",
+  "licenses": [
+    {
+      "name": "GPL",
+      "title": "GNU General Public License (version 2 or 3)",
+      "path": "https://www.gnu.org/licenses/gpl-3.0.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bickel, Hammel and O'Connell (1975), Sex Bias in Graduate Admissions, Science",
+      "path": "https://doi.org/10.1126/science.187.4175.398"
+    },
+    {
+      "title": "R, Student Admissions at UC Berkeley",
+      "path": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/UCBAdmissions.html"
+    }
+  ],
+  "keywords": [
+    "Simpson's paradox data",
+    "UCBAdmissions",
+    "Berkeley admissions dataset",
+    "sex bias in admissions",
+    "statistics teaching data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/UCBAdmissions.csv",
+      "path": "data/admissions.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "admissions",
+      "title": "Admissions by department and sex",
+      "path": "data/admissions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Applications to the six largest departments for autumn 1973.",
+      "schema": {
+        "fields": [
+          {
+            "name": "department",
+            "type": "string",
+            "description": "Department, A to F; R does not name them"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "men or women"
+          },
+          {
+            "name": "applied",
+            "type": "integer",
+            "description": "People who applied"
+          },
+          {
+            "name": "admitted",
+            "type": "integer",
+            "description": "Those let in"
+          },
+          {
+            "name": "rejected",
+            "type": "integer",
+            "description": "Those turned down"
+          },
+          {
+            "name": "percent_admitted",
+            "type": "number",
+            "description": "Percent let in"
+          }
+        ],
+        "primaryKey": [
+          "department",
+          "sex"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-department",
+      "title": "Six Berkeley departments let in 45% of men and 30% of women, but in four of the six women did better",
+      "description": "Percent of applicants let in to the six largest departments in 1973. Orange is women, black is men. Half of the men applied to A and B, which let in most people. Most women applied to C, D, E and F, which turned most people away.",
+      "resourceName": "admissions",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": "Percent let in",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            100
+          ],
+          "grid": true
+        },
+        "y": {
+          "label": "Department",
+          "domain": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "percent_admitted",
+            "y": "department",
+            "fill": "#111827",
+            "r": 7,
+            "filter": {
+              "field": "sex",
+              "eq": "men"
+            }
+          },
+          {
+            "type": "dot",
+            "x": "percent_admitted",
+            "y": "department",
+            "fill": "#E17C05",
+            "r": 7,
+            "filter": {
+              "field": "sex",
+              "eq": "women"
+            }
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "dx": -12,
+            "textAnchor": "end",
+            "staticData": [
+              {
+                "x": 62.1,
+                "y": "A",
+                "t": "Men"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 12,
+            "dx": 12,
+            "textAnchor": "start",
+            "staticData": [
+              {
+                "x": 82.4,
+                "y": "A",
+                "t": "Women"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

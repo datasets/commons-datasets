@@ -1,0 +1,13 @@
+department,sex,applied,admitted,rejected,percent_admitted
+A,men,825,512,313,62.1
+A,women,108,89,19,82.4
+B,men,560,353,207,63.0
+B,women,25,17,8,68.0
+C,men,325,120,205,36.9
+C,women,593,202,391,34.1
+D,men,417,138,279,33.1
+D,women,375,131,244,34.9
+E,men,191,53,138,27.7
+E,women,393,94,299,23.9
+F,men,373,22,351,5.9
+F,women,341,24,317,7.0

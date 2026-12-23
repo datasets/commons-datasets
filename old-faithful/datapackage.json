@@ -1,0 +1,118 @@
+{
+  "name": "old-faithful",
+  "title": "Old Faithful: 272 eruptions and the wait between them",
+  "description": "How long the geyser Old Faithful in Yellowstone erupted and how long until it went again, 272 times. After a short eruption the next came in 54 minutes on average, after a long one 80.",
+  "image": "screenshot.png",
+  "homepage": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/faithful.html",
+  "licenses": [
+    {
+      "name": "GPL",
+      "title": "GNU General Public License (version 2 or 3)",
+      "path": "https://www.gnu.org/licenses/gpl-3.0.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Härdle (1991), Smoothing Techniques, as included in R",
+      "path": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/faithful.html"
+    },
+    {
+      "title": "Azzalini and Bowman (1990), A Look at Some Data on the Old Faithful Geyser, Applied Statistics",
+      "path": "https://doi.org/10.2307/2347385"
+    }
+  ],
+  "keywords": [
+    "Old Faithful dataset",
+    "faithful R data",
+    "geyser eruptions data",
+    "clustering example data",
+    "statistics teaching data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/faithful.csv",
+      "path": "data/eruptions.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "eruptions",
+      "title": "Every eruption",
+      "path": "data/eruptions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 272 eruptions, in the order of the source.",
+      "schema": {
+        "fields": [
+          {
+            "name": "number",
+            "type": "integer",
+            "description": "Order in the source"
+          },
+          {
+            "name": "eruption_minutes",
+            "type": "number",
+            "description": "Length of the eruption, in minutes"
+          },
+          {
+            "name": "wait_minutes",
+            "type": "integer",
+            "description": "Time until the next eruption, in minutes"
+          }
+        ],
+        "primaryKey": "number"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "wait",
+      "title": "The longer Old Faithful erupts, the longer the wait for the next one: 54 minutes after a short one, 80 after a long one",
+      "description": "Each dot is one eruption. There are two kinds: short ones of about two minutes and long ones of a little over four. The averages are for eruptions under and over three minutes.",
+      "resourceName": "eruptions",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": "Length of the eruption (minutes)",
+          "tickFormat": "~g",
+          "domain": [
+            1.4,
+            5.3
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "Minutes until the next eruption",
+          "tickFormat": "d",
+          "domain": [
+            40,
+            100
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "eruption_minutes",
+            "y": "wait_minutes",
+            "fill": "#111827",
+            "fillOpacity": 0.6,
+            "r": 3
+          }
+        ]
+      }
+    }
+  ]
+}

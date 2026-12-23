@@ -1,0 +1,222 @@
+{
+  "name": "bank-marketing",
+  "title": "Bank marketing: 45,000 sales approaches by phone, 12% said yes",
+  "description": "A classic for learning machine learning: 45,211 sales approaches by phone from a Portuguese bank, 2008 to 2010, and whether the client opened a deposit. Of clients who had said yes the last time, 65% did so again.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Moro, Rita and Cortez (2014), Bank Marketing, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/222/bank+marketing"
+    }
+  ],
+  "keywords": [
+    "bank marketing dataset",
+    "UCI bank marketing",
+    "telemarketing data",
+    "customer response prediction",
+    "machine learning practice data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+      "path": "data/calls.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "yes-by-last-result",
+      "title": "Who said yes, by last result",
+      "path": "data/yes-by-last-result.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Clients called and the share who opened a deposit, by what happened in the last campaign.",
+      "schema": {
+        "fields": [
+          {
+            "name": "last_time",
+            "type": "string",
+            "description": "What happened in the last campaign"
+          },
+          {
+            "name": "clients",
+            "type": "integer",
+            "description": "Clients called, counted once for each campaign"
+          },
+          {
+            "name": "said_yes",
+            "type": "integer",
+            "description": "Those who opened a deposit"
+          },
+          {
+            "name": "percent_yes",
+            "type": "number",
+            "description": "Percent who opened a deposit"
+          }
+        ],
+        "primaryKey": "last_time"
+      }
+    },
+    {
+      "name": "calls",
+      "title": "Every approach",
+      "path": "data/calls.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row for each client in each campaign, 45,211 in all, in order of date.",
+      "schema": {
+        "fields": [
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age"
+          },
+          {
+            "name": "job",
+            "type": "string",
+            "description": "Kind of job; blank where unknown"
+          },
+          {
+            "name": "marital_status",
+            "type": "string",
+            "description": "married, single or divorced, which includes widowed"
+          },
+          {
+            "name": "education",
+            "type": "string",
+            "description": "primary, secondary or tertiary; blank where unknown"
+          },
+          {
+            "name": "in_default",
+            "type": "boolean",
+            "description": "Whether they had failed to pay back a loan"
+          },
+          {
+            "name": "balance_euros",
+            "type": "integer",
+            "description": "Average balance over a year, in euros"
+          },
+          {
+            "name": "home_loan",
+            "type": "boolean",
+            "description": "Whether they had a home loan"
+          },
+          {
+            "name": "personal_loan",
+            "type": "boolean",
+            "description": "Whether they had a personal loan"
+          },
+          {
+            "name": "contact",
+            "type": "string",
+            "description": "Kind of phone; blank where unknown"
+          },
+          {
+            "name": "day",
+            "type": "integer",
+            "description": "Day of the month of the last call"
+          },
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Month of the last call"
+          },
+          {
+            "name": "call_seconds",
+            "type": "integer",
+            "description": "Length of the last call, in seconds"
+          },
+          {
+            "name": "calls_this_campaign",
+            "type": "integer",
+            "description": "Calls to this client in this campaign"
+          },
+          {
+            "name": "days_since_last_campaign",
+            "type": "integer",
+            "description": "Days since they were called for an earlier campaign; blank if never"
+          },
+          {
+            "name": "calls_before",
+            "type": "integer",
+            "description": "Calls to this client before this campaign"
+          },
+          {
+            "name": "last_campaign_result",
+            "type": "string",
+            "description": "Result of the earlier campaign: success, failure or other; blank if there was none"
+          },
+          {
+            "name": "said_yes",
+            "type": "boolean",
+            "description": "Whether they opened a deposit"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "last-result",
+      "title": "65% of clients who said yes to the bank last time said yes again, against 9% of those never called before",
+      "description": "Percent of clients who opened a deposit after a call from a Portuguese bank, 2008 to 2010, by what happened when it last called them for something. It covers 45,211 approaches, and some clients were approached more than once.",
+      "resourceName": "yes-by-last-result",
+      "specType": "plot",
+      "spec": {
+        "height": 260,
+        "marginLeft": 150,
+        "x": {
+          "label": "Percent who said yes",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            72
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Said yes last time",
+            "Other result last time",
+            "Said no last time",
+            "Not called before"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_yes",
+            "y": "last_time",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "percent_yes",
+            "y": "last_time",
+            "text": "percent_yes",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
