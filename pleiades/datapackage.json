@@ -1,0 +1,188 @@
+{
+  "name": "pleiades",
+  "title": "Pleiades: 42,600 places of the ancient world",
+  "description": "A gazetteer of ancient places, mostly Greek and Roman, with names, coordinates and dates, built by scholars and volunteers. It has 13,000 settlements and 2,400 villas.",
+  "image": "screenshot.png",
+  "homepage": "https://pleiades.stoa.org/",
+  "licenses": [
+    {
+      "name": "CC-BY-3.0",
+      "title": "Creative Commons Attribution 3.0",
+      "path": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pleiades: A Gazetteer of Past Places",
+      "path": "https://pleiades.stoa.org/"
+    }
+  ],
+  "keywords": [
+    "Pleiades gazetteer",
+    "ancient places dataset",
+    "Roman settlements map",
+    "Greek and Roman places coordinates",
+    "ancient world map data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz",
+      "path": "data/places.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "settlements-map",
+      "title": "Ancient settlements on the map",
+      "path": "data/settlements-map.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Settlements in Europe, North Africa and the Near East, with places rounded to about 10 km and one point kept for each spot.",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of one settlement at the point"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude, rounded"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude, rounded"
+          }
+        ]
+      }
+    },
+    {
+      "name": "places",
+      "title": "Every place",
+      "path": "data/places.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 42,573 places, with the kinds, coordinates and dates.",
+      "schema": {
+        "fields": [
+          {
+            "name": "place_id",
+            "type": "integer",
+            "description": "Pleiades number; the page is pleiades.stoa.org/places/ and this number"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "kinds",
+            "type": "string",
+            "description": "Kind or kinds of place, in the source's own words"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude; blank where the place has not been found"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude; blank where the place has not been found"
+          },
+          {
+            "name": "precision",
+            "type": "string",
+            "description": "How exact the position is: precise, rough, related (our reading: placed from a connected place) or unlocated"
+          },
+          {
+            "name": "from_year",
+            "type": "integer",
+            "description": "Start of the earliest period it is known from; negative is BC"
+          },
+          {
+            "name": "to_year",
+            "type": "integer",
+            "description": "End of the latest period it is known from"
+          }
+        ],
+        "primaryKey": "place_id"
+      }
+    },
+    {
+      "name": "places-by-kind",
+      "title": "Places by kind",
+      "path": "data/places-by-kind.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of places for a selection of 22 kinds. A place can be of more than one kind. Left out are labels on maps, modern settlements and places with no kind given.",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of place"
+          },
+          {
+            "name": "places",
+            "type": "integer",
+            "description": "Places"
+          }
+        ],
+        "primaryKey": "kind"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "Where the ancient settlements were: thick around the Mediterranean, thin beyond the Roman frontier",
+      "description": "Each dot is one or more ancient settlements whose position is known at least roughly. The Mediterranean stands out with no map underneath. The gaps say as much about scholars as about the past: the data started from an atlas of the Greek and Roman world, so places beyond it are thinly covered.",
+      "resourceName": "settlements-map",
+      "specType": "plot",
+      "spec": {
+        "height": 680,
+        "marginLeft": 50,
+        "x": {
+          "label": "Longitude",
+          "tickFormat": "d",
+          "domain": [
+            -11,
+            46
+          ]
+        },
+        "y": {
+          "label": "Latitude",
+          "tickFormat": "d",
+          "domain": [
+            26,
+            54
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#111827",
+            "fillOpacity": 0.55,
+            "stroke": "none",
+            "r": 1.7
+          }
+        ]
+      }
+    }
+  ]
+}

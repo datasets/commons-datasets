@@ -1,0 +1,216 @@
+{
+  "name": "national-gallery-of-art",
+  "title": "National Gallery of Art: 147,000 works in Washington DC",
+  "description": "The full catalogue of the US National Gallery of Art, with artist, date, material and how each work was acquired. Only 3% of the works are paintings.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/NationalGalleryOfArt/opendata",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Gallery of Art Open Data Program",
+      "path": "https://github.com/NationalGalleryOfArt/opendata"
+    }
+  ],
+  "keywords": [
+    "National Gallery of Art open data",
+    "art collection dataset",
+    "paintings list CSV",
+    "museum collection data",
+    "NGA Washington",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv",
+      "path": "data/paintings-and-sculpture.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "works-by-kind",
+      "title": "Works by kind",
+      "path": "data/works-by-kind.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 146,625 works by kind.",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of work, in the gallery's own terms"
+          },
+          {
+            "name": "works",
+            "type": "integer",
+            "description": "Works"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share of the collection, in percent"
+          }
+        ],
+        "primaryKey": "kind"
+      }
+    },
+    {
+      "name": "paintings-and-sculpture",
+      "title": "Every painting and sculpture",
+      "path": "data/paintings-and-sculpture.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The gallery's 4,453 records for paintings and 4,708 for sculptures. The two sides of a medal or panel often have a record each.",
+      "schema": {
+        "fields": [
+          {
+            "name": "object_id",
+            "type": "integer",
+            "description": "Gallery object number"
+          },
+          {
+            "name": "accession_number",
+            "type": "string",
+            "description": "Accession number"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Painting or Sculpture"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title"
+          },
+          {
+            "name": "artist",
+            "type": "string",
+            "description": "Artist, or place and period where unknown"
+          },
+          {
+            "name": "date",
+            "type": "string",
+            "description": "Date, as shown by the gallery"
+          },
+          {
+            "name": "from_year",
+            "type": "integer",
+            "description": "Earliest year; negative is BC"
+          },
+          {
+            "name": "to_year",
+            "type": "integer",
+            "description": "Latest year; negative is BC"
+          },
+          {
+            "name": "medium",
+            "type": "string",
+            "description": "Material"
+          },
+          {
+            "name": "credit",
+            "type": "string",
+            "description": "Who gave it or paid for it"
+          },
+          {
+            "name": "year_acquired",
+            "type": "integer",
+            "description": "Year it joined the collection, from the accession number"
+          },
+          {
+            "name": "part_of",
+            "type": "integer",
+            "description": "Object number of the work this is part of, such as the front of a medal; blank for whole works"
+          },
+          {
+            "name": "wikidata_id",
+            "type": "string",
+            "description": "Wikidata ID, where matched"
+          }
+        ],
+        "primaryKey": "object_id"
+      }
+    },
+    {
+      "name": "works-by-year-acquired",
+      "title": "Works by year acquired",
+      "path": "data/works-by-year-acquired.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Works that joined the collection each year, from the first part of the accession number.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year_acquired",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "works",
+            "type": "integer",
+            "description": "Works"
+          }
+        ],
+        "primaryKey": "year_acquired"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-kind",
+      "title": "Only 3% of the works in the National Gallery of Art are paintings; 44% are prints",
+      "description": "Number of works by kind. The Index of American Design is a set of 18,000 drawings, mostly watercolours, of everyday objects, made from 1935 to 1942 as a jobs scheme for artists. Most \"Portfolio\" records are single prints from a set. Most works on paper are kept in storage and shown now and then.",
+      "resourceName": "works-by-kind",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 180,
+        "x": {
+          "label": "Works",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            72000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "works",
+            "y": "kind",
+            "fill": "#111827",
+            "sort": "works"
+          },
+          {
+            "type": "text",
+            "x": "works",
+            "y": "kind",
+            "text": "works",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "name": "ror",
+  "title": "ROR: an ID for 150,000 universities, companies and research bodies",
+  "description": "The Research Organization Registry gives organisations that do or pay for research an open ID. The United States has nearly a quarter of them.",
+  "image": "screenshot.png",
+  "homepage": "https://ror.org/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Research Organization Registry, release 2.17, 14 December 2026",
+      "path": "https://zenodo.org/records/25205091"
+    },
+    {
+      "title": "GeoNames: place names and coordinates",
+      "path": "https://www.geonames.org/"
+    }
+  ],
+  "keywords": [
+    "Research Organization Registry",
+    "ROR ID",
+    "list of universities",
+    "research organisations dataset",
+    "universities by country",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://zenodo.org/records/25205091",
+      "path": "data/education.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "organisations-by-country",
+      "title": "Organisations by country and kind",
+      "path": "data/organisations-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Active organisations in each country, in total and by kind. An organisation can be of more than one kind.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code"
+          },
+          {
+            "name": "organisations",
+            "type": "integer",
+            "description": "Organisations"
+          },
+          {
+            "name": "archive",
+            "type": "integer",
+            "description": "Libraries, museums and archives"
+          },
+          {
+            "name": "company",
+            "type": "integer",
+            "description": "Companies"
+          },
+          {
+            "name": "education",
+            "type": "integer",
+            "description": "Universities, colleges and schools"
+          },
+          {
+            "name": "facility",
+            "type": "integer",
+            "description": "Research facilities"
+          },
+          {
+            "name": "funder",
+            "type": "integer",
+            "description": "Bodies that pay for research"
+          },
+          {
+            "name": "government",
+            "type": "integer",
+            "description": "Government bodies"
+          },
+          {
+            "name": "healthcare",
+            "type": "integer",
+            "description": "Hospitals and other healthcare"
+          },
+          {
+            "name": "nonprofit",
+            "type": "integer",
+            "description": "Non-profits"
+          },
+          {
+            "name": "other",
+            "type": "integer",
+            "description": "Other"
+          }
+        ],
+        "primaryKey": "country_code"
+      }
+    },
+    {
+      "name": "organisations-by-type",
+      "title": "Organisations by kind",
+      "path": "data/organisations-by-type.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Active organisations of each kind.",
+      "schema": {
+        "fields": [
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Kind"
+          },
+          {
+            "name": "organisations",
+            "type": "integer",
+            "description": "Organisations"
+          }
+        ],
+        "primaryKey": "type"
+      }
+    },
+    {
+      "name": "education",
+      "title": "Universities, colleges and schools",
+      "path": "data/education.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 31,566 active organisations marked as education, with place and year founded.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ror_id",
+            "type": "string",
+            "description": "ROR ID"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City or town"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code"
+          },
+          {
+            "name": "established",
+            "type": "integer",
+            "description": "Year founded, where known"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of the city or town"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of the city or town"
+          }
+        ],
+        "primaryKey": "ror_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-country",
+      "title": "The US has 35,000 of the 150,000 organisations, more than Japan, the UK and China together",
+      "description": "Active organisations in the registry, top 15 countries. They include companies and hospitals as well as universities. A country's number depends on who asked to be added as well as on how much research it does.",
+      "resourceName": "organisations-by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 120,
+        "x": {
+          "label": "Organisations",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            39000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "organisations",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "organisations"
+          },
+          {
+            "type": "text",
+            "x": "organisations",
+            "y": "country",
+            "text": "organisations",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "organisations",
+          "gte": 2382
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "name": "openngc",
+  "title": "OpenNGC: 13,400 objects in the night sky, most of them galaxies",
+  "description": "The classic catalogues of things to see through a telescope, checked against modern sources and free to reuse. Four in five of the objects are galaxies.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/mattiaverga/OpenNGC",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mattia Verga, OpenNGC",
+      "path": "https://github.com/mattiaverga/OpenNGC"
+    }
+  ],
+  "keywords": [
+    "OpenNGC",
+    "NGC catalogue CSV",
+    "Messier objects list",
+    "galaxies and nebulae dataset",
+    "deep sky objects",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/mattiaverga/OpenNGC/master/database_files/NGC.csv",
+      "path": "data/objects.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "objects-by-kind",
+      "title": "Objects by kind",
+      "path": "data/objects-by-kind.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Number of objects of each kind, leaving out duplicates and entries that turned out not to exist.",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of object"
+          },
+          {
+            "name": "objects",
+            "type": "integer",
+            "description": "Objects"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share, in percent"
+          }
+        ],
+        "primaryKey": "kind"
+      }
+    },
+    {
+      "name": "objects",
+      "title": "Every object",
+      "path": "data/objects.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 14,034 entries, with position, size and brightness. Kinds are put into words and positions into degrees.",
+      "schema": {
+        "fields": [
+          {
+            "name": "object",
+            "type": "string",
+            "description": "Catalogue number: NGC, IC or another"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of object"
+          },
+          {
+            "name": "duplicate_of",
+            "type": "string",
+            "description": "For duplicates, the catalogue number of the same object"
+          },
+          {
+            "name": "constellation",
+            "type": "string",
+            "description": "Constellation, as a short code; Se1 and Se2 are the two halves of Serpens"
+          },
+          {
+            "name": "right_ascension",
+            "type": "number",
+            "description": "Position on the sky: right ascension in degrees, year 2000"
+          },
+          {
+            "name": "declination",
+            "type": "number",
+            "description": "Position on the sky: declination in degrees, year 2000"
+          },
+          {
+            "name": "length_arcmin",
+            "type": "number",
+            "description": "Longest side as seen on the sky, in arcminutes; the full Moon is about 30"
+          },
+          {
+            "name": "width_arcmin",
+            "type": "number",
+            "description": "Shortest side, in arcminutes"
+          },
+          {
+            "name": "magnitude_visual",
+            "type": "number",
+            "description": "Brightness in visible light; lower is brighter"
+          },
+          {
+            "name": "magnitude_blue",
+            "type": "number",
+            "description": "Brightness in blue light; lower is brighter"
+          },
+          {
+            "name": "surface_brightness",
+            "type": "number",
+            "description": "Brightness per square arcsecond, for galaxies; lower is brighter"
+          },
+          {
+            "name": "galaxy_type",
+            "type": "string",
+            "description": "Shape of galaxy, on the Hubble scheme"
+          },
+          {
+            "name": "redshift",
+            "type": "number",
+            "description": "Redshift: how much the light is stretched by motion; larger is usually farther"
+          },
+          {
+            "name": "messier",
+            "type": "integer",
+            "description": "Messier number, for the 110 best known"
+          },
+          {
+            "name": "common_names",
+            "type": "string",
+            "description": "Common names"
+          }
+        ],
+        "primaryKey": "object"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-kind",
+      "title": "Four in five of the objects in the classic telescope catalogues are galaxies",
+      "description": "Kinds of object in the New General Catalogue and the Index Catalogue, plus about 60 other well-known objects: 13,400 in all. The first was published in 1888, decades before anyone knew that galaxies lie outside our own. Several hundred entries turned out to be single stars.",
+      "resourceName": "objects-by-kind",
+      "specType": "plot",
+      "spec": {
+        "height": 470,
+        "marginLeft": 150,
+        "x": {
+          "label": "Objects",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            11500
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "objects",
+            "y": "kind",
+            "fill": "#111827",
+            "sort": "objects"
+          },
+          {
+            "type": "text",
+            "x": "objects",
+            "y": "kind",
+            "text": "objects",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

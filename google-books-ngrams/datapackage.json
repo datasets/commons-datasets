@@ -1,0 +1,201 @@
+{
+  "name": "google-books-ngrams",
+  "title": "Google Books Ngrams: how often words appear in books, 1500 to 2022",
+  "description": "Counts of words and phrases in millions of scanned books, by year. English books used \"he\" about five times for every \"she\" for more than a century; by 2022 it was fewer than two.",
+  "image": "screenshot.png",
+  "homepage": "https://books.google.com/ngrams",
+  "licenses": [
+    {
+      "name": "CC-BY-3.0",
+      "title": "Creative Commons Attribution 3.0",
+      "path": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Books Ngram Viewer",
+      "path": "https://books.google.com/ngrams"
+    },
+    {
+      "title": "Michel and others (2011), Quantitative Analysis of Culture Using Millions of Digitized Books, Science",
+      "path": "https://doi.org/10.1126/science.1199644"
+    }
+  ],
+  "keywords": [
+    "Google Books Ngrams",
+    "ngram dataset",
+    "word frequency by year",
+    "he vs she in books",
+    "history of words",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://books.google.com/ngrams/json?content=he,He,she,She&year_start=1850&year_end=2022&corpus=en&smoothing=0",
+      "path": "data/words-by-year.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "he-for-every-she",
+      "title": "\"He\" for every \"she\" in English books",
+      "path": "data/he-for-every-she.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many times \"he\" appears for each \"she\", 1850 to 2022.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the books were published"
+          },
+          {
+            "name": "he_for_every_she",
+            "type": "number",
+            "description": "Times \"he\" appears for each \"she\""
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "words-by-year",
+      "title": "Nine words by year",
+      "path": "data/words-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How often he, she and seven inventions appear in English books, in uses per million words. Each word is counted in lower case and with a capital first letter.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the books were published"
+          },
+          {
+            "name": "he",
+            "type": "number",
+            "description": "Uses of \"he\" or \"He\" per million words"
+          },
+          {
+            "name": "she",
+            "type": "number",
+            "description": "Uses of \"she\" or \"She\" per million words"
+          },
+          {
+            "name": "telegraph",
+            "type": "number",
+            "description": "Uses of \"telegraph\" or \"Telegraph\" per million words"
+          },
+          {
+            "name": "telephone",
+            "type": "number",
+            "description": "Uses of \"telephone\" or \"Telephone\" per million words"
+          },
+          {
+            "name": "radio",
+            "type": "number",
+            "description": "Uses of \"radio\" or \"Radio\" per million words"
+          },
+          {
+            "name": "television",
+            "type": "number",
+            "description": "Uses of \"television\" or \"Television\" per million words"
+          },
+          {
+            "name": "computer",
+            "type": "number",
+            "description": "Uses of \"computer\" or \"Computer\" per million words"
+          },
+          {
+            "name": "internet",
+            "type": "number",
+            "description": "Uses of \"internet\" or \"Internet\" per million words"
+          },
+          {
+            "name": "smartphone",
+            "type": "number",
+            "description": "Uses of \"smartphone\" or \"Smartphone\" per million words"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "he-she",
+      "title": "English books used \"he\" six times for every \"she\" in the 1960s; now it is under two",
+      "description": "Times \"he\" appears for each \"she\" in English books, by year of publication. The fall began in the 1970s, when many writers began to avoid using \"he\" to mean anyone. Google's mix of books changes over the years, so part of the fall may be more novels: in fiction alone the figure was already under three in 1965.",
+      "resourceName": "he-for-every-she",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "\"He\" for every \"she\"",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            7
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "he_for_every_she",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1971,
+                "v": 6.2,
+                "label": "1971: 6.2"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2022,
+                "v": 1.58,
+                "label": "2022: 1.6"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": -4,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

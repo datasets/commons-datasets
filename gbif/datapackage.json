@@ -1,0 +1,166 @@
+{
+  "name": "gbif",
+  "title": "GBIF: 3.8 billion records of where living things were found",
+  "description": "The Global Biodiversity Information Facility pools sightings and museum specimens from thousands of sources. Birds make up 60% of the records.",
+  "image": "screenshot.png",
+  "homepage": "https://www.gbif.org/",
+  "licenses": [
+    {
+      "name": "mixed",
+      "title": "CC0, CC BY or CC BY-NC, set by each publisher",
+      "path": "https://www.gbif.org/terms"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GBIF: The Global Biodiversity Information Facility",
+      "path": "https://www.gbif.org/"
+    }
+  ],
+  "keywords": [
+    "GBIF",
+    "biodiversity data",
+    "species occurrence records",
+    "bird sightings data",
+    "species by country",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://api.gbif.org/v1/occurrence/search",
+      "path": "data/records-by-group.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "records-by-group",
+      "title": "Records by group of living things",
+      "path": "data/records-by-group.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Records of ten groups that together make up the whole of GBIF, on 23 December 2026. Leaves out records that say a species was looked for and not found.",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group. Other animals include fish, reptiles, corals and crustaceans. Everything else is mostly algae and their relatives, and archaea"
+          },
+          {
+            "name": "records",
+            "type": "integer",
+            "description": "Records"
+          },
+          {
+            "name": "millions",
+            "type": "integer",
+            "description": "Records in millions, rounded"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share of all records, in percent"
+          }
+        ],
+        "primaryKey": "group"
+      }
+    },
+    {
+      "name": "records-by-year",
+      "title": "Records by year",
+      "path": "data/records-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Records by the year the plant, animal or other thing was seen or collected, 1900 to 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year seen or collected"
+          },
+          {
+            "name": "records",
+            "type": "integer",
+            "description": "Records"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "records-by-country",
+      "title": "Records by country",
+      "path": "data/records-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Records by the country or territory where the thing was seen or collected.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code; ZZ and XZ are unknown and the open sea"
+          },
+          {
+            "name": "records",
+            "type": "integer",
+            "description": "Records"
+          }
+        ],
+        "primaryKey": "country_code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-group",
+      "title": "60% of the 3.8 billion records of living things in GBIF are of birds",
+      "description": "Records by group, in millions, on 23 December 2026. Birds lead because people love watching them: one source, the eBird app, has 1.7 billion records on its own. Insects have far more species than birds but only a seventh as many records.",
+      "resourceName": "records-by-group",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 120,
+        "x": {
+          "label": "Records (millions)",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            2550
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "millions",
+            "y": "group",
+            "fill": "#111827",
+            "sort": "millions"
+          },
+          {
+            "type": "text",
+            "x": "millions",
+            "y": "group",
+            "text": "millions",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
