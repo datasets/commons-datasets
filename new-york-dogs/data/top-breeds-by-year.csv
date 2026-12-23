@@ -1,0 +1,550 @@
+year,breed,licences,per_1000
+2015,American Pit Bull Mix / Pit Bull Mix,1110,36.62
+2015,American Pit Bull Terrier/Pit Bull,1245,41.07
+2015,American Staffordshire Terrier,265,8.74
+2015,Australian Cattledog,105,3.46
+2015,Australian Shepherd,260,8.58
+2015,Beagle,615,20.29
+2015,Beagle Crossbreed,238,7.85
+2015,Bichon Frise,337,11.12
+2015,Boston Terrier,398,13.13
+2015,Boxer,399,13.16
+2015,"Bull Dog, English",318,10.49
+2015,Cavalier King Charles Spaniel,393,12.97
+2015,Chihuahua,1765,58.23
+2015,Chihuahua Crossbreed,220,7.26
+2015,Cocker Spaniel,565,18.64
+2015,Dachshund,203,6.7
+2015,French Bulldog,362,11.94
+2015,German Shepherd Crossbreed,415,13.69
+2015,German Shepherd Dog,494,16.3
+2015,Golden Retriever,541,17.85
+2015,Goldendoodle,39,1.29
+2015,Havanese,527,17.39
+2015,Jack Russell Terrier,588,19.4
+2015,Labradoodle,197,6.5
+2015,Labrador Retriever,1186,39.13
+2015,Labrador Retriever Crossbreed,806,26.59
+2015,Maltese,1270,41.9
+2015,Maltese Crossbreed,97,3.2
+2015,Maltipoo,84,2.77
+2015,Miniature Pinscher,254,8.38
+2015,Miniature Schnauzer,88,2.9
+2015,Morkie,91,3.0
+2015,Pomeranian,694,22.9
+2015,Poodle,272,8.97
+2015,Poodle Crossbreed,174,5.74
+2015,"Poodle, Miniature",401,13.23
+2015,"Poodle, Standard",265,8.74
+2015,"Poodle, Toy",386,12.73
+2015,Pug,461,15.21
+2015,Puggle,215,7.09
+2015,"Schnauzer, Miniature",309,10.19
+2015,Shiba Inu,432,14.25
+2015,Shih Tzu,2066,68.16
+2015,Shih Tzu Crossbreed,205,6.76
+2015,Siberian Husky,358,11.81
+2015,Terrier Crossbreed,50,1.65
+2015,Terrier mix,165,5.44
+2015,Yorkshire Terrier,2240,73.9
+2015,Yorkshire Terrier Crossbreed,128,4.22
+2016,American Pit Bull Mix / Pit Bull Mix,2048,30.7
+2016,American Pit Bull Terrier/Pit Bull,1809,27.11
+2016,American Staffordshire Terrier,488,7.31
+2016,Australian Cattledog,251,3.76
+2016,Australian Shepherd,564,8.45
+2016,Beagle,1322,19.82
+2016,Beagle Crossbreed,635,9.52
+2016,Bichon Frise,786,11.78
+2016,Bichon Frise Crossbreed,23,0.34
+2016,Boston Terrier,769,11.53
+2016,Boxer,684,10.25
+2016,"Bull Dog, English",601,9.01
+2016,Cavalier King Charles Spaniel,927,13.89
+2016,Chihuahua,3628,54.38
+2016,Chihuahua Crossbreed,823,12.34
+2016,Cocker Spaniel,1124,16.85
+2016,Dachshund,358,5.37
+2016,French Bulldog,788,11.81
+2016,German Shepherd Crossbreed,956,14.33
+2016,German Shepherd Dog,1183,17.73
+2016,Golden Retriever,1195,17.91
+2016,Goldendoodle,340,5.1
+2016,Havanese,1336,20.03
+2016,Jack Russell Terrier,1278,19.16
+2016,Labradoodle,520,7.79
+2016,Labrador Retriever,2548,38.19
+2016,Labrador Retriever Crossbreed,1741,26.1
+2016,Maltese,2683,40.22
+2016,Maltese Crossbreed,505,7.57
+2016,Maltipoo,229,3.43
+2016,Miniature Pinscher,541,8.11
+2016,Miniature Schnauzer,247,3.7
+2016,Morkie,299,4.48
+2016,Pomeranian,1375,20.61
+2016,Poodle,520,7.79
+2016,Poodle Crossbreed,629,9.43
+2016,"Poodle, Miniature",784,11.75
+2016,"Poodle, Standard",646,9.68
+2016,"Poodle, Toy",817,12.25
+2016,Pug,976,14.63
+2016,Puggle,494,7.4
+2016,"Schnauzer, Miniature",686,10.28
+2016,Shiba Inu,883,13.24
+2016,Shih Tzu,4507,67.56
+2016,Shih Tzu Crossbreed,899,13.48
+2016,Siberian Husky,753,11.29
+2016,Terrier Crossbreed,201,3.01
+2016,Terrier mix,556,8.33
+2016,Yorkshire Terrier,4961,74.36
+2016,Yorkshire Terrier Crossbreed,558,8.36
+2017,American Pit Bull Mix / Pit Bull Mix,2251,34.0
+2017,American Pit Bull Terrier/Pit Bull,1640,24.77
+2017,American Staffordshire Terrier,477,7.21
+2017,Australian Cattledog,277,4.18
+2017,Australian Shepherd,597,9.02
+2017,Beagle,1251,18.9
+2017,Beagle Crossbreed,664,10.03
+2017,Bichon Frise,672,10.15
+2017,Bichon Frise Crossbreed,182,2.75
+2017,Boston Terrier,681,10.29
+2017,Boxer,596,9.0
+2017,"Bull Dog, English",505,7.63
+2017,Cavalier King Charles Spaniel,822,12.42
+2017,Chihuahua,3396,51.3
+2017,Chihuahua Crossbreed,1120,16.92
+2017,Cocker Spaniel,859,12.98
+2017,Dachshund,395,5.97
+2017,French Bulldog,864,13.05
+2017,German Shepherd Crossbreed,910,13.75
+2017,German Shepherd Dog,1131,17.08
+2017,Golden Retriever,1079,16.3
+2017,Goldendoodle,467,7.05
+2017,Havanese,1300,19.64
+2017,Jack Russell Terrier,1128,17.04
+2017,Labradoodle,557,8.41
+2017,Labrador Retriever,2406,36.34
+2017,Labrador Retriever Crossbreed,1860,28.1
+2017,Maltese,2437,36.81
+2017,Maltese Crossbreed,674,10.18
+2017,Maltipoo,299,4.52
+2017,Miniature Pinscher,509,7.69
+2017,Miniature Schnauzer,372,5.62
+2017,Morkie,386,5.83
+2017,Pomeranian,1356,20.48
+2017,Poodle,654,9.88
+2017,Poodle Crossbreed,774,11.69
+2017,"Poodle, Miniature",691,10.44
+2017,"Poodle, Standard",518,7.82
+2017,"Poodle, Toy",747,11.28
+2017,Pug,799,12.07
+2017,Puggle,470,7.1
+2017,"Schnauzer, Miniature",515,7.78
+2017,Shiba Inu,883,13.34
+2017,Shih Tzu,4294,64.86
+2017,Shih Tzu Crossbreed,1206,18.22
+2017,Siberian Husky,720,10.88
+2017,Terrier Crossbreed,317,4.79
+2017,Terrier mix,724,10.94
+2017,Yorkshire Terrier,4773,72.1
+2017,Yorkshire Terrier Crossbreed,734,11.09
+2018,American Pit Bull Mix / Pit Bull Mix,1839,29.51
+2018,American Pit Bull Terrier/Pit Bull,1271,20.4
+2018,American Staffordshire Terrier,417,6.69
+2018,Australian Cattledog,281,4.51
+2018,Australian Shepherd,592,9.5
+2018,Beagle,1037,16.64
+2018,Beagle Crossbreed,602,9.66
+2018,Bichon Frise,577,9.26
+2018,Bichon Frise Crossbreed,272,4.37
+2018,Boston Terrier,633,10.16
+2018,Boxer,449,7.21
+2018,"Bull Dog, English",444,7.13
+2018,Cavalier King Charles Spaniel,801,12.85
+2018,Chihuahua,2969,47.65
+2018,Chihuahua Crossbreed,1182,18.97
+2018,Cocker Spaniel,720,11.55
+2018,Dachshund,401,6.44
+2018,French Bulldog,869,13.95
+2018,German Shepherd Crossbreed,788,12.65
+2018,German Shepherd Dog,1032,16.56
+2018,Golden Retriever,978,15.7
+2018,Goldendoodle,609,9.77
+2018,Havanese,1309,21.01
+2018,Jack Russell Terrier,861,13.82
+2018,Labradoodle,549,8.81
+2018,Labrador Retriever,2136,34.28
+2018,Labrador Retriever Crossbreed,1868,29.98
+2018,Maltese,2218,35.6
+2018,Maltese Crossbreed,738,11.84
+2018,Maltipoo,356,5.71
+2018,Miniature Pinscher,460,7.38
+2018,Miniature Schnauzer,335,5.38
+2018,Morkie,512,8.22
+2018,Pomeranian,1284,20.61
+2018,Poodle,637,10.22
+2018,Poodle Crossbreed,899,14.43
+2018,"Poodle, Miniature",628,10.08
+2018,"Poodle, Standard",447,7.17
+2018,"Poodle, Toy",692,11.11
+2018,Pug,701,11.25
+2018,Puggle,421,6.76
+2018,"Schnauzer, Miniature",438,7.03
+2018,Shiba Inu,883,14.17
+2018,Shih Tzu,4019,64.5
+2018,Shih Tzu Crossbreed,1243,19.95
+2018,Siberian Husky,716,11.49
+2018,Terrier Crossbreed,458,7.35
+2018,Terrier mix,845,13.56
+2018,Yorkshire Terrier,4385,70.37
+2018,Yorkshire Terrier Crossbreed,718,11.52
+2019,American Pit Bull Mix / Pit Bull Mix,1730,27.11
+2019,American Pit Bull Terrier/Pit Bull,1193,18.69
+2019,American Staffordshire Terrier,359,5.63
+2019,Australian Cattledog,355,5.56
+2019,Australian Shepherd,719,11.27
+2019,Beagle,1024,16.05
+2019,Beagle Crossbreed,610,9.56
+2019,Bichon Frise,579,9.07
+2019,Bichon Frise Crossbreed,385,6.03
+2019,Boston Terrier,635,9.95
+2019,Boxer,424,6.64
+2019,"Bull Dog, English",395,6.19
+2019,Cavalier King Charles Spaniel,840,13.16
+2019,Chihuahua,2806,43.97
+2019,Chihuahua Crossbreed,1228,19.24
+2019,Cocker Spaniel,663,10.39
+2019,Dachshund,506,7.93
+2019,French Bulldog,984,15.42
+2019,German Shepherd Crossbreed,742,11.63
+2019,German Shepherd Dog,969,15.18
+2019,Golden Retriever,1063,16.66
+2019,Goldendoodle,769,12.05
+2019,Havanese,1315,20.61
+2019,Jack Russell Terrier,790,12.38
+2019,Labradoodle,587,9.2
+2019,Labrador Retriever,2218,34.76
+2019,Labrador Retriever Crossbreed,2107,33.02
+2019,Maltese,2111,33.08
+2019,Maltese Crossbreed,831,13.02
+2019,Maltipoo,414,6.49
+2019,Miniature Pinscher,450,7.05
+2019,Miniature Schnauzer,324,5.08
+2019,Morkie,501,7.85
+2019,Pomeranian,1352,21.19
+2019,Poodle,802,12.57
+2019,Poodle Crossbreed,1183,18.54
+2019,"Poodle, Miniature",622,9.75
+2019,"Poodle, Standard",379,5.94
+2019,"Poodle, Toy",710,11.13
+2019,Pug,660,10.34
+2019,Puggle,367,5.75
+2019,"Schnauzer, Miniature",407,6.38
+2019,Shiba Inu,869,13.62
+2019,Shih Tzu,3774,59.14
+2019,Shih Tzu Crossbreed,1402,21.97
+2019,Siberian Husky,699,10.95
+2019,Terrier Crossbreed,573,8.98
+2019,Terrier mix,994,15.58
+2019,Yorkshire Terrier,4190,65.66
+2019,Yorkshire Terrier Crossbreed,736,11.53
+2020,American Pit Bull Mix / Pit Bull Mix,1461,23.97
+2020,American Pit Bull Terrier/Pit Bull,1062,17.42
+2020,American Staffordshire Terrier,387,6.35
+2020,Australian Cattledog,364,5.97
+2020,Australian Shepherd,658,10.8
+2020,Beagle,911,14.95
+2020,Beagle Crossbreed,534,8.76
+2020,Bichon Frise,525,8.61
+2020,Bichon Frise Crossbreed,498,8.17
+2020,Boston Terrier,564,9.25
+2020,Boxer,365,5.99
+2020,"Bull Dog, English",314,5.15
+2020,Cavalier King Charles Spaniel,841,13.8
+2020,Chihuahua,2416,39.64
+2020,Chihuahua Crossbreed,1128,18.51
+2020,Cocker Spaniel,557,9.14
+2020,Dachshund,595,9.76
+2020,French Bulldog,1045,17.15
+2020,German Shepherd Crossbreed,628,10.3
+2020,German Shepherd Dog,957,15.7
+2020,Golden Retriever,983,16.13
+2020,Goldendoodle,943,15.47
+2020,Havanese,1224,20.08
+2020,Jack Russell Terrier,645,10.58
+2020,Labradoodle,585,9.6
+2020,Labrador Retriever,1956,32.09
+2020,Labrador Retriever Crossbreed,1869,30.66
+2020,Maltese,1926,31.6
+2020,Maltese Crossbreed,747,12.26
+2020,Maltipoo,507,8.32
+2020,Miniature Pinscher,359,5.89
+2020,Miniature Schnauzer,406,6.66
+2020,Morkie,669,10.98
+2020,Pomeranian,1421,23.31
+2020,Poodle,888,14.57
+2020,Poodle Crossbreed,1385,22.72
+2020,"Poodle, Miniature",570,9.35
+2020,"Poodle, Standard",310,5.09
+2020,"Poodle, Toy",639,10.48
+2020,Pug,524,8.6
+2020,Puggle,342,5.61
+2020,"Schnauzer, Miniature",368,6.04
+2020,Shiba Inu,932,15.29
+2020,Shih Tzu,3472,56.97
+2020,Shih Tzu Crossbreed,1441,23.64
+2020,Siberian Husky,712,11.68
+2020,Terrier Crossbreed,399,6.55
+2020,Terrier mix,984,16.14
+2020,Yorkshire Terrier,3720,61.03
+2020,Yorkshire Terrier Crossbreed,688,11.29
+2021,American Pit Bull Mix / Pit Bull Mix,1408,21.39
+2021,American Pit Bull Terrier/Pit Bull,1063,16.15
+2021,American Staffordshire Terrier,389,5.91
+2021,Australian Cattledog,430,6.53
+2021,Australian Shepherd,749,11.38
+2021,Beagle,931,14.14
+2021,Beagle Crossbreed,555,8.43
+2021,Bichon Frise,497,7.55
+2021,Bichon Frise Crossbreed,648,9.84
+2021,Boston Terrier,541,8.22
+2021,Boxer,325,4.94
+2021,"Bull Dog, English",290,4.41
+2021,Cavalier King Charles Spaniel,996,15.13
+2021,Chihuahua,2572,39.07
+2021,Chihuahua Crossbreed,1274,19.35
+2021,Cocker Spaniel,535,8.13
+2021,Dachshund,699,10.62
+2021,French Bulldog,1181,17.94
+2021,German Shepherd Crossbreed,583,8.86
+2021,German Shepherd Dog,956,14.52
+2021,Golden Retriever,1123,17.06
+2021,Goldendoodle,1486,22.57
+2021,Havanese,1220,18.53
+2021,Jack Russell Terrier,666,10.12
+2021,Labradoodle,670,10.18
+2021,Labrador Retriever,2066,31.38
+2021,Labrador Retriever Crossbreed,1974,29.99
+2021,Maltese,1828,27.77
+2021,Maltese Crossbreed,708,10.76
+2021,Maltipoo,672,10.21
+2021,Miniature Pinscher,329,5.0
+2021,Miniature Schnauzer,492,7.47
+2021,Morkie,859,13.05
+2021,Pomeranian,1406,21.36
+2021,Poodle,1021,15.51
+2021,Poodle Crossbreed,1865,28.33
+2021,"Poodle, Miniature",645,9.8
+2021,"Poodle, Standard",295,4.48
+2021,"Poodle, Toy",767,11.65
+2021,Pug,511,7.76
+2021,Puggle,259,3.93
+2021,"Schnauzer, Miniature",343,5.21
+2021,Shiba Inu,908,13.79
+2021,Shih Tzu,3347,50.84
+2021,Shih Tzu Crossbreed,1664,25.28
+2021,Siberian Husky,776,11.79
+2021,Terrier Crossbreed,445,6.76
+2021,Terrier mix,1070,16.25
+2021,Yorkshire Terrier,3528,53.59
+2021,Yorkshire Terrier Crossbreed,840,12.76
+2022,American Pit Bull Mix / Pit Bull Mix,835,22.03
+2022,American Pit Bull Terrier/Pit Bull,636,16.78
+2022,American Staffordshire Terrier,221,5.83
+2022,Australian Cattledog,253,6.68
+2022,Australian Shepherd,461,12.16
+2022,Beagle,493,13.01
+2022,Beagle Crossbreed,279,7.36
+2022,Bichon Frise,305,8.05
+2022,Bichon Frise Crossbreed,388,10.24
+2022,Boston Terrier,301,7.94
+2022,Boxer,155,4.09
+2022,"Bull Dog, English",147,3.88
+2022,Cavalier King Charles Spaniel,530,13.99
+2022,Chihuahua,1393,36.76
+2022,Chihuahua Crossbreed,747,19.71
+2022,Cocker Spaniel,219,5.78
+2022,Dachshund,453,11.95
+2022,French Bulldog,786,20.74
+2022,German Shepherd Crossbreed,340,8.97
+2022,German Shepherd Dog,538,14.2
+2022,Golden Retriever,636,16.78
+2022,Goldendoodle,991,26.15
+2022,Havanese,657,17.34
+2022,Jack Russell Terrier,322,8.5
+2022,Labradoodle,386,10.19
+2022,Labrador Retriever,1091,28.79
+2022,Labrador Retriever Crossbreed,1191,31.43
+2022,Maltese,1068,28.18
+2022,Maltese Crossbreed,405,10.69
+2022,Maltipoo,471,12.43
+2022,Miniature Pinscher,183,4.83
+2022,Miniature Schnauzer,311,8.21
+2022,Morkie,466,12.3
+2022,Pomeranian,845,22.3
+2022,Poodle,735,19.39
+2022,Poodle Crossbreed,1138,30.03
+2022,"Poodle, Miniature",436,11.5
+2022,"Poodle, Standard",159,4.2
+2022,"Poodle, Toy",485,12.8
+2022,Pug,285,7.52
+2022,Puggle,115,3.03
+2022,"Schnauzer, Miniature",156,4.12
+2022,Shiba Inu,507,13.38
+2022,Shih Tzu,1800,47.5
+2022,Shih Tzu Crossbreed,1059,27.94
+2022,Siberian Husky,475,12.53
+2022,Terrier Crossbreed,319,8.42
+2022,Terrier mix,555,14.64
+2022,Yorkshire Terrier,2056,54.25
+2022,Yorkshire Terrier Crossbreed,485,12.8
+2023,American Pit Bull Mix / Pit Bull Mix,1074,21.5
+2023,American Pit Bull Terrier/Pit Bull,785,15.71
+2023,American Staffordshire Terrier,299,5.99
+2023,Australian Cattledog,330,6.61
+2023,Australian Shepherd,517,10.35
+2023,Beagle,589,11.79
+2023,Beagle Crossbreed,347,6.95
+2023,Bichon Frise,337,6.75
+2023,Bichon Frise Crossbreed,581,11.63
+2023,Boston Terrier,409,8.19
+2023,Boxer,235,4.7
+2023,"Bull Dog, English",178,3.56
+2023,Cavalier King Charles Spaniel,561,11.23
+2023,Chihuahua,1800,36.03
+2023,Chihuahua Crossbreed,952,19.06
+2023,Cocker Spaniel,372,7.45
+2023,Dachshund,597,11.95
+2023,French Bulldog,996,19.94
+2023,German Shepherd Crossbreed,442,8.85
+2023,German Shepherd Dog,732,14.65
+2023,Golden Retriever,825,16.51
+2023,Goldendoodle,1208,24.18
+2023,Havanese,864,17.3
+2023,Jack Russell Terrier,422,8.45
+2023,Labradoodle,520,10.41
+2023,Labrador Retriever,1503,30.09
+2023,Labrador Retriever Crossbreed,1491,29.85
+2023,Maltese,1348,26.98
+2023,Maltese Crossbreed,572,11.45
+2023,Maltipoo,647,12.95
+2023,Miniature Pinscher,218,4.36
+2023,Miniature Schnauzer,395,7.91
+2023,Morkie,512,10.25
+2023,Pomeranian,1112,22.26
+2023,Poodle,985,19.72
+2023,Poodle Crossbreed,1440,28.83
+2023,"Poodle, Miniature",630,12.61
+2023,"Poodle, Standard",232,4.64
+2023,"Poodle, Toy",695,13.91
+2023,Pug,358,7.17
+2023,Puggle,165,3.3
+2023,"Schnauzer, Miniature",188,3.76
+2023,Shiba Inu,586,11.73
+2023,Shih Tzu,2592,51.89
+2023,Shih Tzu Crossbreed,1514,30.31
+2023,Siberian Husky,504,10.09
+2023,Terrier Crossbreed,457,9.15
+2023,Terrier mix,806,16.13
+2023,Yorkshire Terrier,2636,52.77
+2023,Yorkshire Terrier Crossbreed,630,12.61
+2024,American Pit Bull Mix / Pit Bull Mix,1034,21.46
+2024,American Pit Bull Terrier/Pit Bull,710,14.73
+2024,American Staffordshire Terrier,263,5.46
+2024,Australian Cattledog,327,6.79
+2024,Australian Shepherd,516,10.71
+2024,Beagle,515,10.69
+2024,Beagle Crossbreed,319,6.62
+2024,Bichon Frise,340,7.06
+2024,Bichon Frise Crossbreed,583,12.1
+2024,Boston Terrier,357,7.41
+2024,Boxer,203,4.21
+2024,"Bull Dog, English",143,2.97
+2024,Cavalier King Charles Spaniel,522,10.83
+2024,Chihuahua,1831,37.99
+2024,Chihuahua Crossbreed,896,18.59
+2024,Cocker Spaniel,333,6.91
+2024,Dachshund,661,13.72
+2024,French Bulldog,1000,20.75
+2024,German Shepherd Crossbreed,398,8.26
+2024,German Shepherd Dog,669,13.88
+2024,Golden Retriever,814,16.89
+2024,Goldendoodle,998,20.71
+2024,Havanese,853,17.7
+2024,Jack Russell Terrier,439,9.11
+2024,Labradoodle,514,10.67
+2024,Labrador Retriever,1372,28.47
+2024,Labrador Retriever Crossbreed,1281,26.58
+2024,Maltese,1277,26.5
+2024,Maltese Crossbreed,550,11.41
+2024,Maltipoo,622,12.91
+2024,Miniature Pinscher,204,4.23
+2024,Miniature Schnauzer,358,7.43
+2024,Morkie,483,10.02
+2024,Pomeranian,1030,21.37
+2024,Poodle,1078,22.37
+2024,Poodle Crossbreed,1348,27.97
+2024,"Poodle, Miniature",589,12.22
+2024,"Poodle, Standard",206,4.27
+2024,"Poodle, Toy",644,13.36
+2024,Pug,331,6.87
+2024,Puggle,136,2.82
+2024,"Schnauzer, Miniature",196,4.07
+2024,Shiba Inu,497,10.31
+2024,Shih Tzu,2477,51.4
+2024,Shih Tzu Crossbreed,1435,29.78
+2024,Siberian Husky,485,10.06
+2024,Terrier Crossbreed,541,11.23
+2024,Terrier mix,884,18.34
+2024,Yorkshire Terrier,2536,52.62
+2024,Yorkshire Terrier Crossbreed,606,12.57
+2025,American Pit Bull Mix / Pit Bull Mix,896,22.13
+2025,American Pit Bull Terrier/Pit Bull,614,15.16
+2025,American Staffordshire Terrier,197,4.86
+2025,Australian Cattledog,299,7.38
+2025,Australian Shepherd,520,12.84
+2025,Beagle,463,11.43
+2025,Beagle Crossbreed,274,6.77
+2025,Bichon Frise,254,6.27
+2025,Bichon Frise Crossbreed,311,7.68
+2025,Boston Terrier,295,7.28
+2025,Boxer,172,4.25
+2025,"Bull Dog, English",143,3.53
+2025,Cavalier King Charles Spaniel,428,10.57
+2025,Chihuahua,1585,39.14
+2025,Chihuahua Crossbreed,860,21.24
+2025,Cocker Spaniel,285,7.04
+2025,Dachshund,424,10.47
+2025,French Bulldog,790,19.51
+2025,German Shepherd Crossbreed,336,8.3
+2025,German Shepherd Dog,610,15.06
+2025,Golden Retriever,731,18.05
+2025,Goldendoodle,801,19.78
+2025,Havanese,695,17.16
+2025,Jack Russell Terrier,334,8.25
+2025,Labradoodle,495,12.22
+2025,Labrador Retriever,1274,31.46
+2025,Labrador Retriever Crossbreed,1189,29.36
+2025,Maltese,927,22.89
+2025,Maltese Crossbreed,409,10.1
+2025,Maltipoo,531,13.11
+2025,Miniature Pinscher,176,4.35
+2025,Miniature Schnauzer,337,8.32
+2025,Morkie,327,8.07
+2025,Pomeranian,710,17.53
+2025,Poodle,684,16.89
+2025,Poodle Crossbreed,990,24.45
+2025,"Poodle, Miniature",607,14.99
+2025,"Poodle, Standard",209,5.16
+2025,"Poodle, Toy",605,14.94
+2025,Pug,313,7.73
+2025,Puggle,96,2.37
+2025,"Schnauzer, Miniature",134,3.31
+2025,Shiba Inu,427,10.54
+2025,Shih Tzu,1896,46.82
+2025,Shih Tzu Crossbreed,1019,25.16
+2025,Siberian Husky,483,11.93
+2025,Terrier Crossbreed,492,12.15
+2025,Terrier mix,825,20.37
+2025,Yorkshire Terrier,1835,45.31
+2025,Yorkshire Terrier Crossbreed,470,11.61

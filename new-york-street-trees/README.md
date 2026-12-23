@@ -13,7 +13,7 @@ Every ten years New York counts the trees along its streets. In 2015 and 2016 mo
 
 - Hosted here: [trees by species and borough](data/trees-by-species.csv) and [by neighbourhood](data/trees-by-neighbourhood.csv).
 - At the source: [every tree](https://data.cityofnewyork.us/Environment/2015-Street-Tree-Census-Tree-Data/uvpi-gqnh) as a table of 684,000 rows, with place, width of trunk, health and damage. The [1995](https://data.cityofnewyork.us/Environment/1995-Street-Tree-Census/kyad-zm4j) and [2005](https://data.cityofnewyork.us/Environment/2005-Street-Tree-Census/29bw-z7pj) counts are there too.
-- Licence: the page names none. New York's [open data law](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-204577) says the city's public data comes without restrictions on use, though the city may ask you to name the source.
+- Licence: the page names none. New York's [open data law](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-216807) says the city's public data comes without restrictions on use, though the city may ask you to name the source and version and to say what you changed.
 
 ## Caveats
 

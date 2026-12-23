@@ -1,0 +1,275 @@
+{
+  "name": "new-york-dogs",
+  "title": "New York's dogs: names and breeds on 660,000 licences",
+  "description": "The names and breeds of dogs in New York, counted from licences issued from 2015 to 2025. Luna overtook Bella as the most common name in 2022. The Yorkshire terrier is the most common breed over the whole period, but the Shih Tzu passed it in 2025.",
+  "image": "screenshot.png",
+  "homepage": "https://data.cityofnewyork.us/Health/NYC-Dog-Licensing-Dataset/nu7n-tubp",
+  "licenses": [
+    {
+      "name": "other-open",
+      "title": "NYC Open Data, no restrictions on use",
+      "path": "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-216807"
+    }
+  ],
+  "sources": [
+    {
+      "title": "New York City Department of Health and Mental Hygiene, NYC Dog Licensing",
+      "path": "https://data.cityofnewyork.us/Health/NYC-Dog-Licensing-Dataset/nu7n-tubp"
+    }
+  ],
+  "keywords": [
+    "dog names dataset",
+    "most popular dog names",
+    "dog breeds New York",
+    "NYC dog licensing",
+    "pet names data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://data.cityofnewyork.us/resource/nu7n-tubp.csv",
+      "path": "data/names.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "top-names-by-year",
+      "title": "Top names by year",
+      "path": "data/top-names-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 100 most common names, by the year the licence was issued.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the licence was issued"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "licences",
+            "type": "integer",
+            "description": "Licences"
+          },
+          {
+            "name": "per_1000",
+            "type": "number",
+            "description": "Out of every 1,000 licences that give a name"
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "name"
+        ]
+      }
+    },
+    {
+      "name": "names",
+      "title": "Names",
+      "path": "data/names.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 3,500 names on at least 20 licences.",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "licences",
+            "type": "integer",
+            "description": "Licences, 2015 to 2025"
+          },
+          {
+            "name": "percent_female",
+            "type": "integer",
+            "description": "Percent of them for female dogs"
+          }
+        ],
+        "primaryKey": "name"
+      }
+    },
+    {
+      "name": "top-breeds-by-year",
+      "title": "Top breeds by year",
+      "path": "data/top-breeds-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 50 most common breeds, by the year the licence was issued.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the licence was issued"
+          },
+          {
+            "name": "breed",
+            "type": "string",
+            "description": "Breed"
+          },
+          {
+            "name": "licences",
+            "type": "integer",
+            "description": "Licences"
+          },
+          {
+            "name": "per_1000",
+            "type": "number",
+            "description": "Out of every 1,000 licences that give a breed"
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "breed"
+        ]
+      }
+    },
+    {
+      "name": "breeds",
+      "title": "Breeds",
+      "path": "data/breeds.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 318 breeds on at least 20 licences.",
+      "schema": {
+        "fields": [
+          {
+            "name": "breed",
+            "type": "string",
+            "description": "Breed, as the owner gave it"
+          },
+          {
+            "name": "licences",
+            "type": "integer",
+            "description": "Licences, 2015 to 2025"
+          }
+        ],
+        "primaryKey": "breed"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "names",
+      "title": "Luna has been the most common dog name in New York since 2022",
+      "description": "Out of every 1,000 dog licences with a name, how many were for Luna, Bella and Max. Max led in 2015 and Bella from 2016 to 2021.",
+      "resourceName": "top-names-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 45,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Out of every 1,000 licences",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            14
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "per_1000",
+            "stroke": "#E17C05",
+            "filter": {
+              "field": "name",
+              "eq": "Luna"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "per_1000",
+            "stroke": "#111827",
+            "filter": {
+              "field": "name",
+              "eq": "Bella"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "per_1000",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "name",
+              "eq": "Max"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2017,
+                "per_1000": 6.23,
+                "label": "Luna"
+              }
+            ],
+            "x": "year",
+            "y": "per_1000",
+            "text": "label",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2019,
+                "per_1000": 12.18,
+                "label": "Bella"
+              }
+            ],
+            "x": "year",
+            "y": "per_1000",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2023,
+                "per_1000": 8.02,
+                "label": "Max"
+              }
+            ],
+            "x": "year",
+            "y": "per_1000",
+            "text": "label",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

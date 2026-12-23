@@ -1,0 +1,16 @@
+"""New York dog licences: names and breeds counted by year. Needs pandas. Run from the entry folder."""
+import io, json, re, sys, urllib.request
+import pandas as pd
+def fetch(u): return io.BytesIO(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "DataHub (datahub.io)"}), timeout=600).read())
+def src(u, i=1): return open(sys.argv[i], "rb") if len(sys.argv) > i else fetch(u)
+def save(d, p, **k):
+    for c in d.columns:
+        if d[c].map(lambda v: isinstance(v, str)).any(): d[c] = d[c].map(lambda v: v.strip() if isinstance(v, str) else v)
+    d.to_csv(p, index=False, lineterminator="\n", **k)
+d = pd.read_csv(src("https://data.cityofnewyork.us/resource/nu7n-tubp.csv?$limit=2000000"), dtype=str); n0 = len(d); d = d.drop_duplicates([c for c in d if c != "extract_year"]); d["year"] = d.licenseissueddate.str[:4].astype(int); d14 = d.year; print("no repeats", len(d)); d = d[d.year.between(2015, 2025)]
+d["name"] = d.animalname.str.strip().str.title().str.replace(r"\s+", " ", regex=True); no = d.name.isna() | d.name.isin(["Unknown", "Name Not Provided", "Name", "None", "No Name", "Noname", "Not Provided", "Na", "N/A", "Unknown Name", "Not", "Dog", "Puppy", "Unknowed", "Unkown", "Unknow", "Tbd", "Testing", "Test"]) | ~d.name.fillna("").str.contains(r"[A-Za-z]{2}"); v = d[~no]; t = v.groupby("year").size()
+c = v.groupby("name").agg(licences=("name", "size"), female=("animalgender", lambda s: int((s == "F").sum()))).reset_index(); c = c[c.licences >= 20].sort_values(["licences", "name"], ascending=[False, True]); c["percent_female"] = (100 * c.female / c.licences).round().astype(int); save(c[["name", "licences", "percent_female"]], "data/names.csv")
+top = c.name.head(100); y = v[v.name.isin(top)].groupby(["year", "name"]).size().rename("licences").reset_index(); y["per_1000"] = (1000 * y.licences / y.year.map(t)).round(2); save(y, "data/top-names-by-year.csv")
+b = d.assign(breed=d.breedname.str.strip()); n1 = len(b); b = b[b.breed.notna() & ~b.breed.str.lower().isin(["unknown", "not provided"])]; print("no breed", n1 - len(b), "2014", (d14 == 2014).sum()); k = b.breed.str.lower().str.replace("cattledog", "cattle dog").str.replace(r"\s+", " ", regex=True); b["breed"] = k.map(b.groupby(k).breed.agg(lambda s: s.value_counts().index[0])); q = b.groupby("breed").size().rename("licences").reset_index(); q = q[q.licences >= 20].sort_values(["licences", "breed"], ascending=[False, True]); save(q, "data/breeds.csv"); w = b[b.breed.isin(q.breed.head(50))].groupby(["year", "breed"]).size().rename("licences").reset_index(); w["per_1000"] = (1000 * w.licences / w.year.map(b.groupby("year").size())).round(2); save(w, "data/top-breeds-by-year.csv"); print(w[w.breed.isin(["Yorkshire Terrier", "Shih Tzu"])].pivot(index="year", columns="breed", values="licences")); print(b.groupby("breed").size().reindex([x for x in b.breed.unique() if "Shih" in x or "Yorkshire" in x]))
+print(n0, len(d), len(v), t.to_dict(), len(c), len(q)); print(y[y.name.isin(["Luna", "Bella", "Max"])].pivot(index="year", columns="name", values="per_1000")); print(q.head(12)); print(c.head(15)); print(v.name.nunique())
+for yy in range(2015, 2026): print(yy, v[v.year == yy].name.value_counts().head(3).to_dict())

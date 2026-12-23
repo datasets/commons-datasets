@@ -13,7 +13,7 @@ In October 2018 some 300 volunteers walked Central Park square by square and wro
 
 - Hosted here: [every sighting](data/sightings.csv) (0.4 MB) and [a count of behaviours](data/behaviour.csv).
 - At the source: [NYC Open Data](https://data.cityofnewyork.us/Environment/2018-Central-Park-Squirrel-Census-Squirrel-Data/vfnx-vebw), with calls, tail signals and more notes as well. The [Squirrel Census](https://www.thesquirrelcensus.com/) also counted 24 other parks in 2020.
-- Licence: the page names none. New York's [open data law](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-204577) says the city's public data comes without restrictions on use, though the city may ask you to name the source. This data comes from the Squirrel Census and not from a city office, so the law may not strictly cover it. We host it because its makers put it on the open data site for anyone to use.
+- Licence: the page names none. New York's [open data law](https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-216807) says the city's public data comes without restrictions on use, though the city may ask you to name the source and version and to say what you changed. This data comes from the Squirrel Census and not from a city office, so the law may not strictly cover it. We host it because its makers put it on the open data site for anyone to use.
 
 ## Caveats
 
