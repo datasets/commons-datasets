@@ -1,0 +1,270 @@
+{
+  "name": "formula-1-database",
+  "title": "Formula 1 results: every race since 1950",
+  "description": "All 27,797 results from 1,172 Formula 1 races, 1950 to 2026, with driver, team, grid place and reason for going out. In the 1980s half the cars failed to finish. Since 2020 it is one in eight.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/f1db/f1db",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "F1DB, the open source Formula 1 database",
+      "path": "https://github.com/f1db/f1db"
+    }
+  ],
+  "keywords": [
+    "Formula 1 dataset",
+    "F1 results csv",
+    "F1DB",
+    "Grand Prix results since 1950",
+    "motor racing data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-csv.zip",
+      "path": "data/results.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "retirements-by-year",
+      "title": "Cars that did not finish, by year",
+      "path": "data/retirements-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Starts and cars that did not finish in each season.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Season"
+          },
+          {
+            "name": "races",
+            "type": "integer",
+            "description": "Races"
+          },
+          {
+            "name": "starts",
+            "type": "integer",
+            "description": "Drivers who started, all races together"
+          },
+          {
+            "name": "did_not_finish",
+            "type": "integer",
+            "description": "Starts that ended without a finish"
+          },
+          {
+            "name": "percent_did_not_finish",
+            "type": "number",
+            "description": "Percent that did not finish"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "race-winners",
+      "title": "Every race winner",
+      "path": "data/race-winners.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Everyone who has won a race, with totals up to the end of 2026.",
+      "schema": {
+        "fields": [
+          {
+            "name": "driver",
+            "type": "string",
+            "description": "Driver"
+          },
+          {
+            "name": "races",
+            "type": "integer",
+            "description": "Races started"
+          },
+          {
+            "name": "wins",
+            "type": "integer",
+            "description": "Races won"
+          },
+          {
+            "name": "podiums",
+            "type": "integer",
+            "description": "Top three finishes"
+          },
+          {
+            "name": "pole_positions",
+            "type": "integer",
+            "description": "Pole positions, as F1DB counts them"
+          },
+          {
+            "name": "titles",
+            "type": "integer",
+            "description": "World championships"
+          }
+        ],
+        "primaryKey": "driver"
+      }
+    },
+    {
+      "name": "results",
+      "title": "Every result",
+      "path": "data/results.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every driver in every race.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Season"
+          },
+          {
+            "name": "round",
+            "type": "integer",
+            "description": "Number of the race in the season"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the race"
+          },
+          {
+            "name": "grand_prix",
+            "type": "string",
+            "description": "Race"
+          },
+          {
+            "name": "position",
+            "type": "string",
+            "description": "Place at the end; DNF did not finish, DNS did not start, DNQ did not qualify, DNPQ did not get through the first qualifying, DNP did not practise, DSQ disqualified, EX excluded, NC not classified"
+          },
+          {
+            "name": "driver",
+            "type": "string",
+            "description": "Driver"
+          },
+          {
+            "name": "team",
+            "type": "string",
+            "description": "Maker of the car"
+          },
+          {
+            "name": "grid",
+            "type": "integer",
+            "description": "Place at the start; blank for a start from the pit lane or no start"
+          },
+          {
+            "name": "laps",
+            "type": "integer",
+            "description": "Laps done"
+          },
+          {
+            "name": "time",
+            "type": "string",
+            "description": "Race time, where given"
+          },
+          {
+            "name": "gap",
+            "type": "string",
+            "description": "Time or laps behind the winner"
+          },
+          {
+            "name": "reason_out",
+            "type": "string",
+            "description": "Why the car went out, such as engine or collision"
+          },
+          {
+            "name": "points",
+            "type": "number",
+            "description": "Points won in the race; blank for none"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "retirements",
+      "title": "In the 1980s half of Formula 1 cars failed to finish. Since 2020 it is one in eight",
+      "description": "Percent of starts that ended without a finish, by season. Engines used to be the main reason. Now it is collisions.",
+      "resourceName": "retirements-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 50,
+        "marginRight": 40,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Percent of starts",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            60
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "percent_did_not_finish",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1986,
+                "percent_did_not_finish": 54.2,
+                "label": "54% in 1986"
+              }
+            ],
+            "x": "year",
+            "y": "percent_did_not_finish",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "percent_did_not_finish": 9.0,
+                "label": "9% in 2024"
+              }
+            ],
+            "x": "year",
+            "y": "percent_did_not_finish",
+            "text": "label",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

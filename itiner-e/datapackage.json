@@ -1,14 +1,14 @@
 {
   "name": "itiner-e",
   "title": "Itiner-e: roads of the Roman Empire",
-  "description": "The most detailed open map of the roads of the Roman Empire. It nearly doubles the known length of Roman roads, yet only 2.7% of the network's location is certain.",
+  "description": "An open map of 299,000 km of Roman roads, 60% more than the main dataset before it. The exact course is certain for only 2.7% of it.",
   "image": "screenshot.png",
   "homepage": "https://itiner-e.org/",
   "licenses": [
     {
-      "name": "unknown",
-      "title": "Not stated on the Zenodo record",
-      "path": "https://zenodo.org/records/17122148"
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
   "sources": [
@@ -40,17 +40,376 @@
     ],
     "status": "curated",
     "core": null,
-    "cached": null,
-    "checked": "2026-11-29",
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://zenodo.org/records/17122148",
+      "path": "data/roads.csv"
+    },
+    "checked": "2026-12-23",
     "screenshot": "screenshot.png"
   },
   "resources": [
+    {
+      "name": "length-by-certainty",
+      "title": "Length by certainty",
+      "path": "data/length-by-certainty.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Kilometres of road by how sure we are of the course.",
+      "schema": {
+        "fields": [
+          {
+            "name": "certainty",
+            "type": "string",
+            "description": "Certain, conjectured (the road is known but its exact course is not) or hypothetical"
+          },
+          {
+            "name": "main_km",
+            "type": "integer",
+            "description": "Main roads, in km"
+          },
+          {
+            "name": "secondary_km",
+            "type": "integer",
+            "description": "Secondary roads, in km"
+          },
+          {
+            "name": "total_km",
+            "type": "integer",
+            "description": "All roads, in km"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of the whole network"
+          }
+        ],
+        "primaryKey": "certainty"
+      }
+    },
+    {
+      "name": "roads",
+      "title": "Every road segment",
+      "path": "data/roads.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 14,769 segments without their shapes, which are in the files at the source.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Number of the segment in the source file"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Road, named by the places at its ends"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "main or secondary"
+          },
+          {
+            "name": "certainty",
+            "type": "string",
+            "description": "certain, conjectured or hypothetical"
+          },
+          {
+            "name": "length_km",
+            "type": "number",
+            "description": "Length in km, worked out from the shape"
+          },
+          {
+            "name": "average_slope",
+            "type": "number",
+            "description": "Average slope, in degrees"
+          },
+          {
+            "name": "built",
+            "type": "integer",
+            "description": "Year the road was started, where known; negative is BC; mostly blank"
+          },
+          {
+            "name": "used_until",
+            "type": "integer",
+            "description": "Year the road went out of use, where known; mostly blank"
+          },
+          {
+            "name": "construction_period",
+            "type": "string",
+            "description": "Emperor or period it was built in, where known"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Maps and books it was taken from"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "name": "main-road-points",
+      "title": "Points along the main roads",
+      "path": "data/main-road-points.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "A point every 15 km along the main roads, for drawing a map.",
+      "schema": {
+        "fields": [
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "certainty",
+            "type": "string",
+            "description": "certain, conjectured or hypothetical"
+          }
+        ]
+      }
+    },
     {
       "name": "itinere-roads",
       "path": "https://zenodo.org/api/records/17122148/files/itinere_roads.geojson/content",
       "format": "geojson",
       "bytes": 78054413,
       "description": "Road segments with metadata and certainty category (static version 2024)"
+    }
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "The course is certain for only 5% of the main Roman roads",
+      "description": "A dot for every 15 km of main road, 103,000 km in all. Orange marks stretches whose exact course is certain. For nearly all the grey ones the road is known, but its course between known points is a careful guess.",
+      "resourceName": "main-road-points",
+      "specType": "plot",
+      "spec": {
+        "height": 640,
+        "marginLeft": 45,
+        "x": {
+          "label": "Longitude",
+          "tickFormat": "d",
+          "domain": [
+            -24,
+            55
+          ]
+        },
+        "y": {
+          "label": "Latitude",
+          "tickFormat": "d",
+          "domain": [
+            22.5,
+            56.5
+          ]
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#b6bcc6",
+            "r": 1.6,
+            "filter": {
+              "field": "certainty",
+              "eq": "hypothetical"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#8b929d",
+            "r": 1.6,
+            "filter": {
+              "field": "certainty",
+              "eq": "conjectured"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "longitude",
+            "y": "latitude",
+            "fill": "#E17C05",
+            "r": 2.2,
+            "filter": {
+              "field": "certainty",
+              "eq": "certain"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "lon",
+            "y": "lat",
+            "fill": "#111827",
+            "r": 3.5,
+            "tip": false,
+            "staticData": [
+              {
+                "lon": 12.5,
+                "lat": 41.9
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "lon",
+            "y": "lat",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dx": -10,
+            "dy": 12,
+            "staticData": [
+              {
+                "lon": 12.5,
+                "lat": 41.9,
+                "t": "Rome"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "lon",
+            "y": "lat",
+            "fill": "#111827",
+            "r": 3.5,
+            "tip": false,
+            "staticData": [
+              {
+                "lon": -0.1,
+                "lat": 51.5
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "lon",
+            "y": "lat",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 26,
+            "dy": -32,
+            "staticData": [
+              {
+                "lon": -0.1,
+                "lat": 51.5,
+                "t": "London"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "lon",
+            "y": "lat",
+            "fill": "#111827",
+            "r": 3.5,
+            "tip": false,
+            "staticData": [
+              {
+                "lon": 29.9,
+                "lat": 31.2
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "lon",
+            "y": "lat",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": -10,
+            "staticData": [
+              {
+                "lon": 29.9,
+                "lat": 31.2,
+                "t": "Alexandria"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "lon",
+            "y": "lat",
+            "fill": "#111827",
+            "r": 3.5,
+            "tip": false,
+            "staticData": [
+              {
+                "lon": 10.3,
+                "lat": 36.85
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "lon",
+            "y": "lat",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 11,
+            "textAnchor": "middle",
+            "dx": -8,
+            "dy": -12,
+            "staticData": [
+              {
+                "lon": 10.3,
+                "lat": 36.85,
+                "t": "Carthage"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "lon",
+            "y": "lat",
+            "fill": "#111827",
+            "r": 3.5,
+            "tip": false,
+            "staticData": [
+              {
+                "lon": 28.98,
+                "lat": 41.0
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "lon",
+            "y": "lat",
+            "text": "t",
+            "fill": "#111827",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 2,
+            "dy": -28,
+            "staticData": [
+              {
+                "lon": 28.98,
+                "lat": 41.0,
+                "t": "Constantinople"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

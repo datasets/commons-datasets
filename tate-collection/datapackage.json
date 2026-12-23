@@ -1,0 +1,224 @@
+{
+  "name": "tate-collection",
+  "title": "Tate's collection: 69,000 works of art and 3,500 artists",
+  "description": "The works of art that Britain's Tate galleries held in 2014, with artist, title, date and medium. More than half of the 69,000 are by one man, J. M. W. Turner, and most of his are pencil sketches.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/tategallery/collection",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tate, The Tate Collection",
+      "path": "https://github.com/tategallery/collection"
+    }
+  ],
+  "keywords": [
+    "Tate collection dataset",
+    "museum collection data",
+    "art dataset",
+    "Turner works",
+    "open museum data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/tategallery/collection",
+      "path": "data/works.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "works-by-artist",
+      "title": "Works by artist",
+      "path": "data/works-by-artist.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 12 artists with the most works.",
+      "schema": {
+        "fields": [
+          {
+            "name": "artist",
+            "type": "string",
+            "description": "Artist"
+          },
+          {
+            "name": "works",
+            "type": "integer",
+            "description": "Works by the artist, without those by others after their designs"
+          }
+        ],
+        "primaryKey": "artist"
+      }
+    },
+    {
+      "name": "artists",
+      "title": "Every artist",
+      "path": "data/artists.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 3,532 artists.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Number of the artist at Tate"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "male or female; blank for groups and some people"
+          },
+          {
+            "name": "born",
+            "type": "integer",
+            "description": "Year of birth"
+          },
+          {
+            "name": "died",
+            "type": "integer",
+            "description": "Year of death"
+          },
+          {
+            "name": "birthplace",
+            "type": "string",
+            "description": "Place of birth"
+          },
+          {
+            "name": "works",
+            "type": "integer",
+            "description": "Works in this data, in any role"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "name": "works",
+      "title": "Every work",
+      "path": "data/works.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 69,201 works.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "Number of the work at Tate"
+          },
+          {
+            "name": "artist",
+            "type": "string",
+            "description": "Artist"
+          },
+          {
+            "name": "artist_id",
+            "type": "integer",
+            "description": "Number of the artist, as in the table of artists"
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "description": "How the artist is linked to the work: artist, after (copied from their design), attributed to and so on"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year it was made, usually the first year of a range"
+          },
+          {
+            "name": "medium",
+            "type": "string",
+            "description": "What it is made of"
+          },
+          {
+            "name": "acquired",
+            "type": "integer",
+            "description": "Year it entered the national collection; Tate itself opened in 1897"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-artist",
+      "title": "Turner made 38,000 of the 69,000 works in Tate's collection",
+      "description": "Works by the 12 artists with the most, in October 2014. Turner left his studio to the nation, and pages of his sketchbooks are listed one by one. Prints made by others after an artist's work are left out. \"British (?) School\" stands for works by unknown artists.",
+      "resourceName": "works-by-artist",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 150,
+        "x": {
+          "label": "Works",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            42000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "J. M. W. Turner",
+            "George Jones",
+            "Henry Moore",
+            "William Daniell",
+            "Joseph Beuys",
+            "British (?) School",
+            "Eduardo Paolozzi",
+            "Tom Phillips",
+            "Andy Warhol",
+            "John Constable",
+            "Alexander Cozens",
+            "Thomas Stothard"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "works",
+            "y": "artist",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "works",
+            "y": "artist",
+            "text": "works",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

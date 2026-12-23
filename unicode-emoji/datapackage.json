@@ -1,0 +1,232 @@
+{
+  "name": "unicode-emoji",
+  "title": "Emoji: all 3,963, with names, groups and the year they came",
+  "description": "Every emoji in the Unicode standard, with its name, group and version. There are nearly 4,000. Leave out the versions in different skin tones and 1,900 are left.",
+  "image": "screenshot.png",
+  "homepage": "https://unicode.org/emoji/charts/full-emoji-list.html",
+  "licenses": [
+    {
+      "name": "Unicode-3.0",
+      "title": "Unicode License v3",
+      "path": "https://www.unicode.org/license.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode, Emoji test file, version 18.0",
+      "path": "https://unicode.org/Public/emoji/latest/emoji-test.txt"
+    }
+  ],
+  "keywords": [
+    "emoji list",
+    "emoji dataset",
+    "Unicode emoji",
+    "emoji names csv",
+    "new emoji by year",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+      "path": "data/emojis.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "emojis-by-year",
+      "title": "Emojis by year",
+      "path": "data/emojis-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Emojis added each year, and the total so far.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "added",
+            "type": "integer",
+            "description": "Emojis added"
+          },
+          {
+            "name": "all_emojis",
+            "type": "integer",
+            "description": "All emojis so far"
+          },
+          {
+            "name": "without_skin_tones",
+            "type": "integer",
+            "description": "All emojis so far, without the versions in different skin tones"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "emojis-by-group",
+      "title": "Emojis by group",
+      "path": "data/emojis-by-group.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Emojis in each group.",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group"
+          },
+          {
+            "name": "emojis",
+            "type": "integer",
+            "description": "Emojis"
+          },
+          {
+            "name": "with_skin_tone",
+            "type": "integer",
+            "description": "Those in a chosen skin tone"
+          }
+        ],
+        "primaryKey": "group"
+      }
+    },
+    {
+      "name": "emojis",
+      "title": "Every emoji",
+      "path": "data/emojis.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 3,963 emojis in the order that keyboards use.",
+      "schema": {
+        "fields": [
+          {
+            "name": "emoji",
+            "type": "string",
+            "description": "The emoji"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group"
+          },
+          {
+            "name": "subgroup",
+            "type": "string",
+            "description": "Smaller group"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Version of the emoji standard that added it; 0.6 and 0.7 are older than the first version"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year that version came out"
+          },
+          {
+            "name": "code_points",
+            "type": "string",
+            "description": "The characters it is made of, as numbers"
+          },
+          {
+            "name": "skin_tone",
+            "type": "boolean",
+            "description": "Whether it is in a chosen skin tone"
+          }
+        ],
+        "primaryKey": "code_points"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "growth",
+      "title": "There are 3,963 emojis, and half of them are skin tone versions of others",
+      "description": "All emojis in the Unicode standard at the end of each year. The grey line leaves out versions in different skin tones.",
+      "resourceName": "emojis-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 55,
+        "marginRight": 110,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Emojis",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            4300
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "all_emojis",
+            "stroke": "#111827"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "without_skin_tones",
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2026,
+                "all_emojis": 3963,
+                "label": "All emojis"
+              }
+            ],
+            "x": "year",
+            "y": "all_emojis",
+            "text": "label",
+            "dx": 8,
+            "dy": 0,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2026,
+                "without_skin_tones": 1923,
+                "label": "Without skin tones"
+              }
+            ],
+            "x": "year",
+            "y": "without_skin_tones",
+            "text": "label",
+            "dx": 8,
+            "dy": 0,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
