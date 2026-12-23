@@ -1,0 +1,232 @@
+{
+  "name": "roman-amphitheatres",
+  "title": "Roman amphitheatres: 279 arenas with place, size and seats",
+  "description": "Where the Romans built their arenas, from the Colosseum to Dura Europos in Syria, with coordinates, dimensions and estimated seating. Italy has 111 of the 279, France 36 and Tunisia 29.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/roman-amphitheaters/roman-amphitheaters",
+  "licenses": [
+    {
+      "name": "Unlicense",
+      "title": "The Unlicense",
+      "path": "https://unlicense.org/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sebastian Heath, Roman Amphitheaters",
+      "path": "https://github.com/roman-amphitheaters/roman-amphitheaters"
+    }
+  ],
+  "keywords": [
+    "Roman amphitheatres dataset",
+    "Roman amphitheaters map",
+    "Colosseum capacity",
+    "Roman arenas list",
+    "ancient Rome data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+      "path": "data/amphitheatres.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "by-country",
+      "title": "Amphitheatres by country",
+      "path": "data/by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Amphitheatres on the list in each modern country, with how many have an estimate of seats.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country today"
+          },
+          {
+            "name": "amphitheatres",
+            "type": "integer",
+            "description": "Amphitheatres on the list"
+          },
+          {
+            "name": "with_seats_known",
+            "type": "integer",
+            "description": "Those with an estimate of seats"
+          },
+          {
+            "name": "largest_seats",
+            "type": "integer",
+            "description": "Seats in the largest one, where known"
+          }
+        ],
+        "primaryKey": "country"
+      }
+    },
+    {
+      "name": "amphitheatres",
+      "title": "Every amphitheatre",
+      "path": "data/amphitheatres.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 279 structures on the list.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Name of the record in the source"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Place, in short"
+          },
+          {
+            "name": "latin_name",
+            "type": "string",
+            "description": "Latin name of the place"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country today"
+          },
+          {
+            "name": "province",
+            "type": "string",
+            "description": "Roman province, where given"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude"
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of structure; most are plain amphitheatres"
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "When it was built, by period or century"
+          },
+          {
+            "name": "year_built",
+            "type": "integer",
+            "description": "Year built, where the source gives one; negative for years BC"
+          },
+          {
+            "name": "seats",
+            "type": "integer",
+            "description": "Estimated seats"
+          },
+          {
+            "name": "length_m",
+            "type": "number",
+            "description": "Outer length, in metres"
+          },
+          {
+            "name": "width_m",
+            "type": "number",
+            "description": "Outer width, in metres"
+          },
+          {
+            "name": "arena_length_m",
+            "type": "number",
+            "description": "Length of the arena floor, in metres"
+          },
+          {
+            "name": "arena_width_m",
+            "type": "number",
+            "description": "Width of the arena floor, in metres"
+          },
+          {
+            "name": "remains",
+            "type": "string",
+            "description": "What can be seen today: good, partial, poor, street plan or none"
+          },
+          {
+            "name": "not_in_main_count",
+            "type": "boolean",
+            "description": "Whether the author leaves it out of the main count, which is of arenas in use in the second century"
+          },
+          {
+            "name": "pleiades",
+            "type": "string",
+            "description": "Link to the place in Pleiades, a gazetteer of the ancient world"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-country",
+      "title": "Italy has 111 of the 279 Roman amphitheatres listed, three times as many as France",
+      "description": "Amphitheatres in each modern country, for the 13 with the most. The largest is the Colosseum, with an estimated 50,000 seats. Its seats are an estimate, as are most of the others.",
+      "resourceName": "by-country",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 120,
+        "x": {
+          "label": "Amphitheatres",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            122
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "amphitheatres",
+            "y": "country",
+            "fill": "#111827",
+            "sort": "amphitheatres"
+          },
+          {
+            "type": "text",
+            "x": "amphitheatres",
+            "y": "country",
+            "text": "amphitheatres",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "amphitheatres",
+          "gte": 4
+        }
+      }
+    }
+  ]
+}

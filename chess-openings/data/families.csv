@@ -1,0 +1,150 @@
+family,named_lines,shortest_line
+Sicilian Defense,400,1. e4 c5
+Ruy Lopez,235,1. e4 e5 2. Nf3 Nc6 3. Bb5
+French Defense,212,1. e4 e6
+Queen's Gambit Declined,211,1. d4 d5 2. c4 c5
+Italian Game,187,1. e4 e5 2. Nf3 Nc6 3. Bc4
+English Opening,176,1. c4
+King's Gambit Accepted,137,1. e4 e5 2. f4 exf4
+King's Indian Defense,119,1. d4 Nf6 2. c4 g6 3. g3
+Caro-Kann Defense,110,1. e4 c6
+Nimzo-Indian Defense,104,1. d4 Nf6 2. c4 e6 3. Nc3 Bb4
+Queen's Pawn Game,82,1. d4
+Semi-Slav Defense,72,1. d4 d5 2. c4 e6 3. Nc3 c6
+Dutch Defense,69,1. d4 f5
+Benoni Defense,66,1. d4 c5
+Queen's Gambit Accepted,63,1. d4 d5 2. c4 dxc4
+Grünfeld Defense,59,1. d4 Nf6 2. c4 g6 3. Nc3 d5
+Queen's Indian Defense,58,1. d4 Nf6 2. c4 e6 3. Nf3 b6
+Alekhine Defense,56,1. e4 Nf6
+Indian Defense,53,1. d4 Nf6
+King's Gambit Declined,53,1. e4 c5 2. f4 e5
+Scotch Game,53,1. e4 e5 2. Nf3 Nc6 3. d4
+Slav Defense,52,1. d4 d5 2. c4 c6
+Petrov's Defense,50,1. e4 e5 2. Nf3 Nf6
+Four Knights Game,49,1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6
+Zukertort Opening,47,1. Nf3
+Scandinavian Defense,45,1. e4 d5
+Philidor Defense,44,1. e4 e5 2. Nf3 d6
+Nimzowitsch Defense,43,1. e4 Nc6
+Réti Opening,43,1. Nf3 d5 2. c4
+Bishop's Opening,41,1. e4 e5 2. Bc4
+Vienna Game,41,1. e4 e5 2. Nc3
+Modern Defense,39,1. e4 g6
+King's Pawn Game,38,1. e4
+Pterodactyl Defense,33,1. d4 g6 2. c4 Bg7 3. Nc3 c5 4. e3
+Van Geet Opening,33,1. Nc3
+Catalan Opening,32,1. d4 Nf6 2. c4 e6 3. g3
+Bird Opening,28,1. f4
+Pirc Defense,28,1. e4 d6
+Tarrasch Defense,27,1. d4 d5 2. c4 e6 3. Nc3 c5
+Neo-Grünfeld Defense,25,1. d4 Nf6 2. c4 g6 3. f3 d5
+Polish Opening,25,1. b4
+Blackmar-Diemer Gambit Accepted,22,1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 exf3
+Bogo-Indian Defense,21,1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+
+Grob Opening,20,1. g4
+Hungarian Opening,20,1. g3
+King's Indian Attack,20,1. Nf3 d5 2. g3
+Blackmar-Diemer Gambit,18,1. d4 d5 2. e4
+Center Game,18,1. e4 e5 2. d4
+Nimzo-Larsen Attack,18,1. b3
+Latvian Gambit,17,1. e4 e5 2. Nf3 f5
+Ponziani Opening,16,1. e4 e5 2. Nf3 Nc6 3. c3
+"Vienna Gambit, with Max Lange Defense",15,1. e4 e5 2. Nc3 Nc6 3. f4
+Old Indian Defense,14,1. d4 d6 2. c4
+"Queen's Indian Defense, with e3",14,1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 b6 5. Nc3 Bb7
+Rat Defense,11,1. e4 d6 2. f4
+Benko Gambit Accepted,10,1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6
+Trompowsky Attack,10,1. d4 Nf6 2. Bg5
+Blackmar-Diemer Gambit Declined,9,1. d4 d5 2. e4 dxe4 3. Nc3 Nf6 4. f3 c5
+Englund Gambit,9,1. d4 e5
+Kádas Opening,9,1. h4
+Latvian Gambit Accepted,9,1. e4 e5 2. Nf3 f5 3. exf5
+Benko Gambit,8,1. d4 Nf6 2. c4 c5 3. d5 b5
+Owen Defense,8,1. e4 b6
+Richter-Veresov Attack,8,1. d4 Nf6 2. Nc3 d5 3. Bg5
+English Defense,7,1. d4 b6
+Englund Gambit Declined,7,1. d4 e5 2. d5
+Ware Opening,7,1. a4
+Barnes Opening,6,1. f3
+Benko Gambit Declined,6,1. d4 Nf6 2. c4 c5 3. d5 b5 4. e4
+Danish Gambit Accepted,6,1. e4 e5 2. d4 exd4 3. c3 Ne7
+Lion Defense,6,1. e4 d6 2. d4 Nf6 3. f3
+Rubinstein Opening,6,1. d4 Nf6 2. Nf3 e6 3. e3 c5 4. Bd3 d5 5. b3
+Three Knights Opening,6,1. e4 e5 2. Nf3 Nc6 3. Nc3
+Torre Attack,6,1. d4 Nf6 2. Nf3 e6 3. Bg5
+Borg Defense,5,1. d4 g5
+"King's Indian Attack, with Bf5",5,1. Nf3 Nf6 2. g3 d5 3. Bg2 c6 4. O-O Bf5
+Van't Kruijs Opening,5,1. e3
+Elephant Gambit,4,1. e4 e5 2. Nf3 d5
+London System,4,1. d4 Nf6 2. Nf3 g6 3. Bf4
+Mieses Opening,4,1. d3
+Mikenas Defense,4,1. d4 Nc6
+Sodium Attack,4,1. Na3
+St. George Defense,4,1. e4 a6
+Amar Opening,3,1. Nh3
+Blumenfeld Countergambit,3,1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 b5
+Colle System,3,1. d4 g6 2. Nf3 Bg7 3. e3 c5 4. Bd3 Qa5+
+King's Knight Opening,3,1. e4 e5 2. Nf3
+King's Pawn Opening,3,1. e4 e5 2. b3
+"London System, with Be2",3,1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2
+Portuguese Opening,3,1. e4 e5 2. Bb5
+Rapport-Jobava System,3,1. d4 d5 2. Nc3 Nf6 3. Bf4
+Amazon Attack,2,1. d4 d5 2. Qd3
+Anderssen's Opening,2,1. a3
+Carr Defense,2,1. e4 h6
+Clemenz Opening,2,1. h3
+English Orangutan,2,1. c4 Nf6 2. b4
+Formation,2,1. a3 e5 2. b3 d5 3. c3 Nf6 4. d3 Nc6 5. e3 Bd6 6. f3 O-O 7. g3
+Goldsmith Defense,2,1. e4 h5
+Hippopotamus Defense,2,1. e4 Nh6
+Horwitz Defense,2,1. d4 e6
+Kangaroo Defense,2,1. d4 e6 2. c4 Bb4+
+"King's Indian Attack, with e6",2,1. Nf3 Nf6 2. g3 d5 3. Bg2 e6
+Marienbad System,2,1. d4 Nf6 2. Nf3 b6 3. g3 Bb7 4. Bg2 c5
+Mexican Defense,2,1. d4 Nf6 2. c4 Nc6
+Polish Defense,2,1. d4 b5
+"Polish Opening, with d5",2,1. b4 d5
+Pseudo Queen's Indian Defense,2,1. d4 Nf6 2. Nf3 b6
+Slav Indian,2,1. d4 Nf6 2. c4 c6
+Ware Defense,2,1. e4 a5
+Zukertort Defense,2,1. Nf3 Nh6 2. d4 g6
+Amsterdam Attack,1,1. e3 e5 2. c4 d6 3. Nc3 Nc6 4. b3 Nf6
+Australian Defense,1,1. d4 Na6
+Barnes Defense,1,1. e4 f6
+Basque Opening,1,1. d4 Nf6 2. b3
+Blumenfeld Countergambit Accepted,1,1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. d5 b5 5. dxe6 fxe6 6. cxb5 d5
+Bongcloud Attack,1,1. e4 e5 2. Ke2
+Canard Opening,1,1. d4 Nf6 2. f4
+Center Game Accepted,1,1. e4 e5 2. d4 exd4
+Creepy Crawly Formation,1,1. h3 d5 2. a3 e5
+Czech Defense,1,1. e4 d6 2. d4 Nf6 3. Nc3 c6
+Danish Gambit,1,1. e4 e5 2. d4 exd4 3. c3
+Danish Gambit Declined,1,1. e4 e5 2. d4 exd4 3. c3 d5
+Dresden Opening,1,1. e4 e5 2. Nf3 Nc6 3. c4 Nf6 4. Nxe5
+Duras Gambit,1,1. e4 f5
+Döry Defense,1,1. d4 Nf6 2. Nf3 Ne4
+East Indian Defense,1,1. d4 Nf6 2. Nf3 g6
+Fried Fox Defense,1,1. e4 f6 2. d4 Kf7
+Global Opening,1,1. h3 e5 2. a3
+Gunderam Defense,1,1. e4 e5 2. Nf3 Qe7
+Irish Gambit,1,1. e4 e5 2. Nf3 Nc6 3. Nxe5
+King's Gambit,1,1. e4 e5 2. f4
+Lasker Simul Special,1,1. g3 h5
+Lemming Defense,1,1. e4 Na6
+"London System, with Bd3",1,1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Bd3
+Montevideo Defense,1,1. d4 Nc6 2. d5 Nb8
+Paleface Attack,1,1. d4 Nf6 2. f3
+Queen's Gambit,1,1. d4 d5 2. c4
+Queen's Indian Accelerated,1,1. d4 Nf6 2. c4 b6
+"Queen's Indian Defense, with e3, Bb4+ Line",1,1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Nbd2 b6 5. e3 Bb7
+"Queen's Pawn, Mengarini Attack",1,1. d4 Nf6 2. c4 g6 3. Qc2
+"Rapport-Jobava System, with e6",1,1. d4 d5 2. Nc3 e6 3. Bf4
+Robatsch Defense,1,1. d4 d6 2. Nf3 g6 3. c4 Bg7 4. e4 Bg4
+Saragossa Opening,1,1. c3
+Semi-Slav Defense Accepted,1,1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4
+Valencia Opening,1,1. d3 e5 2. Nd2
+Vulture Defense,1,1. d4 Nf6 2. c4 c5 3. d5 Ne4
+Wade Defense,1,1. d4 d6 2. Nf3 Bg4
+Yusupov-Rubinstein System,1,1. d4 Nf6 2. Nf3 e6 3. e3
+Zaire Defense,1,1. d4 Nc6 2. d5 Nb8 3. e4 Nf6 4. e5 Ng8

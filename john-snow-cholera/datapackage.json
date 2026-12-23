@@ -1,0 +1,276 @@
+{
+  "name": "john-snow-cholera",
+  "title": "John Snow's cholera map: deaths, pumps and streets, London 1854",
+  "description": "The map John Snow used to blame a water pump for cholera, as data: 578 deaths, 13 pumps and the streets of Soho. For 359 of the deaths, the pump on Broad Street was the nearest.",
+  "image": "screenshot.png",
+  "homepage": "https://friendly.github.io/HistData/reference/Snow.html",
+  "licenses": [
+    {
+      "name": "GPL",
+      "title": "GNU General Public License",
+      "path": "https://www.gnu.org/licenses/gpl-3.0.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Friendly et al., HistData package for R",
+      "path": "https://friendly.github.io/HistData/reference/Snow.html"
+    },
+    {
+      "title": "Snow (1855), On the Mode of Communication of Cholera",
+      "path": "https://resource.nlm.nih.gov/0050707"
+    }
+  ],
+  "keywords": [
+    "John Snow cholera map data",
+    "cholera outbreak 1854",
+    "Broad Street pump",
+    "Snow deaths dataset",
+    "epidemiology history data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://vincentarelbundock.github.io/Rdatasets/",
+      "path": "data/deaths.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "map",
+      "title": "The map",
+      "path": "data/map.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Streets, pumps and deaths in one table, for drawing the map. A blank row ends each street.",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "street, pump, broad street pump, near (a death nearest to the Broad Street pump) or far (a death nearer to another pump)"
+          },
+          {
+            "name": "x",
+            "type": "number",
+            "description": "Position from west to east, in map units of about 54 metres"
+          },
+          {
+            "name": "y",
+            "type": "number",
+            "description": "Position from south to north, in map units of about 54 metres"
+          }
+        ]
+      }
+    },
+    {
+      "name": "deaths",
+      "title": "Every death",
+      "path": "data/deaths.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 578 deaths on the map, each with the nearest pump in a straight line, worked out by us.",
+      "schema": {
+        "fields": [
+          {
+            "name": "death",
+            "type": "integer",
+            "description": "Number, in no special order"
+          },
+          {
+            "name": "x",
+            "type": "number",
+            "description": "Position from west to east, in map units of about 54 metres"
+          },
+          {
+            "name": "y",
+            "type": "number",
+            "description": "Position from south to north, in map units of about 54 metres"
+          },
+          {
+            "name": "nearest_pump",
+            "type": "string",
+            "description": "Nearest pump in a straight line"
+          },
+          {
+            "name": "distance_metres",
+            "type": "integer",
+            "description": "Distance to that pump, in metres"
+          }
+        ],
+        "primaryKey": "death"
+      }
+    },
+    {
+      "name": "pumps",
+      "title": "Pumps",
+      "path": "data/pumps.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 13 water pumps, with how many deaths were nearest to each.",
+      "schema": {
+        "fields": [
+          {
+            "name": "pump",
+            "type": "integer",
+            "description": "Number"
+          },
+          {
+            "name": "pump_name",
+            "type": "string",
+            "description": "Name in the source, with most short forms written out"
+          },
+          {
+            "name": "x",
+            "type": "number",
+            "description": "Position from west to east, in map units of about 54 metres"
+          },
+          {
+            "name": "y",
+            "type": "number",
+            "description": "Position from south to north, in map units of about 54 metres"
+          },
+          {
+            "name": "deaths_nearest",
+            "type": "integer",
+            "description": "Deaths for which this was the nearest pump"
+          }
+        ],
+        "primaryKey": "pump"
+      }
+    },
+    {
+      "name": "streets",
+      "title": "Streets",
+      "path": "data/streets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Points along the 528 pieces of street on the map.",
+      "schema": {
+        "fields": [
+          {
+            "name": "street",
+            "type": "integer",
+            "description": "Piece of street"
+          },
+          {
+            "name": "x",
+            "type": "number",
+            "description": "Position from west to east, in map units of about 54 metres"
+          },
+          {
+            "name": "y",
+            "type": "number",
+            "description": "Position from south to north, in map units of about 54 metres"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "For 359 of the 578 deaths, the Broad Street pump was the nearest",
+      "description": "Cholera deaths in Soho, London, in the late summer of 1854. Dark dots are deaths nearest to the Broad Street pump, light dots are nearer to another. The large red dot is the Broad Street pump, the orange dots are the other 12, and the lines are streets.",
+      "resourceName": "map",
+      "specType": "plot",
+      "spec": {
+        "height": 640,
+        "marginLeft": 50,
+        "marginRight": 20,
+        "x": {
+          "label": "West to east (one unit is about 54 metres)",
+          "tickFormat": "d",
+          "domain": [
+            -2,
+            25.5
+          ]
+        },
+        "y": {
+          "grid": false,
+          "label": "South to north (one unit is about 54 metres)",
+          "tickFormat": "d",
+          "domain": [
+            3,
+            19
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "x",
+            "y": "y",
+            "stroke": "#d1d5db",
+            "strokeWidth": 1.5,
+            "filter": {
+              "field": "kind",
+              "eq": "street"
+            },
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "x",
+            "y": "y",
+            "stroke": "none",
+            "filter": {
+              "field": "kind",
+              "eq": "far"
+            },
+            "fill": "#8b929d",
+            "r": 2.2,
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "x",
+            "y": "y",
+            "stroke": "none",
+            "filter": {
+              "field": "kind",
+              "eq": "near"
+            },
+            "fill": "#111827",
+            "r": 2.2,
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "x",
+            "y": "y",
+            "stroke": "none",
+            "filter": {
+              "field": "kind",
+              "eq": "pump"
+            },
+            "fill": "#E17C05",
+            "r": 5,
+            "tip": false
+          },
+          {
+            "type": "dot",
+            "x": "x",
+            "y": "y",
+            "stroke": "none",
+            "filter": {
+              "field": "kind",
+              "eq": "broad street pump"
+            },
+            "fill": "#CC503E",
+            "r": 9,
+            "tip": false
+          }
+        ]
+      }
+    }
+  ]
+}

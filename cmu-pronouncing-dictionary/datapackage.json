@@ -1,0 +1,175 @@
+{
+  "name": "cmu-pronouncing-dictionary",
+  "title": "CMU Pronouncing Dictionary: how 126,000 words and names sound",
+  "description": "The sounds, syllables and stress of 126,000 words and names in American English. Used for speech software, rhyming tools and poetry. The commonest last sound is Z, on 15% of words.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/cmusphinx/cmudict",
+  "licenses": [
+    {
+      "name": "BSD-2-Clause",
+      "title": "BSD 2-Clause (Carnegie Mellon University)",
+      "path": "LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carnegie Mellon University, CMU Pronouncing Dictionary",
+      "path": "https://github.com/cmusphinx/cmudict"
+    }
+  ],
+  "keywords": [
+    "CMUdict",
+    "pronouncing dictionary",
+    "ARPAbet dictionary",
+    "rhyming data",
+    "English phonemes dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict",
+      "path": "data/dictionary.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "sounds",
+      "title": "The 39 sounds",
+      "path": "data/sounds.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Each sound with an example, how many words end in it and how often it is used. Words with several pronunciations count once here, by the first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "sound",
+            "type": "string",
+            "description": "Sound, in the spelling the dictionary uses (ARPAbet)"
+          },
+          {
+            "name": "as_in",
+            "type": "string",
+            "description": "Example word"
+          },
+          {
+            "name": "words_ending",
+            "type": "integer",
+            "description": "Words that end in this sound"
+          },
+          {
+            "name": "percent_of_words",
+            "type": "number",
+            "description": "Percent of all words that end in it"
+          },
+          {
+            "name": "times_used",
+            "type": "integer",
+            "description": "Times the sound is used in all words"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Sound and example together"
+          }
+        ],
+        "primaryKey": "sound"
+      }
+    },
+    {
+      "name": "dictionary",
+      "title": "Dictionary",
+      "path": "data/dictionary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "135,166 pronunciations of 126,052 words.",
+      "schema": {
+        "fields": [
+          {
+            "name": "word",
+            "type": "string",
+            "description": "Word, in lower case"
+          },
+          {
+            "name": "version",
+            "type": "integer",
+            "description": "1 for the first pronunciation listed, 2 for the second and so on"
+          },
+          {
+            "name": "sounds",
+            "type": "string",
+            "description": "Sounds, with a number after each vowel: 1 for main stress, 2 for lighter stress, 0 for none"
+          },
+          {
+            "name": "syllables",
+            "type": "integer",
+            "description": "Syllables"
+          },
+          {
+            "name": "stress",
+            "type": "string",
+            "description": "The stress of each syllable in turn, as 1, 2 or 0"
+          }
+        ],
+        "primaryKey": [
+          "word",
+          "version"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "last-sound",
+      "title": "15% of words in the dictionary end in a Z sound, more than any other",
+      "description": "The 12 most common last sounds among 126,000 words and names. Most of the Z words are spelled with an S: plurals, possessives, verbs and surnames, such as dogs, John's, finds and Adams.",
+      "resourceName": "sounds",
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 110,
+        "x": {
+          "label": "Words",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            21000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "words_ending",
+            "y": "label",
+            "fill": "#111827",
+            "sort": "words_ending"
+          },
+          {
+            "type": "text",
+            "x": "words_ending",
+            "y": "label",
+            "text": "words_ending",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "words_ending",
+          "gte": 5000
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "name": "titanic",
+  "title": "Titanic passengers: who lived and who died",
+  "description": "1,309 passengers of the Titanic with age, sex, class, fare and whether they lived. In first class 97% of women and girls survived; in third class, 15% of men and boys did.",
+  "image": "screenshot.png",
+  "homepage": "https://hbiostat.org/data/",
+  "licenses": [
+    {
+      "name": "other-open",
+      "title": "Free to use with credit (Vanderbilt Biostatistics)",
+      "path": "https://hbiostat.org/data/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vanderbilt University Department of Biostatistics, titanic3",
+      "path": "https://hbiostat.org/data/"
+    },
+    {
+      "title": "Encyclopedia Titanica",
+      "path": "https://www.encyclopedia-titanica.org/"
+    }
+  ],
+  "keywords": [
+    "Titanic dataset",
+    "titanic3 csv",
+    "Titanic passenger list",
+    "Titanic survival data",
+    "Titanic survival rate by class",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://hbiostat.org/data/repo/titanic3.csv",
+      "path": "data/passengers.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "survival-by-class-and-sex",
+      "title": "Survival by class and sex",
+      "path": "data/survival-by-class-and-sex.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Passengers and survivors in each class, by sex.",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Sex and class"
+          },
+          {
+            "name": "passengers",
+            "type": "integer",
+            "description": "Passengers"
+          },
+          {
+            "name": "lived",
+            "type": "integer",
+            "description": "Passengers who lived"
+          },
+          {
+            "name": "percent_lived",
+            "type": "integer",
+            "description": "Percent who lived"
+          }
+        ],
+        "primaryKey": "group"
+      }
+    },
+    {
+      "name": "passengers",
+      "title": "Every passenger",
+      "path": "data/passengers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 1,309 passengers in the Vanderbilt file. The crew and the eight musicians are not in it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "class",
+            "type": "integer",
+            "description": "Ticket class: 1, 2 or 3"
+          },
+          {
+            "name": "survived",
+            "type": "boolean",
+            "description": "Whether they lived"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "female or male"
+          },
+          {
+            "name": "age",
+            "type": "number",
+            "description": "Age in years; blank for 263 people"
+          },
+          {
+            "name": "siblings_and_spouses_aboard",
+            "type": "integer",
+            "description": "Brothers, sisters, husband or wife aboard"
+          },
+          {
+            "name": "parents_and_children_aboard",
+            "type": "integer",
+            "description": "Parents and children aboard"
+          },
+          {
+            "name": "ticket",
+            "type": "string",
+            "description": "Ticket number"
+          },
+          {
+            "name": "fare_pounds",
+            "type": "number",
+            "description": "Fare in pounds of 1912; one ticket could cover several people"
+          },
+          {
+            "name": "cabin",
+            "type": "string",
+            "description": "Cabin; blank for most"
+          },
+          {
+            "name": "boarded_at",
+            "type": "string",
+            "description": "Port where they boarded"
+          },
+          {
+            "name": "lifeboat",
+            "type": "string",
+            "description": "Lifeboat, where recorded; some have more than one"
+          },
+          {
+            "name": "body_number",
+            "type": "integer",
+            "description": "Number given to the body, if it was found"
+          },
+          {
+            "name": "home_or_destination",
+            "type": "string",
+            "description": "Home or where they were going"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "survival",
+      "title": "97% of women and girls in first class lived, against 15% of men and boys in second and third",
+      "description": "Percent of the 1,309 passengers who lived, by sex and class. Women and children were sent to the boats first, but a woman in third class still had about half the chance of one in first.",
+      "resourceName": "survival-by-class-and-sex",
+      "specType": "plot",
+      "spec": {
+        "height": 280,
+        "marginLeft": 190,
+        "x": {
+          "label": "Percent who lived",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            108
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_lived",
+            "y": "group",
+            "fill": "#111827",
+            "sort": "percent_lived"
+          },
+          {
+            "type": "text",
+            "x": "percent_lived",
+            "y": "group",
+            "text": "percent_lived",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

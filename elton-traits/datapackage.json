@@ -1,0 +1,331 @@
+{
+  "name": "elton-traits",
+  "title": "EltonTraits: what 15,000 birds and mammals eat",
+  "description": "The diet and body weight of about 10,000 bird and 5,400 mammal species, close to every one on the standard lists of the time. Half of bird species live mostly on insects and other invertebrates.",
+  "image": "screenshot.png",
+  "homepage": "https://doi.org/10.6084/m9.figshare.3559887",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wilman et al. (2014), EltonTraits 1.0, Ecology 95:2027",
+      "path": "https://doi.org/10.1890/13-1917.1"
+    }
+  ],
+  "keywords": [
+    "EltonTraits",
+    "bird diet dataset",
+    "mammal diet data",
+    "species traits database",
+    "animal body mass data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://doi.org/10.6084/m9.figshare.3559887",
+      "path": "data/birds.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "birds-by-diet",
+      "title": "Birds by main diet",
+      "path": "data/birds-by-diet.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Bird species by what makes up more than half of their diet.",
+      "schema": {
+        "fields": [
+          {
+            "name": "main_diet",
+            "type": "string",
+            "description": "Main food; a mix where no kind makes up more than half"
+          },
+          {
+            "name": "species",
+            "type": "integer",
+            "description": "Bird species"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent of all bird species"
+          }
+        ],
+        "primaryKey": "main_diet"
+      }
+    },
+    {
+      "name": "birds",
+      "title": "Birds",
+      "path": "data/birds.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "9,993 bird species with their diet, as percent of what they eat.",
+      "schema": {
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Scientific name"
+          },
+          {
+            "name": "common_name",
+            "type": "string",
+            "description": "English name"
+          },
+          {
+            "name": "order",
+            "type": "string",
+            "description": "Order"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Family"
+          },
+          {
+            "name": "main_diet",
+            "type": "string",
+            "description": "Main food; a mix where no kind makes up more than half"
+          },
+          {
+            "name": "invertebrates",
+            "type": "integer",
+            "description": "Percent of the diet: insects and other invertebrates"
+          },
+          {
+            "name": "mammals_and_birds",
+            "type": "integer",
+            "description": "Percent of the diet: mammals and birds"
+          },
+          {
+            "name": "reptiles_and_amphibians",
+            "type": "integer",
+            "description": "Percent of the diet: reptiles and amphibians"
+          },
+          {
+            "name": "fish",
+            "type": "integer",
+            "description": "Percent of the diet: fish"
+          },
+          {
+            "name": "other_vertebrates",
+            "type": "integer",
+            "description": "Percent of the diet: vertebrates of an unknown kind"
+          },
+          {
+            "name": "carrion",
+            "type": "integer",
+            "description": "Percent of the diet: dead animals and scraps"
+          },
+          {
+            "name": "fruit",
+            "type": "integer",
+            "description": "Percent of the diet: fruit"
+          },
+          {
+            "name": "nectar",
+            "type": "integer",
+            "description": "Percent of the diet: nectar"
+          },
+          {
+            "name": "seeds",
+            "type": "integer",
+            "description": "Percent of the diet: seeds"
+          },
+          {
+            "name": "other_plants",
+            "type": "integer",
+            "description": "Percent of the diet: other plants"
+          },
+          {
+            "name": "diet_inferred",
+            "type": "boolean",
+            "description": "Whether the diet was guessed from related species"
+          },
+          {
+            "name": "night_active",
+            "type": "boolean",
+            "description": "Whether it feeds mainly at night"
+          },
+          {
+            "name": "body_mass_g",
+            "type": "number",
+            "description": "Body weight, in grams"
+          },
+          {
+            "name": "body_mass_inferred",
+            "type": "boolean",
+            "description": "Whether the weight was estimated from related species"
+          }
+        ],
+        "primaryKey": "species"
+      }
+    },
+    {
+      "name": "mammals",
+      "title": "Mammals",
+      "path": "data/mammals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "5,400 mammal species with their diet, as percent of what they eat, and when they are active.",
+      "schema": {
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "Scientific name"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Family"
+          },
+          {
+            "name": "invertebrates",
+            "type": "integer",
+            "description": "Percent of the diet: insects and other invertebrates"
+          },
+          {
+            "name": "mammals_and_birds",
+            "type": "integer",
+            "description": "Percent of the diet: mammals and birds"
+          },
+          {
+            "name": "reptiles_and_amphibians",
+            "type": "integer",
+            "description": "Percent of the diet: reptiles and amphibians"
+          },
+          {
+            "name": "fish",
+            "type": "integer",
+            "description": "Percent of the diet: fish"
+          },
+          {
+            "name": "other_vertebrates",
+            "type": "integer",
+            "description": "Percent of the diet: vertebrates of an unknown kind"
+          },
+          {
+            "name": "carrion",
+            "type": "integer",
+            "description": "Percent of the diet: dead animals and scraps"
+          },
+          {
+            "name": "fruit",
+            "type": "integer",
+            "description": "Percent of the diet: fruit"
+          },
+          {
+            "name": "nectar",
+            "type": "integer",
+            "description": "Percent of the diet: nectar"
+          },
+          {
+            "name": "seeds",
+            "type": "integer",
+            "description": "Percent of the diet: seeds"
+          },
+          {
+            "name": "other_plants",
+            "type": "integer",
+            "description": "Percent of the diet: other plants"
+          },
+          {
+            "name": "diet_inferred",
+            "type": "boolean",
+            "description": "Whether the diet was guessed from related species"
+          },
+          {
+            "name": "night_active",
+            "type": "boolean",
+            "description": "Active at night"
+          },
+          {
+            "name": "dusk_or_dawn_active",
+            "type": "boolean",
+            "description": "Active at dusk or dawn"
+          },
+          {
+            "name": "day_active",
+            "type": "boolean",
+            "description": "Active by day"
+          },
+          {
+            "name": "activity_inferred",
+            "type": "boolean",
+            "description": "Whether the active hours were guessed from related species"
+          },
+          {
+            "name": "body_mass_g",
+            "type": "number",
+            "description": "Body weight, in grams"
+          },
+          {
+            "name": "body_mass_inferred",
+            "type": "boolean",
+            "description": "Whether the weight was estimated from related species"
+          }
+        ],
+        "primaryKey": "species"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-diet",
+      "title": "Half of all bird species live mostly on insects and other invertebrates",
+      "description": "Bird species by the food that makes up more than half of their diet, for 9,993 species. This counts species, not birds: a rare species counts as much as a common one.",
+      "resourceName": "birds-by-diet",
+      "specType": "plot",
+      "spec": {
+        "height": 250,
+        "marginLeft": 200,
+        "x": {
+          "label": "Bird species",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            5600
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "species",
+            "y": "main_diet",
+            "fill": "#111827",
+            "sort": "species"
+          },
+          {
+            "type": "text",
+            "x": "species",
+            "y": "main_diet",
+            "text": "species",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

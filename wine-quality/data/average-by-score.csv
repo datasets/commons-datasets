@@ -1,0 +1,14 @@
+colour,score,wines,average_alcohol_percent,average_volatile_acidity
+red,3,10,10.0,0.88
+red,4,53,10.3,0.69
+red,5,681,9.9,0.58
+red,6,638,10.6,0.5
+red,7,199,11.5,0.4
+red,8,18,12.1,0.42
+white,3,20,10.3,0.33
+white,4,163,10.2,0.38
+white,5,1457,9.8,0.3
+white,6,2198,10.6,0.26
+white,7,880,11.4,0.26
+white,8,175,11.6,0.28
+white,9,5,12.2,0.3

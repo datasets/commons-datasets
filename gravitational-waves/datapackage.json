@@ -1,0 +1,212 @@
+{
+  "name": "gravitational-waves",
+  "title": "Gravitational waves: every signal since the first in 2015",
+  "description": "The 490 ripples in space picked up so far from colliding black holes and neutron stars, with dates, masses and distances. 400 of them came in 2023, 2024 and 2025.",
+  "image": "screenshot.png",
+  "homepage": "https://gwosc.org/eventapi/html/GWTC/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gravitational Wave Open Science Center, Gravitational-wave Transient Catalog (GWTC)",
+      "path": "https://gwosc.org/eventapi/html/GWTC/"
+    }
+  ],
+  "keywords": [
+    "gravitational waves dataset",
+    "LIGO events list",
+    "GWTC catalogue",
+    "black hole mergers",
+    "GWOSC data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://gwosc.org/eventapi/csv/GWTC/",
+      "path": "data/signals.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "signals-so-far",
+      "title": "Signals so far",
+      "path": "data/signals-so-far.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Total number of signals found up to each date on which there was one.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date (UTC)"
+          },
+          {
+            "name": "signals_so_far",
+            "type": "integer",
+            "description": "Signals found up to and including this date"
+          }
+        ],
+        "primaryKey": "date"
+      }
+    },
+    {
+      "name": "signals",
+      "title": "Every signal",
+      "path": "data/signals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 490 signals in the cumulative catalogue. Masses are those before the wave was stretched on its way, in suns.",
+      "schema": {
+        "fields": [
+          {
+            "name": "signal",
+            "type": "string",
+            "description": "Name of the signal: GW, then the date as year, month and day, then the time"
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date (UTC)"
+          },
+          {
+            "name": "time_utc",
+            "type": "string",
+            "description": "Time (UTC), to the second; it can differ from the name by a second"
+          },
+          {
+            "name": "catalogue",
+            "type": "string",
+            "description": "Release of the catalogue the numbers come from"
+          },
+          {
+            "name": "mass_1_suns",
+            "type": "number",
+            "description": "Mass of the heavier object, in suns"
+          },
+          {
+            "name": "mass_2_suns",
+            "type": "number",
+            "description": "Mass of the lighter object, in suns"
+          },
+          {
+            "name": "total_mass_suns",
+            "type": "number",
+            "description": "Mass of the two together, in suns"
+          },
+          {
+            "name": "final_mass_suns",
+            "type": "number",
+            "description": "Mass of what was left after they merged, in suns"
+          },
+          {
+            "name": "distance_megaparsecs",
+            "type": "number",
+            "description": "Distance, in megaparsecs (one is 3.26 million light years)"
+          },
+          {
+            "name": "redshift",
+            "type": "number",
+            "description": "Redshift: how much the wave was stretched on its way"
+          },
+          {
+            "name": "signal_to_noise",
+            "type": "number",
+            "description": "How far the signal stood out from the noise"
+          },
+          {
+            "name": "false_alarms_per_year",
+            "type": "number",
+            "description": "How often noise alone would look this strong, per year"
+          },
+          {
+            "name": "chance_real",
+            "type": "number",
+            "description": "Chance that it came from space and not from noise, from 0 to 1"
+          },
+          {
+            "name": "reference",
+            "type": "string",
+            "description": "Link to the paper or data release"
+          }
+        ],
+        "primaryKey": "signal"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "signals-so-far",
+      "title": "Detectors have picked up 490 gravitational wave signals, 400 of them since the start of 2023",
+      "description": "Signals found so far. In the long flat stretches the detectors were switched off for upgrades. After the one from 2020 to 2023, LIGO could hear about a third further into space.",
+      "resourceName": "signals-so-far",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 50,
+        "x": {
+          "label": null,
+          "tickFormat": "%Y"
+        },
+        "y": {
+          "grid": true,
+          "label": "Signals so far",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            540
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "date",
+            "y": "signals_so_far",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "signals_so_far",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date": "2025-11-17",
+                "signals_so_far": 490,
+                "label": "490"
+              }
+            ],
+            "x": "date",
+            "y": "signals_so_far",
+            "text": "label",
+            "dx": 0,
+            "dy": -10,
+            "textAnchor": "end"
+          }
+        ],
+        "dateFields": [
+          "date"
+        ]
+      }
+    }
+  ]
+}

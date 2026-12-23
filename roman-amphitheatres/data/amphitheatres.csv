@@ -1,0 +1,280 @@
+id,name,place,latin_name,country,province,latitude,longitude,kind,period,year_built,seats,length_m,width_m,arena_length_m,arena_width_m,remains,not_in_main_count,pleiades
+durresAmphitheater,Amphitheater at Durrës,Durrës,Dyrrachium,Albania,macedonia,41.312241,19.445131,amphitheater,second century,100,20000,132.4,113.2,61.4,42.2,good,false,https://pleiades.stoa.org/places/481818
+cherchellAmphitheater,Amphitheater at Cherchell,Cherchel,Caesarea Mauretaniae,Algeria,mauretania,36.60878,2.198958,amphitheater,augustan,,,145.0,78.0,98.0,37.0,good,false,https://pleiades.stoa.org/places/295279
+gemellaeAmphitheater,Amphitheater at Gemellae,Gemellae,Gemellae,Algeria,mauretania,34.635435,5.522992,amphitheater,hadrianic,132,3204,72.0,52.0,52.0,32.0,poor,false,https://pleiades.stoa.org/places/334553
+lambaesisAmphitheater,Amphitheater at Lambaesis,Lambaesis,Lambaesis,Algeria,mauretania,35.4892469,6.2599349,amphitheater,second century,,15400,104.6,94.0,68.0,55.0,good,false,https://pleiades.stoa.org/places/334570
+mesarafeltaAmphitheater,Amphitheater at Mesarfelta,Mesarfelta,Mesarfelta,Algeria,mauretania,35.036203,5.592835,amphitheater,second century,,,,,,,none,false,https://pleiades.stoa.org/places/334592
+skikdaAmphitheater,Amphitheater at Skikda,Skikda,Rusicade,Algeria,mauretania,36.876413,6.91383,amphitheater,second century,,8000,77.3,58.8,57.0,38.5,none,false,https://pleiades.stoa.org/places/305137
+tebessaAmphitheater,Amphitheater at Theveste,Tebessa,Theveste,Algeria,proconsularis,35.401171,8.123809,amphitheater,flavian,76,9400,83.0,70.0,52.8,39.5,good,false,https://pleiades.stoa.org/places/324831
+tigavaCastraAmphitheater,Amphitheater at Tigava Castra,Tigava Castra,Tigava Castra,Algeria,mauretania,36.23195,1.651389,amphitheater,second century,,2300,56.0,37.0,44.0,26.0,none,false,https://pleiades.stoa.org/places/295357
+tipasaAmphitheater,Amphitheater at Tipasa,Tipasa,Tipasentium,Algeria,mauretania,36.593152,2.445456,amphitheater,late second century,,4398,77.0,55.0,57.0,35.0,good,false,https://pleiades.stoa.org/places/295363
+carnuntumCivilianAmphitheater,Civilian Amphitheater at Carnuntum,Carnuntum (Civ.),Carnuntum,Austria,pannonia,48.110019,16.850943,amphitheater,second century,100,13000,129.0,113.0,66.0,50.0,good,false,https://pleiades.stoa.org/places/128376
+carnuntumMilitaryAmphitheater,Military Amphitheater at Carnuntum,Carnuntum (Mil.),Carnuntum,Austria,pannonia,48.126824,16.892619,amphitheater,first century,80,8000,99.5,81.5,71.0,43.0,good,false,https://pleiades.stoa.org/places/128376
+carnuntumLudus,Carnuntum (Ludus),Carnuntum Ludus,Carnuntum,Austria,pannonia,48.109807,16.848689,practice arena,imperial,,,,,19.0,19.0,none,true,https://pleiades.stoa.org/places/128376
+flaviaSolvaAmphitheater,Amphitheater at Flavia Solva,Flavia Solva,Flavia Solva,Austria,noricum,46.76715349,15.5657773,amphitheater,imperial,,2729,97.0,45.0,85.0,35.0,none,false,https://pleiades.stoa.org/places/197273
+gleisdorfAmphitheater,Amphitheater at Gleisdorf,Gleisdorf,,Austria,noricum,47.111055,15.707727,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/197284
+stPantaleon-ErlaAmphitheater,Amphitheater at St. Pantaleon-Erla,St. Pantaleon-Erla,Claudivium,Austria,noricum,48.222,14.5655,amphitheater,late first early second century,,8000,80.0,50.0,,,none,false,
+virunumAmphitheater,Amphitheater at Virunum,Virunum,Virunum,Austria,noricum,46.697877699,14.366995899,amphitheater,second century,,,96.0,42.0,,,good,false,https://pleiades.stoa.org/places/197583
+hisaryaAmphitheater,Amphitheater at Hisarya,Hisarya,Diocletianopolis,Bulgaria,thracia,42.500071,24.703104,amphitheater,imperial,,,,,41.0,,good,false,https://pleiades.stoa.org/places/216792
+marcianopolisAmphitheater,Amphitheater at Marcianopolis (Devnya),Marcianopolis,Marcianopolis,Bulgaria,thracia,43.218689,27.556674,amphitheater,severan,200,4000,70.0,60.0,50.0,40.0,none,false,https://pleiades.stoa.org/places/216878
+sophiaAmphitheater,Amphitheater at Sophia,Sophia,Ulpia Serdica,Bulgaria,thracia,42.697178,23.32865,amphitheater,post severan,284,20000,,,60.5,43.0,partial,true,https://pleiades.stoa.org/places/207439
+burnumAmphitheater,Amphitheater at Burnum,Burnum,Burnum,Croatia,dalmatia,44.019098,16.018169,amphitheater,imperial,,,80.0,65.0,43.0,32.0,good,false,https://pleiades.stoa.org/places/197184
+pulaAmphitheater,Amphitheater at Pula,Pula,Colonia Pietas Iulia Pola Pollentia Herculanea,Croatia,,44.873229,13.850243,amphitheater,julio claudian,1,26000,132.45,105.1,67.95,41.65,good,false,https://pleiades.stoa.org/places/197448
+salonaAmphitheater,Amphitheater at Salona,Salona,Salona,Croatia,dalmatia,43.5381718,16.473893,amphitheater,second century,170,13380,125.0,101.0,64.0,40.0,good,false,https://pleiades.stoa.org/places/197488
+paphosAmphitheater,Amphitheater at Paphos,Paphos,Nea Paphos,Cyprus,cyprus,34.754942,32.405344,amphitheater,imperial,,,70.0,,,,poor,false,https://pleiades.stoa.org/places/707586
+salamisAmphitheater,Amphitheater at Salamis,Salamis,Salamis,Cyprus,cyprus,35.185517,33.902435,amphitheater,imperial,,,,,,,poor,false,https://pleiades.stoa.org/places/707617
+agenAmphitheater,Amphitheater at Agen,Agen,Aginnum,France,aquitania,44.206545,0.622122,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/138169
+aleriaAmphitheater,Aleria Amphitheater,Aleria,Alalia,France,corsica-et-sardinia,42.100889,9.5102,amphitheater,imperial,,1248,39.6,34.0,29.6,24.0,good,false,https://pleiades.stoa.org/places/472048
+amiensAmphitheater,Amphitheater at Amiens,Amiens,Samarobriva Ambianorum,France,belgica,49.8944,2.293485,amphitheater,second century,,17848,114.0,100.0,55.0,42.0,none,false,https://pleiades.stoa.org/places/109321
+aquaeNeriAmphitheater,Aquae Neri Amphitheater,Aquae Neri,Neriomagus,France,aquitania,46.289891,2.658224,amphitheater,first century,,3926,70.0,50.0,50.0,30.0,good,false,https://pleiades.stoa.org/places/138185
+arlesAmphitheater,Amphitheater at Arles,Arles,Arelate,France,narbonensis,43.677778,4.631111,amphitheater,flavian,90,23354,136.0,107.0,47.0,32.0,good,false,https://pleiades.stoa.org/places/148217
+autunAmphitheater,Amphitheater at Autun,Autun,Augustodunum,France,lugdunensis,46.953003,4.310856,amphitheater,flavian,,32189,154.0,130.0,74.0,49.0,none,false,https://pleiades.stoa.org/places/177460
+besanconAmphitheater,Amphitheater at Besançon,Besançon,Vesontio,France,germania-superior,47.239027,6.015942,amphitheater,second century,,13816,110.0,85.0,62.0,37.0,none,false,https://pleiades.stoa.org/places/177657
+bordeauxAmphitheater,Amphitheater at Bordeaux,Bordeaux,Burdigala,France,aquitania,44.847382,-0.582476,amphitheater,second century,,22130,132.3,110.6,69.8,46.7,partial,false,https://pleiades.stoa.org/places/138248
+bourgesAmphitheater,Amphitheater at Bourges,Bourges,Avaricum,France,aquitania,47.084496,2.390815,amphitheater,imperial,,,108.0,70.0,,,street plan,false,https://pleiades.stoa.org/places/138207
+beziersAmphitheater,Amphitheater at Béziers,Béziers,Baeterrae,France,narbonensis,43.339589,3.214026,amphitheater,imperial,,13700,104.0,74.0,74.0,44.0,street plan,false,https://pleiades.stoa.org/places/148056
+chartresAmphitheater,Amphitheater at Chartres,Chartres,Autricum,France,lugdunensis,48.450069,1.48926,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/108778
+chassenonAmphitheater,Amphitheater at Chassenon,Chassenon,Cassinomagus,France,aquitania,45.850749,0.768913,gallo roman amphitheater,imperial,,,,,60.0,40.0,poor,true,https://pleiades.stoa.org/places/138275
+cimiezAmphitheater,Amphitheater at Cimiéz,Cimiez,Cemenelum,France,narbonensis,43.71967279,7.2752435,amphitheater,julio claudian,,4245,67.0,56.0,46.0,34.0,good,false,https://pleiades.stoa.org/places/157834
+drevantAmphitheater,Amphitheater at Drevant,Drevant,Derventum,France,aquitania,46.693079,2.522625,gallo roman amphitheater,imperial,,,56.0,,25.0,,poor,false,https://pleiades.stoa.org/places/138327
+frejusAmphitheater,Amphitheater Fréjus,Fréjus,Forum Julii,France,narbonensis,43.43446,6.72871,amphitheater,flavian,100,13854,113.7,85.7,67.7,39.7,good,false,https://pleiades.stoa.org/places/157836
+gennesAmphitheater,Amphitheater at Gennes,Gennes,Geinum,France,lugdunensis,47.3352194,-0.2386057,gallo roman amphitheater,second century,,5000,,,44.0,39.0,good,false,https://pleiades.stoa.org/places/138371
+grandHalfAmphitheater,Half Amphitheater at Grand,Grand,Grannum,France,belgica,48.385217,5.49096,gallo roman amphitheater,third century,,17000,179.0,,50.0,41.0,good,true,https://pleiades.stoa.org/places/109016
+lillebonnAmphitheater,Amphitheater at Lillebonne,Lillebonne,Iuliobona,France,lugdunensis,49.517759,0.536724,gallo roman amphitheater,first century,,7245,78.0,75.0,48.0,45.0,partial,true,https://pleiades.stoa.org/places/109069
+limogesAmphitheater,Amphitheater at Limoges,Limoges,Augustoritum,France,aquitania,45.830474,1.251841,amphitheater,second century,,24795,137.0,116.0,68.0,48.0,none,false,https://pleiades.stoa.org/places/138203
+lyonAmphitheater,Amphitheater at Lyon,Lyon,Lugdunum,France,lugdunensis,45.770556,4.830556,amphitheater,second century,19,27454,143.0,117.0,67.6,42.0,partial,false,https://pleiades.stoa.org/places/167717
+meauxAmphitheater,Amphitheater at Meaux,Meaux,Iatinon,France,lugdunensis,48.970006,2.883491,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/109059
+metzAmphitheater,Amphitheater at Metz,Metz,Divodurum,France,belgica,49.107645,6.181932,amphitheater,late first early second century,,30816,148.0,125.0,65.0,41.0,none,false,https://pleiades.stoa.org/places/108928
+montbouyGalloRomanAmphitheater,Gallo-Roman Amphitheater at Montbouy,Montbouy,,France,lugdunensis,47.87286,2.819017,gallo roman amphitheater,imperial,,,,,48.0,31.0,good,true,https://pleiades.stoa.org/places/138468
+narbonneAmphitheater,Amphitheater at Narbonne,Narbonne,Narbo,France,narbonensis,43.184873,3.010181,amphitheater,flavian,,,121.6,93.2,75.0,46.6,none,false,https://pleiades.stoa.org/places/246347
+nimesAmphitheater,Amphitheater at Nimes,Nimes,Nemausus,France,narbonensis,43.834876,4.359599,amphitheater,flavian,90,24000,133.4,101.4,69.1,38.4,good,false,https://pleiades.stoa.org/places/148142
+parisAmphitheater,Amphitheater at Paris,Paris,Lutetia Parisiorum,France,lugdunensis,48.845097,2.352855,gallo roman amphitheater,flavian,,15000,,,52.0,46.0,partial,false,https://pleiades.stoa.org/places/109126
+poitiersAmphitheater,Amphitheater at Poitiers,Poitiers,Limonum Pictonum,France,aquitania,46.57815,0.339589,amphitheater,julio claudian,,33250,156.0,130.0,72.0,47.0,street plan,false,https://pleiades.stoa.org/places/138422
+perigueuxAmphitheater,Amphitheater at Perigueux,Périgueux,Vesunna Petrucoriorum,France,aquitania,45.18274,0.713249,amphitheater,first century,,21413,129.0,105.0,65.0,41.0,street plan,false,https://pleiades.stoa.org/places/138650
+reimsAmphitheater,Amphitheater at Reims,Reims,Durocortorum,France,belgica,49.261265,4.018775,amphitheater,imperial,,,122.0,100.0,,,none,false,https://pleiades.stoa.org/places/108945
+rodezAmphitheater,Amphitheater at Rodez,Rodez,Segodunum,France,aquitania,44.353698,2.571162,amphitheater,imperial,,18546,110.0,97.0,42.0,30.0,none,false,https://pleiades.stoa.org/places/138579
+saintGeorgesDuBoisAmphitheater,Amphitheater at Saint-Georges-du-Bois,Saint-Georges-du-Bois,,France,aquitania,46.142723,-0.749919,amphitheater,first century,,3000,65.0,50.0,54.0,30.0,poor,false,
+saintesAmphitheater,Amphitheater at Saintes,Saintes,Mediolanum Santonum,France,aquitania,45.7453926,-0.6433512,amphitheater,imperial,,20197,126.4,101.6,65.2,39.2,good,false,https://pleiades.stoa.org/places/138458
+senlisAmphitheater,Amphitheater at Senlis,Senlis,Augustomagus,France,belgica,49.205169,2.575376,amphitheater,first century,,10000,90.0,83.0,41.5,34.45,good,false,https://pleiades.stoa.org/places/108776
+stMarcelAmphitheater,Amphitheater at Saint Marcel,St. Marcel,Argentomagus,France,aquitania,46.601549,1.518328,amphitheater,imperial,,,80.0,,,,none,false,https://pleiades.stoa.org/places/138192
+toulouseAmphitheater,Amphitheater at Toulouse,Toulouse,Tolosa,France,narbonensis,43.614808,1.397664,amphitheater,imperial,50,16336,111.0,101.0,59.0,49.0,poor,false,https://pleiades.stoa.org/places/246694
+toursAmphitheater,Amphitheater at Tours,Tours,Caesarodunum Turonum,France,lugdunensis,47.395342,0.696233,amphitheater,hadrianic,,34000,156.0,134.0,68.0,50.0,good,false,https://pleiades.stoa.org/places/138255
+arnsburgAmphitheater,Amphitheater at Arnsburg,Arnsburg,,Germany,germania-superior,50.485657,8.787954,amphitheater,imperial,,,32.0,,,,none,false,https://pleiades.stoa.org/places/118575
+dambachAmphitheater,Amphitheater at “Dambach”,Dambach,,Germany,raetia,49.104033,10.58318,oval structure,imperial,,,49.5,48.5,,,none,false,https://pleiades.stoa.org/places/118638
+kunzingAmphitheater,Amphitheater at Künzing,Künzing,Quintana,Germany,raetia,48.667088,13.082821,amphitheater,imperial,,,42.0,31.0,,26.0,none,false,https://pleiades.stoa.org/places/118919
+trierAmphitheater,Amphitheater at Trier,Trier,Augusta Treverorum,Germany,belgica,49.748052,6.649088,amphitheater,third century,200,8742,100.0,79.0,71.0,49.0,good,false,https://pleiades.stoa.org/places/108894
+xantenAmphitheater,Amphitheater at Xanten,Xanten,Colonia Ulpia Traiana,Germany,germania-inferior,51.667172,6.451386,amphitheater,imperial,,10000,96.5,87.0,58.5,49.0,good,false,https://pleiades.stoa.org/places/108896
+corinthAmphitheater,Amphitheater at Corinth,Corinth,Corinthus,Greece,achaea,37.909629,22.892126,amphitheater,caesarean,-44,14000,98.0,70.0,58.0,30.0,good,false,https://pleiades.stoa.org/places/570182
+gortynAmphitheater,Amphitheater at Gortyn,Gortyn,Gortyna,Greece,crete-et-cyrenaica,35.056454,24.953076,amphitheater,second century,,,85.0,,,,partial,false,https://pleiades.stoa.org/places/589796
+ierapetraAmphitheater,Amphitheater at Ierapetra,Ierapetra,Hierapytna,Greece,crete-et-cyrenaica,35.011385,25.745132,amphitheater,imperial,,,107.0,87.0,,,partial,false,https://pleiades.stoa.org/places/589807
+aquincumCivilAmphitheater,Civil Amphitheater at Budapest,Aquincum (Civilian),Aquincum,Hungary,pannonia,47.567577,19.047985,amphitheater,imperial,275,8617,86.5,75.5,51.0,42.0,good,false,https://pleiades.stoa.org/places/197130
+aquincumMilitaryAmphitheater,Military Amphitheater at Budapest,Aquincum (Military),Aquincum,Hungary,pannonia,47.532947,19.03906599,amphitheater,imperial,150,16049,131.0,107.0,88.0,42.0,good,false,https://pleiades.stoa.org/places/197130
+sopronAmphitheater,Amphitheater at Sopron,Sopron,Scarabantia,Hungary,pannonia,47.692813,16.589397,amphitheater,imperial,,,93.0,,,,good,false,https://pleiades.stoa.org/places/197501
+caesareaAmphitheater,Amphitheater at Caesarea,Caesarea,Caesarea Maritima,Israel,judaea,32.506473,34.897451,amphitheater,imperial,,,,,95.0,62.0,poor,false,https://pleiades.stoa.org/places/678401
+eleutheropolisAmphitheater,Amphitheater at Eleutheropolis,Eleutheropolis,Eleutheropolis,Israel,judaea,31.608189,34.893845,amphitheater,second century,,3500,71.0,56.0,47.0,38.0,good,false,https://pleiades.stoa.org/places/687854
+megiddoAmphitheater,Amphitheater at Megiddo,Megiddo,Legio,Israel,judaea,32.58102,35.183968,amphitheater,imperial,,,70.0,50.0,,,good,false,https://pleiades.stoa.org/places/678266
+scythopolisNysaAmphitheater,Amphitheater at Scythopolis/Nysa,Scythopolis,Scythopolis,Israel,judaea,32.498395,35.501631,arena in hippodrome,imperial,,,,,95.0,44.0,good,true,https://pleiades.stoa.org/places/678378
+avellaAmphitheater,Amphitheater at Abella,Abella,Abella,Italy,,40.961526,14.608415,amphitheater,republican,,,108.0,70.0,63.0,35.0,good,false,https://pleiades.stoa.org/places/432617
+albaFucensAmphitheater,Amphitheater at Alba Fucens,Alba Fucens,Alba Fucens,Italy,,42.0772,13.412289,amphitheater,julio claudian,,10720,103.0,76.0,64.0,37.0,good,false,https://pleiades.stoa.org/places/413005
+castraAlbanaAmphitheater,Amphitheater at Castra Albana,Albana Laziale,Castra Albana,Italy,,41.732637,12.66501,amphitheater,severan,212,15538,116.5,94.0,67.5,45.0,good,true,https://pleiades.stoa.org/places/422885
+albengaAmphitheater,Amphitheater at Albenga,Albenga,Albingaunum,Italy,,44.043709,8.211019,amphitheater,imperial,,3926,70.0,50.0,50.0,30.0,partial,false,https://pleiades.stoa.org/places/157803
+allifaeAmphitheater,Amphitheater at Allifae,Allifae,Allifae,Italy,,41.325601,14.334997,amphitheater,imperial,,,107.0,84.0,72.0,48.0,partial,false,https://pleiades.stoa.org/places/432658
+altinumAmphitheater,Amphitheater at Altinum,Altinum,Altinum,Italy,,45.548996,12.399911,amphitheater,imperial,,,143.0,103.0,80.0,58.0,none,false,https://pleiades.stoa.org/places/393374
+altripaldaAmphitheater,Amphitheater at Altripalda,Altripalda,Abellinum,Italy,,40.917353,14.825649,amphitheater,republican,,,,,,,none,false,https://pleiades.stoa.org/places/432618
+romeAmphitheatrumCastrense,Amphitheatrum Castrense (Rome),Amph. Castrense,Roma,Italy,,41.887715,12.515144,amphitheater,severan,218,7000,88.0,75.8,,,good,true,https://pleiades.stoa.org/places/423025
+anconaAmphitheater,Amphitheater at Ancona,Ancona,Ancona,Italy,,43.624604,13.511791,amphitheater,julio claudian,,14168,111.0,97.0,67.0,53.0,partial,false,https://pleiades.stoa.org/places/413014
+aostaAmphitheater,Amphitheater at Aosta,Aosta,Augusta Praetoria,Italy,,45.740914,7.323481,amphitheater,julio claudian,,9770,86.0,76.0,42.0,31.0,street plan,false,https://pleiades.stoa.org/places/383579
+aquileiaAmphitheater,Amphitheater at Aquileia,Aquileia,Aquileia,Italy,,45.768239,13.370713,amphitheater,flavian,,26114,142.0,118.0,72.0,46.0,none,false,https://pleiades.stoa.org/places/187290
+aquinoAmphitheater,Amphitheater at Aquino,Aquino,Aquinum,Italy,,41.49469,13.691338,amphitheater,imperial,,17789,115.0,96.0,55.0,36.0,partial,false,https://pleiades.stoa.org/places/432695
+arezzoAmphitheater,Amphitheater at Arezzo,Arezzo,Arretium,Italy,,43.460491,11.88037,amphitheater,flavian,80,8000,109.4,80.0,71.9,42.7,good,false,https://pleiades.stoa.org/places/413032
+ascoliPicenoAmphitheater,Amphitheater at Ascoli Picenum,Ascoli,Asculum Picenum,Italy,,42.855655,13.570767,amphitheater,imperial,,,148.0,125.0,,,none,false,https://pleiades.stoa.org/places/413036
+assisiAmphitheater,Amphitheater at Assisi,Assisi,Asisium,Italy,,43.071077,12.620454,amphitheater,first century,,,,,60.0,35.0,street plan,false,https://pleiades.stoa.org/places/413037
+augustaBagiennorumAmphitheater,Amphitheater at Augusta Benniorum,Augusta Bagiennorum,Augusta Bagiennorum,Italy,,44.556438,7.85031,amphitheater,julio claudian,,,104.0,78.0,,,partial,false,https://pleiades.stoa.org/places/383578
+beneventoAmphitheater,Amphitheater at Benevento,Benevento,Beneventum,Italy,,41.130009,14.781523,amphitheater,republican,,,,,,,none,false,https://pleiades.stoa.org/places/432721
+bevagnaAmphitheater,Amphitheater at Bevagna,Bevagna,Mevania,Italy,,42.936903,12.615587,amphitheater,first century,,6251,80.0,53.0,44.0,24.0,poor,false,https://pleiades.stoa.org/places/413200
+bolsenaAmphitheater,Amphitheater at Bolsena,Bolsena,Volsinii Novi,Italy,,42.650243,11.990158,amphitheater,flavian,,11000,100.0,84.0,59.0,42.0,partial,false,https://pleiades.stoa.org/places/413389
+cagliariAmphitheater,Amphitheater at Cagliari,Cagliari,Carales,Italy,corsica-et-sardinia,39.223908,9.113228,amphitheater,second century,100,12283,92.8,79.2,46.8,33.2,good,false,https://pleiades.stoa.org/places/471899
+calviRisortaAmphitheater,Amphitheater at Calvi Risorta,Calvi Risorto,Cales,Italy,,41.202429,14.137993,amphitheater,republican,,,110.0,72.0,87.0,,none,false,https://pleiades.stoa.org/places/432739
+canosaAmphitheater,Canosa Amphitheater,Canosa,Canusium,Italy,,41.221739,16.05603,amphitheater,imperial,,,138.0,106.0,,,none,true,https://pleiades.stoa.org/places/442525
+capuaRepublicanAmphitheater,Republican Amphitheater at Capua,Capua I,Capua,Italy,,41.084593,14.250309,amphitheater,republican,,,112.0,81.0,,,partial,true,https://pleiades.stoa.org/places/432754
+capuaImperialAmphitheater,Imperial Amphitheater at Capua,Capua II,Capua,Italy,,41.085935,14.250089,amphitheater,flavian,,37000,165.0,135.0,76.12,45.83,good,false,https://pleiades.stoa.org/places/432754
+carsulaeAmphitheater,Amphitheater at Carsulae,Carsulae,Carsulae,Italy,,42.639468,12.559172,amphitheater,late first century,,5945,86.5,62.0,62.1,37.6,good,false,https://pleiades.stoa.org/places/413065
+cassinoAmphitheater,Amphitheater at Cassino,Cassino,Casinum,Italy,,41.482933,13.823575,amphitheater,imperial,,7840,84.0,66.0,51.0,33.0,good,false,https://pleiades.stoa.org/places/432764
+cataniaAmphitheater,Amphitheater at Catania,Catania,Catina,Italy,sicilia,37.507096,15.085323,amphitheater,imperial,,16000,90.0,70.0,52.0,38.0,partial,false,https://pleiades.stoa.org/places/462270
+chietiAmphitheater,Chieti Amphitheater,Chieti,Teate Marrucinorum,Italy,,42.345021,14.16255,amphitheater,first century,,,,,59.0,41.0,none,false,https://pleiades.stoa.org/places/413333
+cividateCamunoAmphitheater,Amphitheater at Cividate Camuno,Cividate Camuno,Civitas Camunnorum,Italy,,45.94381289,10.280644,amphitheater,imperial,,,73.0,60.0,,,good,false,https://pleiades.stoa.org/places/383617
+compsaAmphitheater,Amphitheater at Compsa,Compsa,Compsa,Italy,,40.870278,15.330556,amphitheater,republican,,,,,,,none,false,https://pleiades.stoa.org/places/442550
+cumaeAmphitheater,Amphitheater at Cumae,Cumae,Cumae,Italy,,40.841847,14.056,amphitheater,republican,-100,,114.0,84.0,,,partial,false,https://pleiades.stoa.org/places/432808
+egnaziaAmphitheater,Egnazia Amphitheater,Egnazia,Egnatia,Italy,,40.887891,17.391188,amphitheater,third century,,,,,37.0,25.0,good,true,https://pleiades.stoa.org/places/442573
+faleriiNoviAmphitheater,Amphitheater at Falerii Novi,Falerii Novi,Falerii Novi,Italy,,42.302681,12.361043,amphitheater,augustan,,7986,88.0,66.4,54.3,32.7,good,false,https://pleiades.stoa.org/places/413125
+faleroneAmphitheater,Falerone Amphitheater,Falerone,Falerio,Italy,,43.101106,13.495903,amphitheater,julio claudian,,,88.8,80.0,,,poor,false,https://pleiades.stoa.org/places/413127
+ferentoAmphitheater,Amphitheater at Ferento,Ferento,Ferentium,Italy,,42.491986,12.139272,amphitheater,republican,,,68.0,40.0,,,good,false,https://pleiades.stoa.org/places/413132
+fermoAmphitheater,Fermo Amphitheater,Fermo,Firmum Picenum,Italy,,43.161433,13.718231,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/413135
+romeFlavianAmphitheater,Flavian Amphitheater at Rome,Flavian Amphitheater,Roma,Italy,,41.890169,12.492269,amphitheater,flavian,80,50000,189.0,156.0,83.0,48.0,good,false,https://pleiades.stoa.org/places/423025
+florenceAmphitheater,Amphitheater at Florence,Florence,Florentia,Italy,,43.7687303,11.2595198,amphitheater,hadrianic,,,113.0,89.0,64.0,40.0,street plan,false,https://pleiades.stoa.org/places/413138
+formiaAmphitheater,Amphitheater at Formia,Formia,Formiae,Italy,,41.258366,13.607631,amphitheater,imperial,,,,,,,poor,false,https://pleiades.stoa.org/places/432839
+forumNovumAmphitheater,Forum Novum Amphitheater,Forum Novum,Forum Novum,Italy,,42.329875,12.603363,amphitheater,first century,,2000,,,45.0,25.0,none,false,https://pleiades.stoa.org/places/413148
+hydataHypsitanaForumTraianiAmphitheater,Amphitheater at Hydata Hypsitana/Forum Traiani,Forum Traiani,Forum Traiani,Italy,corsica-et-sardinia,39.993171,8.804698,amphitheater,imperial,,,,,40.0,32.0,partial,false,https://pleiades.stoa.org/places/471947
+frosinoneAmphitheater,Frosinone Amphitheater,Frosinone,Frusino,Italy,,41.64507,13.353417,amphitheater,imperial,,,78.0,57.0,,,none,false,https://pleiades.stoa.org/places/432852
+genzanoPrivateAmphitheater,Private Amphitheater at Genzano,Genzano,,Italy,,41.69286,12.696433,amphitheater,second century,,1300,61.0,40.0,,,partial,false,https://pleiades.stoa.org/places/422838
+grumentoAmphitheater,Amphitheater at Grumento,Grumento,Grumentum,Italy,,40.2876404,15.9115794,amphitheater,imperial,,7657,90.0,70.0,60.0,40.0,good,false,https://pleiades.stoa.org/places/442603
+imolaAmphitheater,Amphitheater at Imola,Imola,Forum Cornelii,Italy,,44.353673,11.711992,amphitheater,imperial,,11914,108.0,81.0,67.0,40.0,none,false,https://pleiades.stoa.org/places/393424
+ivreaAmphitheater,Amphitheater at Ivrea,Ivrea,Eporedia,Italy,,45.467767,7.887734,amphitheater,late first century,,8046,96.0,72.0,67.0,42.0,good,false,https://pleiades.stoa.org/places/383642
+larinoAmphitheater,Amphitheater at Larinum,Larinum,Larinum,Italy,,41.8058428,14.9159226,amphitheater,imperial,,,98.0,86.0,57.0,40.0,good,false,https://pleiades.stoa.org/places/442629
+lecceAmphitheater,Amphitheater at Lecce,Lecce,Lupiae,Italy,,40.352463,18.172733,amphitheater,trajanic,,13440,101.9,83.0,53.1,34.2,partial,false,https://pleiades.stoa.org/places/442642
+libarnaAmphitheater,Amphitheater at Libarna,Libarna,Libarna,Italy,,44.706013,8.867967,amphitheater,imperial,,5380,88.0,58.7,66.0,36.6,good,false,https://pleiades.stoa.org/places/383694
+liternoAmphitheater,Amphitheater at Literno,Literno,Liternum,Italy,,40.920949,14.0304,amphitheater,republican,,,,,,,none,false,https://pleiades.stoa.org/places/432911
+luccaAmphitheater,Amphitheater at Lucca,Lucca,Luca,Italy,,43.8455202,10.505772199,amphitheater,imperial,,15048,124.0,96.0,80.0,53.0,street plan,false,https://pleiades.stoa.org/places/403234
+luceraAmphitheater,Amphitheater at Lucera,Lucera,Luceria,Italy,,41.508249,15.344984,amphitheater,augustan,,17149,126.8,94.5,72.2,43.2,good,false,https://pleiades.stoa.org/places/442640
+lucusFeroniaeAmphitheater,Amphitheater at Lucus Feroniae,Lucus Feroniae,Lucus Feroniae,Italy,,42.129831,12.594868,amphitheater,julio claudian,,1844,46.0,44.0,34.0,32.0,good,false,https://pleiades.stoa.org/places/413184
+ludusMagnusArena,Ludus Magnus Arena,Ludus Magnus,Ludus Magnus,Italy,,41.88995,12.494913,practice arena,imperial,81,,,,63.0,42.0,partial,true,https://pleiades.stoa.org/places/423025
+luniAmphitheater,Amphitheater at Luni,Luni,Luna,Italy,,44.062656,10.022386,amphitheater,second century,,3326,87.0,71.0,52.0,34.5,good,false,https://pleiades.stoa.org/places/403235
+milanAmphitheater,Amphitheater at Milan,Milan,Mediolanum,Italy,,45.456898,9.178518,amphitheater,first century,,31649,155.0,125.0,74.0,44.0,partial,false,https://pleiades.stoa.org/places/383706
+minturnaeAmphitheater,Amphitheater at Minturno,Minturno,Minturnae,Italy,,41.241734,13.763859,amphitheater,first century,,,130.0,,,,poor,false,https://pleiades.stoa.org/places/432940
+monteleoneAmphitheater,Amphitheater at Monteleone,Monteleone,Trebula Mutuesca,Italy,,42.228444,12.867528,amphitheater,second century,,,94.0,66.0,61.0,35.0,good,false,https://pleiades.stoa.org/places/413350
+noceraSuperioreAmphitheater,Amphitheater at Nocera Superiore,Nocera,Nuceria Alfaterna,Italy,,40.74575,14.657022,amphitheater,imperial,,21162,125.0,102.0,58.0,34.0,none,false,https://pleiades.stoa.org/places/432985
+noleAmphitheater,Amphitheater at Nole,Nole,Nola,Italy,,40.927702,14.52054,amphitheater,republican,,,138.0,108.0,,,partial,false,https://pleiades.stoa.org/places/432981
+ocriculumAmphitheater,Amphitheater at Ocriculum,Ocriculcum,Ocricoli,Italy,,42.4115648,12.467190499,amphitheater,imperial,,17812,120.0,98.0,64.0,42.0,good,false,https://pleiades.stoa.org/places/413231
+ordonaAmphitheater,Amphitheater at Ordona,Ordona,Herdoniae,Italy,,41.3105,15.6231,amphitheater,first century,,6318,74.5,59.4,44.6,28.4,good,false,https://pleiades.stoa.org/places/442613
+paduaAmphitheater,Amphitheater at Padua,Padua,Patavium,Italy,,45.411483,11.879039,amphitheater,julio claudian,,7256,102.5,65.5,76.4,39.5,good,false,https://pleiades.stoa.org/places/393473
+paestumAmphitheater,Amphitheater at Paestum,Paestum,Paestum,Italy,,40.422354,15.006449,amphitheater,republican,-75,4500,79.0,59.0,56.0,35.0,partial,false,https://pleiades.stoa.org/places/442733
+perugiaAmphitheater,Amphitheater at Perugia,Perugia,Perusia,Italy,,43.107941,12.389066,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/413248
+pollenzoAmphitheater,Amphitheater at Pollenzo,Pollenzo,Pollentia,Italy,,44.684698,7.895993,amphitheater,imperial,,,120.0,93.0,,,street plan,false,https://pleiades.stoa.org/places/383745
+pompeiiAmphitheater,Amphitheater at Pompeii,Pompeii,Pompeii,Italy,,40.751213,14.495262,amphitheater,republican,-80,20000,135.0,104.0,66.0,35.0,good,true,https://pleiades.stoa.org/places/433032
+portusOvalStructure,Oval Structure at Portus,Portus Oval Structure,Portus,Italy,,41.781816,12.25809,oval structure,second century,,2000,42.0,38.0,,,none,true,https://pleiades.stoa.org/places/423012
+pozzuoliEarlyAmphitheater,Early Amphitheater at Pozzuoli,Pozzuoli (Early),Puteoli,Italy,,40.826239,14.127615,amphitheater,republican,-70,,,,,,none,true,https://pleiades.stoa.org/places/432815
+pozzuoliFlavianAmphitheater,Flavian Amphitheater at Pozzuoli,Pozzuoli (Flavian),Puteoli,Italy,,40.825929,14.125315,amphitheater,flavian,70,35700,149.0,116.0,74.8,42.0,good,false,https://pleiades.stoa.org/places/432815
+reggioEmiliaAmphitheater,Amphitheater at Reggio Emilia,Reggio Emilia,Regium Lepidi,Italy,,44.702888,10.629951,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/383755
+riminiAmphitheater,Amphitheater at Rimini,Rimini,Ariminum,Italy,,44.060057,12.575144,amphitheater,hadrianic,,13967,117.72,88.08,73.76,42.52,good,false,https://pleiades.stoa.org/places/393379
+roccellettaAmphitheater,Amphitheater at Roccelletta di Borgia,Roccelletta di Borgia,Scylletium,Italy,,38.80688779,16.59232919,amphitheater,first century,98,,88.0,64.0,,,good,false,https://pleiades.stoa.org/places/452439
+roselleAmphitheater,Amphitheater at Roselle,Roselle,Rusellae,Italy,,42.828405,11.159132,amphitheater,julio claudian,,2309,48.0,37.0,30.0,20.0,good,false,https://pleiades.stoa.org/places/413288
+ruggeAmphitheater,Rugge Amphitheater,Rugge,Rudiae,Italy,,40.334316,18.146729,amphitheater,imperial,,,83.0,66.0,,,good,false,https://pleiades.stoa.org/places/442753
+sanBenedettoDeiMarsiAmphitheater,Amphitheater at San Benedetto dei Marsi,San Benedetto,Marruvium,Italy,,42.006504,13.627505,amphitheater,imperial,,,101.0,,,,good,false,https://pleiades.stoa.org/places/432927
+sanGiovanniAmphitheater,Amphitheater at San Giovanni in Carico,San Giovanni in Carico,Fabrateria Nova,Italy,,41.518993,13.552957,amphitheater,imperial,,,75.0,,,,poor,false,https://pleiades.stoa.org/places/432825
+sanVittorinoAmphitheater,Amphitheater at San Vittorino,San Vittorino,Amiternum,Italy,,42.400531,13.306027,amphitheater,first century,,20000,90.0,68.0,64.0,42.0,good,false,https://pleiades.stoa.org/places/413013
+santAntiocoAmphitheater,Amphitheater at Sant'Antioco,Sant'Antioco,Sulci,Italy,corsica-et-sardinia,39.071152,8.451625,amphitheater,early second century,,800,,,29.0,19.0,partial,false,https://pleiades.stoa.org/places/472024
+sinuessaAmphitheater,Amphitheater at Sinuessa,Sinuessa,Sinuessa,Italy,,41.153584,13.846372,amphitheater,imperial,,,80.0,45.0,,,none,false,https://pleiades.stoa.org/places/433122
+sipontoAmphitheater,Siponto Amphitheater,Siponto,Sipous,Italy,,41.611536,15.888896,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/442797
+hispellumAmphitheater,Amphitheater at Spello,Spello,Hispellum,Italy,,42.9957909,12.6662021,amphitheater,first century,,,82.0,,,,good,false,https://pleiades.stoa.org/places/413170
+spoletoAmphitheater,Spoleto Amphitheater,Spoleto,Spoletium,Italy,,42.738427,12.738992,amphitheater,first century,,,115.0,85.0,,,good,false,https://pleiades.stoa.org/places/413320
+statiliusTaurusAmphitheater,Amphitheater of Statilius Taurus,Statilius Taurus,Roma,Italy,,41.899614,12.469869,amphitheater,augustan,-24,,,,,,none,true,https://pleiades.stoa.org/places/423025
+suasaAmphitheater,Amphitheater at Suasa,Suasa,Suasa,Italy,,43.624682,12.986831,amphitheater,imperial,,,99.0,75.0,58.0,36.0,good,false,https://pleiades.stoa.org/places/413324
+suessaAruncaAmphitheater,Amphitheater at Suessa Arunca,Suessa Arunca,Suessa,Italy,,41.230843,13.933458,amphitheater,republican,,,,,,,none,false,https://pleiades.stoa.org/places/433132
+susaAmphitheater,Amphitheater at Susa,Susa,Segusio,Italy,alpes-cottiae,45.133185,7.04497,amphitheater,augustan,-20,3015,60.0,52.0,44.0,36.0,good,false,https://pleiades.stoa.org/places/167919
+sutriumAmphitheater,Amphitheater at Sutrium,Sutrium,Sutrium,Italy,,42.2393124,12.2293009,amphitheater,republican,-50,8500,77.0,,,,good,false,https://pleiades.stoa.org/places/413328
+syracuseAmphitheater,Amphitheater at Syracuse,Syracuse,Syracusae,Italy,sicilia,37.074132,15.278934,amphitheater,julio claudian,,28773,146.8,118.7,69.8,39.7,good,false,https://pleiades.stoa.org/places/462503
+tanetoAmphitheater,Amphitheater at Taneto,Taneto,Tannetum,Italy,,44.76949,10.446891,amphitheater,imperial,,,50.0,38.0,40.0,25.0,none,false,https://pleiades.stoa.org/places/383791
+teanoAmphitheater,Amphitheater at Teano,Teano,Teanum Sidicinum,Italy,,41.251661,14.065098,amphitheater,republican,,,,,,,none,false,https://pleiades.stoa.org/places/433146
+telesiaAmphitheater,Amphitheater at Telesia,Telesia,Telesia,Italy,,41.223911,14.500496,amphitheater,republican,-75,9000,112.0,,,,poor,false,https://pleiades.stoa.org/places/433147
+teramoAmphitheater,Amphitheater at Teramo,Teramo,Interamnia Praetuttiorum,Italy,,42.658183,13.703278,amphitheater,imperial,,,73.93,56.16,,,partial,false,https://pleiades.stoa.org/places/413179
+terminiImereseAmphitheater,Amphitheater at Termini Imerese,Termini,Thermae Himerae,Italy,sicilia,37.983696,13.695186,amphitheater,flavian,,26114,98.0,75.0,53.0,30.0,none,false,https://pleiades.stoa.org/places/462513
+terniAmphitheater,Terni Amphitheater,Terni,Interamna Nahars,Italy,,42.559785,12.64336,amphitheater,first century,,10890,95.0,73.0,65.0,36.0,good,false,https://pleiades.stoa.org/places/413178
+terracinaAmphitheater,Amphitheater at Terracina,Terracina,Tarracina,Italy,,41.287691,13.247049,amphitheater,first century,,,90.0,68.0,,,none,false,https://pleiades.stoa.org/places/433143
+tharrosAmphitheater,Amphitheater at Tharros,Tharros,Tharros,Italy,corsica-et-sardinia,39.876577,8.440713,amphitheater,imperial,,,50.0,46.0,32.0,32.0,good,false,https://pleiades.stoa.org/places/472032
+tiburAmphitheater,Amphitheater at Tibur,Tibur,Tibur,Italy,,41.960571,12.798114,amphitheater,hadrianic,,,85.0,,,,good,false,https://pleiades.stoa.org/places/423081
+hadrianVillaAmphitheater,Amphitheater at Hadrian's Villa at Tivoli,Tivoli Villa,Villa Hadriani,Italy,,41.94164,12.778916,amphitheater,hadrianic,120,,25.0,,,,poor,false,https://pleiades.stoa.org/places/423127
+todiAmphitheater,Todi Amphitheater,Todi,Tuder,Italy,,42.778653,12.413528,amphitheater,imperial,,,90.0,60.0,,,street plan,false,https://pleiades.stoa.org/places/413354
+trentoAmphitheater,Amphitheater at Trento,Trento,Tridentum,Italy,,46.069205,11.125334,amphitheater,second century,,,,,62.0,48.0,none,false,https://pleiades.stoa.org/places/383804
+tusculumAmphitheater,Tusculum Amphitheater,Tusculum,Tusculum,Italy,,41.798372,12.702103,amphitheater,second century,,4853,73.0,54.0,49.0,30.0,none,false,https://pleiades.stoa.org/places/423108
+urbisagliaAmphitheater,Amphitheater at Urbs Salvia,Urbs Salvia,Urbs Saglia,Italy,,43.200877,13.387224,amphitheater,flavian,81,5150,98.0,71.0,59.0,35.0,good,false,https://pleiades.stoa.org/places/413364
+vastoAmphitheater,Amphitheater at Vasto,Vasto,Histonium,Italy,,42.111291,14.708095,amphitheater,imperial,,,100.0,80.0,,,none,false,https://pleiades.stoa.org/places/413171
+velleiaAmphitheater,Amphitheater at Velleia,Velleia,Veleia,Italy,,44.785084,9.723475,amphitheater,julio claudian,,2901,54.85,44.1,37.0,25.5,good,false,https://pleiades.stoa.org/places/383811
+venafroAmphitheater,Amphitheater at Venafro,Venafro,Venafrum,Italy,,41.48255,14.046835,amphitheater,imperial,,15000,110.0,85.0,60.0,35.0,street plan,false,https://pleiades.stoa.org/places/433185
+venosaAmphitheater,Amphitheater at Venosa,Venosa,Venusia,Italy,,40.969693,15.826303,amphitheater,imperial,,10602,98.0,77.0,58.0,37.0,none,false,https://pleiades.stoa.org/places/442847
+vercelliAmphitheater,Amphitheater at Vercelli,Vercelli,Vercellae,Italy,,45.319277,8.426863,amphitheater,late first early second century,,,107.0,90.0,,,partial,false,https://pleiades.stoa.org/places/383815
+veronaAmphitheater,Amphitheater at Verona,Verona,Verona,Italy,,45.43904,10.99435,amphitheater,julio claudian,30,30000,152.43,123.42,75.68,44.43,good,false,https://pleiades.stoa.org/places/383816
+volterraAmphitheater,Volterra Amphitheater,Volterra,Volaterrae,Italy,,43.407162,10.862152,amphitheater,first century,,10000,87.0,68.0,,,none,false,https://pleiades.stoa.org/places/403292
+zagaroloLudus,Zagarolo Ludus,Zagarolo,,Italy,,41.858402,12.819255,practice arena,imperial,,,40.0,,,,good,true,https://pleiades.stoa.org/places/423086
+cyreneAmphitheater,Amphitheater at Cyrene,Cyrene,Cyrene,Libya,crete-et-cyrenaica,32.824526,21.850808,half amphitheater,imperial,,,,,33.0,28.0,good,true,https://pleiades.stoa.org/places/373778
+leptisMagnaAmphitheater,Amphitheater at Leptis Magna,Leptis Magna,Leptis Magna,Libya,proconsularis,32.63234,14.309452,amphitheater,neronian,56,16000,100.0,90.0,57.0,47.0,good,false,https://pleiades.stoa.org/places/344448
+ptolemaisAmphitheater,Amphitheater at Ptolemais,Ptolemais,Ptolemais,Libya,crete-et-cyrenaica,32.707953,20.945728,amphitheater,imperial,,10878,89.0,86.0,47.5,44.5,good,false,https://pleiades.stoa.org/places/373879
+sabrathaAmphitheater,Amphitheater at Sabratha,Sabratha,Sabratha,Libya,proconsularis,32.803879,12.49404,amphitheater,second century,125,20700,115.0,99.0,65.0,49.0,good,false,https://pleiades.stoa.org/places/344282
+lixusAmphitheater,Amphitheater at Lixus,Lixus,Lixus,Morocco,mauretania,35.19990039,-6.1084683,amphitheater,imperial,,,,,34.0,28.0,good,false,https://pleiades.stoa.org/places/275666
+nijmegenAmphitheater,Amphitheater at Nijmegen,Nijmegen,Ulpia Noviomagus,Netherlands,germania-inferior,51.838523,5.878859,amphitheater,second century,,,,,60.0,40.0,none,false,https://pleiades.stoa.org/places/98921
+ammaiaAmphitheater,Amphitheater at Ammaia,Ammaia,Ammaia,Portugal,lusitania,39.369905,-7.39197,amphitheater,imperial,,,60.0,,,,good,false,https://pleiades.stoa.org/places/255975
+bobadelaAmphitheater,Amphitheater at Bobadela,Bobadela,Elbocoris,Portugal,lusitania,40.361088,-7.893572,amphitheater,flavian,,,,,50.0,40.0,good,false,https://pleiades.stoa.org/places/236458
+bragaAmphitheater,Amphitheater at Braga,Braga,Bracara Augusta,Portugal,tarraconensis,41.546669,-8.430075,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/236377
+conimbrigaAmphitheater,Amphitheater at Conimbriga,Conimbriga,Conimbriga,Portugal,lusitania,40.099444,-8.49333,amphitheater,julio claudian,50,4000,94.0,80.0,54.0,40.0,none,false,https://pleiades.stoa.org/places/236443
+miciaAmphitheater,Amphitheater at Micia,Micia,Micia,Romania,dacia,45.915008,22.81731,amphitheater,second century,,1722,56.0,37.0,44.0,26.0,good,false,https://pleiades.stoa.org/places/207286
+porolissumAmphitheater,Amphitheater at Porolissum,Porolissum,Porolissum,Romania,dacia,47.177552,23.154052,amphitheater,second century,157,,84.0,75.0,64.0,52.0,good,false,https://pleiades.stoa.org/places/207361
+sarmizegetusaAmphitheater,Amphitheater at Ulpia Traiana Sarmizegetusa,Sarmizegetusa,Ulpia Traiana Sarmizegetusa,Romania,dacia,45.51667729,22.785320599,amphitheater,second century,,5831,88.0,69.0,66.0,47.0,good,false,https://pleiades.stoa.org/places/207527
+viminaciumAmphitheater,Amphitheater at Viminacium,Viminacium,Viminacium,Serbia,moesia-superior,44.737985,21.220083,amphitheater,second century,,6900,84.0,74.0,55.0,45.0,partial,false,https://pleiades.stoa.org/places/207549
+ateguaAmphitheater,Amphitheater at Ancient Ategua,Ategua,Ategua,Spain,baetica,37.755197,-4.573101,amphitheater,first century,,6000,44.0,,27.0,,partial,false,https://pleiades.stoa.org/places/265808
+barcelonaAmphitheater,Amphitheater at Barcelona,Barcelona,Barcino,Spain,tarraconensis,41.383003,2.182077,amphitheater,imperial,,,117.0,93.0,,,none,false,https://pleiades.stoa.org/places/246343
+caparraAmphitheater,Amphitheater at Caparra,Caparra,Municipium Flavium Caparense,Spain,lusitania,40.164159,-6.100049,amphitheater,imperial,,,,,30.0,19.0,good,false,https://pleiades.stoa.org/places/236405
+carmonaAmphitheater,Amphitheater at Carmona,Carmona,Carmo,Spain,baetica,37.469674,-5.650907,amphitheater,caesarean,,18350,108.0,98.0,58.0,39.0,good,false,https://pleiades.stoa.org/places/256058
+carthagoNovaAmphitheater,Amphitheater at Carthago Nova/Col. Urbs Iulia,Carthago Nova,Carthago Nova,Spain,tarraconensis,37.600645499,-0.9801609,amphitheater,imperial,,,69.0,69.0,,,none,false,https://pleiades.stoa.org/places/265849
+contributaAmphitheater,Amphitheater at Contributa Iulia Ugultunia,Contributa,Contributa Iulia Ugultunia,Spain,baetica,38.347751,-6.38932,amphitheater,imperial,,,72.0,65.0,,,poor,false,https://pleiades.stoa.org/places/256126
+cordobaAmphitheater,Amphitheater at Cordoba,Cordoba,Colonia Patricia,Spain,baetica,37.884183,-4.788888,amphitheater,first century,,,178.0,145.0,,,none,false,https://pleiades.stoa.org/places/256128
+empuriesAmphitheater,Amphitheater at Empuries,Empuries,Emporiae,Spain,tarraconensis,42.130042,3.117431,amphitheater,first century,50,3343,86.0,54.0,71.0,42.0,good,false,https://pleiades.stoa.org/places/246382
+espejoAmphitheater,Amphitheater at Espejo,Espejo,Ucubi,Spain,baetica,37.683989,-4.554198,amphitheater,caesarean,,,,,35.0,,poor,false,https://pleiades.stoa.org/places/266081
+italicaAmphitheater,Amphitheater at Italica,Italica,Italica,Spain,baetica,37.443893,-6.046742,amphitheater,second century,140,25000,160.0,136.0,70.0,44.0,good,false,https://pleiades.stoa.org/places/256231
+leonAmphitheater,Amphitheater at León,León,Legio,Spain,tarraconensis,42.598889,-5.566944,amphitheater,imperial,,,90.0,70.0,60.0,40.0,none,false,https://pleiades.stoa.org/places/236512
+meridaAmphitheater,Amphitheater at Mérida,Mérida,Emerita Augusta,Spain,lusitania,38.916168,-6.337952,amphitheater,julio claudian,-8,15000,126.0,102.0,64.0,41.0,good,false,https://pleiades.stoa.org/places/256155
+segobrigaAmphitheater,Amphitheater at Segobriga,Segobriga,Segobriga,Spain,tarraconensis,39.886018,-2.813944,amphitheater,flavian,90,7500,75.0,64.0,47.0,31.0,good,false,https://pleiades.stoa.org/places/266036
+sisapoAmphitheater,Amphitheater at Sisapo,Sisapo,Sisapo,Spain,baetica,38.645833,-4.516667,amphitheater,imperial,,,,,,,partial,false,https://pleiades.stoa.org/places/266043
+tarragonaAmphitheater,Amphitheater at Tarragona,Tarragona,Tarraco,Spain,tarraconensis,41.114522,1.25878,amphitheater,second century,100,15000,95.0,69.5,62.0,39.0,good,false,https://pleiades.stoa.org/places/246349
+toledoAmphitheater,Amphitheater at Toledo,Toledo,Toletum,Spain,tarraconensis,39.865349,-4.022888,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/266066
+torreparedonesAmphitheater,Amphitheater at Torreparedones,Torreparedones,Colonia Virtus Iulia,Spain,baetica,37.752468,-4.3806,amphitheater,flavian,,,69.0,61.0,,,poor,false,https://pleiades.stoa.org/places/265938
+augstAmphitheater,Amphitheater at Augst,Augst,Augusta Raurica,Switzerland,germania-superior,47.529294,7.72061,amphitheater,late second century,170,14313,102.0,87.0,48.0,33.0,good,false,https://pleiades.stoa.org/places/177494
+avenchesAmphitheater,Amphitheater at Avenches,Avenches,Aventicum,Switzerland,germania-superior,46.880971,7.042646,amphitheater,second century,,13006,99.0,87.0,51.0,39.0,good,false,https://pleiades.stoa.org/places/177495
+bernAmphitheater,Amphitheater at Bern,Bern,Bremodorum,Switzerland,germania-superior,46.975715,7.451179,amphitheater,imperial,,1946,42.6,38.5,27.6,23.5,good,false,https://pleiades.stoa.org/places/177471
+kaiseraugustAmphitheater,Amphitheater at Kaiseraugst,Kaiseraugst,Castrum Rauracense,Switzerland,germania-superior,47.540822,7.721596,amphitheater,fourth century,,,50.0,40.0,,,good,true,https://pleiades.stoa.org/places/81716458
+nyonAmphitheater,Amphitheater at Nyon,Nyon,Noviodunum,Switzerland,germania-superior,46.383464,6.241301,amphitheater,imperial,,,56.0,40.0,,,good,false,https://pleiades.stoa.org/places/177496
+octodurusForumClaudiiVallensiumAmphitheater,Amphitheater at Octodurus/Forum Claudii Vallensium,Octodorus,Octodurus,Switzerland,alpes-poeninae,46.094356,7.073493,amphitheater,imperial,,15550,118.0,106.0,74.0,62.0,good,false,https://pleiades.stoa.org/places/167859
+vindonissaAmphitheater,Amphitheater at Vindonissa,Vindonissa,Vindonissa,Switzerland,germania-superior,47.47629,8.213605,amphitheater,flavian,,15142,112.0,98.0,64.0,51.0,good,false,https://pleiades.stoa.org/places/177661
+bostraAmphitheater,Amphitheater at Bosra,Bosra,Nova Trajana Bostra,Syria,syria,32.517923,36.479844,amphitheater,imperial,,,120.0,75.0,,,partial,false,https://pleiades.stoa.org/places/678073
+duraEuroposAmphitheater,Amphitheater at Dura Europos,Dura Europos,Dura Europus,Syria,syria,34.749855,40.728926,amphitheater,severan,216,1000,50.0,44.0,31.0,25.0,good,true,https://pleiades.stoa.org/places/893989
+palmyraAmphitheater,Possible Amphitheater at Palmyra,Palmyra,Palmyra,Syria,syria,34.553789,38.273763,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/668331
+botriaAmphitheater,Amphitheater at Botria,Acholla,Acholla,Tunisia,proconsularis,35.075962,11.018944,amphitheater,second century,,11600,90.0,86.0,58.0,54.0,good,false,https://pleiades.stoa.org/places/324653
+ainHedjahAmphitheater,Amphitheater at Ain Hedjah,Ain Hedjah,Agbia,Tunisia,proconsularis,36.391031,9.230632,amphitheater,second century,,3000,57.0,42.0,43.0,28.0,good,false,https://pleiades.stoa.org/places/314857
+ainToungaAmphitheater,Ain Tounga Amphitheater,Ain Tounga,Thignica,Tunisia,proconsularis,36.52782,9.361924,amphitheater,second century,,3000,56.0,46.0,39.0,26.5,good,false,https://pleiades.stoa.org/places/315207
+aureliumCommodianumAmphitheater,Aurelium Commodianum Amphitheater,Aurelium Commodianum,Aurelium Commodianum,Tunisia,proconsularis,36.527797,9.889218,amphitheater,second century,,,65.0,55.0,,,good,false,https://pleiades.stoa.org/places/315084
+bekaltaAmphitheater,Amphitheater at Bekalta,Bekalta,Thapsus,Tunisia,proconsularis,35.619149,11.042371,amphitheater,second century,,4400,80.0,58.0,67.0,43.0,good,false,https://pleiades.stoa.org/places/324827
+bullaRegiaAmphitheater,Amphitheater at Bulla Regia,Bulla Regia,Bulla Regia,Tunisia,proconsularis,36.564169,8.762598,amphitheater,late second century,,9700,74.0,66.0,34.0,30.0,poor,false,https://pleiades.stoa.org/places/314912
+carpisAmphitheater,Amphitheater at Carpis,Carpis,Carpis,Tunisia,proconsularis,36.760727,10.557673,amphitheater,second century,,,,,,,none,false,https://pleiades.stoa.org/places/314920
+carthageAmphitheater,Amphitheater at Carthage,Carthage,Carthago,Tunisia,proconsularis,36.856078,10.314924,amphitheater,second century,,30000,156.0,128.0,64.0,36.0,poor,false,https://pleiades.stoa.org/places/314921
+chemtouAmphitheater,Amphitheater at Chemtou,Chemtou,Simmithus,Tunisia,proconsularis,36.490426,8.580552,amphitheater,second century,,6500,60.0,44.8,37.6,22.5,poor,false,https://pleiades.stoa.org/places/315174
+djerbaAmphitheater,Djerba Amphitheater,Djerba,Meninge,Tunisia,proconsularis,33.685822,10.913907,amphitheater,imperial,,,68.0,,,,good,false,https://pleiades.stoa.org/places/344439
+henchirDuomaAmphitheater,Henchir Douama Amphitheater,Henchir Douama,Uchi Maius,Tunisia,proconsularis,36.412511,9.085182,amphitheater,imperial,,,55.0,43.0,,,good,false,https://pleiades.stoa.org/places/315242
+jebelMorabaAmphitheater,Jebel Moraba Amphitheater,Jebel Moraba,,Tunisia,proconsularis,36.597655,9.860836,amphitheater,imperial,,,61.0,,,,good,false,https://pleiades.stoa.org/places/208942158
+leptiminusAmphitheater,Amphitheater at Leptiminus,Leptiminus,Leptiminus,Tunisia,proconsularis,35.678077,10.866282,amphitheater,second century,,9100,81.0,62.0,45.0,26.0,good,false,https://pleiades.stoa.org/places/324767
+mactarisAmphitheater,Amphitheater at Mactaris,Mactaris,Mactaris,Tunisia,proconsularis,35.8556279,9.2066727,amphitheater,second century,,5000,63.2,49.6,38.4,24.8,good,false,https://pleiades.stoa.org/places/324774
+pupputAmphitheater,Amphitheater at Pupput,Pupput,Pupput,Tunisia,proconsularis,36.3929,10.5626,amphitheater,imperial,,,,,45.0,36.0,poor,false,https://pleiades.stoa.org/places/315121
+bararusAmphitheater,Amphitheater at Bararus,Rougga,Bararus,Tunisia,proconsularis,35.211828,10.791226,amphitheater,severan,220,12100,98.0,73.5,63.75,37.5,good,true,https://pleiades.stoa.org/places/324673
+sbeitlaAmphitheater,Amphitheater at Sbeitla,Sbeitla,Sufetula,Tunisia,proconsularis,35.243617,9.114582,amphitheater,second century,160,6500,72.0,60.0,47.0,37.0,poor,false,https://pleiades.stoa.org/places/324816
+seressiAmphitheater,Amphitheater at Seressi,Seressi,Seressi,Tunisia,proconsularis,36.16351,9.775766,amphitheater,second century,,7200,76.0,65.2,51.5,40.7,good,false,https://pleiades.stoa.org/places/315150
+siccaVeneriaAmphitheater,Amphitheater at Sicca Veneria,Sicca Veneria,Sicca Veneria,Tunisia,proconsularis,36.18536115302,8.715302,amphitheater,imperial,,11300,100.0,80.0,70.0,50.0,none,false,https://pleiades.stoa.org/places/315152
+sidiBouArkoubAmphitheater,Amphitheater at Sidi bou Arkoub,Sidi bou Arkoub,Thimisua,Tunisia,proconsularis,36.310778,9.31926,amphitheater,imperial,,3200,56.0,38.0,38.0,22.0,good,false,https://pleiades.stoa.org/places/315211
+thaenaeAmphitheater,Amphitheater at Thaenae,Thaenae,Thaenae,Tunisia,proconsularis,34.655481,10.673126,amphitheater,second century,125,8700,90.0,61.0,62.0,33.0,poor,false,https://pleiades.stoa.org/places/324825
+thibariAmphitheater,Amphitheater at Thibari,Thibari,Thibari,Tunisia,proconsularis,36.504836,9.083712,amphitheater,imperial,,6300,61.2,51.5,30.8,21.0,none,false,https://pleiades.stoa.org/places/315201
+hencherElKasbatAmphitheater,Amphitheater at Henchir el Kasbat,Thuburbo Maius,Thuburbo Maius,Tunisia,proconsularis,36.398153,9.905668,amphitheater,second century,,7500,74.0,61.0,46.0,33.0,good,false,https://pleiades.stoa.org/places/315220
+tebourbaAmphitheater,Amphitheater at Thuburbo Minus,Thuburbo Minus,Thuburbo Minus,Tunisia,proconsularis,36.827708,9.835436,amphitheater,second century,,,,,,,poor,false,https://pleiades.stoa.org/places/315219
+thysdrusSmallAmphitheater,Small Amphitheater at Thysdrus,Thysdrus (Sm.),Thysdrus,Tunisia,proconsularis,35.290106,10.707911,amphitheater,second century,125,9000,92.0,72.0,60.0,40.0,good,false,https://pleiades.stoa.org/places/324835
+thysdrusAmphitheater,Amphitheater at Thysdrus,Thysdrus (lg.),Thysdrus,Tunisia,proconsularis,35.29639,10.706939,amphitheater,post severan,238,35000,148.0,122.0,65.0,39.0,good,true,https://pleiades.stoa.org/places/324835
+hencherZembraAmphitheater,Amphitheater at Henchir Zembra,Ulisippira,Ulisippira,Tunisia,proconsularis,35.958583,10.441193,amphitheater,second century,,5400,69.0,53.0,48.0,32.0,good,false,https://pleiades.stoa.org/places/324839
+oudnaAmphitheater,Amphitheater at Oudna,Uthina,Uthina,Tunisia,proconsularis,36.608597,10.169215,amphitheater,second century,120,11832,96.0,81.0,52.5,37.5,good,false,https://pleiades.stoa.org/places/315247
+uticaAmphitheater,Amphitheater at Utica,Utica,Utica,Tunisia,proconsularis,37.052472,10.057188,amphitheater,hadrianic,,17100,118.0,98.0,80.0,60.0,good,false,https://pleiades.stoa.org/places/315248
+anazarbusAmphitheater,Amphitheater at Anazarbus,Anazarbus,Anazarbus,Türkiye,cilicia,37.244094,35.894673,amphitheater,imperial,,,109.0,80.0,60.0,43.0,poor,false,https://pleiades.stoa.org/places/658378
+antiochAmphitheater,Amphitheater at Antioch,Antioch,Antiochia,Türkiye,syria,36.202624,36.160437,amphitheater,caesarean,,,,,,,none,false,https://pleiades.stoa.org/places/658381
+bergamaAmphitheater,Amphitheater at Pergamum,Bergama,Pergamum,Türkiye,asia,39.125751,27.174177,amphitheater,second century,100,23016,136.2,107.4,53.0,37.0,poor,false,https://pleiades.stoa.org/places/550812
+cyzicusAmphitheater,Amphitheater at Cyzicus,Cyzicus,Cyzicus,Türkiye,asia,40.398213,27.884552,amphitheater,imperial,,,150.0,100.0,,,poor,false,https://pleiades.stoa.org/places/511218
+geyreAmphitheater,Late Roman Amphitheater at Geyre (Aphrodisias),Geyre (Aphrodisias),Aphrodisias,Türkiye,asia,37.712553,28.723061,arena in stadium,fourth century,,,,,59.0,30.0,good,true,https://pleiades.stoa.org/places/638753
+istanbulAmphitheater,Amphitheater at Istanbul,Istanbul,Byzantium,Türkiye,thracia,41.014686,28.985442,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/520985
+nazilliAmphitheater,Amphitheater at Nazilli,Nazilli,Mastaura,Türkiye,asia,37.955596,28.338099,amphitheater,severan,,20000,,,,,good,true,https://pleiades.stoa.org/places/599790
+aldburoughAmphitheater,Amphitheater at Aldborough,Aldburough,Isurium Brigantium,United Kingdom,britannia,54.0881157,-1.3796295999,amphitheater,imperial,,,,,58.0,47.0,none,false,https://pleiades.stoa.org/places/89209
+caerleonAmphitheater,Amphitheater at Caerleon,Caerleon,Isca Augusta,United Kingdom,britannia,51.6080589,-2.956878,amphitheater,imperial,,6000,80.0,66.0,55.0,41.0,good,false,https://pleiades.stoa.org/places/79532
+caerwentAmphitheater,Amphitheater at Caerwent,Caerwent,Venta Silurum,United Kingdom,britannia,51.612173,-2.766307,amphitheater,imperial,,3532,63.0,53.0,44.0,35.0,none,false,https://pleiades.stoa.org/places/79733
+caistorStEdmundAmphitheater,Amphitheater at Caistor Saint Edmund,Caistor St. Edmund,Venta Icenorum,United Kingdom,britannia,52.579764,1.288445,amphitheater,imperial,,,,,38.0,32.0,none,false,https://pleiades.stoa.org/places/79735
+carmarthenAmphitheater,Amphitheater at Carmarthen,Carmarthen,Moridunum,United Kingdom,britannia,51.862005,-4.296651,amphitheater,second century,125,,92.0,67.0,46.0,27.0,partial,false,https://pleiades.stoa.org/places/79602
+charterhouseAmphitheater,Amphitheater at Charterhouse,Charterhouse,Ischalis,United Kingdom,britannia,51.305437,-2.720301,amphitheater,imperial,,,70.0,61.0,32.0,24.0,good,false,https://pleiades.stoa.org/places/79534
+chesterAmphitheater,Amphitheater at Chester,Chester,Deva Victrix,United Kingdom,britannia,53.189079,-2.886928,amphitheater,flavian,,10861,95.5,86.6,56.7,48.3,partial,false,https://pleiades.stoa.org/places/79420
+chichesterAmphitheater,Amphitheater at Chichester,Chichester,Noviomagus Reginorum,United Kingdom,britannia,50.835394,-0.771186,amphitheater,flavian,,,,,56.0,47.0,poor,false,https://pleiades.stoa.org/places/79622
+cirencesterAmphitheater,Amphitheater at Cirencester,Cirencester,Corinium Dobunnorum,United Kingdom,britannia,51.71151,-1.972188,amphitheater,second century,,10210,89.0,81.0,46.0,41.0,good,false,https://pleiades.stoa.org/places/197225
+londonAmphitheater,Amphitheater at London,London,Londinium,United Kingdom,britannia,51.515522,-0.092136,amphitheater,flavian,70,6500,100.0,85.0,60.0,40.0,partial,false,https://pleiades.stoa.org/places/79574
+dorchesterAmphitheater,Amphitheater at Dorchester / Maumbury Henge,Maumbury,Durnovaria,United Kingdom,britannia,50.708044,-2.440246,amphitheater,flavian,,7952,80.0,77.0,58.0,47.0,partial,false,https://pleiades.stoa.org/places/79431
+newsteadAmphitheater,Amphitheater at Newstead,Newstead,Trimontium,United Kingdom,britannia,55.6026,-2.6919,amphitheater,flavian,80,1500,70.0,60.0,37.0,23.0,poor,false,https://pleiades.stoa.org/places/89304
+richboroughAmphitheater,Amphitheater at Richborough,Richborough,Rutupiae,United Kingdom,britannia,51.290169,1.326782,amphitheater,late first century,,,,,62.0,50.0,good,false,https://pleiades.stoa.org/places/79664
+silchesterAmphitheater,Amphitheater at Silchester,Silchester,Calleva Atrebatum,United Kingdom,britannia,51.358881,-1.07547,amphitheater,second century,,7147,80.0,70.0,49.0,40.0,partial,false,https://pleiades.stoa.org/places/79368
+tomen-y-murAmphitheater,Amphitheater at Tomen y Mur,Tomen y Mur,,United Kingdom,britannia,52.931893,-3.9235,amphitheater,imperial,,2772,52.0,46.0,35.0,28.0,poor,false,https://pleiades.stoa.org/places/142376597
+yorkAmphitheater,Amphitheater at York,York,Eboracum,United Kingdom,britannia,53.958333,-1.080278,amphitheater,imperial,,,,,,,none,false,https://pleiades.stoa.org/places/89175

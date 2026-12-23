@@ -1,0 +1,212 @@
+{
+  "name": "datasaurus-dozen",
+  "title": "Datasaurus Dozen: 13 pictures with the same statistics",
+  "description": "A dinosaur, a star, a circle and ten other sets of points that share the same averages, spread and correlation. A well-known way to show why you should always plot your data.",
+  "image": "screenshot.png",
+  "homepage": "https://www.research.autodesk.com/publications/same-stats-different-graphs/",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT licence",
+      "path": "LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Matejka and Fitzmaurice (2017), Same Stats, Different Graphs",
+      "path": "https://www.research.autodesk.com/publications/same-stats-different-graphs/"
+    },
+    {
+      "title": "datasauRus R package",
+      "path": "https://github.com/jumpingrivers/datasauRus"
+    }
+  ],
+  "keywords": [
+    "Datasaurus Dozen",
+    "datasaurus data",
+    "same stats different graphs",
+    "Anscombe's quartet alternative",
+    "data visualisation teaching dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/jumpingrivers/datasauRus/main/inst/extdata/DatasaurusDozen-Long.tsv",
+      "path": "data/points.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "points",
+      "title": "Every point",
+      "path": "data/points.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 13 shapes, with 142 points each.",
+      "schema": {
+        "fields": [
+          {
+            "name": "shape",
+            "type": "string",
+            "description": "Name of the shape"
+          },
+          {
+            "name": "x",
+            "type": "number",
+            "description": "Position across"
+          },
+          {
+            "name": "y",
+            "type": "number",
+            "description": "Position up"
+          }
+        ]
+      }
+    },
+    {
+      "name": "statistics",
+      "title": "Statistics of each shape",
+      "path": "data/statistics.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Averages, spread and correlation of each shape, rounded to two decimals.",
+      "schema": {
+        "fields": [
+          {
+            "name": "shape",
+            "type": "string",
+            "description": "Name of the shape"
+          },
+          {
+            "name": "points",
+            "type": "integer",
+            "description": "Points"
+          },
+          {
+            "name": "average_x",
+            "type": "number",
+            "description": "Average of x"
+          },
+          {
+            "name": "average_y",
+            "type": "number",
+            "description": "Average of y"
+          },
+          {
+            "name": "spread_x",
+            "type": "number",
+            "description": "Spread of x (standard deviation)"
+          },
+          {
+            "name": "spread_y",
+            "type": "number",
+            "description": "Spread of y (standard deviation)"
+          },
+          {
+            "name": "correlation",
+            "type": "number",
+            "description": "Correlation between x and y"
+          }
+        ],
+        "primaryKey": "shape"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "dino",
+      "title": "The points of this dinosaur average 54 across and 48 up",
+      "description": "The spread is 17 across and 27 up, and the correlation is -0.06. Those five numbers say nothing about a dinosaur.",
+      "resourceName": "points",
+      "specType": "plot",
+      "spec": {
+        "height": 520,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": "x",
+          "tickFormat": "d",
+          "domain": [
+            -40,
+            140
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "y",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            102
+          ]
+        },
+        "filter": {
+          "field": "shape",
+          "eq": "dino"
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "x",
+            "y": "y",
+            "fill": "#111827",
+            "stroke": "none",
+            "r": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "star",
+      "title": "The points of this star have the same averages, spread and correlation",
+      "description": "Average 54 across and 48 up, spread 17 and 27, correlation -0.06. The other 11 shapes match too, to within a hundredth.",
+      "resourceName": "points",
+      "specType": "plot",
+      "spec": {
+        "height": 520,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": "x",
+          "tickFormat": "d",
+          "domain": [
+            -40,
+            140
+          ]
+        },
+        "y": {
+          "grid": true,
+          "label": "y",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            102
+          ]
+        },
+        "filter": {
+          "field": "shape",
+          "eq": "star"
+        },
+        "marks": [
+          {
+            "type": "dot",
+            "x": "x",
+            "y": "y",
+            "fill": "#111827",
+            "stroke": "none",
+            "r": 3
+          }
+        ]
+      }
+    }
+  ]
+}

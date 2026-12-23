@@ -1,0 +1,162 @@
+{
+  "name": "chess-openings",
+  "title": "Chess openings: 3,900 named lines and their moves",
+  "description": "The list Lichess uses to name chess openings, from the Sicilian Defense to the Amar Opening, with its code and moves. The Sicilian has 400 named lines, more than any other.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/lichess-org/chess-openings",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero 1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lichess, chess-openings",
+      "path": "https://github.com/lichess-org/chess-openings"
+    }
+  ],
+  "keywords": [
+    "chess openings dataset",
+    "ECO codes list",
+    "chess opening names csv",
+    "Lichess openings",
+    "Sicilian Defense variations",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://github.com/lichess-org/chess-openings",
+      "path": "data/openings.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "families",
+      "title": "Opening families",
+      "path": "data/families.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Lines on the list in each family of openings: the part of the name before the colon.",
+      "schema": {
+        "fields": [
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Opening"
+          },
+          {
+            "name": "named_lines",
+            "type": "integer",
+            "description": "Lines on the list; several can share a name"
+          },
+          {
+            "name": "shortest_line",
+            "type": "string",
+            "description": "Moves of its shortest line, or of one of them"
+          }
+        ],
+        "primaryKey": "family"
+      }
+    },
+    {
+      "name": "openings",
+      "title": "Every opening",
+      "path": "data/openings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 3,865 lines.",
+      "schema": {
+        "fields": [
+          {
+            "name": "eco_code",
+            "type": "string",
+            "description": "Code in the Encyclopaedia of Chess Openings, from A00 to E99"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Full name"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Opening: the part of the name before the colon"
+          },
+          {
+            "name": "variation",
+            "type": "string",
+            "description": "The rest of the name; blank where the name has no colon"
+          },
+          {
+            "name": "moves",
+            "type": "string",
+            "description": "Moves, in standard notation"
+          },
+          {
+            "name": "half_moves",
+            "type": "integer",
+            "description": "Length, counting the moves of each side"
+          }
+        ],
+        "primaryKey": "moves"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "families",
+      "title": "The Sicilian Defense has 400 named lines, more than any other chess opening",
+      "description": "Named lines in the 15 largest families of openings on Lichess. A line is a set of first moves, and several can share a name. The count does not show how often an opening is played or how well it scores.",
+      "resourceName": "families",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 180,
+        "x": {
+          "label": "Named lines",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            440
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "named_lines",
+            "y": "family",
+            "fill": "#111827",
+            "sort": "named_lines"
+          },
+          {
+            "type": "text",
+            "x": "named_lines",
+            "y": "family",
+            "text": "named_lines",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ],
+        "filter": {
+          "field": "named_lines",
+          "gte": 63
+        }
+      }
+    }
+  ]
+}
