@@ -1,0 +1,24 @@
+group,value,studies
+Status,Completed,338896
+Status,Unknown,99268
+Status,Recruiting,65447
+Status,Terminated,35032
+Status,Not yet recruiting,30070
+Status,Active not recruiting,22305
+Status,Withdrawn,17146
+Status,Enrolling by invitation,5279
+Status,Suspended,1770
+Status,Withheld,995
+Status,No longer available,547
+Status,Available,253
+Status,Approved for marketing,248
+Status,Temporarily not available,37
+Phase,"No phase (not a drug, for example)",244466
+Phase,Phase 2,91518
+Phase,Phase 1,66668
+Phase,Phase 3,50440
+Phase,Phase 4,36293
+Phase,Early phase 1,6579
+Kind of study,Interventional,471100
+Kind of study,Observational,144113
+Kind of study,Expanded access,1085
