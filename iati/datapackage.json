@@ -182,7 +182,7 @@
   "views": [
     {
       "name": "by-country",
-      "title": "Nearly 500 of the 2,200 organisations that publish aid data to IATI are in the UK",
+      "title": "Nearly 500 of the 2,200 organisations signed up to publish aid data with IATI are in the UK",
       "description": "Organisations on IATI's list by country of head office, for the 17 countries with the most, on 23 December 2026. The UK and Dutch governments require many of the organisations they fund to publish, which helps explain why both have more than the United States. Another 49, such as UNICEF and the World Bank, give no country.",
       "resourceName": "publishers-by-country",
       "specType": "plot",

@@ -274,7 +274,7 @@
       "specType": "plot",
       "spec": {
         "height": 340,
-        "marginLeft": 230,
+        "marginLeft": 250,
         "x": {
           "label": "Occupations",
           "tickFormat": ",d",
