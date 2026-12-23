@@ -1,0 +1,238 @@
+{
+  "name": "comic-characters",
+  "title": "Comic book characters: 23,000 from Marvel and DC",
+  "description": "23,272 characters from Marvel and DC comics, with sex, good or bad, looks, year and number of appearances. Three in ten of those who came in after 2000 are women, up from one in ten in the 1940s.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/fivethirtyeight/data/tree/master/comic-characters",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Walt Hickey, FiveThirtyEight, Comic Books Are Still Made By Men, For Men And About Men (2014)",
+      "path": "https://github.com/fivethirtyeight/data/tree/master/comic-characters"
+    }
+  ],
+  "keywords": [
+    "comic characters dataset",
+    "Marvel characters data",
+    "DC characters data",
+    "superhero dataset",
+    "women in comics data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/comic-characters/marvel-wikia-data.csv",
+      "path": "data/characters.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "women-by-decade",
+      "title": "Women by decade",
+      "path": "data/women-by-decade.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "New characters who are men or women and the share who are women, by decade.",
+      "schema": {
+        "fields": [
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "DC, Marvel or Both"
+          },
+          {
+            "name": "decade",
+            "type": "integer",
+            "description": "First year of the decade; 2010 is up to 2013"
+          },
+          {
+            "name": "characters",
+            "type": "integer",
+            "description": "New characters who are men or women"
+          },
+          {
+            "name": "women",
+            "type": "integer",
+            "description": "Those who are women"
+          },
+          {
+            "name": "percent_women",
+            "type": "number",
+            "description": "Percent who are women"
+          }
+        ],
+        "primaryKey": [
+          "publisher",
+          "decade"
+        ]
+      }
+    },
+    {
+      "name": "characters",
+      "title": "Every character",
+      "path": "data/characters.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 23,272 characters.",
+      "schema": {
+        "fields": [
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "DC or Marvel"
+          },
+          {
+            "name": "page_id",
+            "type": "integer",
+            "description": "Number of the page on the fan site"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Sex; blank where not known"
+          },
+          {
+            "name": "side",
+            "type": "string",
+            "description": "good, bad, neutral or reformed criminals; blank where not known"
+          },
+          {
+            "name": "identity",
+            "type": "string",
+            "description": "secret, public, no dual (they have only one), known to authorities or identity unknown; blank where not known"
+          },
+          {
+            "name": "eyes",
+            "type": "string",
+            "description": "Eyes; blank where not known"
+          },
+          {
+            "name": "hair",
+            "type": "string",
+            "description": "Hair; blank where not known"
+          },
+          {
+            "name": "alive",
+            "type": "string",
+            "description": "living or deceased"
+          },
+          {
+            "name": "appearances",
+            "type": "integer",
+            "description": "Comic books they are in, up to September 2014; blank where not known"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year they first came in; blank where not known"
+          }
+        ],
+        "primaryKey": [
+          "publisher",
+          "page_id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "women",
+      "title": "Three in ten new comic characters were women by 2013, up from one in ten in the 1940s",
+      "description": "Percent of new characters who are women, by the decade they first came in. The last point is 2010 to 2013 for Marvel and in effect 2010 and 2011 for DC.",
+      "resourceName": "women-by-decade",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Percent who are women",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            38
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "decade",
+            "y": "percent_women",
+            "stroke": "#111827",
+            "filter": {
+              "field": "publisher",
+              "eq": "Marvel"
+            }
+          },
+          {
+            "type": "line",
+            "x": "decade",
+            "y": "percent_women",
+            "stroke": "#E17C05",
+            "filter": {
+              "field": "publisher",
+              "eq": "DC"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "decade": 1960,
+                "percent_women": 12.9,
+                "label": "Marvel"
+              }
+            ],
+            "x": "decade",
+            "y": "percent_women",
+            "text": "label",
+            "dx": 0,
+            "dy": 18,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "decade": 1980,
+                "percent_women": 32.8,
+                "label": "DC"
+              }
+            ],
+            "x": "decade",
+            "y": "percent_women",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

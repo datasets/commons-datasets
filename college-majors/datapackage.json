@@ -1,0 +1,232 @@
+{
+  "name": "college-majors",
+  "title": "College majors: what American graduates earn",
+  "description": "Pay, jobs and share of women for 173 college majors in the United States, for graduates under 28 in 2010 to 2012. Engineering graduates earned $56,000 a year, and people who studied psychology or social work $31,000.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/fivethirtyeight/data/tree/master/college-majors",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ben Casselman, FiveThirtyEight, The Economic Guide To Picking A College Major (2014)",
+      "path": "https://github.com/fivethirtyeight/data/tree/master/college-majors"
+    },
+    {
+      "title": "US Census Bureau, American Community Survey 2010-2012",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "keywords": [
+    "college majors dataset",
+    "salary by college major",
+    "FiveThirtyEight college majors",
+    "graduate earnings data",
+    "women in engineering data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/college-majors/recent-grads.csv",
+      "path": "data/majors.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "pay-by-group",
+      "title": "Pay by group of majors",
+      "path": "data/pay-by-group.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Pay by group of majors. It is the middle pay of each major, averaged by its number of graduates.",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group of majors"
+          },
+          {
+            "name": "majors",
+            "type": "integer",
+            "description": "Majors in it"
+          },
+          {
+            "name": "graduates",
+            "type": "integer",
+            "description": "Graduates under 28"
+          },
+          {
+            "name": "average_pay_usd",
+            "type": "integer",
+            "description": "Middle pay of each major, averaged by number of graduates, in dollars a year"
+          },
+          {
+            "name": "percent_women",
+            "type": "number",
+            "description": "Percent of graduates who are women"
+          }
+        ],
+        "primaryKey": "group"
+      }
+    },
+    {
+      "name": "majors",
+      "title": "Every major",
+      "path": "data/majors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 173 majors, best paid first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "major_code",
+            "type": "integer",
+            "description": "Number of the major at the Census Bureau"
+          },
+          {
+            "name": "major",
+            "type": "string",
+            "description": "Major"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group of majors"
+          },
+          {
+            "name": "graduates",
+            "type": "integer",
+            "description": "Graduates under 28"
+          },
+          {
+            "name": "people_asked",
+            "type": "integer",
+            "description": "People in the survey the pay is worked out from"
+          },
+          {
+            "name": "men",
+            "type": "integer",
+            "description": "Men"
+          },
+          {
+            "name": "women",
+            "type": "integer",
+            "description": "Women"
+          },
+          {
+            "name": "employed",
+            "type": "integer",
+            "description": "Graduates with a job"
+          },
+          {
+            "name": "full_time_all_year",
+            "type": "integer",
+            "description": "Graduates who worked full time all year"
+          },
+          {
+            "name": "unemployed",
+            "type": "integer",
+            "description": "Graduates without a job who looked for one"
+          },
+          {
+            "name": "median_pay_usd",
+            "type": "integer",
+            "description": "Middle pay of those who worked full time all year, with no higher degree and not studying, in dollars"
+          },
+          {
+            "name": "pay_25th_usd",
+            "type": "integer",
+            "description": "Pay that a quarter earn less than, in dollars"
+          },
+          {
+            "name": "pay_75th_usd",
+            "type": "integer",
+            "description": "Pay that a quarter earn more than, in dollars"
+          },
+          {
+            "name": "jobs_that_need_a_degree",
+            "type": "integer",
+            "description": "Graduates in a job that needs a degree"
+          },
+          {
+            "name": "jobs_that_do_not",
+            "type": "integer",
+            "description": "Graduates in a job that does not"
+          },
+          {
+            "name": "low_wage_jobs",
+            "type": "integer",
+            "description": "Graduates in a low paid service job"
+          },
+          {
+            "name": "percent_women",
+            "type": "number",
+            "description": "Percent of graduates who are women"
+          },
+          {
+            "name": "percent_unemployed",
+            "type": "number",
+            "description": "Percent of those who want work who have none"
+          }
+        ],
+        "primaryKey": "major_code"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "pay",
+      "title": "Engineering graduates under 28 earned $56,000, and psychology and social work graduates $31,000",
+      "description": "Pay a year of graduates under 28 who worked full time all year, by what they studied. The middle pay of each major, averaged by its number of graduates. United States, 2010 to 2012, in dollars of the time.",
+      "resourceName": "pay-by-group",
+      "specType": "plot",
+      "spec": {
+        "height": 440,
+        "marginLeft": 230,
+        "x": {
+          "label": "Dollars a year",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            62000
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "average_pay_usd",
+            "y": "group",
+            "fill": "#111827",
+            "sort": "average_pay_usd"
+          },
+          {
+            "type": "text",
+            "x": "average_pay_usd",
+            "y": "group",
+            "text": "average_pay_usd",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

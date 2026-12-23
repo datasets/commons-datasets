@@ -1,0 +1,1185 @@
+{
+  "name": "grambank",
+  "title": "Grambank: how the grammar of 2,467 languages works",
+  "description": "195 questions about grammar, answered for 2,467 languages. Do words for he, she or it mark gender? In one language in four. Can the verb come last? In four in ten. Do people count in tens? In seven in ten.",
+  "image": "screenshot.png",
+  "homepage": "https://grambank.clld.org/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Grambank Consortium (Skirgård and others, 2023), Grambank, Max Planck Institute for Evolutionary Anthropology",
+      "path": "https://grambank.clld.org/"
+    },
+    {
+      "title": "The data on GitHub",
+      "path": "https://github.com/grambank/grambank"
+    }
+  ],
+  "keywords": [
+    "Grambank dataset",
+    "grammar of world languages",
+    "linguistic typology data",
+    "language features dataset",
+    "gender in languages",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/grambank/grambank/master/cldf/values.csv",
+      "path": "data/languages.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "gender-by-region",
+      "title": "Gender in pronouns by region",
+      "path": "data/gender-by-region.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Languages that mark any kind of gender in their words for he, she or it, by region. One entry has no region and is left out.",
+      "schema": {
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region of the world; Papunesia is New Guinea and the islands from Indonesia to Polynesia"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages with an answer"
+          },
+          {
+            "name": "with_gender",
+            "type": "integer",
+            "description": "Languages that mark gender in these words"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Percent that do"
+          }
+        ],
+        "primaryKey": "region"
+      }
+    },
+    {
+      "name": "features",
+      "title": "The 195 questions",
+      "path": "data/features.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Each question, how many languages have an answer and how many say yes.",
+      "schema": {
+        "fields": [
+          {
+            "name": "feature",
+            "type": "string",
+            "description": "Number of the question, the same as the column name in the list of languages"
+          },
+          {
+            "name": "question",
+            "type": "string",
+            "description": "The question"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages with an answer"
+          },
+          {
+            "name": "yes",
+            "type": "integer",
+            "description": "Languages where the answer is yes; blank for six questions about word order"
+          },
+          {
+            "name": "percent_yes",
+            "type": "number",
+            "description": "Percent where it is yes; blank for the same six"
+          }
+        ],
+        "primaryKey": "feature"
+      }
+    },
+    {
+      "name": "languages",
+      "title": "Every language",
+      "path": "data/languages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row for each language and one column for each question. 1 is yes, 0 is no and blank is not known or not yet worked on.",
+      "schema": {
+        "fields": [
+          {
+            "name": "glottolog_id",
+            "type": "string",
+            "description": "Code of the language in Glottolog"
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language"
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region of the world"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Language family; blank where it has none known"
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "language, dialect or family"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of a point where it is spoken"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of that point"
+          },
+          {
+            "name": "gb020",
+            "type": "integer",
+            "description": "Are there definite or specific articles?"
+          },
+          {
+            "name": "gb021",
+            "type": "integer",
+            "description": "Do indefinite nominals commonly have indefinite articles?"
+          },
+          {
+            "name": "gb022",
+            "type": "integer",
+            "description": "Are there prenominal articles?"
+          },
+          {
+            "name": "gb023",
+            "type": "integer",
+            "description": "Are there postnominal articles?"
+          },
+          {
+            "name": "gb024",
+            "type": "integer",
+            "description": "What is the order of numeral and noun in the NP? 1 number first, 2 noun first, 3 both"
+          },
+          {
+            "name": "gb025",
+            "type": "integer",
+            "description": "What is the order of adnominal demonstrative and noun? 1 demonstrative first, 2 noun first, 3 both"
+          },
+          {
+            "name": "gb026",
+            "type": "integer",
+            "description": "Can adnominal property words occur discontinuously?"
+          },
+          {
+            "name": "gb027",
+            "type": "integer",
+            "description": "Are nominal conjunction and comitative expressed by different elements?"
+          },
+          {
+            "name": "gb028",
+            "type": "integer",
+            "description": "Is there a distinction between inclusive and exclusive?"
+          },
+          {
+            "name": "gb030",
+            "type": "integer",
+            "description": "Is there a gender distinction in independent 3rd person pronouns?"
+          },
+          {
+            "name": "gb031",
+            "type": "integer",
+            "description": "Is there a dual or unit augmented form (in addition to plural or augmented) for all person categories in the pronoun system?"
+          },
+          {
+            "name": "gb035",
+            "type": "integer",
+            "description": "Are there three or more distance contrasts in demonstratives?"
+          },
+          {
+            "name": "gb036",
+            "type": "integer",
+            "description": "Do demonstratives show an elevation distinction?"
+          },
+          {
+            "name": "gb037",
+            "type": "integer",
+            "description": "Do demonstratives show a visible-nonvisible distinction?"
+          },
+          {
+            "name": "gb038",
+            "type": "integer",
+            "description": "Are there demonstrative classifiers?"
+          },
+          {
+            "name": "gb039",
+            "type": "integer",
+            "description": "Is there nonphonological allomorphy of noun number markers?"
+          },
+          {
+            "name": "gb041",
+            "type": "integer",
+            "description": "Are there several nouns (more than three) which are suppletive for number?"
+          },
+          {
+            "name": "gb042",
+            "type": "integer",
+            "description": "Is there productive overt morphological singular marking on nouns?"
+          },
+          {
+            "name": "gb043",
+            "type": "integer",
+            "description": "Is there productive morphological dual marking on nouns?"
+          },
+          {
+            "name": "gb044",
+            "type": "integer",
+            "description": "Is there productive morphological plural marking on nouns?"
+          },
+          {
+            "name": "gb046",
+            "type": "integer",
+            "description": "Is there an associative plural marker for nouns?"
+          },
+          {
+            "name": "gb047",
+            "type": "integer",
+            "description": "Is there a productive morphological pattern for deriving an action/state noun from a verb?"
+          },
+          {
+            "name": "gb048",
+            "type": "integer",
+            "description": "Is there a productive morphological pattern for deriving an agent noun from a verb?"
+          },
+          {
+            "name": "gb049",
+            "type": "integer",
+            "description": "Is there a productive morphological pattern for deriving an object noun from a verb?"
+          },
+          {
+            "name": "gb051",
+            "type": "integer",
+            "description": "Is there a gender/noun class system where sex is a factor in class assignment?"
+          },
+          {
+            "name": "gb052",
+            "type": "integer",
+            "description": "Is there a gender/noun class system where shape is a factor in class assignment?"
+          },
+          {
+            "name": "gb053",
+            "type": "integer",
+            "description": "Is there a gender/noun class system where animacy is a factor in class assignment?"
+          },
+          {
+            "name": "gb054",
+            "type": "integer",
+            "description": "Is there a gender/noun class system where plant status is a factor in class assignment?"
+          },
+          {
+            "name": "gb057",
+            "type": "integer",
+            "description": "Are there numeral classifiers?"
+          },
+          {
+            "name": "gb058",
+            "type": "integer",
+            "description": "Are there possessive classifiers?"
+          },
+          {
+            "name": "gb059",
+            "type": "integer",
+            "description": "Is the adnominal possessive construction different for alienable and inalienable nouns?"
+          },
+          {
+            "name": "gb065",
+            "type": "integer",
+            "description": "What is the pragmatically unmarked order of adnominal possessor noun and possessed noun? 1 possessor first, 2 possessed first, 3 both"
+          },
+          {
+            "name": "gb068",
+            "type": "integer",
+            "description": "Do core adjectives (defined semantically as property concepts such as value, shape, age, dimension) act like verbs in predicative position?"
+          },
+          {
+            "name": "gb069",
+            "type": "integer",
+            "description": "Do core adjectives (defined semantically as property concepts; value, shape, age, dimension) used attributively require the same morphological treatment as verbs?"
+          },
+          {
+            "name": "gb070",
+            "type": "integer",
+            "description": "Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?"
+          },
+          {
+            "name": "gb071",
+            "type": "integer",
+            "description": "Are there morphological cases for pronominal core arguments (i.e. S/A/P)?"
+          },
+          {
+            "name": "gb072",
+            "type": "integer",
+            "description": "Are there morphological cases for oblique non-pronominal NPs (i.e. not S/A/P)?"
+          },
+          {
+            "name": "gb073",
+            "type": "integer",
+            "description": "Are there morphological cases for independent oblique personal pronominal arguments (i.e. not S/A/P)?"
+          },
+          {
+            "name": "gb074",
+            "type": "integer",
+            "description": "Are there prepositions?"
+          },
+          {
+            "name": "gb075",
+            "type": "integer",
+            "description": "Are there postpositions?"
+          },
+          {
+            "name": "gb079",
+            "type": "integer",
+            "description": "Do verbs have prefixes/proclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?"
+          },
+          {
+            "name": "gb080",
+            "type": "integer",
+            "description": "Do verbs have suffixes/enclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?"
+          },
+          {
+            "name": "gb081",
+            "type": "integer",
+            "description": "Is there productive infixation in verbs?"
+          },
+          {
+            "name": "gb082",
+            "type": "integer",
+            "description": "Is there overt morphological marking of present tense on verbs?"
+          },
+          {
+            "name": "gb083",
+            "type": "integer",
+            "description": "Is there overt morphological marking on the verb dedicated to past tense?"
+          },
+          {
+            "name": "gb084",
+            "type": "integer",
+            "description": "Is there overt morphological marking on the verb dedicated to future tense?"
+          },
+          {
+            "name": "gb086",
+            "type": "integer",
+            "description": "Is a morphological distinction between perfective and imperfective aspect available on verbs?"
+          },
+          {
+            "name": "gb089",
+            "type": "integer",
+            "description": "Can the S argument be indexed by a suffix/enclitic on the verb in the simple main clause?"
+          },
+          {
+            "name": "gb090",
+            "type": "integer",
+            "description": "Can the S argument be indexed by a prefix/proclitic on the verb in the simple main clause?"
+          },
+          {
+            "name": "gb091",
+            "type": "integer",
+            "description": "Can the A argument be indexed by a suffix/enclitic on the verb in the simple main clause?"
+          },
+          {
+            "name": "gb092",
+            "type": "integer",
+            "description": "Can the A argument be indexed by a prefix/proclitic on the verb in the simple main clause?"
+          },
+          {
+            "name": "gb093",
+            "type": "integer",
+            "description": "Can the P argument be indexed by a suffix/enclitic on the verb in the simple main clause?"
+          },
+          {
+            "name": "gb094",
+            "type": "integer",
+            "description": "Can the P argument be indexed by a prefix/proclitic on the verb in the simple main clause?"
+          },
+          {
+            "name": "gb095",
+            "type": "integer",
+            "description": "Are variations in marking strategies of core participants based on TAM distinctions?"
+          },
+          {
+            "name": "gb096",
+            "type": "integer",
+            "description": "Are variations in marking strategies of core participants based on verb classes?"
+          },
+          {
+            "name": "gb098",
+            "type": "integer",
+            "description": "Are variations in marking strategies of core participants based on person distinctions?"
+          },
+          {
+            "name": "gb099",
+            "type": "integer",
+            "description": "Can verb stems alter according to the person of a core participant?"
+          },
+          {
+            "name": "gb103",
+            "type": "integer",
+            "description": "Is there a benefactive applicative marker on the verb (including indexing)?"
+          },
+          {
+            "name": "gb104",
+            "type": "integer",
+            "description": "Is there an instrumental applicative marker on the verb (including indexing)?"
+          },
+          {
+            "name": "gb105",
+            "type": "integer",
+            "description": "Can the recipient in a ditransitive construction be marked like the monotransitive patient?"
+          },
+          {
+            "name": "gb107",
+            "type": "integer",
+            "description": "Can standard negation be marked by an affix, clitic or modification of the verb?"
+          },
+          {
+            "name": "gb108",
+            "type": "integer",
+            "description": "Is there directional or locative morphological marking on verbs?"
+          },
+          {
+            "name": "gb109",
+            "type": "integer",
+            "description": "Is there verb suppletion for participant number?"
+          },
+          {
+            "name": "gb110",
+            "type": "integer",
+            "description": "Is there verb suppletion for tense or aspect?"
+          },
+          {
+            "name": "gb111",
+            "type": "integer",
+            "description": "Are there conjugation classes?"
+          },
+          {
+            "name": "gb113",
+            "type": "integer",
+            "description": "Are there verbal affixes or clitics that turn intransitive verbs into transitive ones?"
+          },
+          {
+            "name": "gb114",
+            "type": "integer",
+            "description": "Is there a phonologically bound reflexive marker on the verb?"
+          },
+          {
+            "name": "gb115",
+            "type": "integer",
+            "description": "Is there a phonologically bound reciprocal marker on the verb?"
+          },
+          {
+            "name": "gb116",
+            "type": "integer",
+            "description": "Do verbs classify the shape, size or consistency of absolutive arguments by means of incorporated nouns, verbal affixes or suppletive verb stems?"
+          },
+          {
+            "name": "gb117",
+            "type": "integer",
+            "description": "Is there a copula for predicate nominals?"
+          },
+          {
+            "name": "gb118",
+            "type": "integer",
+            "description": "Are there serial verb constructions?"
+          },
+          {
+            "name": "gb119",
+            "type": "integer",
+            "description": "Can mood be marked by an inflecting word (\"auxiliary verb\")?"
+          },
+          {
+            "name": "gb120",
+            "type": "integer",
+            "description": "Can aspect be marked by an inflecting word (\"auxiliary verb\")?"
+          },
+          {
+            "name": "gb121",
+            "type": "integer",
+            "description": "Can tense be marked by an inflecting word (\"auxiliary verb\")?"
+          },
+          {
+            "name": "gb122",
+            "type": "integer",
+            "description": "Is verb compounding a regular process?"
+          },
+          {
+            "name": "gb123",
+            "type": "integer",
+            "description": "Are there verb-adjunct (aka light-verb) constructions?"
+          },
+          {
+            "name": "gb124",
+            "type": "integer",
+            "description": "Is incorporation of nouns into verbs a productive intransitivizing process?"
+          },
+          {
+            "name": "gb126",
+            "type": "integer",
+            "description": "Is there an existential verb?"
+          },
+          {
+            "name": "gb127",
+            "type": "integer",
+            "description": "Are different posture verbs used obligatorily depending on an inanimate locatum's shape or position (e.g. 'to lie' vs. 'to stand')?"
+          },
+          {
+            "name": "gb129",
+            "type": "integer",
+            "description": "Is there a notably small number, i.e. about 100 or less, of verb roots in the language?"
+          },
+          {
+            "name": "gb130",
+            "type": "integer",
+            "description": "What is the pragmatically unmarked order of S and V in intransitive clauses? 1 subject first, 2 verb first, 3 both"
+          },
+          {
+            "name": "gb131",
+            "type": "integer",
+            "description": "Is a pragmatically unmarked constituent order verb-initial for transitive clauses?"
+          },
+          {
+            "name": "gb132",
+            "type": "integer",
+            "description": "Is a pragmatically unmarked constituent order verb-medial for transitive clauses?"
+          },
+          {
+            "name": "gb133",
+            "type": "integer",
+            "description": "Is a pragmatically unmarked constituent order verb-final for transitive clauses?"
+          },
+          {
+            "name": "gb134",
+            "type": "integer",
+            "description": "Is the order of constituents the same in main and subordinate clauses?"
+          },
+          {
+            "name": "gb135",
+            "type": "integer",
+            "description": "Do clausal objects usually occur in the same position as nominal objects?"
+          },
+          {
+            "name": "gb136",
+            "type": "integer",
+            "description": "Is the order of core argument (i.e. S/A/P) constituents fixed?"
+          },
+          {
+            "name": "gb137",
+            "type": "integer",
+            "description": "Can standard negation be marked clause-finally?"
+          },
+          {
+            "name": "gb138",
+            "type": "integer",
+            "description": "Can standard negation be marked clause-initially?"
+          },
+          {
+            "name": "gb139",
+            "type": "integer",
+            "description": "Is there a difference between imperative (prohibitive) and declarative negation constructions?"
+          },
+          {
+            "name": "gb140",
+            "type": "integer",
+            "description": "Is verbal predication marked by the same negator as all of the following types of predication: locational, existential and nominal?"
+          },
+          {
+            "name": "gb146",
+            "type": "integer",
+            "description": "Is there a morpho-syntactic distinction between predicates expressing controlled versus uncontrolled events or states?"
+          },
+          {
+            "name": "gb147",
+            "type": "integer",
+            "description": "Is there a morphological passive marked on the lexical verb?"
+          },
+          {
+            "name": "gb148",
+            "type": "integer",
+            "description": "Is there a morphological antipassive marked on the lexical verb?"
+          },
+          {
+            "name": "gb149",
+            "type": "integer",
+            "description": "Is there a morphologically marked inverse on verbs?"
+          },
+          {
+            "name": "gb150",
+            "type": "integer",
+            "description": "Is there clause chaining?"
+          },
+          {
+            "name": "gb151",
+            "type": "integer",
+            "description": "Is there an overt verb marker dedicated to signalling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause (\"switch reference\")?"
+          },
+          {
+            "name": "gb152",
+            "type": "integer",
+            "description": "Is there a morphologically marked distinction between simultaneous and sequential clauses?"
+          },
+          {
+            "name": "gb155",
+            "type": "integer",
+            "description": "Are causatives formed by affixes or clitics on verbs?"
+          },
+          {
+            "name": "gb156",
+            "type": "integer",
+            "description": "Is there a causative construction involving an element that is unmistakably grammaticalized from a verb for 'to say'?"
+          },
+          {
+            "name": "gb158",
+            "type": "integer",
+            "description": "Are verbs reduplicated?"
+          },
+          {
+            "name": "gb159",
+            "type": "integer",
+            "description": "Are nouns reduplicated?"
+          },
+          {
+            "name": "gb160",
+            "type": "integer",
+            "description": "Are elements apart from verbs or nouns reduplicated?"
+          },
+          {
+            "name": "gb165",
+            "type": "integer",
+            "description": "Is there productive morphological trial marking on nouns?"
+          },
+          {
+            "name": "gb166",
+            "type": "integer",
+            "description": "Is there productive morphological paucal marking on nouns?"
+          },
+          {
+            "name": "gb167",
+            "type": "integer",
+            "description": "Is there a logophoric pronoun?"
+          },
+          {
+            "name": "gb170",
+            "type": "integer",
+            "description": "Can an adnominal property word agree with the noun in gender/noun class?"
+          },
+          {
+            "name": "gb171",
+            "type": "integer",
+            "description": "Can an adnominal demonstrative agree with the noun in gender/noun class?"
+          },
+          {
+            "name": "gb172",
+            "type": "integer",
+            "description": "Can an article agree with the noun in gender/noun class?"
+          },
+          {
+            "name": "gb177",
+            "type": "integer",
+            "description": "Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?"
+          },
+          {
+            "name": "gb184",
+            "type": "integer",
+            "description": "Can an adnominal property word agree with the noun in number?"
+          },
+          {
+            "name": "gb185",
+            "type": "integer",
+            "description": "Can an adnominal demonstrative agree with the noun in number?"
+          },
+          {
+            "name": "gb186",
+            "type": "integer",
+            "description": "Can an article agree with the noun in number?"
+          },
+          {
+            "name": "gb187",
+            "type": "integer",
+            "description": "Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?"
+          },
+          {
+            "name": "gb188",
+            "type": "integer",
+            "description": "Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?"
+          },
+          {
+            "name": "gb192",
+            "type": "integer",
+            "description": "Is there a gender system where a noun's phonological properties are a factor in class assignment?"
+          },
+          {
+            "name": "gb193",
+            "type": "integer",
+            "description": "What is the order of adnominal property word and noun? 0 not used this way, 1 property word first, 2 noun first, 3 both"
+          },
+          {
+            "name": "gb196",
+            "type": "integer",
+            "description": "Is there a male/female distinction in 2nd person independent pronouns?"
+          },
+          {
+            "name": "gb197",
+            "type": "integer",
+            "description": "Is there a male/female distinction in 1st person independent pronouns?"
+          },
+          {
+            "name": "gb198",
+            "type": "integer",
+            "description": "Can an adnominal numeral agree with the noun in gender/noun class?"
+          },
+          {
+            "name": "gb203",
+            "type": "integer",
+            "description": "What is the order of the adnominal collective universal quantifier ('all') and the noun? 0 no such word, 1 \"all\" first, 2 noun first, 3 both"
+          },
+          {
+            "name": "gb204",
+            "type": "integer",
+            "description": "Do collective ('all') and distributive ('every') universal quantifiers differ in their forms or their syntactic positions?"
+          },
+          {
+            "name": "gb250",
+            "type": "integer",
+            "description": "Can predicative possession be expressed with a transitive 'habeo' verb?"
+          },
+          {
+            "name": "gb252",
+            "type": "integer",
+            "description": "Can predicative possession be expressed with an S-like possessum and a locative-coded possessor?"
+          },
+          {
+            "name": "gb253",
+            "type": "integer",
+            "description": "Can predicative possession be expressed with an S-like possessum and a dative-coded possessor?"
+          },
+          {
+            "name": "gb254",
+            "type": "integer",
+            "description": "Can predicative possession be expressed with an S-like possessum and a possessor that is coded like an adnominal possessor?"
+          },
+          {
+            "name": "gb256",
+            "type": "integer",
+            "description": "Can predicative possession be expressed with an S-like possessor and a possessum that is coded like a comitative argument?"
+          },
+          {
+            "name": "gb257",
+            "type": "integer",
+            "description": "Can polar interrogation be marked by intonation only?"
+          },
+          {
+            "name": "gb260",
+            "type": "integer",
+            "description": "Can polar interrogation be indicated by a special word order?"
+          },
+          {
+            "name": "gb262",
+            "type": "integer",
+            "description": "Is there a clause-initial polar interrogative particle?"
+          },
+          {
+            "name": "gb263",
+            "type": "integer",
+            "description": "Is there a clause-final polar interrogative particle?"
+          },
+          {
+            "name": "gb264",
+            "type": "integer",
+            "description": "Is there a polar interrogative particle that most commonly occurs neither clause-initially nor clause-finally?"
+          },
+          {
+            "name": "gb265",
+            "type": "integer",
+            "description": "Is there a comparative construction that includes a form that elsewhere means 'surpass, exceed'?"
+          },
+          {
+            "name": "gb266",
+            "type": "integer",
+            "description": "Is there a comparative construction that employs a marker of the standard which elsewhere has a locational meaning?"
+          },
+          {
+            "name": "gb270",
+            "type": "integer",
+            "description": "Can comparatives be expressed using two conjoined clauses?"
+          },
+          {
+            "name": "gb273",
+            "type": "integer",
+            "description": "Is there a comparative construction with a standard marker that elsewhere has neither a locational meaning nor a 'surpass/exceed' meaning?"
+          },
+          {
+            "name": "gb275",
+            "type": "integer",
+            "description": "Is there a bound comparative degree marker on the property word in a comparative construction?"
+          },
+          {
+            "name": "gb276",
+            "type": "integer",
+            "description": "Is there a non-bound comparative degree marker modifying the property word in a comparative construction?"
+          },
+          {
+            "name": "gb285",
+            "type": "integer",
+            "description": "Can polar interrogation be marked by a question particle and verbal morphology?"
+          },
+          {
+            "name": "gb286",
+            "type": "integer",
+            "description": "Can polar interrogation be indicated by overt verbal morphology only?"
+          },
+          {
+            "name": "gb291",
+            "type": "integer",
+            "description": "Can polar interrogation be marked by tone?"
+          },
+          {
+            "name": "gb296",
+            "type": "integer",
+            "description": "Is there a phonologically or morphosyntactically definable class of ideophones that includes ideophones depicting imagery beyond sound?"
+          },
+          {
+            "name": "gb297",
+            "type": "integer",
+            "description": "Can polar interrogation be indicated by a V-not-V construction?"
+          },
+          {
+            "name": "gb298",
+            "type": "integer",
+            "description": "Can standard negation be marked by an inflecting word (\"auxiliary verb\")?"
+          },
+          {
+            "name": "gb299",
+            "type": "integer",
+            "description": "Can standard negation be marked by a non-inflecting word (\"auxiliary particle\")?"
+          },
+          {
+            "name": "gb300",
+            "type": "integer",
+            "description": "Does the verb for 'give' have suppletive verb forms?"
+          },
+          {
+            "name": "gb301",
+            "type": "integer",
+            "description": "Is there an inclusory construction?"
+          },
+          {
+            "name": "gb302",
+            "type": "integer",
+            "description": "Is there a phonologically free passive marker (\"particle\" or \"auxiliary\")?"
+          },
+          {
+            "name": "gb303",
+            "type": "integer",
+            "description": "Is there a phonologically free antipassive marker (\"particle\" or \"auxiliary\")?"
+          },
+          {
+            "name": "gb304",
+            "type": "integer",
+            "description": "Can the agent be expressed overtly in a passive clause?"
+          },
+          {
+            "name": "gb305",
+            "type": "integer",
+            "description": "Is there a phonologically independent reflexive pronoun?"
+          },
+          {
+            "name": "gb306",
+            "type": "integer",
+            "description": "Is there a phonologically independent non-bipartite reciprocal pronoun?"
+          },
+          {
+            "name": "gb309",
+            "type": "integer",
+            "description": "Are there multiple past or multiple future tenses, distinguishing distance from Time of Reference?"
+          },
+          {
+            "name": "gb312",
+            "type": "integer",
+            "description": "Is there overt morphological marking on the verb dedicated to mood?"
+          },
+          {
+            "name": "gb313",
+            "type": "integer",
+            "description": "Are there special adnominal possessive pronouns that are not formed by an otherwise regular process?"
+          },
+          {
+            "name": "gb314",
+            "type": "integer",
+            "description": "Can augmentative meaning be expressed productively by a shift of gender/noun class?"
+          },
+          {
+            "name": "gb315",
+            "type": "integer",
+            "description": "Can diminutive meaning be expressed productively by a shift of gender/noun class?"
+          },
+          {
+            "name": "gb316",
+            "type": "integer",
+            "description": "Is singular number regularly marked in the noun phrase by a dedicated phonologically free element?"
+          },
+          {
+            "name": "gb317",
+            "type": "integer",
+            "description": "Is dual number regularly marked in the noun phrase by a dedicated phonologically free element?"
+          },
+          {
+            "name": "gb318",
+            "type": "integer",
+            "description": "Is plural number regularly marked in the noun phrase by a dedicated phonologically free element?"
+          },
+          {
+            "name": "gb319",
+            "type": "integer",
+            "description": "Is trial number regularly marked in the noun phrase by a dedicated phonologically free element?"
+          },
+          {
+            "name": "gb320",
+            "type": "integer",
+            "description": "Is paucal number regularly marked in the noun phrase by a dedicated phonologically free element?"
+          },
+          {
+            "name": "gb321",
+            "type": "integer",
+            "description": "Is there a large class of nouns whose gender/noun class is not phonologically or semantically predictable?"
+          },
+          {
+            "name": "gb322",
+            "type": "integer",
+            "description": "Is there grammatical marking of direct evidence (perceived with the senses)?"
+          },
+          {
+            "name": "gb323",
+            "type": "integer",
+            "description": "Is there grammatical marking of indirect evidence (hearsay, inference, etc.)?"
+          },
+          {
+            "name": "gb324",
+            "type": "integer",
+            "description": "Is there an interrogative verb for content interrogatives (who?, what?, etc.)?"
+          },
+          {
+            "name": "gb325",
+            "type": "integer",
+            "description": "Is there a count/mass distinction in interrogative quantifiers?"
+          },
+          {
+            "name": "gb326",
+            "type": "integer",
+            "description": "Do (nominal) content interrogatives normally or frequently occur in situ?"
+          },
+          {
+            "name": "gb327",
+            "type": "integer",
+            "description": "Can the relative clause follow the noun?"
+          },
+          {
+            "name": "gb328",
+            "type": "integer",
+            "description": "Can the relative clause precede the noun?"
+          },
+          {
+            "name": "gb329",
+            "type": "integer",
+            "description": "Are there internally-headed relative clauses?"
+          },
+          {
+            "name": "gb330",
+            "type": "integer",
+            "description": "Are there correlative relative clauses?"
+          },
+          {
+            "name": "gb331",
+            "type": "integer",
+            "description": "Are there non-adjacent relative clauses?"
+          },
+          {
+            "name": "gb333",
+            "type": "integer",
+            "description": "Is there a decimal numeral system?"
+          },
+          {
+            "name": "gb334",
+            "type": "integer",
+            "description": "Is there synchronic evidence for any element of a quinary numeral system?"
+          },
+          {
+            "name": "gb335",
+            "type": "integer",
+            "description": "Is there synchronic evidence for any element of a vigesimal numeral system?"
+          },
+          {
+            "name": "gb336",
+            "type": "integer",
+            "description": "Is there a body-part tallying system?"
+          },
+          {
+            "name": "gb400",
+            "type": "integer",
+            "description": "Are all person categories neutralized in some voice, tense, aspect, mood and/or negation?"
+          },
+          {
+            "name": "gb401",
+            "type": "integer",
+            "description": "Is there a class of patient-labile verbs?"
+          },
+          {
+            "name": "gb402",
+            "type": "integer",
+            "description": "Does the verb for 'see' have suppletive verb forms?"
+          },
+          {
+            "name": "gb403",
+            "type": "integer",
+            "description": "Does the verb for 'come' have suppletive verb forms?"
+          },
+          {
+            "name": "gb408",
+            "type": "integer",
+            "description": "Is there any accusative alignment of flagging?"
+          },
+          {
+            "name": "gb409",
+            "type": "integer",
+            "description": "Is there any ergative alignment of flagging?"
+          },
+          {
+            "name": "gb410",
+            "type": "integer",
+            "description": "Is there any neutral alignment of flagging?"
+          },
+          {
+            "name": "gb415",
+            "type": "integer",
+            "description": "Is there a politeness distinction in 2nd person forms?"
+          },
+          {
+            "name": "gb421",
+            "type": "integer",
+            "description": "Is there a preposed complementizer in complements of verbs of thinking and/or knowing?"
+          },
+          {
+            "name": "gb422",
+            "type": "integer",
+            "description": "Is there a postposed complementizer in complements of verbs of thinking and/or knowing?"
+          },
+          {
+            "name": "gb430",
+            "type": "integer",
+            "description": "Can adnominal possession be marked by a prefix on the possessor?"
+          },
+          {
+            "name": "gb431",
+            "type": "integer",
+            "description": "Can adnominal possession be marked by a prefix on the possessed noun?"
+          },
+          {
+            "name": "gb432",
+            "type": "integer",
+            "description": "Can adnominal possession be marked by a suffix on the possessor?"
+          },
+          {
+            "name": "gb433",
+            "type": "integer",
+            "description": "Can adnominal possession be marked by a suffix on the possessed noun?"
+          },
+          {
+            "name": "gb519",
+            "type": "integer",
+            "description": "Can mood be marked by a non-inflecting word (\"auxiliary particle\")?"
+          },
+          {
+            "name": "gb520",
+            "type": "integer",
+            "description": "Can aspect be marked by a non-inflecting word (\"auxiliary particle\")?"
+          },
+          {
+            "name": "gb521",
+            "type": "integer",
+            "description": "Can tense be marked by a non-inflecting word (\"auxiliary particle\")?"
+          },
+          {
+            "name": "gb522",
+            "type": "integer",
+            "description": "Can the S or A argument be omitted from a pragmatically unmarked clause when the referent is inferrable from context (\"pro-drop\" or \"null anaphora\")?"
+          }
+        ],
+        "primaryKey": "glottolog_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "gender",
+      "title": "One language in four marks gender in its words for he, she or it",
+      "description": "Percent of 2,369 languages, by region. It counts any kind of gender, also living or not living and noun classes, and not only male and female. Papunesia is New Guinea and the islands from Indonesia to Polynesia.",
+      "resourceName": "gender-by-region",
+      "specType": "plot",
+      "spec": {
+        "height": 300,
+        "marginLeft": 110,
+        "x": {
+          "label": "Percent of languages",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            45
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent",
+            "y": "region",
+            "fill": "#111827",
+            "sort": "percent"
+          },
+          {
+            "type": "text",
+            "x": "percent",
+            "y": "region",
+            "text": "percent",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

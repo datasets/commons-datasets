@@ -1,0 +1,255 @@
+{
+  "name": "us-daily-births",
+  "title": "US births by day: how many babies are born each day",
+  "description": "Births in the United States on every day from 1994 to 2014. On Christmas Day there are little more than half as many as on an average day. Weekends are low too, because births that doctors plan are put on weekdays.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/fivethirtyeight/data/tree/master/births",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carl Bialik, FiveThirtyEight, Some People Are Too Superstitious To Have A Baby On Friday The 13th (2016)",
+      "path": "https://github.com/fivethirtyeight/data/tree/master/births"
+    },
+    {
+      "title": "US National Center for Health Statistics (1994 to 1999)",
+      "path": "https://www.cdc.gov/nchs/nvss/births.htm"
+    },
+    {
+      "title": "US Social Security Administration (2000 to 2014)",
+      "path": "https://www.ssa.gov/"
+    }
+  ],
+  "keywords": [
+    "US births by day",
+    "most common birthday data",
+    "births dataset",
+    "Friday the 13th births",
+    "birthday statistics",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/births/US_births_2000-2014_SSA.csv",
+      "path": "data/births.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "births-by-day-of-year",
+      "title": "Births by day of the year",
+      "path": "data/births-by-day-of-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average births on each day of the year, 2000 to 2014.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date_in_2000",
+            "type": "date",
+            "description": "The day as a date in the year 2000, for charts"
+          },
+          {
+            "name": "day",
+            "type": "string",
+            "description": "Day"
+          },
+          {
+            "name": "average_births",
+            "type": "integer",
+            "description": "Average births"
+          }
+        ],
+        "primaryKey": "date_in_2000"
+      }
+    },
+    {
+      "name": "births-by-weekday",
+      "title": "Births by day of the week",
+      "path": "data/births-by-weekday.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Average births on each day of the week, 2000 to 2014.",
+      "schema": {
+        "fields": [
+          {
+            "name": "weekday",
+            "type": "string",
+            "description": "Day of the week"
+          },
+          {
+            "name": "average_births",
+            "type": "integer",
+            "description": "Average births"
+          }
+        ],
+        "primaryKey": "weekday"
+      }
+    },
+    {
+      "name": "births",
+      "title": "Births each day",
+      "path": "data/births.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Births on each day from 1994 to 2014.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date"
+          },
+          {
+            "name": "weekday",
+            "type": "string",
+            "description": "Day of the week"
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Births"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "CDC to 1999 and SSA from 2000"
+          }
+        ],
+        "primaryKey": "date"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-day",
+      "title": "On Christmas Day four in ten fewer babies are born in America than on an average day",
+      "description": "Average births on each day of the year, 2000 to 2014.",
+      "resourceName": "births-by-day-of-year",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 60,
+        "marginRight": 30,
+        "dateFields": [
+          "date_in_2000"
+        ],
+        "x": {
+          "label": null,
+          "tickFormat": "%B"
+        },
+        "y": {
+          "grid": true,
+          "label": "Births a day",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            13500
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "date_in_2000",
+            "y": "average_births",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date_in_2000": "2000-12-25",
+                "average_births": 6438,
+                "label": "Christmas Day"
+              }
+            ],
+            "x": "date_in_2000",
+            "y": "average_births",
+            "text": "label",
+            "dx": -10,
+            "dy": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date_in_2000": "2000-01-01",
+                "average_births": 7735,
+                "label": "New Year's Day"
+              }
+            ],
+            "x": "date_in_2000",
+            "y": "average_births",
+            "text": "label",
+            "dx": 10,
+            "dy": 6,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date_in_2000": "2000-07-04",
+                "average_births": 8815,
+                "label": "4 July"
+              }
+            ],
+            "x": "date_in_2000",
+            "y": "average_births",
+            "text": "label",
+            "dx": 0,
+            "dy": 16,
+            "textAnchor": "middle"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date_in_2000": "2000-11-23",
+                "average_births": 9875,
+                "label": "Thanksgiving week"
+              }
+            ],
+            "x": "date_in_2000",
+            "y": "average_births",
+            "text": "label",
+            "dx": -10,
+            "dy": 12,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "date_in_2000": "2000-09-12",
+                "average_births": 12735,
+                "label": "September is busiest"
+              }
+            ],
+            "x": "date_in_2000",
+            "y": "average_births",
+            "text": "label",
+            "dx": 0,
+            "dy": -12,
+            "textAnchor": "middle"
+          }
+        ]
+      }
+    }
+  ]
+}

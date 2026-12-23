@@ -1,0 +1,237 @@
+{
+  "name": "south-german-credit",
+  "title": "German credit: 1,000 bank loans and whether they were repaid",
+  "description": "1,000 loans from a bank in southern Germany, 1973 to 1975, with 20 facts about each borrower and whether the loan went well. This is the corrected version of the German credit data that many courses still use.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/573/south+german+credit+update",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Groemping (2020), South German Credit (Update), UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/573/south+german+credit+update"
+    }
+  ],
+  "keywords": [
+    "German credit dataset",
+    "South German credit data",
+    "credit risk dataset",
+    "credit scoring data",
+    "UCI machine learning",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/573/south+german+credit+update.zip",
+      "path": "data/loans.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "bad-by-account",
+      "title": "Bad loans by checking account",
+      "path": "data/bad-by-account.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Loans and the share that went bad, by state of the checking account.",
+      "schema": {
+        "fields": [
+          {
+            "name": "checking_account",
+            "type": "string",
+            "description": "State of the checking account"
+          },
+          {
+            "name": "loans",
+            "type": "integer",
+            "description": "Loans"
+          },
+          {
+            "name": "bad",
+            "type": "integer",
+            "description": "Loans that went bad"
+          },
+          {
+            "name": "percent_bad",
+            "type": "number",
+            "description": "Percent that went bad"
+          }
+        ],
+        "primaryKey": "checking_account"
+      }
+    },
+    {
+      "name": "loans",
+      "title": "Every loan",
+      "path": "data/loans.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 1,000 loans, with the codes turned into words.",
+      "schema": {
+        "fields": [
+          {
+            "name": "checking_account",
+            "type": "string",
+            "description": "State of the checking account at this bank; DM is German marks"
+          },
+          {
+            "name": "months",
+            "type": "integer",
+            "description": "Length of the loan in months"
+          },
+          {
+            "name": "credit_history",
+            "type": "string",
+            "description": "How earlier loans went"
+          },
+          {
+            "name": "purpose",
+            "type": "string",
+            "description": "What the loan was for"
+          },
+          {
+            "name": "amount_dm",
+            "type": "integer",
+            "description": "Size of the loan in German marks, changed by the source in a way it does not tell"
+          },
+          {
+            "name": "savings",
+            "type": "string",
+            "description": "Savings"
+          },
+          {
+            "name": "employment_duration",
+            "type": "string",
+            "description": "Time in the current job"
+          },
+          {
+            "name": "installment_rate",
+            "type": "string",
+            "description": "Instalment as a percent of income"
+          },
+          {
+            "name": "personal_status_sex",
+            "type": "string",
+            "description": "Sex and marital status; one group mixes single men with women who are not single"
+          },
+          {
+            "name": "other_debtors",
+            "type": "string",
+            "description": "Another person who stands in for the loan"
+          },
+          {
+            "name": "present_residence",
+            "type": "string",
+            "description": "Time at the current address"
+          },
+          {
+            "name": "property",
+            "type": "string",
+            "description": "Most valuable thing owned"
+          },
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age in years"
+          },
+          {
+            "name": "other_installment_plans",
+            "type": "string",
+            "description": "Other instalment plans"
+          },
+          {
+            "name": "housing",
+            "type": "string",
+            "description": "Housing"
+          },
+          {
+            "name": "number_credits",
+            "type": "string",
+            "description": "Loans at this bank, this one included"
+          },
+          {
+            "name": "job",
+            "type": "string",
+            "description": "Kind of job"
+          },
+          {
+            "name": "people_liable",
+            "type": "string",
+            "description": "People who depend on the borrower"
+          },
+          {
+            "name": "telephone",
+            "type": "string",
+            "description": "Telephone in the name of the borrower"
+          },
+          {
+            "name": "foreign_worker",
+            "type": "string",
+            "description": "Whether the person is a foreign worker"
+          },
+          {
+            "name": "result",
+            "type": "string",
+            "description": "good if the loan was repaid as agreed, bad if not"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-account",
+      "title": "Half of the loans to people with no checking account went bad, against one in nine for those with 200 marks or a salary paid in",
+      "description": "Percent of the 1,000 loans that went bad, by state of the borrower's checking account at the bank. Bad loans were picked on purpose for this list, so the real shares were far lower. 1973 to 1975.",
+      "resourceName": "bad-by-account",
+      "specType": "plot",
+      "spec": {
+        "height": 260,
+        "marginLeft": 230,
+        "x": {
+          "label": "Percent of loans that went bad",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            55
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_bad",
+            "y": "checking_account",
+            "fill": "#111827",
+            "sort": "percent_bad"
+          },
+          {
+            "type": "text",
+            "x": "percent_bad",
+            "y": "checking_account",
+            "text": "percent_bad",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

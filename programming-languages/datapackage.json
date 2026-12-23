@@ -1,0 +1,212 @@
+{
+  "name": "programming-languages",
+  "title": "Programming languages: 3,487 of them since 1948",
+  "description": "3,487 programming languages with the year each came out, and for some who made it, where, and a link. The list has more new ones from 2015 to 2019 than from any other five years.",
+  "image": "screenshot.png",
+  "homepage": "https://pldb.io/",
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain",
+      "path": "https://pldb.io/pages/about.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PLDB, a Programming Language Database",
+      "path": "https://pldb.io/"
+    }
+  ],
+  "keywords": [
+    "list of programming languages",
+    "programming languages by year",
+    "history of programming languages",
+    "PLDB",
+    "programming language dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://pldb.io/pldb.csv",
+      "path": "data/languages.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "languages-by-five-years",
+      "title": "New languages by five years",
+      "path": "data/languages-by-five-years.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Languages by the five years they came out in, 1950 to 2024.",
+      "schema": {
+        "fields": [
+          {
+            "name": "years",
+            "type": "string",
+            "description": "Years"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages that came out"
+          }
+        ],
+        "primaryKey": "years"
+      }
+    },
+    {
+      "name": "languages-by-year",
+      "title": "New languages by year",
+      "path": "data/languages-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Languages by the year they came out. The last few years are far from complete.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "languages",
+            "type": "integer",
+            "description": "Languages that came out"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "languages",
+      "title": "Every language",
+      "path": "data/languages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 3,487 languages, oldest first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "pldb_id",
+            "type": "string",
+            "description": "Name of its page on PLDB"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name"
+          },
+          {
+            "name": "appeared",
+            "type": "integer",
+            "description": "Year it came out"
+          },
+          {
+            "name": "creators",
+            "type": "string",
+            "description": "Who made it; blank for most"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country it comes from; blank where not known"
+          },
+          {
+            "name": "open_source",
+            "type": "string",
+            "description": "true or false; blank where not known"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Website"
+          },
+          {
+            "name": "wikipedia",
+            "type": "string",
+            "description": "Page on Wikipedia"
+          },
+          {
+            "name": "github_repos",
+            "type": "integer",
+            "description": "Projects on GitHub that use it; blank for most"
+          },
+          {
+            "name": "pldb_rank",
+            "type": "integer",
+            "description": "Rank by the score PLDB works out, 1 is the top; it covers other kinds of notation too"
+          }
+        ],
+        "primaryKey": "pldb_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-five-years",
+      "title": "418 new programming languages came out from 2015 to 2019, the most of any five years",
+      "description": "Programming languages in the PLDB list, by when they came out. The years after 2020 are low at least in part because new languages take time to get on the list.",
+      "resourceName": "languages-by-five-years",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 100,
+        "x": {
+          "label": "New languages",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            450
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "1950 to 1954",
+            "1955 to 1959",
+            "1960 to 1964",
+            "1965 to 1969",
+            "1970 to 1974",
+            "1975 to 1979",
+            "1980 to 1984",
+            "1985 to 1989",
+            "1990 to 1994",
+            "1995 to 1999",
+            "2000 to 2004",
+            "2005 to 2009",
+            "2010 to 2014",
+            "2015 to 2019",
+            "2020 to 2024"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "languages",
+            "y": "years",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "languages",
+            "y": "years",
+            "text": "languages",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "name": "abalone",
+  "title": "Abalone: size, weight and age of 4,177 sea snails",
+  "description": "The size, weight and shell rings of 4,177 abalone, a sea snail people eat. Rings give the age, but you must cut the shell to count them. Can you tell the age from the weight? Only roughly, and only up to about 12 years.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/1/abalone",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nash, Sellers, Talbot, Cawthorn and Ford (1994), Abalone, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/1/abalone"
+    }
+  ],
+  "keywords": [
+    "abalone dataset",
+    "UCI abalone",
+    "regression dataset",
+    "age prediction data",
+    "teaching dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/1/data.csv",
+      "path": "data/abalones.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "weight-by-rings",
+      "title": "Weight by rings",
+      "path": "data/weight-by-rings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Whole weight by number of rings, from 3 to 20 rings.",
+      "schema": {
+        "fields": [
+          {
+            "name": "rings",
+            "type": "integer",
+            "description": "Rings in the shell; add 1.5 for the age in years"
+          },
+          {
+            "name": "abalones",
+            "type": "integer",
+            "description": "Abalones"
+          },
+          {
+            "name": "lightest_tenth_g",
+            "type": "integer",
+            "description": "Weight that a tenth of them are under, in grams"
+          },
+          {
+            "name": "middle_g",
+            "type": "integer",
+            "description": "Middle weight, in grams"
+          },
+          {
+            "name": "heaviest_tenth_g",
+            "type": "integer",
+            "description": "Weight that a tenth of them are over, in grams"
+          }
+        ],
+        "primaryKey": "rings"
+      }
+    },
+    {
+      "name": "abalones",
+      "title": "Every abalone",
+      "path": "data/abalones.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 4,177 abalones.",
+      "schema": {
+        "fields": [
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "male, female or infant"
+          },
+          {
+            "name": "length_mm",
+            "type": "number",
+            "description": "Longest side of the shell, in millimetres"
+          },
+          {
+            "name": "diameter_mm",
+            "type": "number",
+            "description": "Width of the shell, in millimetres"
+          },
+          {
+            "name": "height_mm",
+            "type": "number",
+            "description": "Height with the meat in, in millimetres; blank for two"
+          },
+          {
+            "name": "whole_weight_g",
+            "type": "number",
+            "description": "Weight of the whole animal, in grams"
+          },
+          {
+            "name": "meat_weight_g",
+            "type": "number",
+            "description": "Weight of the meat, in grams"
+          },
+          {
+            "name": "gut_weight_g",
+            "type": "number",
+            "description": "Weight of the gut, in grams"
+          },
+          {
+            "name": "shell_weight_g",
+            "type": "number",
+            "description": "Weight of the dried shell, in grams"
+          },
+          {
+            "name": "rings",
+            "type": "integer",
+            "description": "Rings in the shell; add 1.5 for the age in years"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "growth",
+      "title": "Abalone stop getting heavier at about 11 rings, or 12 to 13 years",
+      "description": "Whole weight in grams by number of rings in the shell. The line is the middle weight and eight in ten abalones are in the grey band. Add 1.5 to the rings for the age in years.",
+      "resourceName": "weight-by-rings",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "marginLeft": 50,
+        "marginRight": 30,
+        "x": {
+          "label": "Rings in the shell",
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Weight (grams)",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            380
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "rings",
+            "y1": "lightest_tenth_g",
+            "y2": "heaviest_tenth_g",
+            "fill": "#b6bcc6",
+            "fillOpacity": 0.45
+          },
+          {
+            "type": "line",
+            "x": "rings",
+            "y": "middle_g",
+            "stroke": "#111827"
+          }
+        ]
+      }
+    }
+  ]
+}

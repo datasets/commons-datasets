@@ -1,0 +1,263 @@
+{
+  "name": "credit-card-default",
+  "title": "Credit card default: 30,000 customers in Taiwan, 2005",
+  "description": "30,000 credit card customers of a bank in Taiwan in 2005: limits, bills, payments and who failed to pay the month after. Of those two months late in September, 69% defaulted in October. Of those not late, 14% did.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yeh (2009), Default of Credit Card Clients, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients"
+    }
+  ],
+  "keywords": [
+    "credit card default dataset",
+    "default of credit card clients",
+    "credit risk data",
+    "UCI machine learning",
+    "classification dataset",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://archive.ics.uci.edu/static/public/350/data.csv",
+      "path": "data/customers.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "default-by-delay",
+      "title": "Default by delay",
+      "path": "data/default-by-delay.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Customers and the share that defaulted, by how late they were in September 2005.",
+      "schema": {
+        "fields": [
+          {
+            "name": "months_late",
+            "type": "string",
+            "description": "How late they were in September"
+          },
+          {
+            "name": "customers",
+            "type": "integer",
+            "description": "Customers"
+          },
+          {
+            "name": "defaulted",
+            "type": "integer",
+            "description": "Customers who defaulted the month after"
+          },
+          {
+            "name": "percent_defaulted",
+            "type": "number",
+            "description": "Percent who did"
+          }
+        ],
+        "primaryKey": "months_late"
+      }
+    },
+    {
+      "name": "customers",
+      "title": "Every customer",
+      "path": "data/customers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The 30,000 customers, by number.",
+      "schema": {
+        "fields": [
+          {
+            "name": "customer",
+            "type": "integer",
+            "description": "Number of the customer in the file"
+          },
+          {
+            "name": "limit_nt",
+            "type": "integer",
+            "description": "Credit limit in New Taiwan dollars, with that of family members on the same account"
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "male or female"
+          },
+          {
+            "name": "education",
+            "type": "string",
+            "description": "Education; blank where the code is not explained"
+          },
+          {
+            "name": "marital_status",
+            "type": "string",
+            "description": "Marital status; blank where the code is not explained"
+          },
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age in years"
+          },
+          {
+            "name": "late_sep",
+            "type": "integer",
+            "description": "How late in September: 1 or more is months late, -1 is paid on time; 0 and -2 are not explained"
+          },
+          {
+            "name": "late_aug",
+            "type": "integer",
+            "description": "How late in August: 1 or more is months late, -1 is paid on time; 0 and -2 are not explained"
+          },
+          {
+            "name": "late_jul",
+            "type": "integer",
+            "description": "How late in July: 1 or more is months late, -1 is paid on time; 0 and -2 are not explained"
+          },
+          {
+            "name": "late_jun",
+            "type": "integer",
+            "description": "How late in June: 1 or more is months late, -1 is paid on time; 0 and -2 are not explained"
+          },
+          {
+            "name": "late_may",
+            "type": "integer",
+            "description": "How late in May: 1 or more is months late, -1 is paid on time; 0 and -2 are not explained"
+          },
+          {
+            "name": "late_apr",
+            "type": "integer",
+            "description": "How late in April: 1 or more is months late, -1 is paid on time; 0 and -2 are not explained"
+          },
+          {
+            "name": "bill_sep_nt",
+            "type": "integer",
+            "description": "Bill in September, in New Taiwan dollars"
+          },
+          {
+            "name": "bill_aug_nt",
+            "type": "integer",
+            "description": "Bill in August, in New Taiwan dollars"
+          },
+          {
+            "name": "bill_jul_nt",
+            "type": "integer",
+            "description": "Bill in July, in New Taiwan dollars"
+          },
+          {
+            "name": "bill_jun_nt",
+            "type": "integer",
+            "description": "Bill in June, in New Taiwan dollars"
+          },
+          {
+            "name": "bill_may_nt",
+            "type": "integer",
+            "description": "Bill in May, in New Taiwan dollars"
+          },
+          {
+            "name": "bill_apr_nt",
+            "type": "integer",
+            "description": "Bill in April, in New Taiwan dollars"
+          },
+          {
+            "name": "paid_sep_nt",
+            "type": "integer",
+            "description": "Paid in September, in New Taiwan dollars"
+          },
+          {
+            "name": "paid_aug_nt",
+            "type": "integer",
+            "description": "Paid in August, in New Taiwan dollars"
+          },
+          {
+            "name": "paid_jul_nt",
+            "type": "integer",
+            "description": "Paid in July, in New Taiwan dollars"
+          },
+          {
+            "name": "paid_jun_nt",
+            "type": "integer",
+            "description": "Paid in June, in New Taiwan dollars"
+          },
+          {
+            "name": "paid_may_nt",
+            "type": "integer",
+            "description": "Paid in May, in New Taiwan dollars"
+          },
+          {
+            "name": "paid_apr_nt",
+            "type": "integer",
+            "description": "Paid in April, in New Taiwan dollars"
+          },
+          {
+            "name": "defaulted",
+            "type": "boolean",
+            "description": "Whether they defaulted the month after"
+          }
+        ],
+        "primaryKey": "customer"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-delay",
+      "title": "Seven in ten card customers who were two months late went on to default",
+      "description": "Percent of customers who defaulted in October 2005, by how late they were in September. The first bar includes two codes that the source does not explain. 30,000 customers of a bank in Taiwan.",
+      "resourceName": "default-by-delay",
+      "specType": "plot",
+      "spec": {
+        "height": 260,
+        "marginLeft": 130,
+        "x": {
+          "label": "Percent who defaulted",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            80
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "Not late",
+            "1 month",
+            "2 months",
+            "3 months or more"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_defaulted",
+            "y": "months_late",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "percent_defaulted",
+            "y": "months_late",
+            "text": "percent_defaulted",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

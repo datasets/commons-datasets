@@ -1,0 +1,227 @@
+{
+  "name": "world-loanwords",
+  "title": "Loanwords: how much 41 languages borrowed from others",
+  "description": "58,000 words in 41 languages, each marked as borrowed or not. English took 41% of these words from other languages, and Mandarin Chinese 1%. Words for modern things are borrowed most (62%), and small grammar words least (9%).",
+  "image": "screenshot.png",
+  "homepage": "https://wold.clld.org/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Haspelmath and Tadmor (eds, 2009), World Loanword Database, Max Planck Institute for Evolutionary Anthropology",
+      "path": "https://wold.clld.org/"
+    },
+    {
+      "title": "The same data in a standard form, by Lexibank",
+      "path": "https://github.com/lexibank/wold"
+    }
+  ],
+  "keywords": [
+    "loanwords dataset",
+    "World Loanword Database",
+    "WOLD linguistics",
+    "borrowed words in English",
+    "language contact data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-23",
+      "source": "https://raw.githubusercontent.com/lexibank/wold/master/cldf/forms.csv",
+      "path": "data/words.csv"
+    },
+    "checked": "2026-12-23",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "borrowed-by-language",
+      "title": "Borrowed words by language",
+      "path": "data/borrowed-by-language.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Words and the share that is borrowed, for each of the 41 languages.",
+      "schema": {
+        "fields": [
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language"
+          },
+          {
+            "name": "words",
+            "type": "integer",
+            "description": "Words in the list for this language"
+          },
+          {
+            "name": "borrowed",
+            "type": "integer",
+            "description": "Words clearly or probably borrowed"
+          },
+          {
+            "name": "percent_borrowed",
+            "type": "number",
+            "description": "Percent borrowed"
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Language family"
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude of a point where it is spoken"
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude of that point"
+          }
+        ],
+        "primaryKey": "language"
+      }
+    },
+    {
+      "name": "borrowed-by-field",
+      "title": "Borrowed words by subject",
+      "path": "data/borrowed-by-field.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Words and the share that is borrowed, for each of 24 subjects, all languages together.",
+      "schema": {
+        "fields": [
+          {
+            "name": "field",
+            "type": "string",
+            "description": "Subject"
+          },
+          {
+            "name": "words",
+            "type": "integer",
+            "description": "Words, counted once for each meaning they have"
+          },
+          {
+            "name": "borrowed",
+            "type": "integer",
+            "description": "Words clearly or probably borrowed"
+          },
+          {
+            "name": "percent_borrowed",
+            "type": "number",
+            "description": "Percent borrowed"
+          }
+        ],
+        "primaryKey": "field"
+      }
+    },
+    {
+      "name": "words",
+      "title": "Every word",
+      "path": "data/words.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row for each word and meaning.",
+      "schema": {
+        "fields": [
+          {
+            "name": "language",
+            "type": "string",
+            "description": "Language"
+          },
+          {
+            "name": "meaning",
+            "type": "string",
+            "description": "Meaning in English"
+          },
+          {
+            "name": "field",
+            "type": "string",
+            "description": "Subject"
+          },
+          {
+            "name": "word",
+            "type": "string",
+            "description": "The word"
+          },
+          {
+            "name": "borrowed",
+            "type": "string",
+            "description": "How sure the expert is that it is borrowed, in five steps"
+          },
+          {
+            "name": "age",
+            "type": "string",
+            "description": "For borrowed words, when they were borrowed; for others, the earliest record or reconstruction. As the expert put it; blank where not given"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-language",
+      "title": "English borrowed four in ten of its everyday words, Mandarin almost none",
+      "description": "Percent of words that are clearly or probably borrowed from another language, for the 850 to 2,150 words looked at in each of 41 languages.",
+      "resourceName": "borrowed-by-language",
+      "specType": "plot",
+      "spec": {
+        "height": 860,
+        "marginLeft": 140,
+        "marginRight": 40,
+        "x": {
+          "label": "Percent borrowed",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            70
+          ],
+          "grid": true
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_borrowed",
+            "y": "language",
+            "fill": "#111827",
+            "sort": "percent_borrowed"
+          },
+          {
+            "type": "barX",
+            "x": "percent_borrowed",
+            "y": "language",
+            "fill": "#E17C05",
+            "filter": {
+              "field": "language",
+              "eq": "English"
+            }
+          },
+          {
+            "type": "text",
+            "x": "percent_borrowed",
+            "y": "language",
+            "text": "percent_borrowed",
+            "dx": 6,
+            "textAnchor": "start",
+            "fill": "#111827",
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  ]
+}
