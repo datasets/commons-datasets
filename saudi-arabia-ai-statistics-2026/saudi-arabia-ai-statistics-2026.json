@@ -1,0 +1,162 @@
+{
+  "title": "Saudi Arabia AI Statistics 2026",
+  "publisher": "SaudiWe",
+  "url": "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/",
+  "license": "CC BY 4.0",
+  "last_updated": "2026-12-14",
+  "version": "1.1",
+  "statistics": [
+    {
+      "statistic": "AI-related business registrations (active)",
+      "value": "24693",
+      "change": "+31% YoY",
+      "source": "Saudi Ministry of Commerce via SPA",
+      "source_url": "https://spa.gov.sa/en/N2735093",
+      "as_of": "2026-Q3"
+    },
+    {
+      "statistic": "Cloud computing business registrations (active)",
+      "value": "7362",
+      "change": "+35% YoY",
+      "source": "Saudi Ministry of Commerce via SPA",
+      "source_url": "https://spa.gov.sa/en/N2735093",
+      "as_of": "2026-Q3"
+    },
+    {
+      "statistic": "Cybersecurity business registrations (active)",
+      "value": "11274",
+      "change": "+22% YoY",
+      "source": "Saudi Ministry of Commerce via SPA",
+      "source_url": "https://spa.gov.sa/en/N2735093",
+      "as_of": "2026-Q3"
+    },
+    {
+      "statistic": "Know what AI is (% of Saudis surveyed)",
+      "value": "84",
+      "change": "",
+      "source": "SDAIA State of AI study",
+      "source_url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf",
+      "as_of": "2026"
+    },
+    {
+      "statistic": "Know real-world AI uses (% of Saudis surveyed)",
+      "value": "74",
+      "change": "",
+      "source": "SDAIA State of AI study",
+      "source_url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf",
+      "as_of": "2026"
+    },
+    {
+      "statistic": "People trained under SAMAI",
+      "value": "1200000",
+      "change": "1.2M+ by July 2026",
+      "source": "SDAIA State of AI study",
+      "source_url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf",
+      "as_of": "2026-07"
+    },
+    {
+      "statistic": "Total AI training beneficiaries",
+      "value": "1560000",
+      "change": "1.56M+ incl. 14495+ specialists",
+      "source": "SDAIA June 2026 statement",
+      "source_url": "https://me.peoplemattersglobal.com/news/economy-policy/saudi-arabia-expands-ai-push-as-training-reaches-more-than-15-million-citizens-52251",
+      "as_of": "2026-06"
+    },
+    {
+      "statistic": "Tech graduates 2021-2025",
+      "value": "69300",
+      "change": "69.3K+",
+      "source": "SDAIA State of AI study",
+      "source_url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf",
+      "as_of": "2025"
+    },
+    {
+      "statistic": "AI talent density growth (% per year)",
+      "value": "15",
+      "change": "",
+      "source": "SDAIA State of AI study",
+      "source_url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf",
+      "as_of": "2026"
+    },
+    {
+      "statistic": "Government bodies with an AI strategy (%)",
+      "value": "90",
+      "change": "",
+      "source": "SDAIA State of AI study",
+      "source_url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf",
+      "as_of": "2026"
+    },
+    {
+      "statistic": "Government bodies using or developing AI (%)",
+      "value": "97",
+      "change": "",
+      "source": "SDAIA State of AI study",
+      "source_url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf",
+      "as_of": "2026"
+    },
+    {
+      "statistic": "AI use among internet-using establishments (%)",
+      "value": "33.1",
+      "change": "27.6% in 2024",
+      "source": "GASTAT",
+      "source_url": "https://jornews.com/post/160621",
+      "as_of": "2025"
+    },
+    {
+      "statistic": "AI use in ICT sector (%)",
+      "value": "61.1",
+      "change": "",
+      "source": "GASTAT",
+      "source_url": "https://jornews.com/post/160621",
+      "as_of": "2025"
+    },
+    {
+      "statistic": "WhatsApp general-purpose AI assistants enforcement date",
+      "value": "2026-12-14",
+      "change": "",
+      "source": "Meta WhatsApp Business Solution Terms 4.7",
+      "source_url": "https://saudiwe.com/en/whatsapp-ai-assistants-block-december-2026/",
+      "as_of": "2026-12-14"
+    },
+    {
+      "statistic": "Twin WhatsApp assistant deadline outside EEA/Turkey/Brazil",
+      "value": "2027-01-04",
+      "change": "",
+      "source": "Twin Meta notice 2026-12-04",
+      "source_url": "https://thethreshold.media/blog/whatsapp-ai-agent-ban-december-14-instinct-muse-2026",
+      "as_of": "2026-12-04"
+    },
+    {
+      "statistic": "UK CMA WhatsApp AI case opened",
+      "value": "2026-12-09",
+      "change": "",
+      "source": "UK Competition and Markets Authority",
+      "source_url": "https://saudiwe.com/en/whatsapp-ai-assistants-block-december-2026/",
+      "as_of": "2026-12-09"
+    },
+    {
+      "statistic": "HUMAIN+ launch date",
+      "value": "2026-11-12",
+      "change": "",
+      "source": "HUMAIN PR Newswire",
+      "source_url": "https://www.arabnews.com/eye-on-ai/humain-targets-saudi-arabias-ai-skills-gap-with-hands-on-training-3012443",
+      "as_of": "2026-11-12"
+    },
+    {
+      "statistic": "HUMAIN+ Riyadh learner places per year",
+      "value": "1500",
+      "change": "",
+      "source": "Arab News",
+      "source_url": "https://www.arabnews.com/eye-on-ai/humain-targets-saudi-arabias-ai-skills-gap-with-hands-on-training-3012443",
+      "as_of": "2026-11"
+    },
+    {
+      "statistic": "Muse Gulf launch date",
+      "value": "2026-12-10",
+      "change": "",
+      "source": "Meta",
+      "source_url": "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/",
+      "as_of": "2026-12-10"
+    }
+  ]
+}
