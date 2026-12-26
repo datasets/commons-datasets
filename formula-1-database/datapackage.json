@@ -169,7 +169,7 @@
           {
             "name": "grid",
             "type": "integer",
-            "description": "Place at the start; blank for a start from the pit lane, for no start, for most drivers who took over a shared car, and for some disqualified ones"
+            "description": "Place at the start; blank for a start from the pit lane, for no start, for drivers who took over a shared car, and for some disqualified ones"
           },
           {
             "name": "laps",
