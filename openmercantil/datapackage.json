@@ -46,7 +46,7 @@
     "status": "curated",
     "core": null,
     "cached": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -56,7 +56,7 @@
       "path": "https://openmercantil.es/descargas/company_top.json",
       "format": "json",
       "mediatype": "application/json",
-      "description": "2,421,976 bytes, 10,000 records with slug, name, cif, province, cnae_code, cnae_section, capital_cents, acts_count, first_seen and last_seen. All have a CIF; about 6,500 a sector code and about 2,300 a capital figure. Top: Ibercaja Banco SA, 1,586 acts (2011 to 2026); the lowest has 25. Last seen up to 17 Dec 2026."
+      "description": "On 26 Dec 2026: 2,422,261 bytes, 10,000 records with slug, name, cif, province, cnae_code, cnae_section, capital_cents, acts_count, first_seen and last_seen. All have a CIF; about 6,500 a sector code and about 2,300 a capital figure. Top: Ibercaja Banco SA, 1,588 acts (2011 to 2026); the lowest has 25. Last seen up to 24 Dec 2026. Still served at this link but no longer listed on the downloads page."
     },
     {
       "name": "sample-new-companies",
@@ -64,7 +64,7 @@
       "path": "https://openmercantil.es/assets/samples/muestra_nuevas_50.json",
       "format": "json",
       "mediatype": "application/json",
-      "description": "About 12 KB. 50 companies incorporated on 23 April 2026, with slug, name, cif, province, first_seen, last_seen and acts_count. A fixed sample, not a live feed."
+      "description": "About 12 KB. 50 companies incorporated on 23 April 2026, with slug, name, cif, province, first_seen, last_seen and acts_count. A fixed sample, not a live feed. Still served at this link on 26 Dec 2026 but no longer listed on the downloads page."
     },
     {
       "name": "api-search",
@@ -87,7 +87,7 @@
       "title": "OpenMercantil downloads page",
       "path": "https://openmercantil.es/descargas",
       "format": "html",
-      "description": "Downloads, licence, RSS feeds, DCAT-AP catalogue and API links. Not itself a data file."
+      "description": "As of 26 Dec 2026: a free example file of three made-up companies (Excel and CSV), paid CSV lists of real companies, and links to the sources and the API description. Not itself a data file."
     }
   ]
 }
