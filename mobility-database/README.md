@@ -20,7 +20,7 @@ Trip planners and maps learn when the next bus comes from feeds that operators p
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
 - This is a list of feeds, not the timetables themselves.
 - About 600 feeds need a key from the operator.
-- A few feeds are filed under the wrong country in the source: the Dutch national feed is under Austria, so the Netherlands is missing from the count by country.
+- The catalogue gives each feed one country, and for feeds that reach across a border it is sometimes the wrong one. The Dutch national feed is under Austria, a Latvian one under Estonia and a German one under Finland. So counts by country are rough, and the Netherlands is missing from ours.
 - About four in ten active timetable feeds have no licence listed. Ask the operator before you reuse those.
 - We took out about 320 download links that carry an access key; find those at the source. We also left out contact emails, notes, map bounds and the details of how to use a key.
 - A feed can cover one bus company or a whole country, so the number of feeds says little about the size of a network.
