@@ -1,7 +1,7 @@
 {
   "name": "10k-most-common-passwords",
   "title": "10k Most Common Passwords: the 2011 list from SecLists",
-  "description": "Four in five of the 10,000 most common passwords are shorter than 8 characters, and only one in nine mixes letters and digits. The list was ranked in 2011 from about 6 million usernames and passwords, and is now part of SecLists, a toolkit for security testers.",
+  "description": "Four in five of the 10,000 most common passwords are shorter than 8 characters, and only one in nine mixes letters and digits. The list was ranked in 2011 from about 6 million usernames and passwords. Counts are here; the full list is at SecLists.",
   "image": "screenshot.png",
   "homepage": "https://github.com/danielmiessler/SecLists/blob/master/Passwords/Common-Credentials/10k-most-common.txt",
   "licenses": [
