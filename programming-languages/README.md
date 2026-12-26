@@ -22,6 +22,6 @@ PLDB is a free database about programming languages, started by Breck Yunits. It
 - The years are sometimes a guess or differ from other sources.
 - The country is known for three in four and the makers for three in ten. Some countries are doubtful: R is given as from the United States, though it began in New Zealand.
 - 24 names appear twice. Most are different languages, but a few are the same one entered twice, so the total is slightly high.
-- Most of the languages of 2015 to 2019 are little known: only 25 of the 418 have a page on Wikipedia or a count of projects. Before 1990 that was far more common. So the peak may partly show how the list was put together.
-- After 2022 the list has only about ten a year, and 2026 is not over.
+- Most of the languages of 2015 to 2019 are little known: only 24 of the 418 have a page on Wikipedia or a count of projects. Before 1990 that was far more common. So the peak may partly show how the list was put together.
+- After 2022 the list is thin: 10 languages for 2023, 11 for 2024, 7 for 2025 and 30 for 2026, which is not over.
 - The numbers of projects on GitHub are old and too low by now. We blanked those of C++, C# and Q#, where the source had the number of C or Q.
