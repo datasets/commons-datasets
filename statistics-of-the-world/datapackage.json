@@ -1,7 +1,7 @@
 {
   "name": "statistics-of-the-world",
   "title": "Statistics of the World: open high-frequency economic series",
-  "description": "Commodity prices, exchange rates, Treasury yields, inflation, jobs, output and trade from public sources, gathered into one free CSV. About 1.5 million readings across 317 series and up to 265 countries and areas, as of December 2026.",
+  "description": "Commodity prices, exchange rates, Treasury yields, inflation, jobs, output and trade from public sources, plus annual World Bank country indicators, gathered into one free CSV. It listed 1,064 series on 26 December 2026, up from 317 series and about 1.5 million readings on 6 December.",
   "image": "screenshot.png",
   "homepage": "https://statisticsoftheworld.com/open-data",
   "licenses": [
@@ -34,7 +34,7 @@
     "status": "curated",
     "core": null,
     "cached": null,
-    "checked": "2026-12-06",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -44,14 +44,14 @@
       "path": "https://statisticsoftheworld.com/api/v1/open/observations.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Every reading of every open series: series_id, geo, freq, period, period_start, value, obs_status and licence. About 1.5 million rows and 103 MB (6 Dec 2026), rebuilt on each download."
+      "description": "Every reading of every open series: series_id, geo, freq, period, period_start, value, obs_status and licence. About 1.5 million rows and 103 MB on 6 Dec 2026, and larger since annual World Bank indicators were added; rebuilt on each download."
     },
     {
       "name": "datapackage",
       "title": "Series list and Data Package",
       "path": "https://statisticsoftheworld.com/api/v1/open/datapackage.json",
       "format": "json",
-      "description": "Frictionless Data Package describing the CSV and listing all 317 series with name, unit, frequency, publisher, licence and credit line."
+      "description": "Frictionless Data Package describing the CSV and listing all 1,064 series (26 Dec 2026) with name, unit, frequency, publisher, licence and credit line."
     },
     {
       "name": "zenodo-snapshot",
