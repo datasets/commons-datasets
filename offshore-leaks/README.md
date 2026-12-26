@@ -22,5 +22,5 @@ Behind the Panama Papers, the Pandora Papers and three other leaks lies one sear
 - The database is what leaked, not the whole offshore world. The Bahamas, Malta, Saint Kitts and Nevis, Aruba and Barbados rank high mainly because their company registers were among the leaks.
 - Each leak covers its own years, so the totals say more about the leaks than about trends after 2010.
 - 26,000 companies have no usable date and 61,000 no known place. The yearly file covers 1970 to 2017 and leaves out about 16,000 dated outside those years.
-- Some companies appear in more than one leak and are counted each time, about 20,000 in all. The peak in 2000 holds without them.
+- Some companies are listed more than once and are counted each time. That adds about 20,000, of which 15,000 are in more than one leak. The peak in 2000 holds without them.
 - We merged a few double spellings of places, such as Cayman and Cayman Islands.
