@@ -46,7 +46,7 @@
       "source": "https://github.com/w918968-sudo/jp-food-and-prefecture-data/releases/download/v2026.11/jp-food-composition-2023-8th-edition.csv",
       "path": "data/food-composition.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

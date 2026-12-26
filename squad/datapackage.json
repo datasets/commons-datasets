@@ -43,7 +43,7 @@
       "source": "Counted from https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json, dev-v1.1.json, train-v2.0.json and dev-v2.0.json",
       "path": "data/questions-by-version.csv"
     },
-    "checked": "2026-12-09",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -116,7 +116,7 @@
     {
       "name": "questions-by-version",
       "title": "Questions in SQuAD 1.1 and 2.0 since 2016",
-      "description": "Public questions (training plus dev sets) in each SQuAD release. SQuAD 1.1 (2016) has about 98,000, all answerable from the passage. SQuAD 2.0 (2018) adds about 49,000 unanswerable questions written to look answerable, for about 142,000 in all. Hidden test sets are not counted.",
+      "description": "Public questions (training plus dev sets) in each SQuAD release. SQuAD 1.1 (2016) has about 98,000, all answerable from the passage. SQuAD 2.0 (2018) keeps about 93,000 of them and adds about 49,000 unanswerable questions written to look answerable, for about 142,000 in all. Hidden test sets are not counted.",
       "resourceName": "questions-by-version",
       "specType": "plot",
       "spec": {

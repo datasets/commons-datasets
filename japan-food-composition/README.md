@@ -19,7 +19,7 @@ The Standard Tables of Food Composition in Japan are the government's reference 
 ## Caveats
 
 - The files hosted here are a snapshot taken on 23 Dec 2026. We don't maintain them: go to the source for updates and corrections.
-- Our main table is the flat CSV with about 940 cells restored from the ministry's workbook: estimated traces had lost their brackets, and nine figures were blank. It leaves out the index number, the remarks and two marker columns.
+- Our main table is the flat CSV with about 940 cells restored from the ministry's workbook: estimated traces had lost their brackets, and nine figures were blank. We also restored three food names that the flat CSV cuts short (the two mayonnaises and the low-calorie mayonnaise-type dressing, foods 17042, 17043 and 17118). It leaves out the index number, the remarks and two marker columns.
 - The files are in Japanese: food names and column headings, though each nutrient column in the Excel files also carries its international INFOODS code. MEXT's [English pages](https://www.mext.go.jp/en/policy/science_technology/policy/title01/detail01/1374030.htm) stop at the 2015 seventh edition.
 - Values are marked "Tr" for trace, "-" for not measured (blank in the CSVs) and in brackets when estimated. Reading these as zero or as missing changes totals, so decide how to treat them before adding anything up.
 

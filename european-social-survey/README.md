@@ -1,4 +1,4 @@
-The European Social Survey (ESS) asks a fresh random sample of people aged 15 and over in each taking-part country the same interview every two years, about trust, politics, religion, wellbeing, immigration and more, plus rotating themes that change each round. Its first round was in 2002 and, by its [FAQ](https://www.europeansocialsurvey.org/about/faq), 39 countries have taken part in at least one round. Eleven rounds are out; the latest, ESS11 (fieldwork from 2023), covers 30 countries, and its current edition, 4.2, was published on 2 July 2026.
+The European Social Survey (ESS) asks a fresh random sample of people aged 15 and over in each taking-part country the same interview every two years, about trust, politics, religion, wellbeing, immigration and more, plus rotating themes that change each round. Its first round was in 2002 and, by its [FAQ](https://www.europeansocialsurvey.org/about/faq), 39 countries have taken part in at least one round. Eleven rounds are out; the latest, ESS11 (fieldwork from 2023), covers 30 countries, and its current edition as of December 2026, 4.3, was registered on 15 December 2026.
 
 ![ESS Data Portal page listing survey rounds from ESS11 back to ESS1](screenshot.png)
 
@@ -11,7 +11,7 @@ The European Social Survey (ESS) asks a fresh random sample of people aged 15 an
 
 ## Getting the data
 
-- The [ESS Data Portal](https://ess.sikt.no/en/), run by Sikt in Norway, lists every round with its documentation, questionnaires and a variable viewer that anyone can browse. Each round's main file has a DOI, for example [ESS11 edition 4.2](https://ess.sikt.no/en/datafile/242aaa39-3bbb-40f5-98bf-bfb1ce53d8ef).
+- The [ESS Data Portal](https://ess.sikt.no/en/), run by Sikt in Norway, lists every round with its documentation, questionnaires and a variable viewer that anyone can browse. Each round's main file has a DOI, for example [ESS11 edition 4.3](https://ess.sikt.no/en/datafile/242aaa39-3bbb-40f5-98bf-bfb1ce53d8ef).
 - Downloading needs a free login (with a Sikt account, Google or Feide); the FAQ calls it "a short registration". A datafile builder lets you pick rounds and countries and make a single file.
 - Licence: the [ESS ERIC disclaimer](https://www.europeansocialsurvey.org/contact/disclaimer) states that ESS data are licensed under CC BY-NC-SA 4.0 and documentation under CC BY-SA 4.0, and that the data are available without restrictions for not-for-profit purposes. Users must cite the ESS ERIC, say the data are free to download from the Data Portal and not imply they are endorsed by it; the citation wording is on the [citation page](https://www.europeansocialsurvey.org/data/data-citation-requirements).
 

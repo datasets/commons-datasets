@@ -1,7 +1,7 @@
 {
   "name": "european-social-survey",
   "title": "European Social Survey: Europe's attitudes survey every two years",
-  "description": "A cross-national survey that has interviewed fresh random samples of people aged 15 and over across Europe every two years since 2002, about trust, politics, religion, wellbeing and immigration. Eleven rounds and 39 countries so far; the latest, ESS11, covers 30 countries (edition 4.2, July 2026).",
+  "description": "A cross-national survey that has interviewed fresh random samples of people aged 15 and over across Europe every two years since 2002, about trust, politics, religion, wellbeing and immigration. Eleven rounds and 39 countries so far; the latest, ESS11, covers 30 countries (edition 4.3, December 2026).",
   "image": "screenshot.png",
   "homepage": "https://ess.sikt.no/en/",
   "licenses": [
@@ -40,7 +40,7 @@
     "status": "curated",
     "core": null,
     "cached": null,
-    "checked": "2026-12-13",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -53,10 +53,10 @@
     },
     {
       "name": "ess11-integrated",
-      "title": "ESS11 integrated file, edition 4.2",
+      "title": "ESS11 integrated file, edition 4.3",
       "path": "https://ess.sikt.no/en/datafile/242aaa39-3bbb-40f5-98bf-bfb1ce53d8ef",
       "format": "html",
-      "description": "Landing page for the main ESS11 data file (DOI 10.21338/ess11e04_2, published 2 July 2026), covering 30 countries, with version history, variable list and a download button (login required)."
+      "description": "Landing page for the main ESS11 data file (DOI 10.21338/ess11e04_3, registered 15 December 2026), covering 30 countries, with version history, variable list and a download button (login required)."
     }
   ]
 }
