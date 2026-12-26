@@ -34,7 +34,7 @@
     "core": null,
     "cached": {
       "date": "2026-12-22",
-      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/shxqzuee9i461wn9lmdsbnvr/lines?size=10000&format=csv",
+      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/lines?size=10000&format=csv",
       "path": "data/foods.csv"
     },
     "checked": "2026-12-22",
@@ -78,7 +78,7 @@
           {
             "name": "land_use_points_per_kg",
             "type": "number",
-            "description": "Land use, in points per kilogram; higher means more land or poorer soil"
+            "description": "Land use, in points per kilogram; higher means more land or poorer soil. Negative for 34 foods, which looks wrong at source"
           },
           {
             "name": "water_m3_deprived_per_kg",

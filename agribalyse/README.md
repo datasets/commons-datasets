@@ -18,8 +18,8 @@ The French environment agency ADEME and the research institute INRAE worked out 
 ## Caveats
 
 - Our copy is a snapshot taken on 22 Dec 2026. We don't maintain it: go to the source for updates and corrections.
-- ADEME announced [version 4.0](https://data.ademe.fr/datasets/agribalyse-4) in December 2026, and it moves many figures. We stayed with 3.2 because the 4.0 food table we could reach has values that look wrong, such as honey level with beef and negative land use for lentils. Expect this page to change when the final table is out.
+- ADEME announced [version 4.0](https://data.ademe.fr/datasets/agribalyse-4) in December 2026, and it moves many figures. We stayed with 3.2 because the 4.0 food table we could reach has values that look wrong, such as honey level with beef and land use far below zero for lentils. Expect this page to change when the final table is out.
 - The figures are averages for food eaten in France. How and where something is grown changes them a lot.
 - Per kilo is not per meal or per gram of protein, and a kilo of cooked lentils is mostly water.
-- One value looks wrong in the source and we left it: dried dates have a negative water use.
+- Some values look wrong in the source and we left them. Land use is below zero for 34 foods, among them kidney beans, broad beans, tofu and spinach, so don't rank those by land use. Dried dates have a negative water use.
 - ADEME advises against using these figures alone to inform shoppers. They can't tell apart two products of the same kind, such as organic and ordinary mince.
