@@ -12,7 +12,7 @@ In the 1880s Francis Galton offered prizes to families in Britain who sent him t
 ## Getting the data
 
 - Hosted here: [every child](data/children.csv) and [averages by height of parents](data/averages.csv).
-- At the source: [the HistData package](https://friendly.github.io/HistData/reference/GaltonFamilies.html) for R. James Hanley has [photographs of the notebook and the story](https://jhanley.biostat.mcgill.ca/galton/). His colleague Beverly Shipley found it and typed it up in 2001.
+- At the source: [the HistData package](https://friendly.github.io/HistData/reference/GaltonFamilies.html) for R. James Hanley has [photographs of the notebook and the story](https://jhanley.biostat.mcgill.ca/galton/). Beverly Shipley, then a graduate student at University College London, found it and typed it up in 2001.
 - We left out the size of the family and the order of the children, and added the scaled heights.
 - Licence: the HistData package is under the [GNU General Public License](https://cran.r-project.org/package=HistData). The figures themselves are historical facts, long out of copyright. We took the file from the [Rdatasets](https://github.com/vincentarelbundock/Rdatasets) copy of the package.
 
