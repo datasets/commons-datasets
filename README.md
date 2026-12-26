@@ -6,7 +6,7 @@ A Commons entry describes and points to a dataset or catalogue that someone else
 
 ## An entry
 
-The full rules are in the "Commons entries" section of the DataPressr [page skill](https://github.com/datasets/datapressr/blob/main/docs/drafts/2026-12-04-page-skill-draft.md).
+The full steps are in the DataPressr [commons-entry skill](https://github.com/datasets/datapressr/blob/main/skills/commons-entry/SKILL.md); install it with `npx skills add datasets/datapressr`.
 
 - `README.md` has no h1, because DataHub prints the title. It opens with a lede with a number and a date (no disclaimer line: who maintains the data goes in `datapackage.json` `sources` and `homepage`), then the screenshot with a dated caption, then "What it's good for", "Getting the data" and "Caveats".
 - `datapackage.json` carries:
