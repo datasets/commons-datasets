@@ -1,7 +1,7 @@
 {
   "name": "bechdel-test",
   "title": "Bechdel test: 1,794 films from 1970 to 2013",
-  "description": "Do two women in the film talk to each other about something other than a man? In 45% of these 1,794 films they do. The share doubled between the 1970s and the 2000s, and then stopped rising.",
+  "description": "Do two women in the film talk to each other about something other than a man? In 45% of these 1,794 films they do. The share nearly doubled between the 1970s and the 2000s, and then stopped rising.",
   "image": "screenshot.png",
   "homepage": "https://github.com/fivethirtyeight/data/tree/master/bechdel",
   "licenses": [
