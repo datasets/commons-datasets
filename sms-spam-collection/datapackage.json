@@ -1,7 +1,7 @@
 {
   "name": "sms-spam-collection",
   "title": "SMS Spam Collection: 5,574 text messages marked spam or genuine",
-  "description": "The word “claim” is in one in seven of these spam texts and in none of the 4,827 genuine ones. Spam is also far longer: typically 149 characters against 52. A classic for learning to filter spam: 5,574 real text messages in English, each marked spam or genuine.",
+  "description": "The word “claim” is in one in seven of these spam texts and in none of the 4,827 genuine ones. Spam is also far longer: typically 149 characters against 52. A classic for learning to filter spam. Counts are here; the messages themselves are at UCI.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
   "licenses": [
