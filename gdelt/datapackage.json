@@ -3,18 +3,18 @@
   "title": "GDELT: world news coded as events, updated every 15 minutes",
   "description": "The GDELT Project turns news from print, broadcast and web outlets in more than 100 languages into coded events and a knowledge graph of the people, places, themes and tone in each article. Its event records go back to 1979, and a new batch has been published every 15 minutes since February 2015.",
   "image": "screenshot.png",
-  "homepage": "https://www.gdeltproject.org/",
+  "homepage": "https://gdeltproject.org/",
   "licenses": [
     {
       "name": "other",
       "title": "GDELT terms of use: unlimited and unrestricted use without fee, citation and link required",
-      "path": "https://www.gdeltproject.org/about.html#termsofuse"
+      "path": "https://gdeltproject.org/about.html#termsofuse"
     }
   ],
   "sources": [
     {
       "title": "The GDELT Project",
-      "path": "https://www.gdeltproject.org/"
+      "path": "https://gdeltproject.org/"
     }
   ],
   "keywords": [
@@ -71,7 +71,7 @@
     {
       "name": "data-page",
       "title": "GDELT data page: BigQuery, Analysis Service, raw files and documentation",
-      "path": "https://www.gdeltproject.org/data.html",
+      "path": "https://gdeltproject.org/data.html",
       "format": "html",
       "description": "How to query every GDELT dataset in Google BigQuery (live tables updated every 15 minutes), the free Analysis Service, raw file downloads, and codebooks. Not itself a data file."
     },
