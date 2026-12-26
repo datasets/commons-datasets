@@ -1,0 +1,282 @@
+{
+  "name": "sms-spam-collection",
+  "title": "SMS Spam Collection: 5,574 text messages marked spam or genuine",
+  "description": "The word “claim” is in one in seven of these spam texts and in none of the 4,827 genuine ones. Spam is also far longer: typically 149 characters against 52. A classic for learning to filter spam: 5,574 real text messages in English, each marked spam or genuine.",
+  "image": "screenshot.png",
+  "homepage": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Almeida and Hidalgo (2011), SMS Spam Collection, UCI Machine Learning Repository",
+      "path": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection"
+    }
+  ],
+  "keywords": [
+    "SMS spam dataset",
+    "spam or ham text messages",
+    "spam detection dataset",
+    "text classification dataset",
+    "SMS spam collection CSV",
+    "UCI machine learning",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-26",
+      "source": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+      "path": "data/lengths.csv"
+    },
+    "checked": "2026-12-26",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "lengths",
+      "title": "Messages by length",
+      "path": "data/lengths.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many spam and genuine texts there are of each length, in steps of 10 characters.",
+      "schema": {
+        "fields": [
+          {
+            "name": "length_from",
+            "type": "integer",
+            "description": "Shortest length in the group, in characters"
+          },
+          {
+            "name": "length_to",
+            "type": "integer",
+            "description": "Longest length in the group, in characters"
+          },
+          {
+            "name": "length_middle",
+            "type": "number",
+            "description": "Middle of the group, in characters, for drawing"
+          },
+          {
+            "name": "spam_messages",
+            "type": "integer",
+            "description": "Spam texts of this length"
+          },
+          {
+            "name": "genuine_messages",
+            "type": "integer",
+            "description": "Genuine texts of this length"
+          },
+          {
+            "name": "spam_percent",
+            "type": "number",
+            "description": "Share of all spam texts, in percent"
+          },
+          {
+            "name": "genuine_percent",
+            "type": "number",
+            "description": "Share of all genuine texts, in percent"
+          }
+        ],
+        "primaryKey": "length_from"
+      }
+    },
+    {
+      "name": "words",
+      "title": "Common words",
+      "path": "data/words.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every word of three letters or more found in at least 5% of spam texts or 5% of genuine ones, and how many texts of each kind contain it.",
+      "schema": {
+        "fields": [
+          {
+            "name": "word",
+            "type": "string",
+            "description": "The word, in lower case"
+          },
+          {
+            "name": "spam_messages",
+            "type": "integer",
+            "description": "Spam texts that contain it"
+          },
+          {
+            "name": "genuine_messages",
+            "type": "integer",
+            "description": "Genuine texts that contain it"
+          },
+          {
+            "name": "spam_percent",
+            "type": "number",
+            "description": "Share of all spam texts, in percent"
+          },
+          {
+            "name": "genuine_percent",
+            "type": "number",
+            "description": "Share of all genuine texts, in percent"
+          }
+        ],
+        "primaryKey": "word"
+      }
+    },
+    {
+      "name": "spam-and-genuine",
+      "title": "Spam and genuine in brief",
+      "path": "data/spam-and-genuine.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "One row for spam and one for genuine texts: how many, how many different ones, how long, and how many hold a long number.",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Spam or genuine (the source calls genuine texts “ham”)"
+          },
+          {
+            "name": "messages",
+            "type": "integer",
+            "description": "Number of texts"
+          },
+          {
+            "name": "different_messages",
+            "type": "integer",
+            "description": "Number of texts once exact repeats are removed"
+          },
+          {
+            "name": "median_length_characters",
+            "type": "number",
+            "description": "Typical (median) length, in characters"
+          },
+          {
+            "name": "longest_characters",
+            "type": "integer",
+            "description": "Length of the longest text, in characters"
+          },
+          {
+            "name": "messages_with_long_number",
+            "type": "integer",
+            "description": "Texts with five or more digits in a row, such as a phone number"
+          },
+          {
+            "name": "messages_with_masked_number",
+            "type": "integer",
+            "description": "Texts where a number was replaced by <#> before publication"
+          }
+        ],
+        "primaryKey": "kind"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "lengths",
+      "title": "Over half of spam texts come close to the 160-character limit of one message; most genuine ones are short",
+      "description": "Share of spam and of genuine texts of each length, in steps of 10 characters. 57% of spam texts have 141 to 160 characters, against 7% of genuine ones. Messages over 160 are sent as several joined texts. Not shown: the 1 in 70 genuine texts over 250 characters.",
+      "resourceName": "lengths",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "filter": {
+          "field": "length_to",
+          "lte": 250
+        },
+        "x": {
+          "label": "Length of the message, in characters",
+          "tickFormat": "d"
+        },
+        "y": {
+          "label": "Share of texts of each kind, %",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            45
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "x": "at",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false,
+            "staticData": [
+              {
+                "at": 160
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "length_middle",
+            "y": "genuine_percent",
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "line",
+            "x": "length_middle",
+            "y": "spam_percent",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "at",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 6,
+            "staticData": [
+              {
+                "at": 160,
+                "value": 43,
+                "label": "160: one message"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "at",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "end",
+            "dx": -10,
+            "stroke": "#111827",
+            "staticData": [
+              {
+                "at": 150,
+                "value": 36,
+                "label": "Spam"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "at",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 8,
+            "dy": -8,
+            "stroke": "#6b7280",
+            "staticData": [
+              {
+                "at": 28,
+                "value": 17.1,
+                "label": "Genuine"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

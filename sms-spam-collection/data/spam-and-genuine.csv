@@ -1,0 +1,3 @@
+kind,messages,different_messages,median_length_characters,longest_characters,messages_with_long_number,messages_with_masked_number
+spam,747,653,149,223,585,0
+genuine,4827,4518,52,910,3,214
