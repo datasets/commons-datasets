@@ -31,7 +31,7 @@
       "download"
     ],
     "status": "curated",
-    "core": null,
+    "core": "https://datahub.io/core/tate-collection",
     "cached": {
       "date": "2026-12-23",
       "source": "https://github.com/tategallery/collection",
