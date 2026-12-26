@@ -1114,7 +1114,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1916.1059,Shakyamuni Triad,,c. 1200–1333,1200,1333,"Japan, Kamakura period (1185–1333)",Painting,Japanese Art,true
 1916.1060,Meta-Discourse on the Teachings from the Treasury (Abidharmakosha-Bhashya),,1100s,1100,1199,"Japan, Heian period (794–1185)",Manuscript,Japanese Art,true
 1916.1061,Black-Figure Lekythos (Oil Vessel): Komos (Revel),The Group of Cleveland 16.1061,c. 500 BCE,-505,-495,"Greek, Attic",Ceramic,Greek and Roman Art,true
-1916.1062,Black-Figure Oinochoe (Wine Jug): Boxers,"Class of London B 524, artist",c. 550–540 BCE,-555,-535,"Greek, Attic",Ceramic,Greek and Roman Art,true
+1916.1062,Black-Figure Oinochoe (Wine Jug): Boxers,Class of London B 524,c. 550–540 BCE,-555,-535,"Greek, Attic",Ceramic,Greek and Roman Art,true
 1916.1065,Das Bachanal,Carl Wilhelm I Kolbe,1772–1835,1772,1832,"Germany, 18th-19th century",Print,Prints,true
 1916.1066,The Dance,Carl Wilhelm I Kolbe,1799,1799,1799,"Germany, 18th-19th century",Print,Prints,true
 1916.1067,Landscape and Three Figures,Carl Wilhelm I Kolbe,1772–1835,1772,1835,"Germany, 18th-19th century",Print,Prints,true
@@ -1284,7 +1284,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1916.1222,Part of a Cap (beniqa),,1700s,1700,1799,"Africa, North Africa, Algeria, Algerian embroiderer",Embroidery,Textiles,true
 1916.1223,Garment or furnishing textile,,early 1900s,1900,1915,"Africa, North Africa, Tunisia, Tunisian embroiderer",Embroidery,Textiles,true
 1916.1224,Fez,,early 1900s,1900,1910,"Africa, North Africa, Algeria, Algerian embroiderer",Embroidery,Textiles,true
-1916.1225,Furnishing textile,"Algerian Embroiderer, maker",1800s,1800,1899,"Africa, North Africa, Algeria, Algerian embroiderer",Embroidery,Textiles,true
+1916.1225,Furnishing textile,Algerian Embroiderer,1800s,1800,1899,"Africa, North Africa, Algeria, Algerian embroiderer",Embroidery,Textiles,true
 1916.1226,Furnishing textile,,1600s–1700s,1600,1799,"Africa, North Africa, Morocco, Chefchaouen, Moroccan embroid",Embroidery,Textiles,true
 1916.1227,Cushion Cover,,18th century,1700,1799,"Turkey, 18th century",Embroidery,Textiles,true
 1916.1228,Embroidered Cushion Cover,,18th century,1700,1799,"Turkey, 18th century",Embroidery,Textiles,true
@@ -3867,8 +3867,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1918.580.a,Medal: Gustaf Wappers (obverse),,1800s,1800,1899,19th century,Metalwork,Decorative Art and Design,true
 1918.580.b,Medal: Gustaf Wappers (reverse),,1800s,1800,1899,19th century,Metalwork,Decorative Art and Design,true
 1918.581,Medal: Albert Bertel Thorvaldsen,,1828,1828,1840,Germany,Metalwork,Decorative Art and Design,true
-1918.582,Medal Depicting Gian Lorenzo Bernini (1598-1680) from the Illustrious Men of the Kingdom of the Two Sicilies,"V. Catenacci, sculptor",1830–34,1830,1834,20th century,Metalwork,Decorative Art and Design,true
-1918.582.a,Medal Depicting Gian Lorenzo Bernini (1598-1680) from the Illustrious Men of the Kingdom of the Two Sicilies (obverse),"V. Catenacci, sculptor",1830–34,1830,1834,20th century,Metalwork,Decorative Art and Design,true
+1918.582,Medal Depicting Gian Lorenzo Bernini (1598-1680) from the Illustrious Men of the Kingdom of the Two Sicilies,V. Catenacci,1830–34,1830,1834,20th century,Metalwork,Decorative Art and Design,true
+1918.582.a,Medal Depicting Gian Lorenzo Bernini (1598-1680) from the Illustrious Men of the Kingdom of the Two Sicilies (obverse),V. Catenacci,1830–34,1830,1834,20th century,Metalwork,Decorative Art and Design,true
 1918.582.b,Medal Depicting Gian Lorenzo Bernini (1598-1680) from the Illustrious Men of the Kingdom of the Two Sicilies (reverse),,1830–34,1830,1834,"France, 20th century",Metalwork,Decorative Art and Design,true
 1918.583,Medal: Antonio Canova,Francesco Putinati,early-mid 1800s,1800,1850,"Italy, 19th century",Metalwork,Decorative Art and Design,true
 1918.583.a,Medal: Antonio Canova (obverse),Francesco Putinati,early-mid 1800s,1800,1850,"Italy, 19th century",Metalwork,Decorative Art and Design,true
@@ -4916,14 +4916,14 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1919.793,Lace Fragment,,1700s,1700,1799,Spain,Lace,Textiles,true
 1919.794,Lace Fragment,,1700s,1700,1799,Spain,Lace,Textiles,true
 1919.795,Lace Fragment,,1700s–1800s,1700,1899,Spain,Lace,Textiles,true
-1919.796,Tile- Thomus,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1919.804,Tile- Letter F,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1919.807,Tile- Floral Border,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1919.816,Tile- Deer Riding a Wolf,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1919.818,Tile- Maltese Cross,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1919.821,Tile- Lozenge of St. Cross Hampshire,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1919.826,Tile- Birds in Heraldic Motif,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1919.829,Tile- Inhabited Scroll,"Moravian Pottery and Tile Works, made by",1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.796,Tile- Thomus,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.804,Tile- Letter F,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.807,Tile- Floral Border,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.816,Tile- Deer Riding a Wolf,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.818,Tile- Maltese Cross,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.821,Tile- Lozenge of St. Cross Hampshire,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.826,Tile- Birds in Heraldic Motif,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1919.829,Tile- Inhabited Scroll,Moravian Pottery and Tile Works,1919,1919,1919,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
 1919.833,Brocaded Textile,,early 1700s,1700,1720,France or Italy,Textile,Textiles,true
 1919.835,Fragment,,18th century,1700,1799,"Spain ?, 18th century",Textile,Textiles,true
 1919.836,Brocade on Tabby,,mid 1700s,1740,1760,"France, mid-18th century, Period of Louis XV (1723-1774)",Textile,Textiles,true
@@ -5961,7 +5961,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1920.367,Tile- Rabbit,Pewabic Pottery,c 1920,1920,1920,"America, Michigan, Detroit, 20th century",Ceramic,Decorative Art and Design,false
 1920.368,Tile- Flower,Grueby Pottery Company,before 1920,1897,1920,"America, Massachusetts, Boston, Early 20th century",Ceramic,Decorative Art and Design,true
 1920.37,Box with Painted Oxhorn,,1800s,1800,1899,"Korea, Joseon dynasty (1392–1910)",Miscellaneous,Korean Art,true
-1920.372,Tile- Hippogriff,"Moravian Pottery and Tile Works, made by",before 1920,1898,1920,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
+1920.372,Tile- Hippogriff,Moravian Pottery and Tile Works,before 1920,1898,1920,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
 1920.379,After the Bath,Mary Cassatt,1901,1901,1901,"America, late 18th-19th Century",Drawing,Drawings,true
 1920.3919,Portrait of a Woman (Judith Colman Bulfinch?),John Smibert,c. 1734,1729,1739,United States,Painting,American Painting and Sculpture,true
 1920.393,Vase,,1644–1911,1644,1911,"China, Qing dynasty (1644-1911)",Ceramic,Chinese Art,true
@@ -6094,7 +6094,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1920.487,Daiitoku,,early to mid-1800s,1800,1868,"Japan, Edo period (1615–1868)",Netsuke,Japanese Art,true
 1920.490,Netsuke with Demon Bathing,,c. 1890,1885,1895,"Japan, Meiji period (1868–1912)",Netsuke,Japanese Art,true
 1920.493,Tengu Travelling as a Priest,,early to mid-1800s,1800,1868,"Japan, Edo period (1615–1868)",Netsuke,Japanese Art,true
-1920.510,Inrō with Crows in Moonlight and Egrets in Snow,"Koma Kyoryū, artist",c. 1772–89,1772,1789,"Japan, Edo period (1615–1868)",Lacquer,Japanese Art,true
+1920.510,Inrō with Crows in Moonlight and Egrets in Snow,Koma Kyoryū,c. 1772–89,1772,1789,"Japan, Edo period (1615–1868)",Lacquer,Japanese Art,true
 1920.514,Portrait of Mrs. George Collier,Joshua Reynolds,18th century,1700,1799,"England, 18th century",Painting,European Painting and Sculpture,true
 1920.515,Tea House Beside the Kamo River in Kyoto,Nishimura Shigenaga,1740s,1740,1749,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
 1920.516,Courtesan Dreaming of her Childhood,Suzuki Harunobu,c. 1770,1765,1775,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
@@ -6601,13 +6601,13 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1921.103,Mahamayuri (Kujaku Myoo),,c. 1868–1912,1868,1912,"Japan, Meiji period (1868–1912)",Painting,Japanese Art,true
 1921.1030,Heart Scarab of Nefer,,1540–1296 BCE,-1540,-1296,"Egypt, New Kingdom (1540–1069 BCE), Dynasty 18",Scarabs,Egyptian and Ancient Near Eastern Art,true
 1921.1032,Book of the Dead of Hori,,c. 1069–945 BCE,-1069,-945,"Egypt, Third Intermediate (1069–715 BCE), Dynasty 21",Funerary Equipment,Egyptian and Ancient Near Eastern Art,true
-1921.1034,Rabbit Tile,"Moravian Pottery and Tile Works, made by",c. 1920,1915,1920,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
-1921.1039,Tile- Islamic Pattern,"Moravian Pottery and Tile Works, made by",before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
-1921.1041,Tile- Dog of Nuremberg,"Moravian Pottery and Tile Works, made by",before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
-1921.1043,Tile- Antelope in Foliage,"Moravian Pottery and Tile Works, made by",before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
-1921.1046,Tile- Double-Headed Eagle,"Moravian Pottery and Tile Works, made by",before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
-1921.1047,Tile- Bird Amid Foliage,"Moravian Pottery and Tile Works, made by",before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
-1921.1049,Tile- Ox of St. Luke,"Moravian Pottery and Tile Works, made by",before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
+1921.1034,Rabbit Tile,Moravian Pottery and Tile Works,c. 1920,1915,1920,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,false
+1921.1039,Tile- Islamic Pattern,Moravian Pottery and Tile Works,before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
+1921.1041,Tile- Dog of Nuremberg,Moravian Pottery and Tile Works,before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
+1921.1043,Tile- Antelope in Foliage,Moravian Pottery and Tile Works,before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
+1921.1046,Tile- Double-Headed Eagle,Moravian Pottery and Tile Works,before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
+1921.1047,Tile- Bird Amid Foliage,Moravian Pottery and Tile Works,before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
+1921.1049,Tile- Ox of St. Luke,Moravian Pottery and Tile Works,before 1921,1898,1921,"America, Pennsylvania, Doylestown, Early 20th century",Ceramic,Decorative Art and Design,true
 1921.105,Stained Glass Roundel with an Angel Holding a Scroll,,c. 1425–50,1420,1455,France,Glass,Medieval Art,true
 1921.106,Saint Catherine with a Kneeling Male Donor,,1400s,1400,1499,"France, Poitou, Melle, 15th century",Glass,Medieval Art,true
 1921.11,The Fairy of the Alps,Henri Fantin-Latour,1873,1873,1873,France,Print,Prints,true
@@ -8078,7 +8078,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1922.362,The Horrors of War: Title Page - Sad Forebodings of What is Going to Happen,Francisco de Goya,c. 1810–20,1810,1820,Spain,Print,Prints,true
 1922.363,"Francisco de Goya y Lucientes, Painter (Self-Portrait), Plate 1",Francisco de Goya,1799 (printed c. 1855),1799,1799,Spain,Print,Prints,true
 1922.364,The Two Lovers,Master MZ,1500–03,1500,1503,Germany,Print,Prints,true
-1922.365,Pelbart of Temesvar Studying in a Garden,"Johann Otmar(?), published by",1620,1620,1620,Germany,Print,Prints,true
+1922.365,Pelbart of Temesvar Studying in a Garden,Johann Otmar(?),1620,1620,1620,Germany,Print,Prints,true
 1922.366,Landscape with a Castle,Hanns Lautensack,1553,1553,1553,Germany,Print,Prints,true
 1922.367,Mocking of Christ,Anthony van Dyck,c. 1630,1625,1635,Flanders,Print,Prints,true
 1922.368,Dante and Virgil with the Vision of Beatrice,Baccio Baldini,c. 1481–1485,1481,1485,Italy,Print,Prints,true
@@ -9399,7 +9399,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1924.126,Pair of Candle Brackets,,c. 1765–1775,1760,1780,"France, Transitional Style, Louis XV to Louis XVI, 18th cent",Furniture and woodwork,Decorative Art and Design,true
 1924.126.1,Candle Bracket (1 of 2),,c. 1765–1775,1760,1780,"France, Transitional Style, Louis XV to Louis XVI, 18th cent",Furniture and woodwork,Decorative Art and Design,true
 1924.126.2,Candle Bracket (2 of 2),,c. 1765–1775,1760,1780,"France, Transitional Style, Louis XV to Louis XVI, 18th cent",Furniture and woodwork,Decorative Art and Design,true
-1924.128,The Reflection,"Hand B, artist; Auguste Rodin",c. 1900–10,1900,1910,"France, late 19th Century-early 20th Century",Drawing,Drawings,true
+1924.128,The Reflection,Hand B,c. 1900–10,1900,1910,"France, late 19th Century-early 20th Century",Drawing,Drawings,true
 1924.129,Silk Shawl,,1800s,1800,1899,"China, 19th century",Embroidery,Textiles,false
 1924.13,Firelight (Mrs. Pennell),James McNeill Whistler,1896,1896,1896,America,Print,Prints,true
 1924.130,Cinerary Urn,,1–200 CE,1,199,"Italy, Roman",Glass,Greek and Roman Art,true
@@ -10013,7 +10013,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1924.817,Shipping and the Ducal Palace,Otto H. Bacher,1888,1888,1888,America,Print,Prints,true
 1924.818,The Descent into Limbo,,1400s,1400,1500,Germany,Print,Prints,true
 1924.819,Virgin on a Crescent with a Starry Crown,Albrecht Dürer,1500s,1500,1600,Germany,Print,Prints,true
-1924.820,Speculum Romanae Magnificentiae: Trajan Between City of Victory and Rome (The Emperor Trajan),"Unknown, None; Marcantonio Raimondi",c. 1530–34,1525,1539,Italy,Print,Prints,true
+1924.820,Speculum Romanae Magnificentiae: Trajan Between City of Victory and Rome (The Emperor Trajan),Unknown,c. 1530–34,1525,1539,Italy,Print,Prints,true
 1924.821,Goat and Donkeys,Johann Heinrich Roos,1645–85,1645,1685,Germany,Print,Prints,true
 1924.822,Johann Heinrich Roos Shepherding (series),Johann Heinrich Roos,1665,1665,1665,Germany,Print,Prints,true
 1924.822.1,Title Page: Shepherd Petting his Dog,Johann Heinrich Roos,1665,1665,1665,Germany,Print,Prints,true
@@ -10549,8 +10549,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1925.146,St. Christopher Crossing the Stream,Albrecht Dürer,1528,1528,1528,Germany,Print,Prints,true
 1925.147,Coat of Arms of Johann Stabius,Wolf Traut,after 1500 (printed later),1500,1800,Germany,Print,Prints,true
 1925.148,Christ Crowned with Thorns,Master AG,c. 1475–1490,1470,1495,Germany,Print,Prints,true
-1925.1484,Woman Playing Violin,"Ivan Mestrovic, artist",c. 1920,1915,1925,America,Drawing,Drawings,false
-1925.1485,Annunciation,"Ivan Mestrovic, artist",c. 1915,1910,1925,America,Drawing,Drawings,false
+1925.1484,Woman Playing Violin,Ivan Mestrovic,c. 1920,1915,1925,America,Drawing,Drawings,false
+1925.1485,Annunciation,Ivan Mestrovic,c. 1915,1910,1925,America,Drawing,Drawings,false
 1925.149,Coronation of the Virgin,Christoffel Jegher,1632–36,1632,1636,Flanders,Print,Prints,true
 1925.15,Trust me! Take my arm...,Honoré Daumier,1866,1866,1866,France,Print,Prints,true
 1925.150,Silenus Accompanied by a Satyr and a Faun,Christoffel Jegher,1630,1625,1635,Flanders,Print,Prints,true
@@ -11190,7 +11190,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1926.273.b,Medal (reverse),Hermon Atkins MacNeil,1926,1926,1926,"America, early 20th century",Metalwork,Decorative Art and Design,false
 1926.274,Seated Nude,Jean Louis Forain,fourth quarter 1800s or first third 1900s,1852,1931,"France, late 19th-early 20th Century",Drawing,Drawings,true
 1926.275,When Life Was Awakening in the Depths of Obscure Matter,Odilon Redon,1883,1883,1883,France,Print,Prints,true
-1926.276,The Man Was Alone in a Night Landscape,"Lemercier & Cie., printer; Odilon Redon",1886,1886,1886,France,Print,Prints,true
+1926.276,The Man Was Alone in a Night Landscape,Lemercier & Cie.,1886,1886,1886,France,Print,Prints,true
 1926.277,The Chimera Gazed at All Things with Fear,Odilon Redon,1886,1886,1886,France,Print,Prints,true
 1926.278,At the Café: Waiter!,Guy Pène du Bois,c. 1904–26,1898,1926,America,Drawing,Drawings,false
 1926.28,"Study for ""Black Bass and Minnows""",Paul B. Travis,1925,1925,1925,"America, Ohio, Cleveland",Drawing,Drawings,false
@@ -11358,7 +11358,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1926.517,Woman's Head with Crown and Earrings,,600–475 BCE,-600,-475,"Greek, Sicily(?)",Sculpture,Greek and Roman Art,true
 1926.518,Kore-Shaped Perfume Flask,,525–500 BCE,-525,-500,"Greece, Rhodes",Sculpture,Greek and Roman Art,true
 1926.519,Woman's Head,,300s BCE,-400,-300,"Greece, Sicily(?)",Sculpture,Greek and Roman Art,true
-1926.520,Oinochoe (Wine Jug) in the Form of a Woman's Head,"Class N, artist",c. 475–450 BCE,-480,-445,"Greek, Attic",Ceramic,Greek and Roman Art,true
+1926.520,Oinochoe (Wine Jug) in the Form of a Woman's Head,Class N,c. 475–450 BCE,-480,-445,"Greek, Attic",Ceramic,Greek and Roman Art,true
 1926.521,Figurine of Demeter with Pig,,400s BCE,-500,-400,"Greece, Athens",Sculpture,Greek and Roman Art,true
 1926.522,Female Figurine,,330–200 BCE,-330,-200,"Greece, Tanagra (Boeotia)",Sculpture,Greek and Roman Art,true
 1926.53,Head of Aphrodite,,c. 100–200 CE,100,200,"Italy, Roman",Sculpture,Greek and Roman Art,true
@@ -11662,7 +11662,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1927.430,Fragment of Copperplate Printed Cotton,Christophe Philippe Oberkampf,c. 1785,1780,1790,France,Textile,Textiles,true
 1927.431,Fragment of Copperplate Printed Cotton with Hunting Scene Design,Horace Vernet,c. 1815,1810,1820,"France, Jouy",Textile,Textiles,true
 1927.432,Strip of Woodblock Printed Cotton,,1798,1798,1798,"France, Beautiran, late 18th century",Textile,Textiles,true
-1927.433,Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B),"The Bateman Group, artist; Lysippides Painter",c. 530–520 BCE,-535,-515,"Greek, Attic",Ceramic,Greek and Roman Art,true
+1927.433,Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B),The Bateman Group,c. 530–520 BCE,-535,-515,"Greek, Attic",Ceramic,Greek and Roman Art,true
 1927.434,White-Ground Lekythos (Oil Vessel): Mourners at Tomb,,"c. 400s BCE, with modern painting",-405,1927,"Greek, Attic",Ceramic,Greek and Roman Art,true
 1927.435,Minoan Petal Bowl,,1600–1500 BCE,-1600,-1500,Crete,Stone,Greek and Roman Art,true
 1927.436,Relief of Striding Warriors,,300–200 BCE,-299,-200,"Greek/South Italian, Taranto (ancient Taras)",Sculpture,Greek and Roman Art,true
@@ -11777,7 +11777,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1928.13,"St. Paul, Alpes Maritimes, France",John Taylor Arms,1927,1927,1927,America,Print,Prints,false
 1928.130,A View of Beacon Hill,Rudolph Ruzicka,1920,1920,1920,America,Print,Prints,false
 1928.131,The Custom House Tower,Rudolph Ruzicka,1919,1919,1919,America,Print,Prints,false
-1928.134,Bookplate for Eva Le Gallienne,"Waslav Richard Rychtarik, artist",1926,1926,1926,"America, Ohio, Cleveland",Print,Prints,false
+1928.134,Bookplate for Eva Le Gallienne,Waslav Richard Rychtarik,1926,1926,1926,"America, Ohio, Cleveland",Print,Prints,false
 1928.135,"Navajo Hogans, Arizona",Ferdinand Burgdorff,1920,1920,1920,"America, Ohio, Cleveland",Print,Prints,false
 1928.136,In Arizona,Ferdinand Burgdorff,1928,1928,1928,"America, Ohio, Cleveland",Print,Prints,false
 1928.137,"First Hotel, Grand Canyon, Arizona",Ferdinand Burgdorff,1927,1927,1927,"America, Ohio, Cleveland",Print,Prints,false
@@ -11958,7 +11958,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1928.6,Copperplate Printed Cotton,John Collins,1765,1765,1765,"England, 18th century",Textile,Textiles,true
 1928.60,San Ildefonso Pottery Design,Kenneth M. Chapman,Before 1928,1920,1928,"America, Native America, New Mexico, San Ildefonso, Early 20",Drawing,Drawings,false
 1928.600,"Grand View Canyon, Arizona",Ferdinand Burgdorff,1927,1927,1927,"America, Ohio, Cleveland",Print,Prints,false
-1928.601,Red-Figure Oinochoe (Wine Jug): Eros and Woman,"Cleveland Group, artist",c. 340–320 BCE,-345,-315,"South Italian, Apulian",Ceramic,Greek and Roman Art,true
+1928.601,Red-Figure Oinochoe (Wine Jug): Eros and Woman,Cleveland Group,c. 340–320 BCE,-345,-315,"South Italian, Apulian",Ceramic,Greek and Roman Art,true
 1928.61,San Ildefonso Pottery Design,Kenneth M. Chapman,Before 1928,1920,1928,"America, Native America, New Mexico, San Ildefonso, Early 20",Drawing,Drawings,false
 1928.62,San Ildefonso Pottery Design,Kenneth M. Chapman,Before 1928,1920,1928,"America, Native America, New Mexico, San Ildefonso, Early 20",Drawing,Drawings,false
 1928.624,Polar Bear,Primavera,c 1928,1928,1928,"France, 20th century",Ceramic,Decorative Art and Design,false
@@ -13000,7 +13000,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1931.193,Pair of Camel Bookends,Alexander Blazys,c. 1931,1931,1931,"America, Ohio, Cleveland",Ceramic,Decorative Art and Design,false
 1931.193.1,Camel Bookend,Alexander Blazys,c. 1931,1931,1931,"America, Ohio, Cleveland",Ceramic,Decorative Art and Design,false
 1931.193.2,Camel Bookend,Alexander Blazys,c. 1931,1931,1931,"America, Ohio, Cleveland",Ceramic,Decorative Art and Design,false
-1931.204,Male Figure,"Totokro Master, maker",by 1931,1900,1931,"Africa, West Africa, Côte d'Ivoire, Baule peoples",Sculpture,African Art,true
+1931.204,Male Figure,Totokro Master,by 1931,1900,1931,"Africa, West Africa, Côte d'Ivoire, Baule peoples",Sculpture,African Art,true
 1931.205,Venus Reclining in a Landscape,Giulio Campagnola,c. 1508–9,1508,1509,"Italy, late 15th-early 16th Century",Print,Prints,true
 1931.206,Child's Head (recto); Standing Clown (verso),Augustus Peck,1931,1926,1931,"America, Ohio, Cleveland",Drawing,Drawings,false
 1931.206.a,Child's Head (recto),Augustus Peck,1931,1926,1931,"America, Ohio, Cleveland",Drawing,Drawings,false
@@ -13632,7 +13632,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1932.965,L'ecrivain,William M. McVey,c. 1932,1927,1932,"United States, Ohio, Cleveland",Sculpture,American Painting and Sculpture,false
 1932.966,Cat-Tails and Honesty,Louise B. Maloney,1931,1931,1931,"United States, Ohio, Cleveland",Painting,American Painting and Sculpture,false
 1932.967,Self-Portrait,Russell Barnett Aitken,c. 1931,1930,1932,"America, Ohio, Cleveland",Ceramic,Decorative Art and Design,false
-1933.100,Negro,"Gillette French, artist",1933,1933,1933,"America, Ohio, Cleveland",Print,Prints,false
+1933.100,Negro,Gillette French,1933,1933,1933,"America, Ohio, Cleveland",Print,Prints,false
 1933.101,Come and Gather Rue,Theresa A. Schmotzer,c. 1933,1931,1933,"America, Ohio, Cleveland",Print,Prints,false
 1933.102,Fontinalis,Hugh Seaver,1911–33,1911,1933,"America, Ohio, Cleveland",Print,Prints,false
 1933.103,The Lily,Elsa Vick Shaw,1906–33,1906,1933,"America, Ohio, Cleveland",Print,Prints,false
@@ -14047,8 +14047,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1933.99,Night Watch,Rockwell Kent,1929,1929,1929,America,Woodblock,Prints,false
 1934.105,"Study for ""Boyhood Memories""",Henry Keller,Before 1934,1930,1934,"America, Ohio, Cleveland",Drawing,Drawings,false
 1934.112,"Windy Day, Schleissheim, Germany",Otto H. Bacher,1879,1879,1879,America,Drawing,Drawings,false
-1934.113,Figure Study,"Gillette French, artist",1931,1931,1931,"America, Ohio, Cleveland",Print,Prints,false
-1934.114,Freesia,"Gillette French, artist",1931,1931,1931,"America, Ohio, Cleveland",Print,Prints,false
+1934.113,Figure Study,Gillette French,1931,1931,1931,"America, Ohio, Cleveland",Print,Prints,false
+1934.114,Freesia,Gillette French,1931,1931,1931,"America, Ohio, Cleveland",Print,Prints,false
 1934.115,"The Washington Monument in the Public Square, Boston",Rudolph Ruzicka,1933,1933,1933,America,Print,Prints,false
 1934.116,Pigeon Roost,Stevan Dohanos,1934,1934,1934,"America, Ohio, Cleveland",Print,Prints,false
 1934.117,Fishermen's Quarters,Jean-Émile Laboureur,1933,1933,1933,"France, 20th century",Print,Prints,true
@@ -15465,7 +15465,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1937.879,"Storage Jar, Half- Fanega Size",,1880,1880,1880,"Southwest, Pueblo, Santa Clara, Post- Contact Period, 19th c",Ceramic,Art of the Americas,true
 1937.88,Clewlines and Buntlines,Arthur John Trevor Briscoe,1925,1925,1925,"England, 20th century",Print,Prints,true
 1937.89,"On the Hard, At Pin Mill",Arthur John Trevor Briscoe,c. 1900–1937,1900,1937,"England, 20th century",Print,Prints,true
-1937.897,Water Jar (Olla),"Histia family?, artist",1920s,1920,1929,"Native North America, Southwest, New Mexico, Acoma Pueblo",Ceramic,Art of the Americas,false
+1937.897,Water Jar (Olla),Histia family?,1920s,1920,1929,"Native North America, Southwest, New Mexico, Acoma Pueblo",Ceramic,Art of the Americas,false
 1937.898,Water Jar (Olla) with Rainbird,,1850–60,1850,1860,"Native North America, Southwest, New Mexico, Zuni (A:shiwi)",Ceramic,Art of the Americas,true
 1937.9,Medal Commemorating the Tenth Anniversary of the National Broadcasting Company,Julio Kilenyi,1936,1936,1936,America,Metalwork,Decorative Art and Design,false
 1937.9.a,Medal Commemorating the Tenth Anniversary of the National Broadcasting Company (obverse),Julio Kilenyi,1936,1936,1936,America,Metalwork,Decorative Art and Design,false
@@ -16031,7 +16031,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1938.309,Portrait Medal of Domenico Novello Malatesta (obverse) Portrait Medal of Domenico Novello Malatesta (reverse),Pisanello,c. 1445,1440,1450,Italy,Sculpture,European Painting and Sculpture,true
 1938.309.a,Portrait Medal of Domenico Novello Malatesta (obverse),Pisanello,c. 1445,1440,1450,Italy,Sculpture,European Painting and Sculpture,true
 1938.309.b,Portrait Medal of Domenico Novello Malatesta (reverse),Pisanello,c. 1445,1440,1450,Italy,Sculpture,European Painting and Sculpture,true
-1938.317,Blue Jar,"Pisgah Forest Pottery, made by",c. 1938,1938,1938,"America, North Carolina, 20th century",Ceramic,Decorative Art and Design,false
+1938.317,Blue Jar,Pisgah Forest Pottery,c. 1938,1938,1938,"America, North Carolina, 20th century",Ceramic,Decorative Art and Design,false
 1938.331,Punch Bowl,Worcester Porcelain Factory,c. 1770,1765,1775,"England, Worcester",Ceramic,Decorative Art and Design,true
 1938.333,The Old Road to the Sea,William Merritt Chase,c. 1893,1888,1898,United States,Painting,American Painting and Sculpture,true
 1938.336,Minature Olla with Hopi Migration Pattern,Tonita Roybal,1930,1930,1930,"Southwest, Pueblo, San Ildefonso, Post-Contact Period, 20th",Ceramic,Art of the Americas,false
@@ -16301,7 +16301,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1939.281,Japanese Iris (Large Blue Iris),John Edwards,1801,1801,1801,"England, late 18th-early 19th Century",Print,Prints,true
 1939.282,"A Selection of Hexandrian Plants, belonging to the natural order of Amaryllidae and Liliacae: Japanese Lily",Robert Havell,1831–1832,1831,1832,"England, 19th century",Print,Prints,true
 1939.283,"Cours d'Histoire Naturelle, contenant les principales espèces du règne animal, classées methodiquemenet: Martynia or Uni",Godefroy Engelmann,1825,1825,1825,France,Print,Prints,true
-1939.284,Pontic Rhododendron,"Jean Louis Prévost, published by",1805,1805,1805,"France, late 18th-early 19th Century",Print,Prints,true
+1939.284,Pontic Rhododendron,Jean Louis Prévost,1805,1805,1805,"France, late 18th-early 19th Century",Print,Prints,true
 1939.285,Gold-banded Iris,Henri Joseph Redouté,1812,1812,1812,France,Print,Prints,true
 1939.286,Reine Claude Plum,Henri Joseph Redouté,1827,1827,1827,France,Print,Prints,true
 1939.287,Crown Imperial Fritillary,Henri Joseph Redouté,1827,1827,1827,France,Print,Prints,true
@@ -20157,7 +20157,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1942.819,Children Playing: The Bath,Charron,1700s,1700,1799,"France, Beauvais, 18th century",Tapestry,Textiles,true
 1942.820,Romans Admiring the Sabine Women,,1570–90,1570,1590,"Belgium, Brussels",Tapestry,Textiles,true
 1942.821,Fire Screen Panel and Frame,Gobelins Manufactory,c. 1775,1770,1780,France,Textile,Textiles,true
-1942.821.a,Fire Screen Panel,"Jacques Neilson, None; Gobelins Manufactory",c. 1775,1770,1780,France,Textile,Textiles,true
+1942.821.a,Fire Screen Panel,Jacques Neilson,c. 1775,1770,1780,France,Textile,Textiles,true
 1942.821.b,Fire Screen (frame),,1900–1942,1900,1942,"France, Modern",Furniture and woodwork,Decorative Art and Design,true
 1942.822,The Flute Player from Set Les Beaux Pastorales,Beauvais,1775,1775,1775,France,Tapestry,Textiles,true
 1942.824,Millefleurs Tapestry with Medici Coat of Arms,,1520s,1520,1525,"Netherlands, Hainault, early 16th century",Tapestry,Textiles,true
@@ -21377,7 +21377,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1945.122,Seated Figurine,,c. 1400–1540,1400,1540,"Peru, Inca, 15th-16th century",Sculpture,Art of the Americas,true
 1945.123,Necklace,,c. 1200–1519,1200,1519,"Mexico, Oaxaca, Mixtec, 13th-16th century",Jewelry,Art of the Americas,true
 1945.124,Ballgame Stone Head (Hacha),,450–550 CE,450,550,"Mesoamerica, Classic Veracruz style",Sculpture,Art of the Americas,true
-1945.125,Footed Dish Depicting Abraham and Isaac,"Ludovico and Angelo Picchi, maker",c. 1545–63,1545,1563,"Italy, Urbino region, Castel-Durante, 16th century",Ceramic,Decorative Art and Design,true
+1945.125,Footed Dish Depicting Abraham and Isaac,Ludovico and Angelo Picchi,c. 1545–63,1545,1563,"Italy, Urbino region, Castel-Durante, 16th century",Ceramic,Decorative Art and Design,true
 1945.126,Pair of Saltcellars,the Patanazzi Family,c. 1570–90,1570,1590,"Italy, Urbino, 16th century",Ceramic,Decorative Art and Design,true
 1945.126.1,Saltcellar,the Patanazzi Family,c. 1570–90,1570,1590,"Italy, Urbino, 16th century",Ceramic,Decorative Art and Design,true
 1945.126.2,Saltcellar,the Patanazzi Family,c. 1570–90,1570,1590,"Italy, Urbino, 16th century",Ceramic,Decorative Art and Design,true
@@ -21862,7 +21862,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1946.215,The Coat of Arms with a Lion and Cock,Albrecht Dürer,probably 1503,1503,1503,"Germany, late 15th-early 16th Century",Print,Prints,true
 1946.216,The Judgment of Paris,Carletto Caliari,c. 1585,1580,1590,Italy,Drawing,Drawings,true
 1946.217,Dead Blue Roller,Hans Hoffmann,1583,1583,1583,Germany,Drawing,Drawings,true
-1946.221,Figure Group of Bacchus and Ariadne,"Orléans Porcelain Factory, None",c. 1759,1755,1765,"Germany, mid-18th century",Ceramic,Decorative Art and Design,true
+1946.221,Figure Group of Bacchus and Ariadne,Orléans Porcelain Factory,c. 1759,1755,1765,"Germany, mid-18th century",Ceramic,Decorative Art and Design,true
 1946.222,Jaguar,,700–1550,700,1550,Unassigned,Metalwork,Art of the Americas,true
 1946.223,Bird Pendant,,c. 1000–1550,1000,1550,"Costa Rica, Diquís region, or Panama, 11th-16th century",Metalwork,Art of the Americas,true
 1946.224,"""Had I the food you waste""",Daniel Robert Fitzpatrick,1946,1946,1946,America,Drawing,Drawings,false
@@ -22096,7 +22096,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1946.429.2,Eve,Daniel Mauch,c. 1535,1530,1540,Germany,Sculpture,European Painting and Sculpture,true
 1946.430,April Snow,Henry Keller,1935,1935,1935,"America, Ohio, Cleveland",Drawing,Drawings,false
 1946.431,Portrait of Juan Maria Osorio,Agustín Esteve y Marques,c. 1786,1781,1791,Spain,Painting,European Painting and Sculpture,true
-1946.432,Julia Hulbert Hubbard,"Anonymous, artist",probably 1800s,1800,1899,United States,Painting,American Painting and Sculpture,true
+1946.432,Julia Hulbert Hubbard,Anonymous,probably 1800s,1800,1899,United States,Painting,American Painting and Sculpture,true
 1946.433,The Digger,Max Kalish,1926,1926,1926,"United States, Ohio, Cleveland",Sculpture,American Painting and Sculpture,false
 1946.434,Riding the Crane,Max Kalish,c. 1926,1921,1931,"United States, Ohio, Cleveland",Sculpture,American Painting and Sculpture,false
 1946.435,Steel into the Sky,Max Kalish,c. 1932,1930,1945,"United States, Ohio, Cleveland",Sculpture,American Painting and Sculpture,false
@@ -22687,7 +22687,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1947.597,Opium Pipe,,1800s,1800,1899,"China, Qing dynasty (1644-1911)",Miscellaneous,Chinese Art,true
 1947.598,Opium Pipe,,1800s,1800,1899,"China, Qing dynasty (1644-1911)",Miscellaneous,Chinese Art,true
 1947.599,Opium Pipe,,1800s,1800,1899,"China, Qing dynasty (1644-1911)",Miscellaneous,Chinese Art,true
-1947.60,Pair of Bottle Coolers (seaux à rafraîchir),"Villeroy Factory, manufacturer; Mennecy- Villeroy Factory",c. 1740,1730,1750,"France, Villeroy, 18th century",Ceramic,Decorative Art and Design,true
+1947.60,Pair of Bottle Coolers (seaux à rafraîchir),Villeroy Factory,c. 1740,1730,1750,"France, Villeroy, 18th century",Ceramic,Decorative Art and Design,true
 1947.60.1,Bottle Cooler (seau à bouteille),Mennecy- Villeroy Factory,c. 1755,1750,1760,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
 1947.60.2,Bottle Cooler (seau a bouteille),Mennecy- Villeroy Factory,c. 1755,1750,1760,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
 1947.600,Opium Pipe,,1800s,1800,1899,"China, Qing dynasty (1644-1911)",Miscellaneous,Chinese Art,true
@@ -24358,9 +24358,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1950.356.b,Saucer,Wedgwood Factory,1800s,1800,1899,"England, Staffordshire, 19th century",Ceramic,Decorative Art and Design,true
 1950.359,Small Plate,Wedgwood Factory,1800s,1800,1899,"England, Staffordshire, 19th century",Ceramic,Decorative Art and Design,true
 1950.361,Plate,Wedgwood Factory,1800s,1800,1899,"England, Staffordshire, 19th century",Ceramic,Decorative Art and Design,true
-1950.362,Pair of Teapots and Creamer Set,"Elijah Mayer & Son, made by",c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
-1950.362.1,Teapot,"Elijah Mayer & Son, made by",c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
-1950.362.1.a,Teapot,"Elijah Mayer & Son, made by",c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
+1950.362,Pair of Teapots and Creamer Set,Elijah Mayer & Son,c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
+1950.362.1,Teapot,Elijah Mayer & Son,c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
+1950.362.1.a,Teapot,Elijah Mayer & Son,c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
 1950.362.1.b,Teapot (cover),Elijah Mayer,c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
 1950.362.2,Teapot,Elijah Mayer,c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
 1950.362.2.a,Teapot,Elijah Mayer,c. 1810,1805,1815,"England, 19th century",Ceramic,Decorative Art and Design,true
@@ -26146,7 +26146,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1952.3.b,Cover for a Tureen,Vincennes Porcelain Factory,c. 1752,1751,1752,"France, Vincennes",Ceramic,Decorative Art and Design,true
 1952.30,Old Gables in Lüneburg,Lyonel Feininger,1924,1924,1924,America,Print,Prints,false
 1952.31,Street Lantern,Lyonel Feininger,1918,1918,1918,America,Print,Prints,false
-1952.313,Sherwood Forest (Pattern No. 2519),"Liebhold Wallach Inc., manufacturer",20th century,1952,1952,"Germany, 20th century",Textile,Textiles,false
+1952.313,Sherwood Forest (Pattern No. 2519),Liebhold Wallach Inc.,20th century,1952,1952,"Germany, 20th century",Textile,Textiles,false
 1952.32,The Green Bridge,Lyonel Feininger,1910,1910,1910,America,Print,Prints,false
 1952.325,Pendant,,400–700,400,700,"Panama, International style, 5th-7th century",Metalwork,Art of the Americas,true
 1952.327,"Plaque, probably from a Reliquary Shrine",,c. 1200–1250,1200,1250,"Mosan, Valley of the Meuse, Gothic period, early 13th centur",Enamel,Medieval Art,true
@@ -26431,7 +26431,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1952.99,The Archangel Michael Piercing the Dragon,Martin Schongauer,c. 1475,1470,1480,Germany,Print,Prints,true
 1953.1,Strawberry Barrel II,Antonio Frasconi,1951,1951,1951,America,Drawing,Drawings,false
 1953.10,The Petit Pont,Charles Meryon,1850,1850,1850,France,Print,Prints,true
-1953.100,Sea Things,"Schiffer Prints, manufacturer; Ray Kaiser Eames",first half of 20th century,1950,1953,America,Textile,Textiles,false
+1953.100,Sea Things,Schiffer Prints,first half of 20th century,1950,1953,America,Textile,Textiles,false
 1953.11,Candelabrum,,100–1 BCE,-100,-1,"Italy, Roman",Sculpture,Greek and Roman Art,true
 1953.12,Lamp,,100–1 BCE,-100,-1,"Italy, Roman",Metalwork,Greek and Roman Art,true
 1953.122,Bowl with Flower Petals,,1300s,1300,1399,"China, Jiangxi Province, Jingdezhen, Yuan dynasty (1271–1368",Ceramic,Chinese Art,true
@@ -26578,7 +26578,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1953.266,The Pilgrims at Emmaus,Maurice Denis,1895,1895,1895,France,Print,Prints,true
 1953.267,"The Sea at Camaret, The Red Rocks",Maximilien Luce,1895,1895,1895,France,Print,Prints,true
 1953.268,Diego Martelli,Edgar Degas,1879,1879,1879,France,Drawing,Drawings,true
-1953.269,Figure of a Monkey on a Dog,"Villeroy Factory, manufacturer; Mennecy- Villeroy Factory",c. 1745,1735,1755,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
+1953.269,Figure of a Monkey on a Dog,Villeroy Factory,c. 1745,1735,1755,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
 1953.270,Pendant,,1–900 CE,1,900,"Mexico, Central Highlands",Jade,Art of the Americas,true
 1953.271,Spear-Thrower,,600–1000,600,1000,"Peru, South Coast?, Middle Horizon?, 6th-10th Century?; mode",Arms and Armor,Art of the Americas,true
 1953.272,Pendant,,250–900 CE,250,900,Maya,Jade,Art of the Americas,true
@@ -27477,7 +27477,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1954.561,The Prophets: Obadiah,Baccio Baldini,c. 1470–75,1470,1475,"Italy, Florence",Print,Prints,true
 1954.562,The Prophets: Amos,Baccio Baldini,c. 1470–75,1470,1475,"Italy, Florence",Print,Prints,true
 1954.563,"Vulcan, Apollo, and Cupid",Benedetto Montagna,c. 1515–20,1500,1558,Italy,Print,Prints,true
-1954.564,Faun Attacking a Snake,"Unknown, artist; Andrea Mantegna",1470–1500,1470,1500,Italy,Print,Prints,true
+1954.564,Faun Attacking a Snake,Unknown,1470–1500,1470,1500,Italy,Print,Prints,true
 1954.565,St. John on the Island of Patmos,Virgil Solis,c. 1545–55,1545,1555,Germany,Print,Prints,true
 1954.566,Birth of Adonis,Benedetto Montagna,c. 1515–20,1515,1520,Italy,Print,Prints,true
 1954.567,St. Christopher,Alart du Hameel,1478–1506,1478,1506,"Netherlands, 15th century",Print,Prints,true
@@ -27565,7 +27565,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1954.662,Interior of an Inn,,1800s,1800,1899,Netherlands,Drawing,Drawings,true
 1954.663,Mercury and Argos,Joseph Brett,c. 1836–48,1831,1848,"England, 19th century",Drawing,Drawings,true
 1954.664,Christ and His Disciples,Joseph Brett,c. 1836–48,1831,1848,"England, 19th century",Drawing,Drawings,true
-1954.665,The Ford,"Anonymous, artist",1700s,1700,1799,"England, British School, 18th century",Drawing,Drawings,true
+1954.665,The Ford,Anonymous,1700s,1700,1799,"England, British School, 18th century",Drawing,Drawings,true
 1954.666,Sketches: Figures and Animals,Thomas Gainsborough,1742–88,1742,1788,"England, 18th century",Drawing,Drawings,true
 1954.667,Highland Lassie,Edwin Henry Landseer,c. 1824–73,1824,1873,"England, 19th century",Drawing,Drawings,true
 1954.668,Ruins of an Abbey,Charles Norris,c. 1812–58,1810,1858,"England, 19th century",Drawing,Drawings,true
@@ -28050,7 +28050,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1955.318,"Voyage aux Régions équinoxiales du nouveau continent, fait dans les années 1709 à 1804: Monographie des melastomacées: N","Alexander, Freiherr von Humboldt",1816–1823,1816,1823,"Germany, 19th century",Print,Prints,true
 1955.319,"Voyage aux Régions équinoxiales du nouveau continent, fait dans les années 1709 à 1804: Monographie des melastomacées: N","Alexander, Freiherr von Humboldt",1816–1823,1816,1823,"Germany, 19th century",Print,Prints,true
 1955.320,"Histoire générale des insects de Suriname et de toute l'Europe: Vol I, No. 55 - Poivre d'inde",Maria Sibylla Merian,1771,1771,1771,Switzerland,Print,Prints,true
-1955.321,"Collection des fleurs et des fruits: Branches de rousselet, pêche, prune et raisin","Jean Louis Prévost, artist",1805,1805,1805,France,Print,Prints,true
+1955.321,"Collection des fleurs et des fruits: Branches de rousselet, pêche, prune et raisin",Jean Louis Prévost,1805,1805,1805,France,Print,Prints,true
 1955.322,Les Liliacées: Amaryllis Lutes,Henri Joseph Redouté,1802–1816,1802,1816,France,Print,Prints,true
 1955.323,Les Liliacées: Crocus Sativus,Henri Joseph Redouté,1802–1816,1802,1816,France,Print,Prints,true
 1955.324,Les Liliacées: Cypripedium calceolus,Henri Joseph Redouté,1802–1816,1802,1816,France,Print,Prints,true
@@ -28252,9 +28252,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1955.537,"Fence Corner in Winter, Northern Ohio",Henry Keller,c. 1891–1949,1891,1949,"America, Ohio, Cleveland",Drawing,Drawings,false
 1955.538,Sunflower,Henry Keller,c. 1914–1915,1914,1915,"America, Ohio, Cleveland",Drawing,Drawings,false
 1955.539,Designs for Music Room,Michael A. Sarisky,1928,1928,1928,"America, Ohio, Cleveland",Drawing,Drawings,false
-1955.54,Medal,"Ivan Mestrovic, artist",1954,1954,1954,America,Metalwork,Decorative Art and Design,false
-1955.54.a,Medal (obverse),"Ivan Mestrovic, artist",1954,1954,1954,America,Metalwork,Decorative Art and Design,false
-1955.54.b,Medal (reverse),"Ivan Mestrovic, artist",1954,1954,1954,America,Metalwork,Decorative Art and Design,false
+1955.54,Medal,Ivan Mestrovic,1954,1954,1954,America,Metalwork,Decorative Art and Design,false
+1955.54.a,Medal (obverse),Ivan Mestrovic,1954,1954,1954,America,Metalwork,Decorative Art and Design,false
+1955.54.b,Medal (reverse),Ivan Mestrovic,1954,1954,1954,America,Metalwork,Decorative Art and Design,false
 1955.540,Dahlias,Henry Keller,c. 1891–1949,1891,1949,"America, Ohio, Cleveland",Drawing,Drawings,false
 1955.541,Pink Herme,Henry Keller,1942,1942,1942,"United States, Ohio, Cleveland",Painting,American Painting and Sculpture,false
 1955.542,Woods Scene,Henry Keller,c. 1901,1886,1906,"United States, Ohio, Cleveland",Painting,American Painting and Sculpture,false
@@ -28663,9 +28663,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1956.604,"Views of Rome: The So-called Tempio della Tosse, near Tivoli",Giovanni Battista Piranesi,1763,1763,1763,Italy,Print,Prints,true
 1956.605,Albert Schweitzer,Arthur William Heintzelman,c. 1916–56,1916,1956,America,Print,Prints,false
 1956.606,Tripod: Ding,,1368–1644,1368,1644,"China, Ming dynasty (1368–1644)",Ceramic,Chinese Art,true
-1956.607,Lobster (recto) Sketch of an Armoured Male Figure (verso),"Anonymous, artist",1600s,1600,1699,Flanders,Drawing,Drawings,true
-1956.607.a,Lobster (recto),"Anonymous, artist",1600s,1600,1699,Flanders,Drawing,Drawings,true
-1956.607.b,Sketch of an Armoured Male Figure (verso),"Anonymous, artist",1600s,1600,1699,Flanders,Drawing,Drawings,true
+1956.607,Lobster (recto) Sketch of an Armoured Male Figure (verso),Anonymous,1600s,1600,1699,Flanders,Drawing,Drawings,true
+1956.607.a,Lobster (recto),Anonymous,1600s,1600,1699,Flanders,Drawing,Drawings,true
+1956.607.b,Sketch of an Armoured Male Figure (verso),Anonymous,1600s,1600,1699,Flanders,Drawing,Drawings,true
 1956.608,"Homewards, Evening",Edmund Blampied,1913,1913,1913,"England, 20th century",Print,Prints,false
 1956.609,Weary,Edmund Blampied,1913,1913,1913,"England, 20th century",Print,Prints,false
 1956.610,Flies,Edmund Blampied,1913,1913,1913,"England, 20th century",Print,Prints,false
@@ -28931,7 +28931,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1957.186,Free Form Dish,John F. Puskas,1956,1956,1956,"America, Ohio, Cleveland",Enamel,Decorative Art and Design,false
 1957.187,Oregon Coast,Edith Hogen Peck,1953,1953,1953,"America, Ohio, Cleveland",Drawing,Drawings,false
 1957.188,October,Lillian Wilkens,c. 1957,1952,1957,"America, Ohio, Cleveland",Drawing,Drawings,false
-1957.190,Collection des fleurs et des fruits: Branches de Cérises précoce,"Jean Louis Prévost, artist",1805,1805,1805,France,Print,Prints,true
+1957.190,Collection des fleurs et des fruits: Branches de Cérises précoce,Jean Louis Prévost,1805,1805,1805,France,Print,Prints,true
 1957.191,Plantae Selectae: No. 5 - Anona,Georg Dionysius Ehret,published 1750–73,1773,1773,"Germany, 18th century",Print,Prints,true
 1957.192,Plantae Selectae: No. 37 - Yucca,Georg Dionysius Ehret,published 1750–73,1773,1773,"Germany, 18th century",Print,Prints,true
 1957.193,Plantae Selectae: No. 39 - Lilio-Gladiolus,Georg Dionysius Ehret,published 1750–73,1773,1773,"Germany, 18th century",Print,Prints,true
@@ -29397,9 +29397,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1958.299,Study for Hadrian's Villa,Peter Blume,1957,1957,1957,America,Drawing,Drawings,false
 1958.3,Ecstatic Artist,Saul Steinberg,1950,1950,1950,America,Drawing,Drawings,false
 1958.30,Landscape with Wheelbarrow,Vincent van Gogh,1883,1883,1883,Netherlands,Drawing,Drawings,true
-1958.300,Two Men Tying a Bundle (recto) Five Figure Studies (verso),"Anonymous, artist",1600s,1600,1699,France,Drawing,Drawings,true
-1958.300.a,Two Men Tying a Bundle (recto),"Anonymous, artist",1600s,1600,1699,France,Drawing,Drawings,true
-1958.300.b,Five Figure Studies (verso),"Anonymous, artist",1600s,1600,1699,France,Drawing,Drawings,true
+1958.300,Two Men Tying a Bundle (recto) Five Figure Studies (verso),Anonymous,1600s,1600,1699,France,Drawing,Drawings,true
+1958.300.a,Two Men Tying a Bundle (recto),Anonymous,1600s,1600,1699,France,Drawing,Drawings,true
+1958.300.b,Five Figure Studies (verso),Anonymous,1600s,1600,1699,France,Drawing,Drawings,true
 1958.301,Sunday Afternoon,Edmund Blampied,1922,1922,1922,"England, 20th century",Print,Prints,false
 1958.302,The Devon Coast,Edward Bouverie Hoyton,1915–58,1915,1958,"England, 20th century",Print,Prints,false
 1958.303,Saracensco,Edward Bouverie Hoyton,1915–58,1915,1958,"England, 20th century",Print,Prints,false
@@ -30559,7 +30559,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1962.11,Wisteria,Gabor Peterdi,1960,1960,1960,America,Print,Prints,false
 1962.110,"Entrée de Brasseur, dans Chilpéric",Henri de Toulouse-Lautrec,1895,1895,1895,France,Print,Prints,true
 1962.111,"Untitled, from Album 13",Joan Miró,1948,1948,1948,Spain,Print,Prints,false
-1962.112,Seated Figure,"Anonymous, artist; Henry Moore",c. 1928–62,1928,1962,"England, 20th century",Drawing,Drawings,false
+1962.112,Seated Figure,Anonymous,c. 1928–62,1928,1962,"England, 20th century",Drawing,Drawings,false
 1962.113,Daisies,Robert Sargent Austin,1928,1928,1928,"England, 20th century",Print,Prints,false
 1962.114,Monumental Vaulted Hall with Staircase,Giuseppe Galli Bibiena,1725–50(?),1725,1750,Italy,Drawing,Drawings,true
 1962.115,A Monk Preaching,Pier Francesco Mola,mid 17th century?,1630,1666,Italy,Drawing,Drawings,true
@@ -30662,7 +30662,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1962.208,Pair or Putti Statuettes: Putto as Summer and Putto as Spring,Ferdinand Tietz,c. 1765,1760,1770,"Germany, 18th century",Sculpture,European Painting and Sculpture,true
 1962.208.1,Putto as Summer,Ferdinand Tietz,c. 1765,1760,1770,"Germany, 18th century",Sculpture,European Painting and Sculpture,true
 1962.208.2,Putto as Spring,Ferdinand Tietz,c. 1765,1760,1770,"Germany, 18th century",Sculpture,European Painting and Sculpture,true
-1962.21,Landscape,"Anonymous, artist; Jan Hackaert",1700s,1700,1799,Netherlands,Drawing,Drawings,true
+1962.21,Landscape,Anonymous,1700s,1700,1799,Netherlands,Drawing,Drawings,true
 1962.211,Baptismal Bowl with Christian Design of Cross and Insignia of the Society of Jesus: Hagi Ware,,c. 1600,1595,1605,"Japan, Momoyama period (1573–1615)",Ceramic,Japanese Art,true
 1962.213,Adoring Monk,,early 500s,500,525,"China, Northern Wei dynasty (386-534)",Sculpture,Chinese Art,true
 1962.214,Pair of Bowls,,1736–95,1736,1795,"China, Qing dynasty (1644-1911), Qianlong mark and reign (17",Jade,Chinese Art,true
@@ -31737,7 +31737,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1962.317,Spindle Whorl,,700s - 900s,700,999,"Iran, early Islamic period",Spindle Whorl,Textiles,true
 1962.318,Spindle Whorl,,700s - 900s,700,999,"Iran, early Islamic period",Spindle Whorl,Textiles,true
 1962.319,Spindle Whorl,,700s - 900s,700,999,"Iran, early Islamic period",Spindle Whorl,Textiles,true
-1962.32,Panel with Royal Woman,"K’in Lakam Chahk, sculptor; Jun Nat Omootz, sculptor",c. 795,750,850,"Guatemala or Mexico, Usumacinta River region, Maya style",Sculpture,Art of the Americas,true
+1962.32,Panel with Royal Woman,K’in Lakam Chahk,c. 795,750,850,"Guatemala or Mexico, Usumacinta River region, Maya style",Sculpture,Art of the Americas,true
 1962.320,Spindle Whorl,,700s–900s,700,999,"Iran, early Islamic period",Spindle Whorl,Textiles,true
 1962.321,Spindle Whorl,,700s - 900s,700,999,"Iran, early Islamic period",Spindle Whorl,Textiles,true
 1962.322,Spindle Whorl,,700s - 900s,700,999,"Iran, early Islamic period",Spindle Whorl,Textiles,true
@@ -31873,7 +31873,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1962.43,Daoist Retreat in Mountain and Stream (Landscape after Ni Zan [1301–1374]),Lu Zhi,1567,1567,1567,"China, Ming dynasty (1368–1644)",Painting,Chinese Art,true
 1962.430,The Wood Engravings of Leonard Baskin,Leonard Baskin,1961,1961,1961,America,Print,Prints,false
 1962.430.1,"The Lovers, New Year's Greeting",Leonard Baskin,1948,1943,1953,America,Print,Prints,false
-1962.430.10,Bee; Dragon Fly; Mandrill from A Little Book of Natural History,"The Gehenna Press, publisher; Leonard Baskin",1951,1951,1951,America,Print,Prints,false
+1962.430.10,Bee; Dragon Fly; Mandrill from A Little Book of Natural History,The Gehenna Press,1951,1951,1951,America,Print,Prints,false
 1962.430.11,Three Women before a Plain; St. Anthony; Illustration to Wilfred Owen; Mental Cases from Wilfred Owen; Sienese Head; Lit,Leonard Baskin,1952,1947,1957,America,Print,Prints,false
 1962.430.12,King David; Head; Abraham and Isaac; Thief Crucified; Man and the City,Leonard Baskin,1952,1947,1957,America,Print,Prints,false
 1962.430.13,Blind Man; Three Blind Men; Ex-libris for M. & B. Esty; Dead Bird; Pomegranate; Ex-libris for R. G. Dick; Mark for Hyman,Leonard Baskin,1952,1947,1957,America,Print,Prints,false
@@ -31884,8 +31884,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1962.430.18,"Pg. 3 from ""The Tunning of Elynour Rummynge,"" by John Skelton; Pg. 15 of above",Leonard Baskin,1953,1948,1958,America,Print,Prints,false
 1962.430.19,"Pg. 34 of ""The Tunning of Elynour Rummynge,"" by John Skelton; Pg. 32 of above; Pg. 27 of above; Pg. 24 of above; Pg. 11",Leonard Baskin,1953,1948,1958,America,Print,Prints,false
 1962.430.2,Three Nude Men,Leonard Baskin,1949,1944,1954,America,Print,Prints,false
-1962.430.20,"Pages from ""Castle Street Dogs""","The Gehenna Press, None; Leonard Baskin",1952,1952,1952,America,Print,Prints,false
-1962.430.21,"From ""Castle Street Dogs""","The Gehenna Press, None; Leonard Baskin",1952,1952,1952,America,Print,Prints,false
+1962.430.20,"Pages from ""Castle Street Dogs""",The Gehenna Press,1952,1952,1952,America,Print,Prints,false
+1962.430.21,"From ""Castle Street Dogs""",The Gehenna Press,1952,1952,1952,America,Print,Prints,false
 1962.430.22,Castle; Small Castle,Leonard Baskin,1953,1952,1952,America,Print,Prints,false
 1962.430.23,"The Wood Engravings of Leonard Baskin: Number 82, View in Worcester",Leonard Baskin,1953,1953,1953,America,Print,Prints,false
 1962.430.24,Plow and Dove,Leonard Baskin,1953,1953,1953,America,Print,Prints,false
@@ -31911,8 +31911,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1962.430.42,Stag; Boar; The Ascension,Leonard Baskin,1957,1952,1962,America,Print,Prints,false
 1962.430.43,Skull (unfinished); Projected Ex-Libris; Pomegranate Tree; Owl and pomegranate; Bird's Skull,Leonard Baskin,1957,1952,1962,America,Print,Prints,false
 1962.430.44,Ernst Barlach; Hart Crane,Leonard Baskin,1957,1957,1957,America,Print,Prints,false
-1962.430.45,"The Sea, Illustration for Poem IV in Voyages: Six Poems from White Buildings by Hart Crane","Museum of Modern Art, NY, publisher; Leonard Baskin",1957,1957,1957,America,Print,Prints,false
-1962.430.46,"Venus Murex Shell; Sea Weed, from Voyages: Six Poems from White Buildings, by Hart Crane","Museum of Modern Art, NY, publisher; Leonard Baskin",1957,1957,1957,America,Print,Prints,false
+1962.430.45,"The Sea, Illustration for Poem IV in Voyages: Six Poems from White Buildings by Hart Crane","Museum of Modern Art, NY",1957,1957,1957,America,Print,Prints,false
+1962.430.46,"Venus Murex Shell; Sea Weed, from Voyages: Six Poems from White Buildings, by Hart Crane","Museum of Modern Art, NY",1957,1957,1957,America,Print,Prints,false
 1962.430.47,Seascape,Leonard Baskin,1957,1952,1962,America,Print,Prints,false
 1962.430.48,Bird,Leonard Baskin,1957,1957,1957,America,Print,Prints,false
 1962.430.49,Death of the Laureate,Leonard Baskin,1957,1952,1962,America,Print,Prints,false
@@ -31921,7 +31921,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1962.430.51,"Ex-Libris for M. W. Bick, M.D.; Dog",Leonard Baskin,1958,1958,1958,America,Print,Prints,false
 1962.430.52,Tobias and the Angel,Leonard Baskin,1958,1958,1958,America,Print,Prints,false
 1962.430.53,Envy; Pride; Sloth; Wrath,Leonard Baskin,1958,1953,1963,America,Print,Prints,false
-1962.430.54,"Avarice; Gluttony; Lust from The Seven Deadly Sins, Poems by Anthony Hecht","The Gehenna Press, publisher; Leonard Baskin",1958,1958,1958,America,Print,Prints,false
+1962.430.54,"Avarice; Gluttony; Lust from The Seven Deadly Sins, Poems by Anthony Hecht",The Gehenna Press,1958,1958,1958,America,Print,Prints,false
 1962.430.55,Crow,Leonard Baskin,1958,1958,1958,America,Print,Prints,false
 1962.430.56,"""Struwwelpeter,"" poem by Anthony Hecht",Leonard Baskin,1958,1953,1963,America,Print,Prints,false
 1962.430.57,Silversword; Projected Ex-Libris for E.S.B.: Floral Wreath,Leonard Baskin,1958,1958,1958,America,Print,Prints,false
@@ -32098,13 +32098,13 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1963.238,Was lauft er?,Paul Klee,1932,1932,1932,"Germany, 20th century",Print,Prints,false
 1963.239,Dampfer auf der Elbe-Steamer on the Elbe,Karl Schmidt-Rottluff,1906,1906,1906,"Germany, 20th century",Print,Prints,false
 1963.240,The Nativity with God the Father and the Holy Spirit,Giovanni Benedetto Castiglione,c. 1645,1640,1650,Italy,Print,Prints,true
-1963.241,Parade Horse,"Anonymous, artist",1619?,1614,1624,Italy,Drawing,Drawings,true
+1963.241,Parade Horse,Anonymous,1619?,1614,1624,Italy,Drawing,Drawings,true
 1963.242,"Christ on the Mount of Olives, The Flagellation, Christ Crowned with Thorns, The Crucifixion",Martin Johann Schmidt,1788,1788,1788,"Germany, 18th century",Drawing,Drawings,true
 1963.242.1,Christ on the Mount of Olives,Martin Johann Schmidt,1788,1788,1788,"Germany, 18th century",Drawing,Drawings,true
 1963.242.2,The Flagellation,Martin Johann Schmidt,1788,1788,1788,"Germany, 18th century",Drawing,Drawings,true
 1963.242.3,Christ Crowned with Thorns,Martin Johann Schmidt,1788,1788,1788,"Germany, 18th century",Drawing,Drawings,true
 1963.242.4,The Crucifixion,Martin Johann Schmidt,1788,1788,1788,"Germany, 18th century",Drawing,Drawings,true
-1963.246,Christ Administering the Host,"Anonymous, artist",1700s,1700,1800,Italy,Drawing,Drawings,true
+1963.246,Christ Administering the Host,Anonymous,1700s,1700,1800,Italy,Drawing,Drawings,true
 1963.247,Vase,René Lalique,c. 1930,1925,1935,"France, 20th century",Glass,Decorative Art and Design,true
 1963.248,Plate,Cozzi Porcelain Factory,1770–90,1770,1790,"Italy, Venice",Ceramic,Decorative Art and Design,true
 1963.250,Frog Pendant,,c. 1000–1550,1000,1550,"Panama, Veraguas-Chiriquí style, 11th-16th century",Metalwork,Art of the Americas,true
@@ -33169,7 +33169,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1963.87,Romulus and Remus Found by Faustulus (recto) Concentric Circles (verso),Romanino,c. 1535,1530,1540,Italy,Drawing,Drawings,true
 1963.87.a,Romulus and Remus Found by Faustulus (recto),Romanino,c. 1535,1530,1540,Italy,Drawing,Drawings,true
 1963.87.b,Concentric Circles (verso),Romanino,c. 1535,1530,1540,Italy,Drawing,Drawings,true
-1963.88,Head of a Man in a Cap,"Anonymous, artist; Albrecht Dürer",16th century,1500,1599,Germany,Drawing,Drawings,true
+1963.88,Head of a Man in a Cap,Anonymous,16th century,1500,1599,Germany,Drawing,Drawings,true
 1963.89,Best Location in the Nation,Francis Hewitt,1962,1962,1962,"America, Ohio, Cleveland",Painting,Contemporary Art,false
 1963.90,Space Lattice,Edwin Mieczkowski,1962,1962,1962,America,Painting,Contemporary Art,false
 1963.91,"La Cervara, the Roman Campagna",Jean Baptiste Camille Corot,c. 1830–31,1830,1831,France,Painting,Modern European Painting and Sculpture,true
@@ -34313,7 +34313,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1964.505,Cup and Saucer (Tasse et soucoupe),Chantilly Porcelain Factory,c. 1775–95,1775,1795,"France, Chantilly",Ceramic,Decorative Art and Design,true
 1964.505.a,Tea Bowl,Chantilly Porcelain Factory,1800s(?),1800,1899,"France, Chantilly",Ceramic,Decorative Art and Design,true
 1964.505.b,Saucer,Chantilly Porcelain Factory,1800s(?),1800,1899,"France, Chantilly",Ceramic,Decorative Art and Design,true
-1964.506,Cup (Tasse),"Villeroy Factory, manufacturer; Mennecy- Villeroy Factory",c. 1737,1732,1743,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
+1964.506,Cup (Tasse),Villeroy Factory,c. 1737,1732,1743,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
 1964.507,Custard Cup with Cover (pot à jus),Mennecy- Villeroy Factory,c. 1750–55,1745,1760,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
 1964.507.a,Custard Cup (pot à jus),Mennecy- Villeroy Factory,c. 1750–55,1745,1760,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
 1964.507.b,Cover for a Custard Cup (pot à jus),Mennecy- Villeroy Factory,c. 1750–55,1745,1760,"France, Mennecy, 18th century",Ceramic,Decorative Art and Design,true
@@ -34370,7 +34370,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1964.60,Summer Flowers,Antonio Frasconi,1963,1963,1963,"United States, Maryland, Baltimore Museum of Art, 20th centu",Bound Volume,Prints,false
 1964.7,"View on Sir John Moreshead's Estate at Blisland near Bodmin, Cornwall",Thomas Rowlandson,1805,1805,1805,"England, early 19th Century",Print,Prints,true
 1964.8,"Rowlandson's Sketches from Nature: Fowey, Cornwall",Thomas Rowlandson,1809,1809,1809,"England, early 19th Century",Print,Prints,true
-1964.84,Sampler,"Alles Corbett, artist","February 17, 1755",1755,1755,"England, Stony Stratford, 18th century",Sampler,Textiles,true
+1964.84,Sampler,Alles Corbett,"February 17, 1755",1755,1755,"England, Stony Stratford, 18th century",Sampler,Textiles,true
 1964.88,Armor for Man and Horse with Völs-Colonna Arms,,c. 1575,1570,1580,"North Italy, 16th century",Arms and Armor,Medieval Art,true
 1964.88.a,Close Helmet,,c.1575,1570,1580,"North Italy, 16th century",Arms and Armor,Medieval Art,false
 1964.88.aa,Girth,,c.1575,1570,1580,"North Italy, 16th century",Arms and Armor,Medieval Art,false
@@ -34593,7 +34593,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1965.46,Windbent Cypress,Ernest Haskell,1891–1925,1891,1925,America,Print,Prints,true
 1965.461,The Sunflower Arch,Charles Burchfield,1917,1917,1917,America,Drawing,Drawings,false
 1965.462,Deserted House,Charles Burchfield,1923,1923,1923,America,Drawing,Drawings,false
-1965.463,St. Tropez (The Port of St. Tropez),"L'Estampe Originale, publisher; Paul Signac",1894,1894,1894,"France, late 19th-early 20th century",Print,Prints,true
+1965.463,St. Tropez (The Port of St. Tropez),L'Estampe Originale,1894,1894,1894,"France, late 19th-early 20th century",Print,Prints,true
 1965.464,Intaglio with the Tail of a Sea Monster,,300s CE,300,399,Early Christian,Glyptic,Medieval Art,true
 1965.465,Cameo: Head of Diana,,25 BCE - 100 CE,-25,100,"Italy, Roman",Glass,Greek and Roman Art,true
 1965.466,Bird Pendant,,900–1550,900,1550,"Colombia, Tairona",Metalwork,Art of the Americas,true
@@ -34642,7 +34642,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1965.532,Summer Night,James Merritt Ives,c. 1857–72,1857,1872,America,Print,Prints,true
 1965.533,Up the Hudson,James Merritt Ives,c. 1857–72,1857,1872,America,Print,Prints,true
 1965.534,The Western Farmer's Home,James Merritt Ives,c. 1857–71,1857,1871,America,Print,Prints,true
-1965.535,The Old Grist Mill,"Anonymous, artist; Haskell & Allen",19th century,1800,1899,America,Print,Prints,true
+1965.535,The Old Grist Mill,Anonymous,19th century,1800,1899,America,Print,Prints,true
 1965.536,Changing Horses,Samuel Williams Fores,1776–1838,1776,1838,"England, 19th century",Print,Prints,true
 1965.537,Mount Vernon,Thomas Lawler San Francisco,1867,1867,1867,America,Print,Prints,true
 1965.538,The Holy Family with Two Musician Angels,Albrecht Dürer,1511,1511,1511,Germany,Print,Prints,true
@@ -34686,7 +34686,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1965.59,Reclining Nude,Othone Coubine,1900s,1900,1965,"France, 20th century",Print,Prints,false
 1965.597,Textile,,1900s,1900,1965,"England, 20th century",Textile,Textiles,true
 1965.60,Prelude,Arthur B. Davies,1920,1920,1920,America,Print,Prints,false
-1965.604,World of Space,"Morton-Sundour & Co, manufacturer",20th century,1900,1965,"England, 20th century",Textile,Textiles,true
+1965.604,World of Space,Morton-Sundour & Co,20th century,1900,1965,"England, 20th century",Textile,Textiles,true
 1965.61,Moonlight on the Grassy Bank,Arthur B. Davies,1920,1920,1920,America,Print,Prints,false
 1965.62,By the Sea,Arthur B. Davies,1919,1919,1919,America,Print,Prints,false
 1965.63,Circling Doves,Arthur B. Davies,1922,1922,1922,America,Print,Prints,false
@@ -34786,9 +34786,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1966.166,The Two Birds,Marc Dautry,1950?–66,1950,1966,"France, 20th century",Print,Prints,false
 1966.167,David with the Head of Goliath,Pieter Serwouters,1620s–30s,1620,1639,Netherlands,Print,Prints,true
 1966.168,Male Nude,Hans Erni,1956,1956,1956,Switzerland,Drawing,Drawings,false
-1966.169,Apollo Flaying Marsyas (recto); Two Sketches of a Mother and Child (verso),"Anonymous, artist",1500s,1500,1599,"Germany (or Netherlands), 16th century",Drawing,Drawings,true
-1966.169.a,Apollo Flaying Marsyas (recto),"Anonymous, artist",1500s,1500,1599,"Germany (or Netherlands), 16th century",Drawing,Drawings,true
-1966.169.b,Two Sketches of a Mother and Child (verso),"Anonymous, artist",1500s,1500,1599,"Germany (or Netherlands), 16th century",Drawing,Drawings,true
+1966.169,Apollo Flaying Marsyas (recto); Two Sketches of a Mother and Child (verso),Anonymous,1500s,1500,1599,"Germany (or Netherlands), 16th century",Drawing,Drawings,true
+1966.169.a,Apollo Flaying Marsyas (recto),Anonymous,1500s,1500,1599,"Germany (or Netherlands), 16th century",Drawing,Drawings,true
+1966.169.b,Two Sketches of a Mother and Child (verso),Anonymous,1500s,1500,1599,"Germany (or Netherlands), 16th century",Drawing,Drawings,true
 1966.17,Seated Figurine,,"1–700 CE (thermoluminescence date, 225–1055 CE)",1,700,"Mexico, Gulf Coast, Huastec, Pánuco style",Sculpture,Art of the Americas,true
 1966.170,Marigold,Leonard Baskin,1937–66,1937,1966,America,Print,Prints,false
 1966.171,Profile,Raphael Soyer,1914–66,1914,1966,America,Print,Prints,false
@@ -35488,7 +35488,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1967.299,Cherry Blossom,"A & F Silk Company, Inc.",1967,1967,1967,America,Textile,Textiles,false
 1967.3,Accent Grave,Franz Kline,1955,1955,1955,United States,Painting,American Painting and Sculpture,false
 1967.30,Judith with the Head of Holofernes,,mid-1800s,1825,1875,France,Sculpture,Modern European Painting and Sculpture,true
-1967.300,Stained Glass,"Waldburgh and Company, Inc., manufacturer",1967,1967,1967,America,Textile,Textiles,false
+1967.300,Stained Glass,"Waldburgh and Company, Inc.",1967,1967,1967,America,Textile,Textiles,false
 1967.31,Bust of a Lady,Jules Dalou,c. 1875,1870,1880,France,Sculpture,Modern European Painting and Sculpture,true
 1967.32,Statuette of a Warrior,,500–450 BCE,-500,-450,Etruscan,Sculpture,Greek and Roman Art,true
 1967.327,Hunting Group,,1900s,1900,1967,Austria,Ceramic,Decorative Art and Design,true
@@ -35852,9 +35852,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1968.64.2,Putto,,late 1500s,1575,1599,"Italy, Rome",Sculpture,European Painting and Sculpture,true
 1968.66,Madonna Nursing the Christ Child,Bartolomé Esteban Murillo,c. 1670–72,1665,1677,Spain,Drawing,Drawings,true
 1968.67,A Song Afloat,Maybelle Stamper,1951,1951,1951,America,Print,Prints,false
-1968.68,Allegorical Figure (recto and verso),"Anonymous, artist",1800s?,1800,1899,"Italy, style of 17th century",Drawing,Drawings,true
-1968.68.a,Allegorical Figure (recto),"Anonymous, artist",1800s?,1800,1899,"Italy, style of 17th century",Drawing,Drawings,true
-1968.68.b,Allegorical Figure (verso),"Anonymous, artist",1800s?,1800,1899,"Italy, style of 17th Century",Drawing,Drawings,true
+1968.68,Allegorical Figure (recto and verso),Anonymous,1800s?,1800,1899,"Italy, style of 17th century",Drawing,Drawings,true
+1968.68.a,Allegorical Figure (recto),Anonymous,1800s?,1800,1899,"Italy, style of 17th century",Drawing,Drawings,true
+1968.68.b,Allegorical Figure (verso),Anonymous,1800s?,1800,1899,"Italy, style of 17th Century",Drawing,Drawings,true
 1968.69,Vesuvius and the Bay of Naples from a Cave,Adolf von Heydeck,1820,1820,1820,"Germany, 19th century",Drawing,Drawings,true
 1968.70,Pedestal,,mid-700s,740,760,"China, Tang dynasty (618-907)",Sculpture,Chinese Art,true
 1968.71,Jewel Portrait of a Young Girl,,c. 1660,1655,1665,"India, Mughal, 17th century",Painting,Indian and Southeast Asian Art,true
@@ -36318,7 +36318,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1969.39,Seated Figure,Hans Erni,1956,1956,1969,Switzerland,Drawing,Drawings,false
 1969.4,Mask,Onyide Adugbologe,by 1949,1880,1949,"Africa, West Africa, Nigeria, Yorùbá peoples",Mask,African Art,false
 1969.40,Italian Girl,Wallerant Vaillant,1638–77,1638,1677,Netherlands,Print,Prints,true
-1969.41,Mme Vigée Lebrun,"Anonymous, artist",c. 1800,1795,1805,France,Print,Prints,true
+1969.41,Mme Vigée Lebrun,Anonymous,c. 1800,1795,1805,France,Print,Prints,true
 1969.42,The Lovers,Albrecht Altdorfer,1511,1511,1511,Germany,Print,Prints,true
 1969.43,"Pine, Lake George",David Johnson,1871,1871,1871,America,Drawing,Drawings,true
 1969.44,Figures in a Landscape,Francis Danby,c. 1813–61,1808,1861,"England, 19th century",Drawing,Drawings,true
@@ -36674,11 +36674,11 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1970.330,Iris,Arthur B. Davies,1922,1922,1922,America,Print,Prints,false
 1970.331,Iris,Arthur B. Davies,1922,1922,1922,America,Print,Prints,false
 1970.332,Fishing Boats on the Beach at Étretat,Léon Augustin Lhermitte,August 1865,1865,1865,France,Drawing,Drawings,true
-1970.333,Design for Ornamental Ceiling,"Anonymous, artist; Charles Percier",19th century,1800,1899,France,Drawing,Drawings,true
+1970.333,Design for Ornamental Ceiling,Anonymous,19th century,1800,1899,France,Drawing,Drawings,true
 1970.334,Tree,Ludwig Ferdinand Schnorr von Carolsfeld,c. 1835–45,1830,1850,"Germany, 19th century",Drawing,Drawings,true
 1970.335,Castel Sant' Angelo,Thomas Ender,1808–75,1808,1875,Austria,Drawing,Drawings,true
 1970.336,Peasant Woman,Friedrich Gauermann,c. 1825–62,1825,1862,Austria,Drawing,Drawings,true
-1970.337,Man Destroying Book,"Anonymous, artist; Eustache Le Sueur",1700s,1700,1799,France,Drawing,Drawings,true
+1970.337,Man Destroying Book,Anonymous,1700s,1700,1799,France,Drawing,Drawings,true
 1970.338,Mater Dolorosa (Mourning Mother),George Romney,1776,1776,1776,"England, 18th century",Drawing,Drawings,true
 1970.339,The Raising of Lazarus: Small Plate,Rembrandt van Rijn,1642,1642,1642,Netherlands,Print,Prints,true
 1970.34,Male Figure,,1900s,1900,1925,"Africa, Central Africa, Democratic Republic of the Congo, Ya",Sculpture,African Art,true
@@ -36701,7 +36701,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1970.356,The Centaurs,Alexander Calder,1955 or before,1955,1955,America,Drawing,Drawings,false
 1970.357,Jean Massia,Henri Matisse,1914,1914,1914,"France, 20th century",Print,Prints,false
 1970.358,Study for Fountain Group,Jacob Epstein,1918,1918,1918,"England, 20th century",Drawing,Drawings,false
-1970.359,Head of a Woman,"Anonymous, artist",1600s,1600,1699,France,Drawing,Drawings,true
+1970.359,Head of a Woman,Anonymous,1600s,1600,1699,France,Drawing,Drawings,true
 1970.36,Fragment of a Processional Cross,,c. 1050,1000,1100,"Byzantium, Constantinople, Byzantine period",Metalwork,Medieval Art,true
 1970.360,Village and Windmill,Lyonel Feininger,1910,1910,1910,America,Print,Prints,false
 1970.362,Jacob's Dream,Joseph Goupy,c. 1720,1715,1725,"England, 18th century",Drawing,Drawings,true
@@ -36835,7 +36835,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1971.1033,Scorpion Mola,,mid-1900s,1925,1975,"Republic of Panamá, Gunayala Comarca, Guna people",Textile,Textiles,false
 1971.104,Fountain Figure of Abundance,,c. 1530–40,1525,1545,"Germany, Augsburg",Sculpture,European Painting and Sculpture,true
 1971.1048,"Medallion, ""Dancing Nude""",,1800's,1800,1899,France,Metalwork,Decorative Art and Design,true
-1971.105,Rocky Cliff on a Coast,"Anonymous, artist",c. 1850–1860,1845,1865,France,Drawing,Drawings,true
+1971.105,Rocky Cliff on a Coast,Anonymous,c. 1850–1860,1845,1865,France,Drawing,Drawings,true
 1971.1054,Arch,"Foxton, Ltd.",1922,1922,1922,"England, Early 20th century",Textile,Textiles,false
 1971.1055,Reproduction of a Florentine Velvet,Mariano Fortuny y Madrazo,early 20th century,1900,1950,"Italy, Venice",Textile,Textiles,true
 1971.1059,Tile–Border Tile,,c. 1888,1888,1888,"Netherlands, Holland",Ceramic,Decorative Art and Design,true
@@ -37118,7 +37118,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1971.309,Le Carnet,Paolo Boni,c. 1963,1958,1968,"Italy, 20th century",Drawing,Drawings,false
 1971.31,Ceiling Study: Allegory of Peace and War,Giuseppe Bernardino Bison,c. 1800 ?,1795,1805,"Italy, late 18th-early 19th Century",Drawing,Drawings,true
 1971.32,The Judgment of Midas,Nicolaes Clock,1589,1589,1589,"Netherlands, 16th century",Print,Prints,true
-1971.33,Design for a Monstrance,"Anonymous, artist",1600s,1600,1699,"Italy, Turin, 17th century",Drawing,Drawings,true
+1971.33,Design for a Monstrance,Anonymous,1600s,1600,1699,"Italy, Turin, 17th century",Drawing,Drawings,true
 1971.34,Christ Returning from the Temple with His Parents,Rembrandt van Rijn,1654,1654,1654,Netherlands,Print,Prints,true
 1971.35,Two Roman Women,Francesco Primaticcio,c. 1550–60,1530,1570,Italy,Print,Prints,true
 1971.36,Saint John the Baptist,Guercino,1650s,1650,1659,Italy,Print,Prints,true
@@ -37968,7 +37968,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1973.39.l,Necklace Bead in the Form of a Fish,,185–72 BCE,-185,-72,"India, Shunga period (185–78 BCE)",Jewelry,Indian and Southeast Asian Art,true
 1973.39.m,Necklace Bead in the Form of a Fish,,185–72 BCE,-185,-72,"India, Shunga period (185–78 BCE)",Jewelry,Indian and Southeast Asian Art,true
 1973.39.n,Necklace Bead in the Form of a Fish,,185–72 BCE,-185,-72,"India, Shunga period (185–78 BCE)",Jewelry,Indian and Southeast Asian Art,true
-1973.4,"The ""Apostles"" Pyx (Box)","Triptych Group, artist",c. 980–1010,980,1010,"Byzantium, Constantinople, middle Byzantine period, 10th-11t",Ivory,Medieval Art,true
+1973.4,"The ""Apostles"" Pyx (Box)",Triptych Group,c. 980–1010,980,1010,"Byzantium, Constantinople, middle Byzantine period, 10th-11t",Ivory,Medieval Art,true
 1973.5,"Peter of Poitiers's ""Compendium Historiae in Genealogia Christi"" (pair)",,c. 1220,1215,1225,"England, Canterbury",Manuscript,Medieval Art,true
 1973.5.a,"Peter of Poitiers's ""Compendium Historiae in Genealogia Christi""",,c. 1220,1215,1225,"England, Canterbury",Manuscript,Medieval Art,true
 1973.5.b,"Peter of Poitiers's ""Compendium Historiae in Genealogia Christi""",,c. 1220,1215,1225,"England, Canterbury",Manuscript,Medieval Art,true
@@ -38043,12 +38043,12 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1974.104,The Sea near Staberhuk,Ernst Ludwig Kirchner,1908,1908,1908,"Germany, 20th century",Print,Prints,true
 1974.1045,Half Cakes,Wayne Thiebaud,1971,1971,1971,America,Print,Prints,false
 1974.1046,Untitled (Desert),Vija Celmins,1971,1971,1971,"America, Late 20th century",Print,Prints,false
-1974.1048,Bedspread,"Belinda Ellen Orr, artist",c. 1840,1840,1840,"Canada, Mid 19th century",Textile,Textiles,true
+1974.1048,Bedspread,Belinda Ellen Orr,c. 1840,1840,1840,"Canada, Mid 19th century",Textile,Textiles,true
 1974.1049,The Tear that Falls,Victor Passmore,1974,1974,1974,"England, Late 20th century",Print,Prints,false
 1974.1050,Wish Well,Lee Bontecou,1967,1967,1967,America,Print,Prints,false
 1974.1056,The Swimmer,Alex Katz,1974,1974,1974,America,Print,Prints,false
 1974.1058,Scarf,,early 1900s,1900,1925,"Africa, North Africa, Egypt, Assiut, Egyptian maker",Garment,Textiles,true
-1974.1061,George Washington,"Carquillat, woven by; Maison Mathevon and Bouvard",1854,1854,1854,"France, Lyon",Textile,Textiles,true
+1974.1061,George Washington,Carquillat,1854,1854,1854,"France, Lyon",Textile,Textiles,true
 1974.1062,Plate,,early 1900s?,1900,1925,"Japan, Meiji period (1868–1912)",Ceramic,Japanese Art,true
 1974.107,"White Goat and Trestle, Brandywine, Ohio",William Sommer,1942,1942,1942,"America, Ohio, Cleveland",Drawing,Drawings,false
 1974.108,"Presentation Sketch for ""The Holy Family with Saints Anne, Joachim, and John the Baptist"" (for Santa Maria in Via Lata,",Francesco Trevisani,c. 1729,1724,1734,Italy,Painting,European Painting and Sculpture,true
@@ -38349,7 +38349,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1974.92,Brassaï,Ansel Adams,1973,1973,1973,America,Photograph,Photography,false
 1974.93,Woman in Front of a Fireplace,Louis Léopold Boilly,c. 1805–7,1805,1807,France,Drawing,Drawings,true
 1974.94,The Game of Blind Man's Bluff,Charles-Nicolas Cochin,1739,1739,1739,France,Print,Prints,true
-1974.95,"Offering of the Paschal Lamb from the German Bible published by Anton Koberger, Nürnberg","Anonymous, artist",1483,1483,1483,Germany,Print,Prints,true
+1974.95,"Offering of the Paschal Lamb from the German Bible published by Anton Koberger, Nürnberg",Anonymous,1483,1483,1483,Germany,Print,Prints,true
 1974.96,The Cowherd,Paulus Potter,1649,1644,1654,Netherlands,Print,Prints,true
 1974.97,Silk Fragment: David (or Samson) killing the Lion,,600s–700s,600,799,Byzantium,Textile,Textiles,true
 1974.98,Samite fragment with hunters,,800s,800,899,Eastern Iran or Central Asia,Textile,Textiles,true
@@ -38478,7 +38478,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1975.170,Incense Box: Seto Ware,,1200s–1300s,1200,1400,"Japan, Kamakura period (1185–1333)",Ceramic,Japanese Art,true
 1975.170.a,Incense Box: Seto Ware,,1200s–1300s,1200,1400,"Japan, Kamakura period (1185–1333)",Ceramic,Japanese Art,true
 1975.170.b,Incense Box (lid): Seto Ware,,1200s–1300s,1200,1400,"Japan, Kamakura period (1185–1333)",Ceramic,Japanese Art,true
-1975.171,Holy Family,"Anonymous, artist",1600s,1600,1699,Netherlands,Drawing,Drawings,true
+1975.171,Holy Family,Anonymous,1600s,1600,1699,Netherlands,Drawing,Drawings,true
 1975.172,Standing Woman with an Ermine Muff,Giovanni Paolo Panini,1700s,1711,1765,Italy,Drawing,Drawings,true
 1975.173,Chest,,1600s,1600,1699,Netherlands,Furniture and woodwork,Decorative Art and Design,true
 1975.174,Virgin and Child,,c. 1400,1395,1405,"South Netherlands, Brabant, late 14th-early 15th century",Sculpture,Medieval Art,true
@@ -38645,9 +38645,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1975.64.7,Album of Landscapes: Leaf 7,Wang Gai,1677,1677,1677,"China, Qing dynasty (1644-1911)",Painting,Chinese Art,true
 1975.64.8,Album of Landscapes: Leaf 8,Wang Gai,1677,1677,1677,"China, Qing dynasty (1644-1911)",Painting,Chinese Art,true
 1975.65,En no Gyōja,,1200s,1200,1299,"Japan, Kamakura period (1185–1333)",Sculpture,Japanese Art,true
-1975.66,"Actor Ichikawa Ebijūrō I as Tōken (China Dog) Jūbei, in the play Red and Purple, Rich Dyes of Osaka (Benimurasaki ai de","Shunkōsai Hokushū, artist",1816,1816,1816,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
-1975.67,Nakamura Utaemon as Inanoya Hanbei,"Shunkōsai Hokushū, artist",c. 1822,1817,1827,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
-1975.68,Actor Nakamura Utaemon III (Shikan) as Ishikawa Goemon at the Battle of Okehazama (Okehazama Gassen),"Shunkōsai Hokushū, artist",1826,1826,1826,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
+1975.66,"Actor Ichikawa Ebijūrō I as Tōken (China Dog) Jūbei, in the play Red and Purple, Rich Dyes of Osaka (Benimurasaki ai de",Shunkōsai Hokushū,1816,1816,1816,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
+1975.67,Nakamura Utaemon as Inanoya Hanbei,Shunkōsai Hokushū,c. 1822,1817,1827,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
+1975.68,Actor Nakamura Utaemon III (Shikan) as Ishikawa Goemon at the Battle of Okehazama (Okehazama Gassen),Shunkōsai Hokushū,1826,1826,1826,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
 1975.69,Arashi Rikan II as Inuzuka Shino Moritaka and Nakamura Utaemon III as Inukai Kenpachi Michinobu Battling (from the serie,Ryūsai Shigeharu,1834,1834,1834,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
 1975.69.a,Arashi Rikan II as Inuzuka Shino Moritaka and Nakamura Utaemon III as Inukai Kenpachi Michinobu Battling (from the serie,Ryūsai Shigeharu,1834,1834,1834,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
 1975.69.b,Arashi Rikan II as Inuzuka Shino Moritaka and Nakamura Utaemon III as Inukai Kenpachi Michinobu Battling (from the serie,Ryūsai Shigeharu,1834,1834,1834,"Japan, Edo period (1615–1868)",Print,Japanese Art,true
@@ -38722,7 +38722,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1976.108,Double Goblet (Pokal),Alexander Treghart,c.1614–32,1609,1637,"Germany, Nuremberg",Metalwork,Decorative Art and Design,true
 1976.108.1,Double Goblet,Alexander Treghart,c.1614–32,1609,1637,"Germany, Nuremberg",Metalwork,Decorative Art and Design,false
 1976.108.2,Double Goblet,Alexander Treghart,c.1614–32,1609,1637,"Germany, Nuremberg",Metalwork,Decorative Art and Design,false
-1976.1080,Shoot,"Ives-Sillman, None; Richard Lindner",1971,1971,1971,"America, Late 20th century",Print,Prints,false
+1976.1080,Shoot,Ives-Sillman,1971,1971,1971,"America, Late 20th century",Print,Prints,false
 1976.1081,Shoot,Richard Lindner,1971,1971,1971,"America, Late 20th century",Print,Prints,false
 1976.1082,Shoot,Richard Lindner,1971,1971,1971,"America, Late 20th century",Print,Prints,false
 1976.1083,Shoot,Richard Lindner,1971,1971,1971,"America, Late 20th century",Print,Prints,false
@@ -39232,7 +39232,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1977.176.d,Sheath for ritual conch shell,,1100s,1100,1199,"Cambodia, Khmer, Angkor period",Sculpture,Indian and Southeast Asian Art,true
 1977.177,Stele with Durga Figure,,1100s-1200s,1100,1299,"India, Sena dynasty",Sculpture,Indian and Southeast Asian Art,true
 1977.178,Bodhisattva Avalokiteshvara,,600s,600,699,"Northeastern Thailand, Khorat Plateau, Buriram Province",Sculpture,Indian and Southeast Asian Art,true
-1977.179,"Red-Figure Situla (Deep Bucket): Bellerophon Slaying Chimaera (A); Dionysos, Maenads, Eros (B)","Group of the Dublin Situlae, artist",c. 350 BCE,-355,-345,"South Italian, Apulian",Ceramic,Greek and Roman Art,true
+1977.179,"Red-Figure Situla (Deep Bucket): Bellerophon Slaying Chimaera (A); Dionysos, Maenads, Eros (B)",Group of the Dublin Situlae,c. 350 BCE,-355,-345,"South Italian, Apulian",Ceramic,Greek and Roman Art,true
 1977.18,Silk Fragment,,1300s,1300,1399,"Egypt or Syria, Mamluk period",Textile,Textiles,true
 1977.180,Red-Burnished Jug,,1000–700 BCE,-1000,-700,"Iran, Amlash",Ceramic,Egyptian and Ancient Near Eastern Art,true
 1977.181,Head of a Prophet,Giovanni Pisano,c. 1300–1325,1300,1325,"Italy, Siena",Sculpture,Medieval Art,true
@@ -39278,7 +39278,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1977.207,"Persian calligraphy framed by an ornamental border of flowers, birds, and deer, from the Late Shah Jahan Album",Mir 'Ali Haravi,calligraphy: c. 1500–1540; border: c. 1630–40,1495,1650,"Mughal India, court of Shah Jahan (reigned 1628–58)",Painting,Indian and Southeast Asian Art,true
 1977.208,Toad,,386–534 CE,386,534,"China, Six Dynasties period (317-581), Northern Wei dynasty",Sculpture,Chinese Art,true
 1977.209,Deacon Philip Baptising the Eunich,Christian Wilhelm Ernst Dietrich,1727–74,1727,1774,"Germany, 18th century",Print,Prints,true
-1977.21,page from the Apocalypse (The Locusts with the Angel of the Abyss and The Sixth Trumpet),"Anonymous, artist",1400s,1400,1465,"Netherlands, 15th century",Print,Prints,true
+1977.21,page from the Apocalypse (The Locusts with the Angel of the Abyss and The Sixth Trumpet),Anonymous,1400s,1400,1465,"Netherlands, 15th century",Print,Prints,true
 1977.210,Garden of the Arts,Arnold Gross,1944–77,1944,1977,Hungary,Print,Prints,false
 1977.22,Landscape Near Paris,Léon Bonvin,c. 1860,1855,1865,France,Drawing,Drawings,true
 1977.23,Portrait of Janus Lutma the Elder,Jan Lutma II,after 1669,1669,1679,Netherlands,Print,Prints,true
@@ -39503,7 +39503,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1978.32,The Zither,Will Barnet,1939,1939,1939,America,Print,Prints,false
 1978.33,Seated Nude,William Etty,c. 1807–49,1802,1849,"England, 19th century",Drawing,Drawings,true
 1978.34,Landscape,Roger Fry,1921,1921,1921,"England, 20th century",Drawing,Drawings,true
-1978.35,Two Women,"Anonymous, artist; Pierre-Paul Prud'hon",1800s,1800,1899,France,Drawing,Drawings,true
+1978.35,Two Women,Anonymous,1800s,1800,1899,France,Drawing,Drawings,true
 1978.36,"Scenes of the Life of the Virgin, from an Altar Frontal",,1330s or 1340s,1330,1349,"Italy, Florence",Embroidery,Textiles,true
 1978.37,"Studies of a Seated Female, Child's Head, and Three Studies of a Baby",Raphael,c. 1507–8,1507,1508,Italy,Drawing,Drawings,true
 1978.38,Shah Jahan,Rembrandt van Rijn,c. 1656–61,1656,1661,Netherlands,Drawing,Drawings,true
@@ -39890,16 +39890,16 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1980.106,Sailing Vessels: Two Galleys Sailing Behind an Armed Three-Master with Phaeton and Jupiter in the Sky,Pieter Bruegel,1561–65,1561,1565,Flanders,Print,Prints,true
 1980.107,Sailing Vessels: A Fleet of Galleys Escorted by a Caravel,Pieter Bruegel,1561–65,1561,1565,Flanders,Print,Prints,true
 1980.108,Cloud Study,,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
-1980.109,Cloud Study,"Anonymous, artist",1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
+1980.109,Cloud Study,Anonymous,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
 1980.11,Kettle with Crane Design,,1392–1573,1392,1573,"Japan, Muromachi period (1392–1573)",Metalwork,Japanese Art,true
 1980.11.a,Kettle with Crane Design,,1392–1573,1392,1573,"Japan, Muromachi period (1392–1573)",Metalwork,Japanese Art,true
 1980.11.b,Kettle with Crane Design (lid),,1392–1573,1392,1573,"Japan, Muromachi period (1392–1573)",Metalwork,Japanese Art,true
-1980.110,Cloud Study,"Anonymous, artist",1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
-1980.111,Cloud Study,"Anonymous, artist",1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
-1980.112,Cloud Study,"Anonymous, artist",1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
-1980.113,Cloud Study,"Anonymous, artist",1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
-1980.114,Cloud Study,"Anonymous, artist",1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
-1980.115,Cloud Study,"Anonymous, artist",1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
+1980.110,Cloud Study,Anonymous,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
+1980.111,Cloud Study,Anonymous,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
+1980.112,Cloud Study,Anonymous,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
+1980.113,Cloud Study,Anonymous,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
+1980.114,Cloud Study,Anonymous,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
+1980.115,Cloud Study,Anonymous,1800s,1800,1899,"England, 19th century",Drawing,Drawings,true
 1980.116,Head of a Young Man (recto) Sketch of a Head (verso),Gaetano Gandolfi,1780s,1780,1789,Italy,Drawing,Drawings,true
 1980.116.a,Head of a Young Man (recto),Gaetano Gandolfi,1780s,1780,1789,Italy,Drawing,Drawings,true
 1980.116.b,Sketch of a Head (verso),Gaetano Gandolfi,1780s(?),1780,1780,Italy,Drawing,Drawings,true
@@ -40464,7 +40464,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1981.23,The Mocking of Ceres,Hendrik Goudt,1610,1605,1615,Netherlands,Print,Prints,true
 1981.230,The Rag Picker,Jean-François Raffaëlli,1911,1911,1911,"France, 20th century",Print,Prints,true
 1981.231,The Last Supper,William Strang,1889,1889,1889,"England, 19th century",Print,Prints,true
-1981.24,Ecclesiastic Seen from Behind,"Anonymous, artist; Eustache Le Sueur",c. 1645/48,1645,1648,France,Drawing,Drawings,true
+1981.24,Ecclesiastic Seen from Behind,Anonymous,c. 1645/48,1645,1648,France,Drawing,Drawings,true
 1981.25,"Untitled, from Black and Red Series",Joan Miró,1938,1938,1938,Spain,Print,Prints,false
 1981.26,The Grindelwald Glacier with Hunter and Peasant Girl in Foreground,Joseph Anton Koch,c. 1823,1823,1823,Austria,Drawing,Drawings,true
 1981.27,My Portrait in the Year 1960,James Ensor,1888,1888,1888,"Belgium, 19th century",Print,Prints,true
@@ -40872,7 +40872,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1982.367.a,Tent (recto),Josef Platzer,late 1800s,1775,1806,Austria,Drawing,Drawings,true
 1982.367.b,Two Sketches (verso),Josef Platzer,late 1800s,1775,1806,Austria,Drawing,Drawings,true
 1982.368,Woman in Hat and Coat,Emil Orlik,first third 20th century,1900,1932,"Germany, 20th century",Drawing,Drawings,false
-1982.369,A Griffin Relief,"Anonymous, artist",1700s,1700,1799,France,Drawing,Drawings,true
+1982.369,A Griffin Relief,Anonymous,1700s,1700,1799,France,Drawing,Drawings,true
 1982.37,Fir Trees and Storm Clouds,Albert Bierstadt,c. 1870,1865,1875,United States,Painting,American Painting and Sculpture,true
 1982.370,"Sketch of the Dead Christ, and Detail Sketch of Loincloth",Jules Eugène Lenepveu,1800s,1819,1898,France,Drawing,Drawings,true
 1982.371,Sketch of the Dead Christ Lying by the Sepulchre,Jules Eugène Lenepveu,1800s,1819,1898,France,Drawing,Drawings,true
@@ -41625,9 +41625,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1984.80,Sentinel,Louis Lozowick,1930,1930,1930,America,Print,Prints,false
 1984.81,"Merck and Co., Inc.",Louis Lozowick,1942,1942,1942,America,Print,Prints,false
 1984.82,What Remained of the Swans I,Günter Grass,1982,1982,1982,"Germany, 20th century",Print,Prints,false
-1984.83,Kabuki C: Shibaraku (Just a Moment),"Yoshitoshi Mori, artist",1967,1967,1967,Japan,Print,Prints,false
-1984.84,"Kiyomori (""Man of Valor"")","Yoshitoshi Mori, artist",1972,1972,1972,Japan,Print,Prints,false
-1984.85,"Idaten (""Heavenly Warrior A"")","Yoshitoshi Mori, artist",1965,1965,1965,Japan,Print,Prints,false
+1984.83,Kabuki C: Shibaraku (Just a Moment),Yoshitoshi Mori,1967,1967,1967,Japan,Print,Prints,false
+1984.84,"Kiyomori (""Man of Valor"")",Yoshitoshi Mori,1972,1972,1972,Japan,Print,Prints,false
+1984.85,"Idaten (""Heavenly Warrior A"")",Yoshitoshi Mori,1965,1965,1965,Japan,Print,Prints,false
 1984.86,Circle Section Series/Invert PC,John Pearson,1984,1984,1984,"America, Ohio, Cleveland",Print,Prints,false
 1984.87,Circle Section Series/Invert PC,John Pearson,1984,1984,1984,"America, Ohio, Cleveland",Print,Prints,false
 1984.88,Circle Section Series/Invert PC,John Pearson,1983,1983,1983,"America, Ohio, Cleveland",Drawing,Drawings,false
@@ -42511,7 +42511,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1986.2,Peafowl and Phoenixes,Tosa Mitsuyoshi,late 1500s,1580,1599,"Japan, Momoyama period (1573–1615)",Painting,Japanese Art,true
 1986.2.1,Phoenixes and Paulownia,Tosa Mitsuyoshi,late 1500s,1580,1599,"Japan, Momoyama period (1573–1615)",Painting,Japanese Art,true
 1986.2.2,Peacocks and Bamboo,Tosa Mitsuyoshi,late 1500s,1580,1599,"Japan, Momoyama period (1573–1615)",Painting,Japanese Art,true
-1986.20,Not Quite Tough Enough,"Victoria Eckley, artist",1986,1986,1986,America,Photograph,Photography,false
+1986.20,Not Quite Tough Enough,Victoria Eckley,1986,1986,1986,America,Photograph,Photography,false
 1986.205,Fibula in the Form of a Recumbent Stag,,c. 400 CE,375,425,"Northeastern Europe, 5th century",Jewelry,Egyptian and Ancient Near Eastern Art,true
 1986.206,Cann,Paul Jacques de Lamerie,1727,1727,1727,"England, 18th century",Silver,Decorative Art and Design,true
 1986.207,Highboy,,1700–1720,1700,1720,"America, Massachusetts, William and Mary style, 18th century",Furniture and woodwork,Decorative Art and Design,true
@@ -42870,7 +42870,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1987.29,Rocks at Livermead near Torquay (England),John Dillwyn Llewelyn,c. 1852,1847,1857,"England, 19th century",Photograph,Photography,true
 1987.3,Lar,,1–25 CE,1,25,"Italy, Rome, Early Imperial period",Sculpture,Greek and Roman Art,true
 1987.30,Lord Elcho (1818-1914),Julia Margaret Cameron,1865,1865,1865,"England, 19th century",Photograph,Photography,true
-1987.31,Three Studies of a Woman Wearing an Elaborate Headdress,"Anonymous, artist; Peter Paul Rubens",c. 1500,1495,1505,"Netherlands(?), 16th century",Drawing,Drawings,true
+1987.31,Three Studies of a Woman Wearing an Elaborate Headdress,Anonymous,c. 1500,1495,1505,"Netherlands(?), 16th century",Drawing,Drawings,true
 1987.32,Gooseberries on a Table,Adriaen Coorte,1701,1701,1701,"Netherlands, early 18th Century",Painting,European Painting and Sculpture,true
 1987.33,Animals and Landscape after Nature: Wild Boar in a Pond,Karl Bodmer,c. 1850,1845,1855,Switzerland,Print,Prints,true
 1987.34,Panther Attacking a Deer,Norbertine Bresslern-Roth,c. 1930,1925,1935,America,Print,Prints,false
@@ -42891,7 +42891,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1987.45,The Transfiguration (recto); Study of Hands (verso),Camillo Procaccini,c. 1590,1585,1595,Italy,Drawing,Drawings,true
 1987.45.a,The Transfiguration (recto),Camillo Procaccini,c. 1590,1585,1595,Italy,Drawing,Drawings,true
 1987.45.b,Study of Hands (verso),Camillo Procaccini,c. 1590,1585,1595,Italy,Drawing,Drawings,true
-1987.46,Noli Me Tangere,"Anonymous, artist",1600s,1600,1699,Italy,Drawing,Drawings,true
+1987.46,Noli Me Tangere,Anonymous,1600s,1600,1699,Italy,Drawing,Drawings,true
 1987.47,Hereford Cathedral,Joseph Mallord William Turner,c. 1793,1788,1798,"England, 19th century",Drawing,Drawings,true
 1987.48,Untitled,Adolph Gottlieb,1965,1965,1965,America,Drawing,Drawings,false
 1987.49,The Open Window,Edward Alexander Wadsworth,c. 1914,1909,1919,"England, 20th century",Print,Prints,true
@@ -43270,7 +43270,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1988.62,Devil Goggles,W. Eugene Smith,1955–56,1955,1956,America,Photograph,Photography,false
 1988.63,"Hitachi, Japanese Landscape",W. Eugene Smith,1961–1962,1961,1962,America,Photograph,Photography,false
 1988.64,Pathway in the Forest of Fontainebleau,Gustave Le Gray,1849–52,1849,1852,France,Photograph,Photography,true
-1988.65,Heron-Shaped Figure Vase (Oil Vessel),"Robertson's Group, artist",c. 580 BCE,-585,-575,"East Greek, probably Milesian",Ceramic,Greek and Roman Art,true
+1988.65,Heron-Shaped Figure Vase (Oil Vessel),Robertson's Group,c. 580 BCE,-585,-575,"East Greek, probably Milesian",Ceramic,Greek and Roman Art,true
 1988.66,Bodhisattva Avalokitesvara,,900–1200,900,1200,"Himalyas, probably Tibet, 10th-12th century",Sculpture,Indian and Southeast Asian Art,true
 1988.67,Silver Vessels,,c. late 600s–early 700s,680,720,Central Asia (Sogdiana) or Tibet,Silver,Indian and Southeast Asian Art,true
 1988.67.1,Vase,,c. late 600s–early 700s,680,720,Central Asia (Sogdiana) or Tibet,Silver,Indian and Southeast Asian Art,true
@@ -43569,9 +43569,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1989.24,"White House Ruin, Canyon de Chelly National Monument, Arizona",Ansel Adams,1942 (printed 1981),1942,1942,America,Photograph,Photography,false
 1989.240,Louis XIV,Robert Nanteuil,1664,1664,1664,France,Print,Prints,true
 1989.241,"Bazin de Besons, Claude",Pierre Louis van Schuppen,1673,1673,1673,Flanders,Print,Prints,true
-1989.242,Reclining Female Nude (recto); Various Sketches of Figures and Plants (verso),"Anonymous, artist",19th century,1800,1899,France,Drawing,Drawings,true
-1989.242.a,Reclining Female Nude (recto),"Anonymous, artist",19th century,1800,1899,France,Drawing,Drawings,true
-1989.242.b,Various Sketches of Figures and Plants (verso),"Anonymous, artist",19th century,1800,1899,France,Drawing,Drawings,true
+1989.242,Reclining Female Nude (recto); Various Sketches of Figures and Plants (verso),Anonymous,19th century,1800,1899,France,Drawing,Drawings,true
+1989.242.a,Reclining Female Nude (recto),Anonymous,19th century,1800,1899,France,Drawing,Drawings,true
+1989.242.b,Various Sketches of Figures and Plants (verso),Anonymous,19th century,1800,1899,France,Drawing,Drawings,true
 1989.243,Thomas Haden of Derby,Francis Seymour Haden,1864,1864,1864,"England, 19th century",Print,Prints,true
 1989.244,Self-Portrait Leaning on a Stone Sill,Rembrandt van Rijn,1639,1639,1639,Netherlands,Print,Prints,true
 1989.245,"Abraham Francen, Apothecary",Rembrandt van Rijn,c. 1657,1652,1662,Netherlands,Print,Prints,true
@@ -44374,7 +44374,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1990.71,Club,,1700s-1800s,1700,1899,"Polynesia, Fiji Islands, 18th-19th Century",Sculpture,Oceania,true
 1990.73,Dish,William Frend De Morgan,c. 1900,1895,1905,"England, 19th century",Ceramic,Decorative Art and Design,true
 1990.74,Saint Félicité and Her Seven Sons,Hippolyte Jean Flandrin,second third 19th century,1809,1864,France,Drawing,Drawings,true
-1990.75,Cavalry Battle,"Anonymous, artist",c. 1803,1798,1808,"England, 18th century",Print,Prints,true
+1990.75,Cavalry Battle,Anonymous,c. 1803,1798,1808,"England, 18th century",Print,Prints,true
 1990.76,La Poesie: Three Sculptural Forms,Henry Moore,1973,1973,1973,"England, 20th century",Print,Prints,false
 1990.77,L'Album d'estampes de la Galerie Vollard: Mlle. Mornéo de la Comédie-Française,Edmond François Aman-Jean,1897,1897,1897,France,Print,Prints,true
 1990.78,Five Color Frame,Robert Mangold,1985,1985,1985,America,Print,Prints,false
@@ -45017,7 +45017,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1992.174,Diary Nov. 5th '85,Tetsuya Noda,1985,1985,1985,Japan,Print,Prints,false
 1992.175,Milada Cerný,Alphonse Mucha,1905,1905,1905,"Czechoslovakia, 20th century",Drawing,Drawings,false
 1992.176,April's August,Peter Winslow Milton,1975,1975,1975,America,Print,Prints,false
-1992.177,"Come into my garden, my sister, my wife","Carel Collaert, published by",first half 1600s,1600,1650,Flanders,Print,Prints,true
+1992.177,"Come into my garden, my sister, my wife",Carel Collaert,first half 1600s,1600,1650,Flanders,Print,Prints,true
 1992.178,Mountainous I-VI: Mountainous IV,Anni Albers,1978,1978,1978,America,Print,Prints,false
 1992.179,"Cascade, Glacier National Park, Montana",Ansel Adams,1942,1942,1942,America,Photograph,Photography,false
 1992.18,Hoher Gull,Hugo Burghel,1868–1903,1868,1903,"Germany, 19th century",Print,Prints,true
@@ -45528,7 +45528,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1992.99.b,Six Fairy Tales from the Brothers Grimm: The Little Sea Hare: Large Egg and Bird,David Hockney,1969,1969,1969,"England, 20th century",Bound Volume,Prints,false
 1992.99.c,Six Fairy Tales from the Brothers Grimm: The Little Sea Hare: Boy Inside Fish,David Hockney,1969,1969,1969,"England, 20th century",Bound Volume,Prints,false
 1992.99.d,Six Fairy Tales from the Brothers Grimm: The Little Sea Hare: Woman in Long Dress Facing Left,David Hockney,1969,1969,1969,"England, 20th century",Bound Volume,Prints,false
-1993.1,Italo-Geometric Bird Askos (Oil Vessel): Hunter (Herakles?) and Stag,"Bisenzio Class, artist",c. 700 BCE,-705,-695,"Etruscan, likely made at Vulci",Ceramic,Greek and Roman Art,true
+1993.1,Italo-Geometric Bird Askos (Oil Vessel): Hunter (Herakles?) and Stag,Bisenzio Class,c. 700 BCE,-705,-695,"Etruscan, likely made at Vulci",Ceramic,Greek and Roman Art,true
 1993.10,"Embroidery from a Cloud Collar: Ocean, Rocks, and Peonies",,1300s,1300,1399,"China, Yuan dynasty (1271-1368) - early Ming dynasty (1368-1",Embroidery,Textiles,true
 1993.100,"Broughton Castle, Oxfordshire, England",Michael Kenna,1977,1977,1977,"England, 20th century",Photograph,Photography,false
 1993.101,L'Estaque,André Paul Borel,1878,1878,1878,France,Print,Prints,true
@@ -45678,7 +45678,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1993.220,Harvests: The Pillage,Henri de Groux,c. 1894,1889,1899,"Belgium, 19th century",Print,Prints,true
 1993.221,Landscape with a Road to a Castle on an Island in a River,Hanns Lautensack,1554,1554,1554,Germany,Print,Prints,true
 1993.222,Noah and the Animals Entering the Ark,Giovanni Benedetto Castiglione,1650–55,1650,1655,Italy,Print,Prints,true
-1993.223,Descent from the Cross,"Anonymous, artist",1600s,1600,1699,Flanders,Drawing,Drawings,true
+1993.223,Descent from the Cross,Anonymous,1600s,1600,1699,Flanders,Drawing,Drawings,true
 1993.224,"Horatius: Beware to Ask What Tomorrow May Bring: Tomorrow, Tomorrow, Ever Tomorrow and Thus the Life Does Fly (Cras, Cra",Jiri Anderle,1984,1984,1984,"Czechoslovakia, 20th century",Print,Prints,false
 1993.225,America House Wrapped,Christo,1969,1969,1969,America,Print,Prints,false
 1993.226,Delmonico Building,Charles Sheeler,1927,1927,1927,America,Print,Prints,false
@@ -45746,7 +45746,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1993.46,Lyric Kyoto,Rikio Takahashi,1964,1964,1964,Japan,Print,Prints,false
 1993.47,Morning Moon,Kunihiro Amano,1965,1965,1965,Japan,Print,Prints,false
 1993.48,Untitled,Jun'ichiro Sekino,1966,1966,1966,Japan,Print,Prints,false
-1993.49,Untitled,"Yoshitoshi Mori, artist",1967,1967,1967,Japan,Print,Prints,false
+1993.49,Untitled,Yoshitoshi Mori,1967,1967,1967,Japan,Print,Prints,false
 1993.5,The Healing of Tobit,Bernardo Strozzi,c. 1625,1620,1630,Italy,Painting,European Painting and Sculpture,true
 1993.50,Untitled,Gen Yamaguchi,1971,1971,1971,Japan,Print,Prints,false
 1993.51,Untitled,Okiie Hashimoto,1972,1972,1972,Japan,Print,Prints,false
@@ -46054,10 +46054,10 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1994.315,Running Horses,Thomas Hart Benton,1955,1955,1955,America,Print,Prints,false
 1994.316,Hollywood Bowl,Michael Rothenstein,1970,1970,1970,"England, 20th century",Print,Prints,false
 1994.317,Horse and Sunrise,Michael Rothenstein,1974,1974,1974,"England, 20th century",Print,Prints,false
-1994.318,Wyoming Horizon,"Sandy Walker, artist",1991,1991,1991,America,Print,Prints,false
-1994.319,Wyoming Horizon,"Sandy Walker, artist",1990,1990,1990,America,Drawing,Drawings,false
+1994.318,Wyoming Horizon,Sandy Walker,1991,1991,1991,America,Print,Prints,false
+1994.319,Wyoming Horizon,Sandy Walker,1990,1990,1990,America,Drawing,Drawings,false
 1994.32,Untitled,Paolo Boni,1957,1957,1957,"Italy, 20th century",Print,Prints,false
-1994.320,Wyoming Horizon,"Sandy Walker, artist",1991,1991,1991,America,Print,Prints,false
+1994.320,Wyoming Horizon,Sandy Walker,1991,1991,1991,America,Print,Prints,false
 1994.321,Provincetown (Bradford Street),George G. Adomeit,1933,1933,1933,America,Print,Prints,false
 1994.322,Atlantic Avenue (Provincetown),George G. Adomeit,c. 1932,1922,1933,America,Print,Prints,false
 1994.323,Monhegan Island,George G. Adomeit,1928,1928,1928,America,Print,Prints,false
@@ -46087,8 +46087,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1994.39,Zenana,Karl Hofer,1923,1923,1923,"Germany, 20th century",Print,Prints,false
 1994.4,Boy Drinking,Annibale Carracci,1582–83,1578,1589,Italy,Painting,European Painting and Sculpture,true
 1994.40,Susan,Alex Katz,1976,1976,1976,America,Print,Prints,false
-1994.41,The Pot,"Yoshitoshi Mori, artist",1978,1978,1978,Japan,Print,Prints,false
-1994.42,Two Tatami Layers,"Yoshitoshi Mori, artist",1973,1973,1973,Japan,Print,Prints,false
+1994.41,The Pot,Yoshitoshi Mori,1978,1978,1978,Japan,Print,Prints,false
+1994.42,Two Tatami Layers,Yoshitoshi Mori,1973,1973,1973,Japan,Print,Prints,false
 1994.43,Little Prisoner,Francisco de Goya,1867,1867,1867,Spain,Print,Prints,true
 1994.44,Antique: Andromeda and Medus,Jiri Anderle,1981,1981,1981,"Czechoslovakia, 20th century",Print,Prints,false
 1994.45,"Antique: Kronos, Rheia and the Two Old Men",Jiri Anderle,1981,1981,1981,"Czechoslovakia, 20th century",Print,Prints,false
@@ -48131,7 +48131,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1996.315,Amsterdam,James McBey,1922,1922,1922,"England, 20th century",Drawing,Drawings,false
 1996.317,Old and Modern Artists: Thomas Vireloque,Paul Gavarni,c. 1854–60,1854,1866,France,Print,Prints,true
 1996.318,Luncheon on the Grass,Pablo Picasso,1962,1962,1962,Spain,Print,Prints,false
-1996.319,Four Castles in Holland and Utrecht: The Castle Toutenburgh in Vollenhove,"Claes Jansz Visscher, artist",c. 1617,1612,1622,Netherlands,Print,Prints,true
+1996.319,Four Castles in Holland and Utrecht: The Castle Toutenburgh in Vollenhove,Claes Jansz Visscher,c. 1617,1612,1622,Netherlands,Print,Prints,true
 1996.320,"Landscapes, part III: Roman Ruins in Wooded Surroundings",Jan van de Velde II,1616,1616,1616,Netherlands,Print,Prints,true
 1996.321,Suiba-2 (A Comfortable Place),Toshihisa Fudezuka,1994,1994,1994,Japan,Print,Prints,false
 1996.322,Navigator,Richard Bosman,1993,1993,1993,America,Drawing,Drawings,false
@@ -48503,7 +48503,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1997.222,Clairton [AP],Craig McPherson,1997,1997,1997,America,Print,Prints,false
 1997.223,Guitar Player,François Bonvin,1861,1861,1861,France,Print,Prints,true
 1997.224,Road to Sèvres,Félix Bracquemond,c. 1872,1867,1877,France,Print,Prints,true
-1997.225,Portrait of Nicolas Toussaint Charlet,"Anonymous, artist",1800s,1800,1899,France,Print,Prints,true
+1997.225,Portrait of Nicolas Toussaint Charlet,Anonymous,1800s,1800,1899,France,Print,Prints,true
 1997.226,Landscape with Large Rock,Nicolas Toussaint Charlet,1840,1840,1840,France,Print,Prints,true
 1997.227,Soldier on Horse in Landscape,Nicolas Toussaint Charlet,1840,1840,1840,France,Print,Prints,true
 1997.228,Lithographic Sketches: It is the End of the World! (frontispiece),Nicolas Toussaint Charlet,1824,1824,1824,France,Print,Prints,true
@@ -48830,7 +48830,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1998.145.t,Hello Steve (inside back cover and facing page),Steve Wheeler,1947,1947,1947,America,Bound Volume,Prints,false
 1998.146,Parc Monceau,Jill Benjamin,1992,1992,1992,America,Print,Prints,false
 1998.147,Still Life with Folded Matisse,Phyllis Sloane,1994,1994,1994,America,Print,Prints,false
-1998.148,Sky River (Bottle),"Chun Wen Wang, artist",c. 1998,1993,2003,America,Ceramic,Decorative Art and Design,false
+1998.148,Sky River (Bottle),Chun Wen Wang,c. 1998,1993,2003,America,Ceramic,Decorative Art and Design,false
 1998.149,Fruit Bowl,Ettore Sottsass,1982,1982,1982,"Italy, Milan",Silver,Decorative Art and Design,false
 1998.15,Yellow Baroque Wall,Yoshida Chizuko,1997,1997,1997,Japan,Print,Prints,false
 1998.150,Martini Pitcher,Kosta Glasbruk,c. 1960,1955,1965,"Sweden, 20th century",Glass,Decorative Art and Design,false
@@ -49075,7 +49075,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1998.311,Wooded Shore,Karl Schrag,ca. 1968,1963,1973,America,Drawing,Drawings,false
 1998.312,Mythological Scene,Louis Cheron,later 1600s(?),1600,1700,France,Drawing,Drawings,true
 1998.313,Head of a Man,George Grosz,1916,1916,1916,"Germany, Berlin, 20th century",Drawing,Drawings,false
-1998.314,Mercury,"Anonymous, artist",1700s,1700,1799,Italy,Drawing,Drawings,true
+1998.314,Mercury,Anonymous,1700s,1700,1799,Italy,Drawing,Drawings,true
 1998.315,St. Lawrence and St. Lucy,,c. 1487,1483,1493,"Italy, 19th century",Print,Prints,true
 1998.316,"Monhegan, Maine",George G. Adomeit,1946,1946,1946,America,Painting,Prints,false
 1998.317,The Great Blasket,Norman Ackroyd,1990,1990,1990,America,Print,Prints,false
@@ -49176,7 +49176,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 1998.401.a,Black Forest (triptych),Joseph Norman,1998,1998,1998,America,Print,Prints,false
 1998.401.b,Black Forest (triptych),Joseph Norman,1998,1998,1998,America,Print,Prints,false
 1998.401.c,Black Forest (triptych),Joseph Norman,1998,1998,1998,America,Print,Prints,false
-1998.402,Tanya,"ULAE Universal Limited Art Editions, publisher; Robert Rauschenberg",1974,1974,1974,America,Print,Prints,false
+1998.402,Tanya,ULAE Universal Limited Art Editions,1974,1974,1974,America,Print,Prints,false
 1998.403,Stoned Moon Series: Sack,Robert Rauschenberg,1969,1969,1969,America,Print,Prints,false
 1998.404,Composition,Pierre Soulages,c. mid-1900s,1940,1998,"France, 20th century",Print,Prints,false
 1998.405,Untitled,George Segal,1970,1970,1970,America,Print,Prints,false
@@ -49910,7 +49910,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2000.114.7,Zen Gardens,Birgit Skiöld,1973,1973,1973,"England, 20th century",Portfolio,Prints,false
 2000.115,Gray Open with White Paint,Robert Motherwell,1981,1981,1981,America,Print,Prints,false
 2000.116,The Skater,Frank Wilcox,1938,1938,1938,"America, Ohio, Cleveland",Print,Prints,false
-2000.117,Moonstone,"Joel Stewart, artist",1998,1998,1998,America,Print,Prints,false
+2000.117,Moonstone,Joel Stewart,1998,1998,1998,America,Print,Prints,false
 2000.118,Tomb Guardians,,early 700s,700,725,"China, probably Shaanxi province, Xi'an, Tang dynasty (618-9",Ceramic,Chinese Art,true
 2000.118.1,Tomb Guardian with Animal Head,,early 700s,700,725,"China, probably Shaanxi province, Xi'an, Tang dynasty (618-9",Ceramic,Chinese Art,true
 2000.118.2,Tomb Guardian with Human Face,,early 700s,700,725,"China, probably Shaanxi province, Xi'an, Tang dynasty (618-9",Ceramic,Chinese Art,true
@@ -50779,7 +50779,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2002.3,Oedipus at Colonus,Fulchran Jean Harriet,1798,1798,1798,France,Painting,European Painting and Sculpture,true
 2002.30,Medallion Portrait of a Woman,Albert Sands Southworth,c. 1850,1845,1855,America,Photograph,Photography,true
 2002.31,Mother and Child,,c. 1860–65,1855,1865,America,Photograph,Photography,true
-2002.32,Two Children with Toys,"Unidentified Photographer, artist",c. 1855,1850,1860,America,Photograph,Photography,true
+2002.32,Two Children with Toys,Unidentified Photographer,c. 1855,1850,1860,America,Photograph,Photography,true
 2002.33,Child with Drum,,1850s,1850,1859,America,Photograph,Photography,true
 2002.34,Francis Wayland Sherman at the Age of 2 Years 10 Months,H.N. Roberts,1862,1862,1862,America,Photograph,Photography,true
 2002.35,Dead Child On a Sofa,,c. 1855,1850,1860,America,Photograph,Photography,true
@@ -51294,7 +51294,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2003.31,The Young Beggars,Karl Ludwig Bernhard Buchhorn,c. 1800,1795,1805,"Germany, late 18th-early 19th century",Print,Prints,true
 2003.310,St. George Preparing for His Martyrdom,Pierre Brébiette,1600s,1518,1650,France,Print,Prints,true
 2003.311,Rape of the Sabines,Louis Desplaces,1700s,1700,1739,France,Print,Prints,true
-2003.312,Copy of Cornelis Cort: Christ Giving the Key of the Church to Saint Peter,"Anonymous, artist; Girolamo Muziano",c. 1567,1562,1572,"Netherlands (?), 16th century",Print,Prints,true
+2003.312,Copy of Cornelis Cort: Christ Giving the Key of the Church to Saint Peter,Anonymous,c. 1567,1562,1572,"Netherlands (?), 16th century",Print,Prints,true
 2003.313,No. 1,Masaji Yoshida,1958,1958,1958,Japan,Print,Prints,false
 2003.314,Ground No. 4,Masaji Yoshida,1960,1960,1960,Japan,Print,Prints,false
 2003.315,Kotomo Ni Noborareru Ki,Shigeru Hatsuyama,1960,1960,1960,Japan,Print,Prints,false
@@ -54015,17 +54015,17 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2007.201,"Untitled, from the ""Fireflies"" series",William Larson,1969–1975,1969,1975,America,Photograph,Photography,false
 2007.202,Figure in Motion,William Larson,1966–1970,1966,1970,America,Photograph,Photography,false
 2007.203,"Untitled, from the ""Fireflies"" series",William Larson,"October 23, 1972",1972,1972,America,Photograph,Photography,false
-2007.204,Cleveland Classics,"John Sobczak, artist",2003,2003,2003,America,Photograph,Photography,false
-2007.204.1,Harrison Dillard,"John Sobczak, artist",2003,2003,2003,America,Photograph,Photography,false
-2007.204.10,Sam Miller,"John Sobczak, artist",2003,2003,2003,America,Photograph,Photography,false
-2007.204.2,Bob Feller,"John Sobczak, artist",2003,2003,2003,America,Photograph,Photography,false
-2007.204.3,Jim Brown,"John Sobczak, artist",2004,2004,2004,America,Photograph,Photography,false
-2007.204.4,Helga Sandburg,"John Sobczak, artist",2004,2004,2004,America,Photograph,Photography,false
-2007.204.5,Louis Stokes,"John Sobczak, artist",2003,2003,2003,America,Photograph,Photography,false
-2007.204.6,Harvey Pekar,"John Sobczak, artist",2004,2004,2004,America,Photograph,Photography,false
-2007.204.7,Viktor Schreckengost,"John Sobczak, artist",2004,2004,2004,America,Photograph,Photography,false
-2007.204.8,Arsenio Hall,"John Sobczak, artist",2004,2004,2004,America,Photograph,Photography,false
-2007.204.9,Richard Gildenmeister,"John Sobczak, artist",2004,2004,2004,America,Photograph,Photography,false
+2007.204,Cleveland Classics,John Sobczak,2003,2003,2003,America,Photograph,Photography,false
+2007.204.1,Harrison Dillard,John Sobczak,2003,2003,2003,America,Photograph,Photography,false
+2007.204.10,Sam Miller,John Sobczak,2003,2003,2003,America,Photograph,Photography,false
+2007.204.2,Bob Feller,John Sobczak,2003,2003,2003,America,Photograph,Photography,false
+2007.204.3,Jim Brown,John Sobczak,2004,2004,2004,America,Photograph,Photography,false
+2007.204.4,Helga Sandburg,John Sobczak,2004,2004,2004,America,Photograph,Photography,false
+2007.204.5,Louis Stokes,John Sobczak,2003,2003,2003,America,Photograph,Photography,false
+2007.204.6,Harvey Pekar,John Sobczak,2004,2004,2004,America,Photograph,Photography,false
+2007.204.7,Viktor Schreckengost,John Sobczak,2004,2004,2004,America,Photograph,Photography,false
+2007.204.8,Arsenio Hall,John Sobczak,2004,2004,2004,America,Photograph,Photography,false
+2007.204.9,Richard Gildenmeister,John Sobczak,2004,2004,2004,America,Photograph,Photography,false
 2007.205,Untitled (Pennsylvania Railroad Engine),,c. 1868,1863,1893,America,Photograph,Photography,true
 2007.206,Atlantic City (66 Ha-2) from the series Under the Boardwalk,Ray K. Metzker,1966,1966,1966,America,Photograph,Photography,false
 2007.207,Untitled (Photogram #52),Ray K. Metzker,2007,2007,2007,America,Photograph,Photography,false
@@ -54047,8 +54047,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2007.214,A Lord in the Time of Francis I,Eugène Delacroix,1833,1833,1833,France,Print,Prints,true
 2007.215,Covered Wagons Oregon Trail,H. R. Mallinson and Company,1929,1929,1929,"America, New York",Textile,Textiles,false
 2007.216,"Tibetan Man's Robe, Chuba",,late 1600s,1650,1699,"China, Qing dynasty (1644-1911), Kangxi period (1662-1772)",Garment,Textiles,true
-2007.217,Cleveland Urban Series; West Bank,"Thomas R. Roese, artist",2007,2007,2007,"America, Ohio, Cleveland",Drawing,Drawings,false
-2007.218,Cleveland Urban Series; Through,"Thomas R. Roese, artist",2007,2007,2007,"America, Ohio, Cleveland",Drawing,Drawings,false
+2007.217,Cleveland Urban Series; West Bank,Thomas R. Roese,2007,2007,2007,"America, Ohio, Cleveland",Drawing,Drawings,false
+2007.218,Cleveland Urban Series; Through,Thomas R. Roese,2007,2007,2007,"America, Ohio, Cleveland",Drawing,Drawings,false
 2007.219,Self-Portrait with Portrait of Delacroix,George Sand,c. 1845,1840,1850,France,Drawing,Drawings,true
 2007.22,Euphorbia (Codiaeum),Albert Renger-Patzsch,1922–1924,1922,1924,"Germany, 20th century",Photograph,Photography,false
 2007.220,"Portrait of Hafiz Abd al-Rahim Khan, from the Fraser Album",,c. 1815–20,1810,1825,"India, Company School, Delhi, 19th century",Painting,Indian and Southeast Asian Art,true
@@ -54325,8 +54325,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2007.314,Four Square I,William Martin Jean,2002,2002,2002,America,Print,Prints,false
 2007.315,Four Square II,William Martin Jean,2002,2002,2002,America,Print,Prints,false
 2007.316,Kimono,William Martin Jean,2002,2002,2002,America,Print,Prints,false
-2007.317,Snow,"Thomas R. Roese, artist; University Print Club, published by",2003,2003,2003,"America, Ohio, Cleveland",Print,Prints,false
-2007.318,Night,"Thomas R. Roese, artist; University Print Club, published by",2003,2003,2003,"America, Ohio, Cleveland",Print,Prints,false
+2007.317,Snow,Thomas R. Roese,2003,2003,2003,"America, Ohio, Cleveland",Print,Prints,false
+2007.318,Night,Thomas R. Roese,2003,2003,2003,"America, Ohio, Cleveland",Print,Prints,false
 2007.319,Sunflowers,Gretchen O. Troibner,2003,2003,2003,America,Print,Prints,false
 2007.32,"Laundry, Frankfurt",Ilse Bing,1929,1929,1929,America,Photograph,Photography,false
 2007.320,Pink Pitcher,Gretchen O. Troibner,2003,2003,2003,America,Print,Prints,false
@@ -54671,7 +54671,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.117.97,Song [plate 97],Jennifer Bartlett,2007,2007,2007,America,Sculpture,Contemporary Art,false
 2008.117.98,Song [plate 98],Jennifer Bartlett,2007,2007,2007,America,Sculpture,Contemporary Art,false
 2008.117.99,Song [plate 99],Jennifer Bartlett,2007,2007,2007,America,Sculpture,Contemporary Art,false
-2008.118,"Entrance, St. Lorenz Cathedral, Nuremberg","Schrag, artist","c. late 1850""s",1855,1860,France,Photograph,Photography,true
+2008.118,"Entrance, St. Lorenz Cathedral, Nuremberg",Schrag,"c. late 1850""s",1855,1860,France,Photograph,Photography,true
 2008.119,Tomkins County King (Looking West),John Szarkowski,2003,2003,2003,America,Photograph,Photography,false
 2008.12,"Under the Gowanus, Sketch for Part 3",Rackstraw Downes,1999,1999,1999,America,Drawing,Drawings,false
 2008.120,"Temple of Athene, Cape Sunium, Greece",Dimitri Constantin,c. 1860's,1860,1869,"Greece, 19th century",Photograph,Photography,true
@@ -54924,22 +54924,22 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.154,Jack-O-Lantern,TR Ericsson,2008,2008,2008,"America, Ohio, Cleveland",Drawing,Drawings,false
 2008.155,"Black Line, Bonneville Salt Flats",Richard Misrach,1992 (printed 1996),1992,1992,America,Photograph,Photography,false
 2008.156,Le Fouet,Jane Hammond,2007,2007,2007,America,Photograph,Photography,false
-2008.157,SMS Portfolio Nos. 1-6,"The Letter Edged in Black Press, published by",1968,1968,1968,America,Portfolio,Prints,false
-2008.157.1,"SMS: A Collection of Multiples, vol. 1","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157,SMS Portfolio Nos. 1-6,The Letter Edged in Black Press,1968,1968,1968,America,Portfolio,Prints,false
+2008.157.1,"SMS: A Collection of Multiples, vol. 1",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.1.a,Black Dress,James Lee Byars,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.1.b,Chicago Project,Walter de Maria,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.1.c,Two Propositions in Black,La Monte Young,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.1.d,Hottentot Apron,Sol Mednick,1968,1968,1968,America,Photograph,Prints,false
 2008.157.1.e,Luggage Labels,Nancy Reitkopf,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.1.f,"SMS: A Collection of Multiples, vol. 1: Table of Contents","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.1.f,"SMS: A Collection of Multiples, vol. 1: Table of Contents",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.1.g,"My Country 'Tis of Thee: West Germany, 1968 (Four Views)",Kaspar Koening,1968,1968,1968,America,Photograph,Prints,false
 2008.157.1.h,A Postal Card For Mother,Richard Hamilton,1968,1968,1968,"England, 20th century",Photograph,Prints,false
 2008.157.1.i,Project for a Bridge,Su Braden,1968,1968,1968,America,Drawing,Prints,false
 2008.157.1.j,Store Front,Christo,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.1.k,Pharmaceuticals,Julien Levy,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.1.l,"SMS: A Collection of Multiples, vol. 1: Sequence of Insertion","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.1.l,"SMS: A Collection of Multiples, vol. 1: Sequence of Insertion",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.1.m,Little Box of Earthquake and Cotton,Irving Petlin,1968,1968,1968,America,Print,Prints,false
-2008.157.2,"SMS: A Collection of Multiples, vol. 2","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.2,"SMS: A Collection of Multiples, vol. 2",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.a,A Proposed Comic Section for the New York Times,Bernard Pfreim,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.b,A Two-Year-Old Girl Choked to Death Today on an Easter Egg,Ray Johnson,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.c,Three Color Separations,Alain Jacquet,1968,1968,1968,America,Mixed Media,Prints,false
@@ -54948,12 +54948,12 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.157.2.f,Thesis (All Men are Hardly Created Equal,Lee Lozano,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.g,Legal Tender,Bruce Conner,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.h,Album,Clovis Trouille,1968,1968,1968,America,Mixed Media,Photography,false
-2008.157.2.i,"SMS: A Collection of Multiples, vol. 2: Table of Contents","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.2.i,"SMS: A Collection of Multiples, vol. 2: Table of Contents",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.j,Ten Collages,Marcia Herscovitz,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.k,Farewell to Faust,George Reavey,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.2.l,"SMS: A Collection of Multiples, vol. 2: Sequence of Insertion","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.2.l,"SMS: A Collection of Multiples, vol. 2: Sequence of Insertion",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.2.m,Contrepèterie,Marcel Duchamp,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.3,"SMS: A Collection of Multiples, vol. 3","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.3,"SMS: A Collection of Multiples, vol. 3",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.a,Clouds,William Bryant,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.b,Ode to London,Dick Higgins,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.c,The Father of Mona Lisa,Man Ray,1968,1968,1968,America,Mixed Media,Prints,false
@@ -54964,11 +54964,11 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.157.3.h,Glove,Enrico Baj,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.i,Four Titled Abstracts,Joseph Kosuth,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.j,Correspondence,H. C. Westermann,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.3.k,"SMS: A Collection of Multiples, vol. 3: Table of Contents","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.3.k,"SMS: A Collection of Multiples, vol. 3: Table of Contents",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.l,Poppy Nogood's All Night Flight (The First Ascent),Terry Riley,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.m,Sequence of Insertion,Aftograf,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.3.n,Untitled abstract landscapes,John Battan,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.4,"SMS: A Collection of Multiples, vol. 4","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.4,"SMS: A Collection of Multiples, vol. 4",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.4.a,100 Year Calendar,On Kawara,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.4.b,Concept Bergtold,Paul Bergtold,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.4.c,Asylum Manuscripts,Princess Winifred,1968,1968,1968,America,Mixed Media,Prints,false
@@ -54979,11 +54979,11 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.157.4.h,Permanent Parking Decal,Robert Watts,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.4.i,How to Improve the World (You Will Only Make Matters Worse) continued 1968,John Cage,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.4.j,Tortured Color,Arman,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.4.k,"SMS: A Collection of Multiples, vol. 4: Table of Contents","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.4.k,"SMS: A Collection of Multiples, vol. 4: Table of Contents",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.4.l,Drift Study 4:37:40-5:09:50 5 VIII 68,La Monte Young,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.4.m,"SMS: A Collection of Multiples, vol. 4: Sequence of Insertion","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.4.m,"SMS: A Collection of Multiples, vol. 4: Sequence of Insertion",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.4.n,Cover Design,Robert Stanley,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.5,"SMS: A Collection of Multiples, vol. 5","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.5,"SMS: A Collection of Multiples, vol. 5",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.5.a,Cut Corners,Robert Rohm,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.5.b,Candy,Mel Ramos,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.5.c,Footsteps,Bruce Nauman,1968,1968,1968,America,Mixed Media,Prints,false
@@ -54996,10 +54996,10 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.157.5.j,The Magellanic Clouds,Diane Wakoski,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.5.k,Mend Piece for John,Yoko Ono,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.5.l,The Barber's Shop,William Copley,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.5.m,"SMS: A Collection of Multiples, vol. 5: Table of Contents","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.5.n,Sequence of Insertion,"Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.5.o,Custer's Last Stand,"Letter Edged in Black Press, published by",1968,1968,1968,"Congo (Chimpanzee, 1954-1964), 20th century",Mixed Media,Prints,false
-2008.157.6,"SMS: A Collection of Multiples, vol. 6","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.5.m,"SMS: A Collection of Multiples, vol. 5: Table of Contents",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.5.n,Sequence of Insertion,Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.5.o,Custer's Last Stand,Letter Edged in Black Press,1968,1968,1968,"Congo (Chimpanzee, 1954-1964), 20th century",Mixed Media,Prints,false
+2008.157.6,"SMS: A Collection of Multiples, vol. 6",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.6.a,Ten Xerox Sheets,Toby Mussman,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.6.b,Friends,Betty Dodson,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.6.c,Twenty Down,Adrian Nutbeem,1968,1968,1968,America,Mixed Media,Prints,false
@@ -55012,9 +55012,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.157.6.j,Chocolate Bar,Diter Rot,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.6.k,Johns in Art Galleries,Paul Steiner,1968,1968,1968,America,Mixed Media,Prints,false
 2008.157.6.l,Chinese Fortune Game,John Giorno,1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.6.m,"SMS: A Collection of Multiples, vol. 6: Table of Contents","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.6.n,"SMS: A Collection of Multiples, vol. 6: Sequence of Insertion","Letter Edged in Black Press, published by",1968,1968,1968,America,Mixed Media,Prints,false
-2008.157.6.o,"SMS: A Collection of Multiples, vol. 6: Announcement Card","Letter Edged in Black Press, published by",1968,1968,1968,"America, New York",Mixed Media,Prints,false
+2008.157.6.m,"SMS: A Collection of Multiples, vol. 6: Table of Contents",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.6.n,"SMS: A Collection of Multiples, vol. 6: Sequence of Insertion",Letter Edged in Black Press,1968,1968,1968,America,Mixed Media,Prints,false
+2008.157.6.o,"SMS: A Collection of Multiples, vol. 6: Announcement Card",Letter Edged in Black Press,1968,1968,1968,"America, New York",Mixed Media,Prints,false
 2008.157.6.p,Cover Design,Richard Artschwager,1968,1968,1968,America,Mixed Media,Prints,false
 2008.158,Stairs in an Italian Garden,Jean-Claude-Richard Saint-Non,1766,1766,1766,France,Print,Prints,true
 2008.159,The Market,Gilles Demarteau,1700s,1740,1776,France,Print,Prints,true
@@ -55495,7 +55495,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2008.6.b,Console Table Top,Jules-Michel Hardouin,c. 1725,1720,1730,France,Furniture and woodwork,Decorative Art and Design,false
 2008.60,Recliner-shaped Vessel (Reclinatorio),,200 BCE–300 CE,-200,300,"West Mexico, Colima state, Comala style, Formative period",Ceramic,Art of the Americas,true
 2008.61,Boating Before the Rain,Yu Peng,1990,1990,1990,Taiwan,Painting,Chinese Art,false
-2008.62,Pipe Dreams,"Varujan Boghosian, artist",1983,1983,1983,America,Sculpture,Contemporary Art,false
+2008.62,Pipe Dreams,Varujan Boghosian,1983,1983,1983,America,Sculpture,Contemporary Art,false
 2008.63,Untitled,Jedd Novatt,2000,2000,2000,America,Sculpture,Contemporary Art,false
 2008.64,Inkwell,House of Fabergé,c. 1899,1894,1904,Russia,Glass,Decorative Art and Design,true
 2008.65,Inkwell,George W. Shiebler,c. 1900,1895,1905,America,Glass,Decorative Art and Design,true
@@ -55549,7 +55549,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2009.101.b,Stopper for Scent Bottle,Tiffany & Co.,c. 1860–70,1860,1870,America,Silver,Decorative Art and Design,true
 2009.101.c,Container for Smelling Salts,Tiffany & Co.,c. 1860–70,1860,1870,America,Silver,Decorative Art and Design,true
 2009.102,Snuff Box,,1860–70,1860,1870,Italy,Enamel,Decorative Art and Design,true
-2009.103,Compact,"Maison Cartier, maker",c. 1920–30,1920,1930,"France, Paris",Enamel,Decorative Art and Design,false
+2009.103,Compact,Maison Cartier,c. 1920–30,1920,1930,"France, Paris",Enamel,Decorative Art and Design,false
 2009.104,Teapot,Meissen Porcelain Factory,c. 1750–70,1750,1770,"Germany, Meissen",Ceramic,Decorative Art and Design,true
 2009.104.a,Teapot,Meissen Porcelain Factory,c. 1750–70,1750,1770,"Germany, Meissen",Ceramic,Decorative Art and Design,true
 2009.104.b,Lid for a Teapot,Meissen Porcelain Factory,c. 1750–70,1750,1770,"Germany, Meissen",Ceramic,Decorative Art and Design,true
@@ -56399,7 +56399,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2009.357,Phantom,Richard Dupont,2007,2007,2007,America,Print,Prints,false
 2009.358,Wiston River,Frank Morley Fletcher,1911,1911,1911,"England, 20th century",Print,Prints,true
 2009.359,Pendant Brooch,,c. 1890–1910,1885,1915,America,Jewelry,Decorative Art and Design,true
-2009.36,Snuff Box,"Johannes George Klette, made by; Carl Gustav Klingstedt",c. 1750,1750,1760,"Germany, Berlin, mid-18th century",Miscellaneous,Decorative Art and Design,true
+2009.36,Snuff Box,Johannes George Klette,c. 1750,1750,1760,"Germany, Berlin, mid-18th century",Miscellaneous,Decorative Art and Design,true
 2009.360,Pendant Watch,,c. 1890–1910,1885,1915,America,Jewelry,Decorative Art and Design,true
 2009.361,Brooch,,c. 1890–1910,1885,1905,"America, New Jersey, Newark",Jewelry,Decorative Art and Design,true
 2009.362,Necklace,,c. 1900–20,1895,1925,America,Jewelry,Decorative Art and Design,true
@@ -56545,12 +56545,12 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2009.437,Mirrors & Eyes,John L. Moore,1994,1994,1994,America,Painting,Contemporary Art,false
 2009.438,Arkadia Salad Bowl,Siegmund Schütz,1938,1938,1938,"Germany, Berlin",Ceramic,Decorative Art and Design,false
 2009.439,Arkadia Boullion Cup and Stand,Siegmund Schütz,c. 1930–1940,1930,1940,"Germany, Berlin",Ceramic,Decorative Art and Design,false
-2009.439.a,Arkadia Pattern Boullion Cup,"Arkadia, designed by; KPM",c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
-2009.439.b,Arkadia Pattern Boullion Cup Stand,"Arkadia, designed by; KPM",c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
+2009.439.a,Arkadia Pattern Boullion Cup,Arkadia,c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
+2009.439.b,Arkadia Pattern Boullion Cup Stand,Arkadia,c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
 2009.44,Snuff Box,,c. 1830–50,1825,1850,Germany,Miscellaneous,Decorative Art and Design,true
 2009.440,Arkadia Coffee Pot,Siegmund Schütz,c. 1930–40,1930,1940,"Germany, Berlin",Ceramic,Decorative Art and Design,false
-2009.440.a,Arkadia Pattern Coffee Pot (Birth of Venus),"Arkadia, designed by; KPM",c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
-2009.440.b,Arkadia Pattern Coffee Pot (Birth of Venus),"Arkadia, designed by; KPM",c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
+2009.440.a,Arkadia Pattern Coffee Pot (Birth of Venus),Arkadia,c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
+2009.440.b,Arkadia Pattern Coffee Pot (Birth of Venus),Arkadia,c. 1930–1940,1930,1940,"Germany, 20th century",Ceramic,Decorative Art and Design,false
 2009.441,Arkadia Teapot,Siegmund Schütz,c. 1930–40,1930,1940,"Germany, Berlin",Ceramic,Decorative Art and Design,false
 2009.441.a,Arkadia Teapot,Siegmund Schütz,c. 1930–40,1930,1940,"Germany, Berlin",Ceramic,Decorative Art and Design,false
 2009.441.b,Lid for a Teapot,Siegmund Schütz,c. 1930–40,1930,1940,"Germany, Berlin",Ceramic,Decorative Art and Design,false
@@ -57042,7 +57042,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2010.152,"Moving Cloud (Yi-yun), from Series of Repetitions",Xu Bing,1985,1985,1985,China,Print,Prints,false
 2010.153,"The Alchemical Properties of Metal: Mercury, Vulcan, and the Alchemist in the Cave",Domenico Beccafumi,1530s,1530,1539,"Italy, Siena",Print,Prints,true
 2010.154,Icon of the Mother of God and Infant Christ (Virgin Eleousa),Angelos Akotantos,c. 1425–50,1420,1455,"Republic of Venice, Kingdom of Candia, Candia (Heraklion, Cr",Painting,Medieval Art,true
-2010.155,Cleveland Urban Series: Promise/Protected?,"Thomas R. Roese, artist",2009,2009,2009,America,Drawing,Drawings,false
+2010.155,Cleveland Urban Series: Promise/Protected?,Thomas R. Roese,2009,2009,2009,America,Drawing,Drawings,false
 2010.156,Matrix Series: Catenary Ellipsoid...Bi,Brent Kee Young,2010,2010,2010,America,Glass,Decorative Art and Design,false
 2010.157,Vase,,c. 1925–30,1920,1935,France,Glass,Decorative Art and Design,false
 2010.158,"The Stretcher Bearer (Study for ""Le Couvreur tombé"")",François Bonvin,1876,1876,1876,France,Drawing,Drawings,true
@@ -57282,7 +57282,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2010.291,Dans la Fumé,Jehan-Georges Vibert,1800s,1860,1902,France,Drawing,Drawings,true
 2010.292,Madame de Maintenon Returning to the Catholic Church [1],Charles Dominique Joseph Eisen,1700s,1735,1799,France,Drawing,Drawings,true
 2010.293,Nude Study,Aristide Maillol,1881–1944,1881,1944,"France, 20th century",Drawing,Drawings,true
-2010.294,Interior View,"Anonymous, artist",c. 1805–10,1800,1815,Russia,Drawing,Drawings,true
+2010.294,Interior View,Anonymous,c. 1805–10,1800,1815,Russia,Drawing,Drawings,true
 2010.295,Roundel with Mermaids and Lotus,,c. 100 BCE,-110,-90,"India, Bengal, Chandraketugarh area, Shunga period (185–78 B",Ivory,Indian and Southeast Asian Art,true
 2010.296,Wind,Kohyama Yasuhisa,2009,2009,2009,"Japan, Heisei period (1989–2019)",Ceramic,Japanese Art,false
 2010.297,Wind,Kohyama Yasuhisa,1994,1994,1994,"Japan, Heisei period (1989–2019)",Ceramic,Japanese Art,false
@@ -57850,7 +57850,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2010.786,Fifth Avenue at 42nd Street,Otto Kuhler,c. 1929,1924,1934,America,Print,Prints,false
 2010.787,"The Iron Horse in the Making: Plate 2, Monster and Midgets",Otto Kuhler,1928,1928,1928,United States,Print,Prints,false
 2010.788,"Steel Mill, Pittsburgh",Otto Kuhler,c. 1910–77,1905,1977,America,Drawing,Drawings,false
-2010.789,Night Term,"Thomas R. Roese, artist; University Print Club, published by",2003,2003,2003,"America, Ohio, Cleveland",Print,Prints,false
+2010.789,Night Term,Thomas R. Roese,2003,2003,2003,"America, Ohio, Cleveland",Print,Prints,false
 2010.79,House on the Hill Top,Mabel A. Hewit,1940,1940,1940,America,Print,Prints,false
 2010.790,Untitled,Edmond Casarella,c. 1960,1955,1965,America,Print,Prints,false
 2010.791,Life in My Quarter: The Land (Vida en me Barriada: La Tierra),Everardo Ramírez,1943,1943,1943,"Mexico, 20th century",Print,Prints,false
@@ -57858,7 +57858,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2010.793,Hut Drawing,Danielle Dimston,2009,2009,2009,America,Print,Prints,false
 2010.794,Hut Drawing (Reversed),Danielle Dimston,2009,2009,2009,America,Print,Prints,false
 2010.795,The Day the Music Stopped,Mary Owen Rosenthal,2001,2001,2001,America,Print,Prints,false
-2010.796,Over,"Thomas R. Roese, artist; University Print Club, published by",2003,2003,2003,America,Print,Prints,false
+2010.796,Over,Thomas R. Roese,2003,2003,2003,America,Print,Prints,false
 2010.797,Untitled,Michael Nakoneczny,1992,1992,1992,America,Print,Prints,false
 2010.798,Two Nudes on Blue Coverlet,Philip Pearlstein,1977,1977,1977,America,Print,Prints,false
 2010.799,Matilda Mola,,after 1978,1978,2010,"Republic of Panamá, Gunayala Comarca, Guna people",Garment,Textiles,false
@@ -58442,8 +58442,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2011.504,Pink Lilies,Gary Alan Bukovnik,1980,1980,1980,America,Print,Prints,false
 2011.505,Iridescent Tulips,Gary Alan Bukovnik,1991,1991,1991,America,Print,Prints,false
 2011.506,May Tulips,Gary Alan Bukovnik,2002,2002,2002,America,Print,Prints,false
-2011.507,Inwood I,"Sandy Walker, artist",2011,2011,2011,America,Print,Prints,false
-2011.508,Inwood II,"Sandy Walker, artist",2011,2011,2011,America,Print,Prints,false
+2011.507,Inwood I,Sandy Walker,2011,2011,2011,America,Print,Prints,false
+2011.508,Inwood II,Sandy Walker,2011,2011,2011,America,Print,Prints,false
 2011.509,Flexible and Stainless,Sylvia Plimack Mangold,1975,1975,1975,America,Print,Prints,false
 2011.51,Leaf with Initial from a Latin Bible: Initial M: St. Paul with a Sword and a Book,Vienna Moralized Bible Workshop,c. 1220,1215,1225,"France, Paris",Manuscript,Medieval Art,true
 2011.510,Untitled,Sylvia Plimack Mangold,1988,1988,1988,America,Print,Prints,false
@@ -59477,10 +59477,10 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2013.24.b,Lid,Roger Tsabetsaye,c. 1965,1960,1970,"America, Zuni people, 20th century",Silver,Decorative Art and Design,false
 2013.240,Steps in a Garden,William Henry Millais,1860,1860,1860,"England, 19th century",Drawing,Drawings,true
 2013.241,Head of a Bearded Man Gazing to His Left,William Mulready,1859,1859,1859,"England, 19th century",Drawing,Drawings,true
-2013.242,"Execution of the Duke d'Enghien, 21 March 1804","Anonymous, artist",c. 1870,1865,1875,France,Drawing,Drawings,true
+2013.242,"Execution of the Duke d'Enghien, 21 March 1804",Anonymous,c. 1870,1865,1875,France,Drawing,Drawings,true
 2013.243,Ruins of Chateau d'Arque,Isidore Justin Taylor,1819,1819,1819,France,Drawing,Drawings,true
 2013.244,Comparative Anatomy Study,Thomas Rowlandson,c. 1810–20,1805,1825,"England, 19th century",Drawing,Drawings,true
-2013.245,Sleeping Beauty (Dornröschen),"Anonymous, artist",1864,1864,1864,"Germany, 19th century",Drawing,Drawings,true
+2013.245,Sleeping Beauty (Dornröschen),Anonymous,1864,1864,1864,"Germany, 19th century",Drawing,Drawings,true
 2013.246,Self-Portrait in the Role of M. Prud'homme,Henry Bonaventure Monnier,1873,1873,1873,France,Drawing,Drawings,true
 2013.247,"David and Goliath, Cartoon for Stained Glass Window at Jesus College, Cambridge",Ford Madox Brown,1872,1872,1872,"England, 19th century",Drawing,Drawings,true
 2013.248,Study for the Failure of Gawain from the Holy Grail Tapestries,Edward Burne-Jones,1893,1893,1893,"England, 19th century",Drawing,Drawings,true
@@ -59648,7 +59648,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2013.35,Sleeping Woman with a Cupid,Henry Fuseli,1780–1790,1780,1790,Switzerland,Print,Prints,true
 2013.350,A night scene of Shiva puja (recto); Calligraphy (verso),Muhammad Rizavi Hindi,c. 1760–70,1755,1775,"Mughal India, Lucknow",Painting,Indian and Southeast Asian Art,true
 2013.350.a,A Night Scene of Shiva Puja (recto),Muhammad Rizavi Hindi,c. 1760–70,1755,1775,"Mughal India, Lucknow",Painting,Indian and Southeast Asian Art,true
-2013.350.b,Calligraphy (verso),"Ahmad al-Husaini, calligraphy by",1702,1702,1702,"India, Lucknow, Mughal, 18th century",Calligraphy,Indian and Southeast Asian Art,true
+2013.350.b,Calligraphy (verso),Ahmad al-Husaini,1702,1702,1702,"India, Lucknow, Mughal, 18th century",Calligraphy,Indian and Southeast Asian Art,true
 2013.351,Women enjoying the river at the forest’s edge (recto) and flowering marigold (verso),Hunhar II,c. 1765,1760,1770,"India, Murshidabad or Lucknow, Mughal, 18th century",Painting,Indian and Southeast Asian Art,true
 2013.351.a,Women Enjoying the River at the Forest’s Edge (recto),Hunhar II,c. 1765,1760,1770,"India, Murshidabad or Lucknow, Mughal, 18th century",Painting,Indian and Southeast Asian Art,true
 2013.351.b,Flowering Marigold (verso),Hunhar II,c. 1765,1760,1770,"India, Murshidabad or Lucknow, Mughal, 18th century",Painting,Indian and Southeast Asian Art,true
@@ -59812,7 +59812,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2013.469,"SF-258, Untitled",Sam Francis,1980,1980,1980,America,Print,Prints,false
 2013.47,Portrait of Violinist Jean Vidal (1789–1867),Adrien Victor Auger,1808,1808,1808,France,Drawing,Drawings,true
 2013.470,"SF-323, Untitled",Sam Francis,1975,1975,1975,America,Print,Prints,false
-2013.471,Olive Press Portfolio II,"Printed at Olive Press, Cornell University, Ithaca, New York, published by",1992–1993,1992,1993,America,Print,Prints,false
+2013.471,Olive Press Portfolio II,"Printed at Olive Press, Cornell University, Ithaca, New York",1992–1993,1992,1993,America,Print,Prints,false
 2013.471.1,Olive Press Portfolio II,,1992–1993,1992,1993,America,Portfolio,Prints,false
 2013.471.10,"Olive Press Portfolio II: Table, Window, Mirror, Door, Basket",Richard Artschwager,1993,1993,1993,America,Print,Prints,false
 2013.471.11,Olive Press Portfolio II: Fishing,William Wegman,1993,1993,1993,America,Print,Prints,false
@@ -60120,8 +60120,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2014.179,Spotted Eagle Owl,Ralph Woehrman,1955–2014,1955,2014,America,Print,Prints,false
 2014.18,"Khost #2, from the series Inshallah",Dima Gavrysh,2009,2009,2009,America,Photograph,Photography,false
 2014.180,The Man of War,Thomas Waterman Wood,1886,1886,1886,America,Print,Prints,true
-2014.181,"Vanity Fair: Men of the Day, No. 2 ""He suppressed an isthmus""","Anonymous, artist",1869,1869,1869,"England, 19th century",Print,Prints,true
-2014.182,"Vanity Fair: Statesman, No. 126 ""An Arbitrator""","Anonymous, artist; Vincent Brooks Day & Son, published by",1872,1872,1872,"England, 19th century",Print,Prints,true
+2014.181,"Vanity Fair: Men of the Day, No. 2 ""He suppressed an isthmus""",Anonymous,1869,1869,1869,"England, 19th century",Print,Prints,true
+2014.182,"Vanity Fair: Statesman, No. 126 ""An Arbitrator""",Anonymous,1872,1872,1872,"England, 19th century",Print,Prints,true
 2014.183,[Three Figures in Turbans],Frank Brangwyn,late 19th century,1870,1899,"England, 19th century",Print,Prints,false
 2014.184,Wiltshire Morning - Wardour,Norman Ackroyd,1992,1992,1992,"England, 20th century",Print,Prints,false
 2014.185,Waramus Arch Bishop of Canterbury,Francesco Bartolozzi,1795,1795,1795,"England, 18th century",Print,Prints,true
@@ -60246,7 +60246,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2014.280,"Vanity Fair: Statesman, No. 57 ""A man of Fashion and Politics""",Carlo,1870,1870,1870,"Italy, 19th century",Print,Prints,true
 2014.281,"Vanity Fair: ""Modern Poetry""",Carlo,1875,1875,1875,"Italy, 19th century",Print,Prints,true
 2014.282,Prospectus de Librarie et de Journaux: les soliloques du Pauvre par Jehan Rictus,Théophile Alexandre Steinlen,1903,1903,1903,Switzerland,Print,Prints,true
-2014.283,Untitled,"Anonymous, artist",1914–2014,1914,2014,France,Print,Prints,false
+2014.283,Untitled,Anonymous,1914–2014,1914,2014,France,Print,Prints,false
 2014.284,Men Watching a Fire,Auguste Lepère,c. 1870–1900,1862,1904,France,Print,Prints,true
 2014.285,Scheherazade,George Auriol,1901,1901,1901,"France, 20th century",Print,Prints,true
 2014.286,Punishment,Louis Léopold Boilly,1821,1821,1821,France,Print,Prints,true
@@ -60338,7 +60338,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2014.363,Demolition,Daniel Urrabieta Vierge,1869,1869,1869,Spain,Print,Prints,true
 2014.364,Hare Pursued by a Goshawk,Karl Bodmer,1858,1858,1858,Switzerland,Print,Prints,true
 2014.365,Canards (Ducks),Karl Bodmer,c. 1860,1855,1865,Switzerland,Print,Prints,true
-2014.366,"Oeuvres de A. Calame, No. 13: Forêt de Sierre en Valais","Jacomme & Cie. R. de Lancry, 12, Paris, printed by; Alexandre Calame",1843 (published 1851),1843,1851,France,Print,Prints,true
+2014.366,"Oeuvres de A. Calame, No. 13: Forêt de Sierre en Valais","Jacomme & Cie. R. de Lancry, 12, Paris",1843 (published 1851),1843,1851,France,Print,Prints,true
 2014.367,Oeuvres de A. Calame: No. 52,Alexandre Calame,c. 1850–60,1845,1865,Switzerland,Print,Prints,true
 2014.368,"Ruines du Chateau d'Artns pres le huelgoet, Bretagne",Julien Louis Jacottet,1845–1846,1845,1846,Switzerland,Print,Prints,true
 2014.369,Arve am Gletscher (Arve river with Mountainous Landscape),Marie Rollé,1927,1922,1932,Switzerland,Print,Prints,false
@@ -61325,9 +61325,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2015.144.3,Sonata III,Nam June Paik,1996,1996,1996,Korea,Print,Prints,false
 2015.144.4,Sonata IV,Nam June Paik,1996,1996,1996,Korea,Print,Prints,false
 2015.145,Plywood Sunset Leaning (Fragment Series),Sarah Sze,2015,2015,2015,America,Miscellaneous,Contemporary Art,false
-2015.146,"Fidelma Cadmus, Fire Island","PaJaMa, artist; Jared French",1937,1932,1942,America,Photograph,Photography,false
-2015.147,George Platt Lynes,"PaJaMa, artist; Jared French",1941,1936,1946,America,Photograph,Photography,false
-2015.148,"Margaret French and Paul Cadmus, Fire Island","PaJaMa, artist; Jared French",c. 1941,1936,1946,America,Photograph,Photography,false
+2015.146,"Fidelma Cadmus, Fire Island",PaJaMa,1937,1932,1942,America,Photograph,Photography,false
+2015.147,George Platt Lynes,PaJaMa,1941,1936,1946,America,Photograph,Photography,false
+2015.148,"Margaret French and Paul Cadmus, Fire Island",PaJaMa,c. 1941,1936,1946,America,Photograph,Photography,false
 2015.149,Blackbirds,Rebecca Norris Webb,2005–2011,2005,2011,America,Photograph,Photography,false
 2015.15,Julia Jackson,Julia Margaret Cameron,1867,1867,1867,"England, 19th century",Photograph,Photography,true
 2015.150,The Pranksters (Les Espiègles),Charles-Melchior Descourtis,c. 1798,1793,1803,France,Print,Prints,true
@@ -61642,7 +61642,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2015.417,Eisenhower and others at a NATO session,Erich Lessing,1957,1957,1957,America,Photograph,Photography,false
 2015.418,Bay Sky Series,Joel Meyerowitz,1984,1984,1984,America,Photograph,Photography,false
 2015.419,"George Wallace speaking to a crowd during presidential campaign, Alabama",Wayne Miller,1966,1966,1966,America,Photograph,Photography,false
-2015.42,Harem Women,"Anonymous, artist",1800s,1800,1899,France,Drawing,Drawings,true
+2015.42,Harem Women,Anonymous,1800s,1800,1899,France,Drawing,Drawings,true
 2015.420,Khrushchev,Wayne Miller,1959,1959,1959,America,Photograph,Photography,false
 2015.421,Woman Seated on Table,Mike Disfarmer,c. 1930s,1930,1939,America,Photograph,Photography,false
 2015.422,"Huddled closely together, two elderly white women pass Negro shoppers on a street in New Orleans",Leonard Freed,1965,1965,1965,America,Photograph,Photography,false
@@ -61863,7 +61863,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2015.585,Portrait of John Taylor Arms,William Oberhardt,1935,1935,1935,America,Print,Prints,false
 2015.586,View of a City at Night,Camille Roqueplan,1831,1831,1831,"France, 20th century",Drawing,Drawings,true
 2015.587,Charlie Parker Going to Wash Dishes at Jimmies Chicken Shack in Harlem,Sue Coe,1984,1984,1984,"Great Britain, 20th century",Print,Prints,false
-2015.588,Charlie Parker Watches His Hotel Room Burn,"Sue Coe with Steve Murray, None; Sue Coe",1984,1984,1984,"Great Britain, 20th century",Print,Prints,false
+2015.588,Charlie Parker Watches His Hotel Room Burn,Sue Coe with Steve Murray,1984,1984,1984,"Great Britain, 20th century",Print,Prints,false
 2015.589,"Returning Sails off a Distant Shore, from Eight Views of Xiao-Xiang",Sesshū Tōyō,1460s–1550s,1467,1559,"Japan, Muromachi period (1392–1573)",Painting,Japanese Art,true
 2015.59,Hawthorne Place (RTP),Dan Rizzie,2010,2010,2010,America,Print,Prints,false
 2015.590,"Sunset Glow over a Fishing Village, from Eight Views of Xiao-Xiang",Sesshū Tōyō,1460s–1550s,1467,1559,"Japan, Muromachi period (1392–1573)",Painting,Japanese Art,true
@@ -62352,7 +62352,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2016.299.d,"Last Judgement (Selfless, Deathless, No World) (fourth panel)",Greg Parma Smith,2016,2016,2016,America,Painting,Contemporary Art,false
 2016.299.e,"Last Judgement (Selfless, Deathless, No World) (fifth panel)",Greg Parma Smith,2016,2016,2016,America,Painting,Contemporary Art,false
 2016.299.f,"Last Judgement (Selfless, Deathless, No World) (sixth panel)",Greg Parma Smith,2016,2016,2016,America,Painting,Contemporary Art,false
-2016.3,The Pleasures of Peace: Love; Fishing; Dance; Hunting (cover record),"Éditions de La Sirène, Paris in 1926, published by; Raoul Dufy",1910,1910,1910,"France, 20th century",Print,Prints,false
+2016.3,The Pleasures of Peace: Love; Fishing; Dance; Hunting (cover record),"Éditions de La Sirène, Paris in 1926",1910,1910,1910,"France, 20th century",Print,Prints,false
 2016.3.1,Love (Les Plaisirs de la Paix: L'Amour),Raoul Dufy,1910,1910,1910,"France, 20th century",Print,Prints,false
 2016.3.2,Fishing (Les Plaisirs de la Paix: La Peche),Raoul Dufy,1910,1910,1910,"France, 20th century",Print,Prints,false
 2016.3.3,The Dance (Les Plaisirs de la Paix: La Danse),Raoul Dufy,1910,1910,1910,"France, 20th century",Print,Prints,false
@@ -62440,7 +62440,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2016.300.80,Bateau-Tableau (slide 80 of 80),Marcel Broodthaers,1973,1973,1973,Belgium,Time-based Media,Contemporary Art,false
 2016.300.9,Bateau-Tableau (slide 9 of 80),Marcel Broodthaers,1973,1973,1973,Belgium,Time-based Media,Contemporary Art,false
 2016.301,Some Breathe Iron,Sharon Horvath,2016,2016,2016,America,Painting,Contemporary Art,false
-2016.302,Cake Basket,"Samuel Herbert and Company, maker",1753,1753,1753,"Britain, London",Silver,Decorative Art and Design,true
+2016.302,Cake Basket,Samuel Herbert and Company,1753,1753,1753,"Britain, London",Silver,Decorative Art and Design,true
 2016.303,Untitled,Beauford Delaney,1962,1962,1962,America,Drawing,Drawings,false
 2016.304,Reclining Female Nude,William-Adolphe Bouguereau,1840–1905,1840,1905,France,Drawing,Drawings,true
 2016.305,Deep Mountain Stream,Minol Araki,2001,2001,2001,"Japan, Heisei period (1989–2019)",Painting,Japanese Art,false
@@ -62856,7 +62856,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2016.88,"Rain in To-ji Temple, Kyoto",Jun'ichiro Sekino,1970,1970,1970,Japan,Print,Prints,false
 2016.89,Suzani with floral sprays,,1800–1850,1800,1850,"Central Asia, South West Uzbekistan, Shakhrisyabz",Embroidery,Textiles,true
 2016.9,Twin Figure (Ère Ìbejì),,late 1800s–early 1900s,1875,1925,"Africa, West Africa, Nigeria, Yorùbá-style maker",Sculpture,African Art,true
-2016.90,Under the Flowers (Sous les Fleurs),"Imprimerie Champenois, printed by; : L'Estampe moderne, published by; Edmond Fra",published 1897,1888,1898,France,Print,Prints,true
+2016.90,Under the Flowers (Sous les Fleurs),Imprimerie Champenois,published 1897,1888,1898,France,Print,Prints,true
 2016.91,Promenade sur Bois,George Auriol,c. 1900,1895,1905,France,Print,Prints,true
 2016.92,Noel,George Auriol,1902,1902,1902,France,Print,Prints,true
 2016.93,Noël (Holiday Card),George Auriol,1912,1912,1912,France,Print,Prints,true
@@ -62890,9 +62890,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2017.110.6,Untitled #6,Gohar Dashti,2014–2015,2014,2015,Iran,Photograph,Photography,false
 2017.110.7,Untitled #7,Gohar Dashti,2014–2015,2014,2015,Iran,Photograph,Photography,false
 2017.110.8,Untitled #8,Gohar Dashti,2014–2015,2014,2015,Iran,Photograph,Photography,false
-2017.111,Alan with Gun,"Anderson & Low, artist",2009 (printed 2011),2009,2009,Britain,Photograph,Photography,false
-2017.112,Dragon Archer,"Anderson & Low, artist",2009 (printed 2011),2009,2009,Britain,Photograph,Photography,false
-2017.113,Ming with Sword,"Anderson & Low, artist",2009 (printed 2011),2009,2009,Britain,Photograph,Photography,false
+2017.111,Alan with Gun,Anderson & Low,2009 (printed 2011),2009,2009,Britain,Photograph,Photography,false
+2017.112,Dragon Archer,Anderson & Low,2009 (printed 2011),2009,2009,Britain,Photograph,Photography,false
+2017.113,Ming with Sword,Anderson & Low,2009 (printed 2011),2009,2009,Britain,Photograph,Photography,false
 2017.114,"Children at the PLO Lions Cubs in the Ain el-Helweh refugee camp near Sidon, South Lebanon, learn a traditional Arab dan",Samer Mohdad,1989 (printed c. 2013–2014),1989,1989,Lebanon,Photograph,Photography,false
 2017.115,"Swimming pool for camels in preparation for racing in Dubai, United Arab Emirates",Samer Mohdad,1997 (printed c. 2013–2014),1997,1997,Lebanon,Photograph,Photography,false
 2017.116,"Remains of the Sun Temple of Sabaen kingdom, Marib, Yemen",Samer Mohdad,1994 (printed c. 2013–2014),1994,1994,Lebanon,Photograph,Photography,false
@@ -64172,10 +64172,10 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2018.504,"The truce depends to a great degree on him: an extremely rare photo--one of the PLO leaders, Yasser Arafat, at the table",Pénélope Chauvelot,1981,1981,1981,France,Photograph,Photography,false
 2018.505,Agricultural Union Assembly,Luc Chessex,c. 1960s,1960,1969,Switzerland,Photograph,Photography,false
 2018.506,"Bolshoi Theatre Displaying Portraits of Soviet Heroes, Moscow",Edward Clark,1956,1956,1956,America,Photograph,Photography,false
-2018.51,"Portrait of a Man, said to be the Sculptor Clodion (1738–1814)","Unknown, artist",late 1700s,1775,1799,France,Drawing,Drawings,true
+2018.51,"Portrait of a Man, said to be the Sculptor Clodion (1738–1814)",Unknown,late 1700s,1775,1799,France,Drawing,Drawings,true
 2018.511,"Mr. Goukouni Oueddei when he was a member of the Frelinat in his desert headquarters in the Tibesti, today he is preside",Raymond Depardon,1978,1978,1978,France,Photograph,Photography,false
 2018.512,The African Governments--No to a Libyan Chad: At the request of the president of OAU (Organization of African Unity) Mr.,Alain Dejean,1981,1981,1981,France,Photograph,Photography,false
-2018.513,"Sadat victim of an assassination attempt: the Egyptian president, Awar El Sadat, was assassinated in Cairo on October 6,","Mohamed Rachad El Koussy, artist",1981,1981,1981,Egypt,Photograph,Photography,false
+2018.513,"Sadat victim of an assassination attempt: the Egyptian president, Awar El Sadat, was assassinated in Cairo on October 6,",Mohamed Rachad El Koussy,1981,1981,1981,Egypt,Photograph,Photography,false
 2018.514,"The council of Bishops of the Russian Orthodox Church outside of Russia has proceeded to canonize 8,000 ""new martyrs."" A",Diego Goldberg,1981,1981,1981,Argentine,Photograph,Photography,false
 2018.515,First official trip of Charles and Diana: Prince Charles and Princess Diana are making their first official trip since t,Tim Graham,1981,1981,1981,Britain,Photograph,Photography,false
 2018.516,"The Princess of Wales inaugurates the ""Victoria and Albert Museum"" new collections: Charles and Diana, the Prince and Pr",Tim Graham,1981,1981,1981,Britain,Photograph,Photography,false
@@ -65117,7 +65117,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2019.58.b,Blue Rational/Irrational (right panel),Al Loving,1969,1964,1974,America,Painting,Contemporary Art,false
 2019.59,Kast,,c. 1710–1740,1705,1745,"American, King County, NY",Furniture and woodwork,Decorative Art and Design,true
 2019.6,Musical Scene,Gerrit van Honthorst,1625–55,1625,1655,Netherlands,Drawing,Drawings,true
-2019.60,Nuns,"Anonymous, artist",mid-1800s,1825,1875,France,Drawing,Drawings,true
+2019.60,Nuns,Anonymous,mid-1800s,1825,1875,France,Drawing,Drawings,true
 2019.61,A Caravan in the Desert,Narcisse Berchère,c. 1860s,1860,1869,France,Drawing,Drawings,true
 2019.62,Portrait of Alfred de Musset (1810-1857),Alexandre Bida,c. 1850s,1850,1859,France,Drawing,Drawings,true
 2019.63,A Party Picnicking Near a Village,Louis Nicolas van Blarenberghe,c. 1760–70,1755,1775,France,Drawing,Drawings,true
@@ -65125,13 +65125,13 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2019.65,Portrait of the Artist's Daughter,Martin Drölling,c. 1810,1805,1815,France,Drawing,Drawings,true
 2019.66,Study for the woodcut 'Bassin des Tuileries',Auguste Louis Lepère,c. 1898,1893,1903,France,Drawing,Drawings,true
 2019.67,Flower Embroidery Design for Silk Manufactory of Lyon,Jean Baptiste Pillement,c. 1790,1785,1795,France,Drawing,Drawings,true
-2019.68,"Krishna's Butter Ball, Mahabalipuram","Unidentified Photographer, artist",c. 1900s,1900,1950,early 20th century,Photograph,Photography,true
+2019.68,"Krishna's Butter Ball, Mahabalipuram",Unidentified Photographer,c. 1900s,1900,1950,early 20th century,Photograph,Photography,true
 2019.69,Mosaique: The Imperial Court of Napoleon III,André Adolphe-Eugène Disdéri,c. 1866,1861,1871,France,Photograph,Photography,true
 2019.7,Winter Landscape with Skater,Jan van Kessel,1662,1662,1662,Netherlands,Drawing,Drawings,true
 2019.70,Untitled (West Indian Women Being Measured),,c. 1860s,1860,1869,"Caribbean, 19th century",Photograph,Photography,true
 2019.71,"Tamil Gateway (Gopura), Tamil Nadu",,c. 1860,1855,1865,"Unknown, 19th century",Photograph,Photography,true
 2019.72,"Temple Tank, Tamil Nadu",,c. 1860,1855,1865,Unknown British photographer,Photograph,Photography,true
-2019.73,10: The Artist as Catalyst,"Various Artists, artist",1992,1992,1992,America,Print,Prints,false
+2019.73,10: The Artist as Catalyst,Various Artists,1992,1992,1992,America,Print,Prints,false
 2019.73.1,Lotto: The American Dream,Luis Cruz Azaceta,1992,1992,1992,Cuba,Print,Prints,false
 2019.73.10,Interrogation,Leon Albert Golub,1992,1992,1992,America,Print,Prints,false
 2019.73.2,Red River #10,Andres Serrano,1992,1992,1992,America,Print,Prints,false
@@ -65395,7 +65395,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2020.244.a,Sunflowers IV,Joan Mitchell,1992,1992,1992,America,Print,Prints,false
 2020.244.b,Sunflowers IV,Joan Mitchell,1992,1992,1992,America,Print,Prints,false
 2020.245,Bedford II,Joan Mitchell,1981,1981,1981,America,Print,Prints,false
-2020.246,Sunflowers II,"Tyler Graphics Ltd., printer; Joan Mitchell",1992,1992,1992,America,Print,Prints,false
+2020.246,Sunflowers II,Tyler Graphics Ltd.,1992,1992,1992,America,Print,Prints,false
 2020.246.a,Sunflowers II,Joan Mitchell,1992,1992,1992,America,Print,Prints,false
 2020.246.b,Sunflowers II,Joan Mitchell,1992,1992,1992,America,Print,Prints,false
 2020.247,Sides of a River I,Joan Mitchell,1981,1981,1981,America,Print,Prints,false
@@ -65403,8 +65403,8 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2020.249,Sides of a River III,Joan Mitchell,1981,1981,1981,America,Print,Prints,false
 2020.25,"Woody Allen as Charlie Chaplin, New York",Irving Penn,1972,1972,1972,America,Portfolio,Photography,false
 2020.250,Sunflowers I,Joan Mitchell,1992,1992,1992,America,Print,Prints,false
-2020.250.a,Sunflowers I,"Tyler Graphics Ltd., printer; Joan Mitchell",1992,1992,1992,America,Print,Prints,false
-2020.250.b,Sunflowers I,"Tyler Graphics Ltd., printer; Joan Mitchell",1992,1992,1992,America,Print,Prints,false
+2020.250.a,Sunflowers I,Tyler Graphics Ltd.,1992,1992,1992,America,Print,Prints,false
+2020.250.b,Sunflowers I,Tyler Graphics Ltd.,1992,1992,1992,America,Print,Prints,false
 2020.251,Positive Disintegration,Tania Franco Klein,2019,2019,2019,America,Photograph,Photography,false
 2020.252,"Black History Month Parade, Baton Rouge, Louisiana, February 13, 2016",George Georgiou,"2016, printed 2019",2016,2016,Britain,Photograph,Photography,false
 2020.253,Empty New York I,Duane Michals,"1960s, printed 2018",1960,1969,America,Photograph,Photography,false
@@ -65741,7 +65741,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2020.98.1,Many Cities,Ben Shahn,c. 1968,1963,1973,America,Print,Prints,false
 2020.98.2,One Must Know the Animals,Ben Shahn,c. 1968,1963,1973,America,Print,Prints,false
 2020.98.3,Partings Long Seen Coming,Ben Shahn,c. 1968,1963,1973,America,Print,Prints,false
-2020.98.4,Screams of Women in Labor,"Mourlot, printer; Ben Shahn",c. 1968,1963,1973,America,Print,Prints,false
+2020.98.4,Screams of Women in Labor,Mourlot,c. 1968,1963,1973,America,Print,Prints,false
 2020.98.5,Beside the Dying,Ben Shahn,c. 1968,1963,1973,America,Print,Prints,false
 2020.98.6,Beside the Dead,Ben Shahn,c. 1968,1963,1973,America,Print,Prints,false
 2020.99,Saint Martin with His Horse on a Ship,Johannes I van Doetecum,c. 1561,1556,1566,"Netherlands, 16th century",Print,Prints,true
@@ -65868,7 +65868,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2021.166,Untitled (bowl),Ladi Kwali OON MBE,c. 1960s,1960,1969,"Africa, West Africa, Nigeria",Vessels,African Art,false
 2021.167,Raitra Marosoratra,Martin Rakotoarimanana,2021,2021,2021,"Africa, Eastern Africa, Madagascar",Textile,African Art,false
 2021.167.a,Raitra Marosoratra,Martin Rakotoarimanana,2021,2021,2021,"Africa, Eastern Africa, Madagascar",Textile,African Art,false
-2021.167.b,Planning drawing,"Lamba SARL Studio, None",2021,2021,2021,Madagascar,Mixed Media,African Art,false
+2021.167.b,Planning drawing,Lamba SARL Studio,2021,2021,2021,Madagascar,Mixed Media,African Art,false
 2021.168,Representation des Machines qui ont servi à eslever les deux grandes pierres qui couvrent le fronton de la principale en,Sébastien Le Clerc I,1677,1677,1677,France,Print,Prints,true
 2021.169,The Sacrifice of Polyxena,Gerard de Lairesse,1667,1667,1667,Netherlands,Print,Prints,true
 2021.17,"Nursing Tired and Sore Feet: Rodney Shaw, Washington, D.C., foreground, bathes his tired and sore feet in a roadside str",,1965,1965,1965,America,Photograph,Photography,false
@@ -66423,7 +66423,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2022.219,Rinsing Bowls,Seifū Yohei V,1960–91,1960,1991,Japan,Ceramic,Japanese Art,false
 2022.219.1,Bowl from Rinsing Bowls,Seifū Yohei V,1960–91,1960,1991,Japan,Ceramic,Japanese Art,false
 2022.219.2,Bowl from Rinsing Bowls,Seifū Yohei V,1960–91,1960,1991,Japan,Ceramic,Japanese Art,false
-2022.22,Akwete head wrapper,"Igbo-style weaver, Nigeria, weaver",c. 1960s,1960,1969,[],Textile,African Art,false
+2022.22,Akwete head wrapper,"Igbo-style weaver, Nigeria",c. 1960s,1960,1969,[],Textile,African Art,false
 2022.220,Rabbit with Jewel,Shinkai Kanzan,1930s–90s,1930,1989,"Japan, Shōwa period (1926–89)",Ceramic,Japanese Art,false
 2022.221,Incense Burner with Birds in Flight,Shinkai Kanzan,1930s–90s,1930,1999,"Japan, Shōwa period (1926–89)",Ceramic,Japanese Art,false
 2022.221.a,Incense Burner with Birds in Flight,Shinkai Kanzan,1930s–90s,1930,1999,"Japan, Shōwa period (1926–89)",Ceramic,Japanese Art,false
@@ -66900,7 +66900,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2022.81,Portrait of Richard Hamilton,David Hockney,1971,1971,1971,"England, 20th century",Print,Prints,false
 2022.82,Three Shadows,Adger Cowans,printed 2022,2022,2022,America,Photograph,Photography,false
 2022.83,Studio 75,Adger Cowans,printed 2022,2022,2022,America,Photograph,Photography,false
-2022.84,Temple,"Lucie Rox, artist","December 2017, printed 2019",2017,2017,France,Photograph,Photography,false
+2022.84,Temple,Lucie Rox,"December 2017, printed 2019",2017,2017,France,Photograph,Photography,false
 2022.85,Untitled,Liz Johnson Artur,1990s–2010s,1990,2019,America,Photograph,Photography,false
 2022.86,"Triptych with The Lamentation of Christ (center), St. Barbara (left wing), St. Catherine of Alexandria (right wing), The",Master of the Krainburg Altar,c. 1500,1495,1505,Austria,Painting,Medieval Art,true
 2022.87,"Asnæs Skov, Bay at Kalundborg Fjord",Johan Thomas Lundbye,1839,1839,1839,Denmark,Drawing,Drawings,true
@@ -67346,7 +67346,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2023.48,Ecriture No. 22–77,Park Seo-Bo,1977,1977,1977,Korea,Painting,Contemporary Art,false
 2023.49,Heights III,Rose B. Simpson,2022,2022,2022,America,Sculpture,Contemporary Art,false
 2023.5,He Was Meant for All Things to Meet,Amy Sherald,2022,2022,2022,America,Painting,Contemporary Art,false
-2023.50,Inkstone in the Shape of a Roof Tile with Seal Script Characters,"Workshop of Jian Guzhai, artist",1700s–1800s,1700,1899,"China, Qing dynasty (1644–1911)",Stone,Chinese Art,true
+2023.50,Inkstone in the Shape of a Roof Tile with Seal Script Characters,Workshop of Jian Guzhai,1700s–1800s,1700,1899,"China, Qing dynasty (1644–1911)",Stone,Chinese Art,true
 2023.51,Face Lift No. 3,Anne Noggle,1975,1975,1975,America,Photograph,Photography,false
 2023.52,"Seven Areas from Salzburg and Berchtesgaden. Arranged according to the seven days of the week, connected by two allegori",Ferdinand Olivier,1818–23,1818,1823,Germany,Print,Prints,true
 2023.52.1,Sunday. Church entrance in Berchtesgaden,Ferdinand Olivier,1818–23,1818,1823,Germany,Print,Prints,true
@@ -67473,7 +67473,7 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2024.117,"Boy with Doll, Bingham Child Care (Center for Families and Children), Cleveland, OH",Sage Sohier,2009,2009,2009,America,Photograph,Photography,false
 2024.118,"Dress-up, Berea Children’s Home, Berea, OH",Sage Sohier,2009,2009,2009,America,Photograph,Photography,false
 2024.119,"Berea Children’s Home, Lakewood, OH",Sage Sohier,2009,2009,2009,America,Photograph,Photography,false
-2024.12,Plaque,"Unknown, decorator; Jacopo Amigoni",c. 1750–70,1745,1770,"Netherlands, Holland, Delft",Ceramic,Decorative Art and Design,true
+2024.12,Plaque,Unknown,c. 1750–70,1745,1770,"Netherlands, Holland, Delft",Ceramic,Decorative Art and Design,true
 2024.120,"Mather Child Care (Center for Families and Children), Cleveland, OH",Sage Sohier,2009,2009,2009,America,Photograph,Photography,false
 2024.121,"“Doctor,” Berea Children’s Home, Berea, OH",Sage Sohier,2009,2009,2009,America,Photograph,Photography,false
 2024.122,"Gym, William Patrick Day Early Childhood Center, Cleveland, OH",Sage Sohier,2009,2009,2009,America,Photograph,Photography,false
@@ -67693,24 +67693,24 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2024.42,Standing,Kim Jongku,1993,1993,1993,Korea,Sculpture,Korean Art,false
 2024.43,Simultaneity 21-117,Suh Seung-Won,2021,2021,2021,Korea,Painting,Korean Art,false
 2024.44,Sonic Cosmic Rope—Gold Dodecagon Straight Weave,Haegue Yang,2022,2022,2022,Korea,Sculpture,Korean Art,false
-2024.45,Metamorphoses,"Anderson & Low, artist",c. 2019,2017,2024,America,Portfolio,Photography,false
-2024.45.1,First title page,"Anderson & Low, artist",c. 2019,2017,2024,America,Print,Photography,false
-2024.45.10,Mandala Atrum,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.11,Circus,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.12,Saltatio Animi,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.13,Concha Quarta,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.14,Peregrinator,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.15,Metallum Cadens,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.16,Somnium Architecti,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.17,Clamshell Portfolio Box,"Anderson & Low, artist",c. 2019,2017,2024,America,Portfolio,Photography,false
-2024.45.2,Title page two,"Anderson & Low, artist",c. 2019,2017,2024,America,Print,Photography,false
-2024.45.3,First essay page,"Anderson & Low, artist",c. 2019,2017,2024,America,Print,Photography,false
-2024.45.4,Second essay page,"Anderson & Low, artist",c. 2019,2017,2024,America,Print,Photography,false
-2024.45.5,Table of Contents page,"Anderson & Low, artist",c. 2019,2017,2024,America,Print,Photography,false
-2024.45.6,Edition page,"Anderson & Low, artist",c. 2019,2017,2024,America,Print,Photography,false
-2024.45.7,Cupiditas,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.8,Cithara and Oculos,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
-2024.45.9,Atropa,"Anderson & Low, artist",c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45,Metamorphoses,Anderson & Low,c. 2019,2017,2024,America,Portfolio,Photography,false
+2024.45.1,First title page,Anderson & Low,c. 2019,2017,2024,America,Print,Photography,false
+2024.45.10,Mandala Atrum,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.11,Circus,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.12,Saltatio Animi,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.13,Concha Quarta,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.14,Peregrinator,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.15,Metallum Cadens,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.16,Somnium Architecti,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.17,Clamshell Portfolio Box,Anderson & Low,c. 2019,2017,2024,America,Portfolio,Photography,false
+2024.45.2,Title page two,Anderson & Low,c. 2019,2017,2024,America,Print,Photography,false
+2024.45.3,First essay page,Anderson & Low,c. 2019,2017,2024,America,Print,Photography,false
+2024.45.4,Second essay page,Anderson & Low,c. 2019,2017,2024,America,Print,Photography,false
+2024.45.5,Table of Contents page,Anderson & Low,c. 2019,2017,2024,America,Print,Photography,false
+2024.45.6,Edition page,Anderson & Low,c. 2019,2017,2024,America,Print,Photography,false
+2024.45.7,Cupiditas,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.8,Cithara and Oculos,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
+2024.45.9,Atropa,Anderson & Low,c. 2019,2017,2024,America,Photograph,Photography,false
 2024.46,Free Space,Lee Krasner,1975,1975,1975,America,Print,Prints,false
 2024.47,Rug,Philip Guston,1980,1980,1980,America,Print,Prints,false
 2024.48,Life Is a Parade,Juan Sánchez,1998,1998,1998,America,Print,Prints,false
@@ -68014,9 +68014,9 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2025.153,Necklace with beads (sadi?),,late 1800s or early 1900s,1875,1925,"Africa, East Africa, Ethiopia, unknown silversmith",Jewelry,African Art,true
 2025.154,Necklace (ashän ketab) with amulet pendants (tälsäm) and bead,,late 1800s or early 1900s,1875,1925,"Africa, East Africa, Ethiopia, unknown silversmith",Jewelry,African Art,true
 2025.155,Necklace (muriya or murriyya),,late 1800s or early 1900s,1875,1925,"Africa, East Africa, probably Harar, Ethiopia, unknown silve",Jewelry,African Art,true
-2025.156,Shōtoku Taishi at Sixteen,"Takashi Murakami, artist",2025,2025,2025,Japan,Painting,Contemporary Art,false
-2025.157,"Surya, the Sun God","Takashi Murakami, artist",2025,2025,2025,Japan,Sculpture,Contemporary Art,false
-2025.158,Prince Shōtoku at Age Two (Shōtoku Taishi),"Takashi Murakami, artist",2025,2025,2025,Japan,Sculpture,Contemporary Art,false
+2025.156,Shōtoku Taishi at Sixteen,Takashi Murakami,2025,2025,2025,Japan,Painting,Contemporary Art,false
+2025.157,"Surya, the Sun God",Takashi Murakami,2025,2025,2025,Japan,Sculpture,Contemporary Art,false
+2025.158,Prince Shōtoku at Age Two (Shōtoku Taishi),Takashi Murakami,2025,2025,2025,Japan,Sculpture,Contemporary Art,false
 2025.159,Silver Ratio Series,Cornelia Thomson,2024,2024,2024,Germany,Print,Prints,false
 2025.159.1,Untitled,Cornelia Thomson,2024,2024,2024,Germany,Print,Prints,false
 2025.159.2,Untitled,Cornelia Thomson,2024,2024,2024,Germany,Print,Prints,false
@@ -68569,34 +68569,34 @@ museum_number,title,artist,made,year_from,year_to,culture,kind,department,free_i
 2025.549,"Trevi Fountain, Rome",Fratelli Alinari,c. 1890s,1885,1904,Italy,Photograph,Photography,false
 2025.55,"Fisherman, Woodcutter, Farmer, and Scholar",,1736–95,1736,1795,"China, Qing dynasty (1644–1911), Qianlong reign (1736–95)",Print,Chinese Art,false
 2025.550,Column of Trajan in Piazza Foro Traiano in Rome,Fratelli Alinari,1900–1910,1900,1910,Italy,Photograph,Photography,false
-2025.551,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.1,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.10,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.11,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.12,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.13,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.14,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.15,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.16,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.17,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.18,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.19,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.2,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.20,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.21,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.22,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.23,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.24,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.25,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.26,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.3,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.4,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.5,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.6,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.7,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.8,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.551.9,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882","British Executive Engineer's Office, artist",c. 1883,1878,1888,India,Photograph,Photography,false
-2025.552,Portrait of William Griswold,"Takashi Murakami, artist",2025,2025,2025,Japan,Drawing,Drawings,false
+2025.551,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.1,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.10,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.11,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.12,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.13,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.14,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.15,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.16,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.17,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.18,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.19,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.2,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.20,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.21,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.22,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.23,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.24,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.25,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.26,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.3,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.4,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.5,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.6,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.7,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.8,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.551.9,"24 Views of Mudgorge and the Earth Slippage Effect on the Rail Line of Quetta, 1882",British Executive Engineer's Office,c. 1883,1878,1888,India,Photograph,Photography,false
+2025.552,Portrait of William Griswold,Takashi Murakami,2025,2025,2025,Japan,Drawing,Drawings,false
 2025.553,Fire Crown,Karen Kunc,2025,2025,2025,America,Print,Prints,false
 2025.554,Fire Crown (CTP/BAT),Karen Kunc,2025,2025,2025,America,Print,Prints,false
 2025.555,Fire Crown,Karen Kunc,2025,2025,2025,America,Drawing,Drawings,false
