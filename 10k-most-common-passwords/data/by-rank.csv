@@ -1,0 +1,4 @@
+part_of_list,passwords,shorter_than_8,letters_only,digits_only,letters_and_digits,with_symbol
+First 100,100,86,83,15,2,0
+First 1000,1000,847,903,62,35,0
+Whole list,10001,7914,8310,555,1120,16

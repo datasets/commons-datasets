@@ -1,0 +1,197 @@
+{
+  "name": "10k-most-common-passwords",
+  "title": "10k Most Common Passwords: the 2011 list from SecLists",
+  "description": "Four in five of the 10,000 most common passwords are shorter than 8 characters, and only one in nine mixes letters and digits. The list was ranked in 2011 from about 6 million usernames and passwords, and is now part of SecLists, a toolkit for security testers.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/danielmiessler/SecLists/blob/master/Passwords/Common-Credentials/10k-most-common.txt",
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License",
+      "path": "https://github.com/danielmiessler/SecLists/blob/master/LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SecLists, maintained by Daniel Miessler and others",
+      "path": "https://github.com/danielmiessler/SecLists"
+    },
+    {
+      "title": "Mark Burnett, 10,000 Top Passwords (2011)",
+      "path": "https://web.archive.org/web/2012/http://xato.net/passwords/more-top-worst-passwords/"
+    }
+  ],
+  "keywords": [
+    "most common passwords",
+    "10k most common passwords list",
+    "SecLists passwords",
+    "weak password list",
+    "password blocklist",
+    "password length statistics",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-26",
+      "source": "https://raw.githubusercontent.com/danielmiessler/SecLists/master/Passwords/Common-Credentials/10k-most-common.txt",
+      "path": "data/lengths.csv"
+    },
+    "checked": "2026-12-26",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "lengths",
+      "title": "Passwords by length",
+      "path": "data/lengths.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many passwords on the list have each length.",
+      "schema": {
+        "fields": [
+          {
+            "name": "length",
+            "type": "string",
+            "description": "Length of the password; the last group is 12 characters or more"
+          },
+          {
+            "name": "passwords",
+            "type": "integer",
+            "description": "Passwords of this length"
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Share of the list, in percent"
+          },
+          {
+            "name": "shorter_than_8",
+            "type": "boolean",
+            "description": "Whether the length is under 8 characters"
+          }
+        ],
+        "primaryKey": "length"
+      }
+    },
+    {
+      "name": "by-rank",
+      "title": "Kinds of password, by place on the list",
+      "path": "data/by-rank.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many passwords are short, all letters, all digits or a mix, among the first 100, the first 1,000 and the whole list. The first 100 are also counted in the first 1,000, and both in the whole list.",
+      "schema": {
+        "fields": [
+          {
+            "name": "part_of_list",
+            "type": "string",
+            "description": "Part of the list, counted from the most common password down"
+          },
+          {
+            "name": "passwords",
+            "type": "integer",
+            "description": "Passwords in this part"
+          },
+          {
+            "name": "shorter_than_8",
+            "type": "integer",
+            "description": "Passwords under 8 characters long"
+          },
+          {
+            "name": "letters_only",
+            "type": "integer",
+            "description": "Passwords made only of letters"
+          },
+          {
+            "name": "digits_only",
+            "type": "integer",
+            "description": "Passwords made only of digits"
+          },
+          {
+            "name": "letters_and_digits",
+            "type": "integer",
+            "description": "Passwords with both letters and digits and nothing else"
+          },
+          {
+            "name": "with_symbol",
+            "type": "integer",
+            "description": "Passwords with any other character, such as ! or _"
+          }
+        ],
+        "primaryKey": "part_of_list"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "by-length",
+      "title": "Four in five of the most common passwords are shorter than 8 characters",
+      "description": "Passwords on the list by length. Black bars are under 8 characters, grey bars 8 or more. Six characters is the most common length, with about 3,500 passwords, over a third of the list. Only 155 have 9 characters or more.",
+      "resourceName": "lengths",
+      "specType": "plot",
+      "spec": {
+        "height": 300,
+        "marginLeft": 110,
+        "x": {
+          "label": "Passwords on the list",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            4200
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false,
+          "domain": [
+            "4 characters",
+            "5 characters",
+            "6 characters",
+            "7 characters",
+            "8 characters",
+            "9 characters",
+            "10 characters",
+            "11 characters",
+            "12 or more"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "passwords",
+            "y": "length",
+            "fill": "#111827",
+            "filter": {
+              "field": "shorter_than_8",
+              "eq": "true"
+            }
+          },
+          {
+            "type": "barX",
+            "x": "passwords",
+            "y": "length",
+            "fill": "#8b929d",
+            "filter": {
+              "field": "shorter_than_8",
+              "eq": "false"
+            }
+          },
+          {
+            "type": "text",
+            "x": "passwords",
+            "y": "length",
+            "text": "passwords",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+length,passwords,percent,shorter_than_8
+4 characters,1140,11.4,true
+5 characters,1173,11.7,true
+6 characters,3548,35.5,true
+7 characters,2053,20.5,true
+8 characters,1932,19.3,false
+9 characters,104,1,false
+10 characters,30,0.3,false
+11 characters,11,0.1,false
+12 or more,10,0.1,false
