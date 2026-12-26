@@ -18,7 +18,7 @@ Concrete is cement, water, sand and gravel, and it gets harder for months after 
 ## Caveats
 
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
-- Most mixes were tested at more than one age, so they are in the table several times. Keep the tests of a mix together if you split the data for machine learning.
+- About 180 of the 430 mixes were tested at more than one age, and they fill three quarters of the table. Keep the tests of a mix together if you split the data for machine learning.
 - The file does not say where each test was done.
 - 25 rows are the same as another one.
 - Averages by age mix different recipes. That is why some of the later ages look weaker than earlier ones.
