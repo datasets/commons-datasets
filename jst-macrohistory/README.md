@@ -12,7 +12,7 @@ Bank loans to households and firms in 18 rich economies averaged about a third o
 ## Getting the data
 
 - The [database page](https://www.macrohistory.net/database/) has the full dataset as one [Excel file](https://www.macrohistory.net/app/download/9834512569/JSTdatasetR6.xlsx?t=1763503850) (about 1.4 MB) and one [Stata file](https://www.macrohistory.net/app/download/9834512469/JSTdatasetR6.dta?t=1763503850) (about 1.1 MB): one row per country and year, 2,718 rows in all, with nominal values in local currency.
-- The 100-page [main documentation](https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836) gives sources country by country; separate files cover house prices, returns, the crisis chronology and the R6 additions.
+- The 200-page [main documentation](https://www.macrohistory.net/app/download/9834516169/JST_documentationR6.pdf?t=1676279836) gives sources country by country; separate files cover house prices, returns, the crisis chronology and the R6 additions.
 - The 18 countries: Australia, Belgium, Canada, Denmark, Finland, France, Germany, Ireland, Italy, Japan, the Netherlands, Norway, Portugal, Spain, Sweden, Switzerland, the UK and the US.
 - Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), as stated in the [licence terms](https://www.macrohistory.net/database/licence-terms/). Use is free for non-commercial purposes, such as academic work, with citation, and anything shared must carry the same licence. The terms forbid commercial data providers from adding the data to their services or selling it.
 
