@@ -103,8 +103,8 @@
   "views": [
     {
       "name": "median-page-weight",
-      "title": "A typical home page was six times as heavy in 2026 as in 2010",
-      "description": "Median size of a home page: half are heavier, half lighter. Desktop rose from about 470 kilobytes in 2010 to 2,900 in 2026. Dashed lines mark a change in the test (October 2012) and in the list of sites (from July 2018). Leave out the jumps when the test or the list changed, and desktop still grew four to five times.",
+      "title": "On desktop, a typical home page was six times as heavy in 2026 as in 2010",
+      "description": "Median size of a home page: half are heavier, half lighter. Desktop rose from about 470 kilobytes in 2010 to 2,900 in 2026. Dashed lines mark a change in the test (October 2012) and in the list of sites (from July 2018).",
       "resourceName": "page-weight",
       "specType": "plot",
       "spec": {
