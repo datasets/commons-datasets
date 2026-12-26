@@ -1,4 +1,4 @@
-More than a hundred linguists read the grammar books of 2,467 languages, almost a third as many as are spoken today, and answered up to 195 questions for each. The result came out in 2023. It shows which ways of building a sentence are common, which are rare, and what is lost when a language dies.
+More than a hundred linguists read the grammar books of 2,467 languages, about a third as many as are spoken today, and answered up to 195 questions for each. The result came out in 2023. It shows which ways of building a sentence are common, which are rare, and what is lost when a language dies.
 
 ![The home page of Grambank](screenshot.png)
 
@@ -22,5 +22,5 @@ More than a hundred linguists read the grammar books of 2,467 languages, almost 
 - Languages with a good grammar book are in it, and others are not.
 - About a quarter of the cells are blank: the answer is not known, or nobody has worked on that question yet.
 - The list has 70 dialects, four groups of languages and a few dead languages such as Latin among the 2,467. The four groups have no region and no place on the map.
-- Gender here also covers languages that sort nouns into many classes, as Zulu does, or into living and not living. Languages that tell male from female are fewer: about 15%, if we count those where sex also plays a part in the gender of nouns.
+- Gender here also covers languages that sort nouns into many classes, as Zulu does, or into living and not living. It also counts languages that show gender only in words for "this" and "that". Languages that tell male from female are fewer. In about 15%, sex also plays a part in the gender of nouns, but that leaves out languages like English, which has he and she but no gender for nouns.
 - Six questions about word order have answers from 0 or 1 to 3. The notes on those columns say what they mean.
