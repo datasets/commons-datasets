@@ -1,0 +1,277 @@
+{
+  "name": "coco",
+  "title": "COCO (Common Objects in Context): 886,000 objects outlined in 123,000 everyday photos",
+  "description": "There is a person in more than half of COCO's labelled photos, and a hair drier in about one in 600. Programs that find objects in pictures have been trained and tested on it since 2014. Counts for its 80 kinds of object are here; the photos and outlines are at cocodataset.org.",
+  "image": "screenshot.png",
+  "homepage": "https://cocodataset.org/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (the labels, not the photos)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "COCO Consortium, COCO 2017 train/val annotations",
+      "path": "https://cocodataset.org/#download"
+    }
+  ],
+  "keywords": [
+    "COCO dataset",
+    "Common Objects in Context",
+    "MS COCO",
+    "object detection dataset",
+    "image segmentation dataset",
+    "COCO classes list",
+    "COCO 2017",
+    "computer vision",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-26",
+      "source": "http://images.cocodataset.org/annotations/annotations_trainval2017.zip",
+      "path": "data/most-common.csv"
+    },
+    "checked": "2026-12-26",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "most-common",
+      "title": "The 12 kinds found in the most photos",
+      "path": "data/most-common.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many photos have each of the 12 kinds of object found in the most photos.",
+      "schema": {
+        "fields": [
+          {
+            "name": "object",
+            "type": "string",
+            "description": "Kind of object, as COCO names it"
+          },
+          {
+            "name": "images",
+            "type": "integer",
+            "description": "Photos with at least one label of this kind, a crowd label included"
+          },
+          {
+            "name": "percent_of_images",
+            "type": "number",
+            "description": "Share of all 123,287 training and validation photos, in percent"
+          }
+        ],
+        "primaryKey": "object"
+      }
+    },
+    {
+      "name": "objects",
+      "title": "All 80 kinds of object",
+      "path": "data/objects.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "How many objects of each kind are labelled in the 2017 training and validation photos, how many photos have one, and how big they are.",
+      "schema": {
+        "fields": [
+          {
+            "name": "object",
+            "type": "string",
+            "description": "Kind of object, as COCO names it"
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "The wider group COCO puts it in, such as vehicle or food"
+          },
+          {
+            "name": "objects",
+            "type": "integer",
+            "description": "Labelled objects, crowd labels not counted"
+          },
+          {
+            "name": "percent_of_objects",
+            "type": "number",
+            "description": "Share of all labelled objects, in percent"
+          },
+          {
+            "name": "images",
+            "type": "integer",
+            "description": "Photos with at least one label of this kind, a crowd label included"
+          },
+          {
+            "name": "percent_of_images",
+            "type": "number",
+            "description": "Share of all 123,287 training and validation photos, in percent"
+          },
+          {
+            "name": "small_objects",
+            "type": "integer",
+            "description": "Objects that cover fewer than 1,024 pixels (32 × 32)"
+          },
+          {
+            "name": "medium_objects",
+            "type": "integer",
+            "description": "Objects that cover 1,024 to 9,215 pixels"
+          },
+          {
+            "name": "large_objects",
+            "type": "integer",
+            "description": "Objects that cover 9,216 pixels (96 × 96) or more"
+          },
+          {
+            "name": "crowd_labels",
+            "type": "integer",
+            "description": "Labels drawn round a whole crowd or pile, not one object"
+          },
+          {
+            "name": "training_objects",
+            "type": "integer",
+            "description": "Objects in the training photos"
+          },
+          {
+            "name": "validation_objects",
+            "type": "integer",
+            "description": "Objects in the validation photos"
+          }
+        ],
+        "primaryKey": "object"
+      }
+    },
+    {
+      "name": "image-licences",
+      "title": "Licences of the photos",
+      "path": "data/image-licences.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The licence COCO records for each training and validation photo, counted.",
+      "schema": {
+        "fields": [
+          {
+            "name": "licence",
+            "type": "string",
+            "description": "Licence name, as COCO gives it"
+          },
+          {
+            "name": "licence_url",
+            "type": "string",
+            "description": "Link to the licence, as COCO gives it"
+          },
+          {
+            "name": "images",
+            "type": "integer",
+            "description": "Photos with this licence"
+          },
+          {
+            "name": "percent_of_images",
+            "type": "number",
+            "description": "Share of all 123,287 training and validation photos, in percent"
+          },
+          {
+            "name": "non_commercial_only",
+            "type": "boolean",
+            "description": "True if the licence bars commercial use"
+          },
+          {
+            "name": "training_images",
+            "type": "integer",
+            "description": "Training photos with this licence"
+          },
+          {
+            "name": "validation_images",
+            "type": "integer",
+            "description": "Validation photos with this licence"
+          }
+        ],
+        "primaryKey": "licence"
+      }
+    },
+    {
+      "name": "splits",
+      "title": "Training and validation sets",
+      "path": "data/splits.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Photos and labels in each of the two sets of the 2017 edition whose labels are public.",
+      "schema": {
+        "fields": [
+          {
+            "name": "split",
+            "type": "string",
+            "description": "Training or validation"
+          },
+          {
+            "name": "images",
+            "type": "integer",
+            "description": "Photos"
+          },
+          {
+            "name": "images_with_objects",
+            "type": "integer",
+            "description": "Photos with at least one object label, crowd labels included"
+          },
+          {
+            "name": "objects",
+            "type": "integer",
+            "description": "Labelled objects, crowd labels not counted"
+          },
+          {
+            "name": "crowd_labels",
+            "type": "integer",
+            "description": "Labels drawn round a whole crowd or pile, not one object"
+          }
+        ],
+        "primaryKey": "split"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "most-common",
+      "title": "People are in more than half of COCO's photos; no other kind of object is in more than one in nine",
+      "description": "Share of the 123,287 training and validation photos with at least one object of each kind: the 12 most common of 80. A person is in 54%, a chair in 11%. At the other end, a toaster is in 225 photos and a hair drier in 198.",
+      "resourceName": "most-common",
+      "specType": "plot",
+      "spec": {
+        "height": 350,
+        "marginLeft": 100,
+        "x": {
+          "label": "Photos with that kind of object labelled, %",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            62
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_of_images",
+            "y": "object",
+            "fill": "#111827",
+            "sort": "percent_of_images"
+          },
+          {
+            "type": "text",
+            "x": "percent_of_images",
+            "y": "object",
+            "text": "percent_of_images",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+split,images,images_with_objects,objects,crowd_labels
+training,118287,117266,849949,10052
+validation,5000,4952,36335,446
