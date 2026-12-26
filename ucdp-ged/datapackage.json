@@ -37,7 +37,7 @@
       "source": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
       "path": "data/deaths-by-year.csv"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

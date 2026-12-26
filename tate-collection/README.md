@@ -20,6 +20,6 @@ Tate runs four galleries, in London, Liverpool and St Ives. In 2013 it put its c
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
 - It stops in October 2014, and Tate says it has no plans to update it.
 - Turner makes up more than half of the rows, so leave him out for most questions about the collection.
-- The source gives no year for 5,400 works and no medium for 6,400. Most of those are blank pages in Turner's sketchbooks.
+- The source gives no year for 5,400 works and no medium for 6,400. Most of those with no medium are blank pages in Turner's sketchbooks; most with no year are by other artists.
 - Turner's 39,000 rows include about 1,400 prints and copies that others made after his work. Use the role to leave them out.
 - It includes the ARTIST ROOMS works that Tate owns together with the National Galleries of Scotland.

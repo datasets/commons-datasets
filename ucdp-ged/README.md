@@ -21,5 +21,5 @@ Researchers at Uppsala University in Sweden read news reports, NGO documents and
 - The toll is uncertain. For 2025 the best estimate is 245,000, the low one 171,000 and the high one 352,000.
 - It counts people killed directly by violence. Deaths from hunger, disease and lost healthcare in a war are left out, and can be higher.
 - A fight between two sides, or a group killing civilians, enters only if it kills at least 25 people in some year; its smaller years are then included too. Killings nobody could document are missing.
-- About one event in 12 has a best estimate of zero: deaths were reported but not confirmed. In a few cases the source's high estimate is below its best one, and we copied it as it stands.
+- About one event in 13 has a best estimate of zero: deaths were reported but not confirmed. In about 3,700 events, fewer than one in 100, the source's high estimate is below its best one, and we copied it as it stands.
 - Recent years are revised as new evidence comes in.
