@@ -19,7 +19,7 @@ Open Brewery DB is a shared list of breweries, brewpubs and taprooms. It began w
 
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
 - Coverage is strong in the United States and patchy elsewhere: Germany has 1,300 working breweries on the list, and England only about 60, all of them in Sussex.
-- At least 70 breweries are listed twice with slightly different names, more than half of them in Australia.
+- At least 100 breweries are listed more than once, often with slightly different names. Most of them are in Belgium and Australia.
 - Entries can be out of date. About 1,300 are marked closed or still planned; others may have closed without anyone saying so.
 - About a quarter of the entries have no coordinates.
 - We left out phone numbers and extra address lines.
