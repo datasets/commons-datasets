@@ -1,0 +1,50 @@
+{
+  "name": "http-archive-page-weight",
+  "title": "HTTP Archive Page Weight: how heavy a typical website's home page is, since 2010",
+  "description": "In December 2026 a typical home page weighed 2,900 kilobytes on a desktop computer, six times as much as in 2010. On a phone it was only a little lighter. The HTTP Archive has measured popular websites' home pages on desktop since 2010 and on mobile since 2011.",
+  "image": "screenshot.png",
+  "homepage": "https://httparchive.org/reports/page-weight",
+  "licenses": [
+    {
+      "name": "No licence stated",
+      "title": "No licence stated for the data; a maintainer says its aggregate statistics may be reused",
+      "path": "https://discuss.httparchive.org/t/licence-and-preferred-attribution-for-technology-report-data/3117/2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HTTP Archive, Page Weight report",
+      "path": "https://httparchive.org/reports/page-weight"
+    }
+  ],
+  "keywords": [
+    "page weight",
+    "average web page size",
+    "median web page size",
+    "website size over time",
+    "web performance statistics",
+    "mobile vs desktop page size",
+    "HTTP Archive",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "checked": "2026-12-26",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "page-weight",
+      "title": "Page weight by date and device (JSON, at the HTTP Archive)",
+      "path": "https://cdn.httparchive.org/reports/bytesTotal.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "The source's own file, updated after each monthly test: date, client (desktop or mobile) and five sizes in kilobytes. p50 is the median; p10, p25, p75 and p90 are the sizes that 10, 25, 75 and 90% of home pages stay under."
+    }
+  ]
+}
