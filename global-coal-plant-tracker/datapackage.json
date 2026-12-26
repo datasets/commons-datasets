@@ -1,0 +1,253 @@
+{
+  "name": "global-coal-plant-tracker",
+  "title": "Global Coal Plant Tracker: the world's coal power, over half of it in China",
+  "description": "China opened 77 of the 96 gigawatts of new coal power added worldwide in 2025. Global Energy Monitor tracks coal units of 30 megawatts and up, from announced to retired, in 111 countries and areas. Country totals to mid-2026 are here; the unit-by-unit list is at the source.",
+  "image": "screenshot.png",
+  "homepage": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://globalenergymonitor.org/creative-commons-license"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Global Coal Plant Tracker, Global Energy Monitor, July 2026 release",
+      "path": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+    }
+  ],
+  "keywords": [
+    "Global Coal Plant Tracker",
+    "coal power plants database",
+    "coal fired power stations by country",
+    "coal capacity under construction",
+    "coal plant retirements",
+    "Global Energy Monitor data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2026-12-27",
+      "source": "https://docs.google.com/spreadsheets/d/1j35F0WrRJ9dbIJhtRkm8fvPw0Vsf-JV6G95u7gT-DDw/edit",
+      "path": "data/world-by-year.csv"
+    },
+    "checked": "2026-12-27",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "world-by-year",
+      "title": "World totals by year",
+      "path": "data/world-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Coal power capacity opened and retired worldwide in each year from 2000 to 2025.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year"
+          },
+          {
+            "name": "opened_gw",
+            "type": "number",
+            "description": "Capacity of units first operating that year, gigawatts"
+          },
+          {
+            "name": "retired_gw",
+            "type": "number",
+            "description": "Capacity retired that year, gigawatts (closed, or switched to another fuel)"
+          },
+          {
+            "name": "opened_china_gw",
+            "type": "number",
+            "description": "Part of opened_gw in China, gigawatts"
+          },
+          {
+            "name": "opened_rest_gw",
+            "type": "number",
+            "description": "Part of opened_gw outside China, gigawatts"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "capacity-by-country",
+      "title": "Capacity by country and status",
+      "path": "data/capacity-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Each country's coal power capacity by status in the July 2026 release.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or area, as GEM names it"
+          },
+          {
+            "name": "announced_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), announced"
+          },
+          {
+            "name": "pre_permit_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), seeking permits, land or finance"
+          },
+          {
+            "name": "permitted_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), permitted, not yet being built"
+          },
+          {
+            "name": "construction_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), under construction"
+          },
+          {
+            "name": "shelved_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), shelved"
+          },
+          {
+            "name": "cancelled_since_2010_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), cancelled since 2010"
+          },
+          {
+            "name": "operating_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), operating"
+          },
+          {
+            "name": "mothballed_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), mothballed"
+          },
+          {
+            "name": "retired_since_2000_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), retired since 2000 (closed, or switched to another fuel)"
+          }
+        ],
+        "primaryKey": "country"
+      }
+    },
+    {
+      "name": "country-by-year",
+      "title": "Opened and retired by country and year",
+      "path": "data/country-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Coal power capacity first operating and retired in each country, 2000 to 2025.",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or area, as GEM names it"
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year"
+          },
+          {
+            "name": "opened_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), first operating that year"
+          },
+          {
+            "name": "retired_mw",
+            "type": "integer",
+            "description": "Capacity in megawatts (gross), retired that year (closed, or switched to another fuel)"
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "opened-and-retired",
+      "title": "The world has opened more coal power than it retired in every year from 2000 to 2025",
+      "description": "In 2025, 96 gigawatts of coal power opened worldwide, 77 of them in China, and 25 retired, meaning closed or switched to another fuel. The gap was narrowest in 2021, at 11 gigawatts, and widest in 2006, at 89.",
+      "resourceName": "world-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "label": "Coal power capacity per year, gigawatts",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            128
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "retired_gw",
+            "stroke": "#8b929d"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "opened_gw",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "end",
+            "dy": -12,
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 114,
+                "label": "Opened 2025: 96"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "year",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "end",
+            "dy": 16,
+            "stroke": "#6b7280",
+            "staticData": [
+              {
+                "year": 2025,
+                "value": 20,
+                "label": "Retired 2025: 25"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
