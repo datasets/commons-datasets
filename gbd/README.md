@@ -11,7 +11,7 @@ The Global Burden of Disease study is the most complete attempt to count how peo
 
 ## Getting the data
 
-- Results tool: [vizhub.healthdata.org/gbd-results](https://vizhub.healthdata.org/gbd-results/): pick measures, causes, places and years, then download CSV.
+- Results tool: [vizhub.healthdata.org/gbd-results](https://vizhub.healthdata.org/gbd-results/): pick measures, causes, places and years, then download CSV. You need a free IHME account to search and download.
 - Visualisations and data resources: [GHDx GBD 2023](https://ghdx.healthdata.org/gbd-2023).
 - Licence: IHME's [free-of-charge non-commercial user agreement](https://www.healthdata.org/data-tools-practices/data-practices/ihme-free-charge-non-commercial-user-agreement). Commercial use needs a separate agreement.
 

@@ -12,7 +12,7 @@ FAOSTAT is the UN's database of food and farming: what every country grows and r
 ## Getting the data
 
 - Browse and download by domain: [fao.org/faostat](https://www.fao.org/faostat/en/#data).
-- Bulk files, one zip per domain: [bulks-faostat.fao.org](https://bulks-faostat.fao.org/production/), for example crops and livestock production (about 34 MB).
+- Bulk files, one zip per domain: FAO's [list of bulk files](https://bulks-faostat.fao.org/production/datasets_E.json) gives the link for each of 69 domains (as of December 2026), for example [crops and livestock production](https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_%28Normalized%29.zip) (about 34 MB).
 - Cached here: [world cereal production by year](data/world-cereal-production.csv), 1961 to 2024 in million tonnes (item 1717 "Cereals, primary", World), taken from the crops and livestock bulk file on 5 Dec 2026.
 - Licence: [CC BY 4.0](https://www.fao.org/contact-us/terms/db-terms-of-use/en/) unless a dataset's metadata says otherwise. Cite the dataset, year and access date; do not imply FAO endorsement.
 

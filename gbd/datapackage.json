@@ -32,7 +32,7 @@
     "status": "curated",
     "core": null,
     "cached": null,
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -40,7 +40,7 @@
       "name": "gbd-results-tool",
       "path": "https://vizhub.healthdata.org/gbd-results/",
       "format": "html",
-      "description": "GBD Results tool: choose measures, causes, locations and years, then download CSV. Not itself a data file."
+      "description": "GBD Results tool: choose measures, causes, locations and years, then download CSV. Needs a free IHME account. Not itself a data file."
     }
   ]
 }
