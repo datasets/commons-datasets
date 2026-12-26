@@ -19,8 +19,8 @@ Languages take words from each other all the time: English has "skirt" from Nors
 
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
 - The 41 languages were picked to be varied and are not a sample of all languages. One, Old High German, is dead.
-- No language has a word for all the meanings, and some have extra ones.
+- Only Dutch has a word for every one of the 1,460 meanings; the others have gaps, and some have extra meanings of their own.
 - The words are for everyday meanings. In a full dictionary the share borrowed would be different, and for English a good deal higher.
 - A word counts as borrowed at any time in its known history, so a language with a long written record can show more.
 - A word with two meanings has two rows in the list of words. The shares by language count it once and those by subject count it for each meaning.
-- We count "clearly borrowed" and "probably borrowed". The other three steps count as not borrowed. The website gives the unsure words part of a point, so its shares are up to six points higher.
+- We count "clearly borrowed" and "probably borrowed". The other three steps count as not borrowed. The website gives each word part of a point by how sure the expert was, so its shares differ from ours, from three points lower to six points higher.

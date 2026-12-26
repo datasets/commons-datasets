@@ -19,7 +19,7 @@ Joshua Fjelstul, a data scientist and political economist, built this database o
 
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
 - It stops at 2022. The women's cup of 2023 and the men's of 2026 are not in it, so its list of top scorers is out of date.
-- The files on GitHub were last changed in July 2023. The author points to [WorldCups.ai](https://www.worldcups.ai) for a newer version, which does not allow commercial use.
+- The CSV files on GitHub were last changed in July 2023 (the JSON copy in July 2024). The author points to [WorldCups.ai](https://www.worldcups.ai) for a newer version, which does not allow commercial use.
 - Results of West Germany and Germany are kept apart, as are the Soviet Union and Russia, and other countries that changed.
 - Goals include extra time but not shootouts. A match decided on penalties shows as a draw here, with the shootout in its own column. Four matches in 1934 and 1938 were played again after a draw, and both games are here.
 - Five names, such as Juanito and Oscar, belong to two scorers each. Use the player number to tell them apart.
