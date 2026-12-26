@@ -136,7 +136,7 @@
     {
       "name": "he-she",
       "title": "English books used \"he\" six times for every \"she\" in the 1960s; now it is under two",
-      "description": "Times \"he\" appears for each \"she\" in English books, by year of publication. The fall began in the 1970s, when many writers began to avoid using \"he\" to mean anyone. Google's mix of books changes over the years, so part of the fall may be more novels: in fiction alone the figure was already under three in 1965.",
+      "description": "Times \"he\" appears for each \"she\" in English books, by year of publication. The fall began in the 1970s, when many writers began to avoid using \"he\" to mean anyone. Google's mix of books changes over the years, so part of the fall may be more novels: in fiction alone the figure has never been above 2.4.",
       "resourceName": "he-for-every-she",
       "specType": "plot",
       "spec": {
