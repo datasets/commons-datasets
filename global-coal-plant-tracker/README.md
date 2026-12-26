@@ -1,4 +1,4 @@
-In mid-2026 the world had 2,226 gigawatts of coal power operating, 1,263 of them (57%) in China, according to the Global Coal Plant Tracker. A further 260 gigawatts were being built, 204 of them in China. The tracker is Global Energy Monitor's list of coal-fired power units of 30 megawatts and up: proposed since 2010, operating, or retired since 2000. Coal is the most carbon-intensive fossil fuel, so where these units are built and where they stop burning coal matters for the climate.
+In mid-2026 the world had about 2,200 gigawatts of coal power operating, 57% of it in China, according to the Global Coal Plant Tracker. A further 260 gigawatts were being built, 204 of them in China. The tracker is Global Energy Monitor's list of coal-fired power units of 30 megawatts and up: proposed since 2010, operating, or retired since 2000. A unit is one generator; a power station often has several. Coal is the most carbon-intensive fossil fuel, so where these units are built and where they stop burning coal matters for the climate.
 
 ![World map of coal power units from the Global Coal Plant Tracker, coloured by status, with a count of 14,674 units](screenshot.png)
 
@@ -31,10 +31,11 @@ Global Energy Monitor updates the tracker twice a year, around January and July,
 
 - Our copy is a snapshot taken on 27 December 2026. We don't maintain it: go to the source for updates.
 - "Retired" includes units switched to another fuel, such as gas, not only plants that closed.
-- Capacity is what a unit could produce at full power (gross), not the electricity it generated.
+- Capacity is what a unit could produce at full power (gross), not the electricity it generated. The two can move apart: in 2025 the world's coal capacity rose 3.5% while the electricity made from coal fell 0.6%, by Global Energy Monitor's [May 2026 report](https://globalenergymonitor.org/report/boom-and-bust-coal-2026/).
 - Units under 30 megawatts are left out.
+- The May 2026 report gives 97 gigawatts opened in 2025. The July release used here has 96.
 - The yearly files stop at 2025. The source also gives the first half of 2026: 35.5 gigawatts opened and 4.9 retired.
 - "Retired since 2000" in the country file includes the first half of 2026, so it can be more than the yearly figures add up to.
 - Figures are rounded (countries to whole megawatts, the world file to 0.1 gigawatts), so they may not add up exactly.
 - We reshaped the source's tables, renamed the columns and left out its subtotal rows. The world totals are the source's own.
-- "Announced", "pre-permit" and "permitted" are proposals, many of which are never built. Since 2010, 1,817 gigawatts have been cancelled, including projects with no sign of progress for four years. "Shelved" means stalled for two; "mothballed" units are idle and not counted as operating.
+- "Announced", "pre-permit" and "permitted" are proposals, many of which are never built. Since 2010, about 1,800 gigawatts have been cancelled, including projects with no sign of progress for four years. "Shelved" means stalled for two; "mothballed" units are idle and not counted as operating.

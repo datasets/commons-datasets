@@ -2,7 +2,7 @@
 // Release: July 2026. Retrieved: 2026-12-27.
 // Licence: the dataset's download form reads "Creative Commons Attribution 4.0 International (CC BY 4.0)" (https://globalenergymonitor.org/creative-commons-license).
 // Citation asked for: "Global Coal Plant Tracker, Global Energy Monitor, July 2026 release."
-// Run:  npm install && node scripts/build.mjs [--raw <dir>] [--offline]
+// Run:  npm ci --prefix scripts && node scripts/build.mjs [--raw <dir>] [--offline]
 //   --raw <dir>  keep the downloaded sheets in <dir> (they are not committed)
 //   --offline    build from the sheets already in <dir>
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
