@@ -110,7 +110,7 @@
           {
             "name": "neutral_court",
             "type": "boolean",
-            "description": "Whether the source marks it as on a neutral court; only 38 games are, all since the 1991 season"
+            "description": "Whether the source marks it as on a neutral court; only 19 games are, all since the 1991 season"
           },
           {
             "name": "home_team",
