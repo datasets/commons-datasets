@@ -1,13 +1,13 @@
 {
   "name": "http-archive-page-weight",
   "title": "HTTP Archive Page Weight: how heavy a typical website's home page is, since 2010",
-  "description": "In December 2026 a typical home page weighed 2,900 kilobytes on a desktop computer, six times as much as in 2010. On a phone it was only a little lighter. The HTTP Archive has measured popular websites' home pages on desktop since 2010 and on mobile since 2011.",
+  "description": "In December 2026 a typical home page weighed about 2,900 kilobytes on a desktop computer, six times as much as in 2010. On a phone it was only a little lighter. The HTTP Archive has measured popular websites' home pages on desktop since 2010 and on mobile since 2011.",
   "image": "screenshot.png",
   "homepage": "https://httparchive.org/reports/page-weight",
   "licenses": [
     {
-      "name": "No licence stated",
-      "title": "No licence stated for the data; a maintainer says its aggregate statistics may be reused",
+      "name": "Reuse allowed by its makers",
+      "title": "No formal licence. A maintainer of the HTTP Archive says its aggregate statistics may be reused; credit appreciated, not required",
       "path": "https://discuss.httparchive.org/t/licence-and-preferred-attribution-for-technology-report-data/3117/2"
     }
   ],
@@ -34,17 +34,210 @@
     ],
     "status": "curated",
     "core": null,
+    "cached": {
+      "date": "2026-12-26",
+      "source": "https://cdn.httparchive.org/reports/bytesTotal.json",
+      "path": "data/page-weight.csv"
+    },
     "checked": "2026-12-26",
     "screenshot": "screenshot.png"
   },
   "resources": [
     {
       "name": "page-weight",
-      "title": "Page weight by date and device (JSON, at the HTTP Archive)",
-      "path": "https://cdn.httparchive.org/reports/bytesTotal.json",
-      "format": "json",
-      "mediatype": "application/json",
-      "description": "The source's own file, updated after each monthly test: date, client (desktop or mobile) and five sizes in kilobytes. p50 is the median; p10, p25, p75 and p90 are the sizes that 10, 25, 75 and 90% of home pages stay under."
+      "title": "Page weight by date and device",
+      "path": "data/page-weight.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The size of a home page in every test run, on desktop and mobile: the middle one (the median), and lighter and heavier ones. Sizes are in kilobytes of 1,024 bytes, as sent.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the test run, as the source gives it"
+          },
+          {
+            "name": "device",
+            "type": "string",
+            "description": "desktop or mobile"
+          },
+          {
+            "name": "pages_tested",
+            "type": "integer",
+            "description": "Number of home pages in the test run"
+          },
+          {
+            "name": "p10_kb",
+            "type": "number",
+            "description": "A tenth of home pages are this size or smaller, in kilobytes"
+          },
+          {
+            "name": "p25_kb",
+            "type": "number",
+            "description": "A quarter of home pages are this size or smaller, in kilobytes"
+          },
+          {
+            "name": "median_kb",
+            "type": "number",
+            "description": "Half of home pages are this size or smaller, in kilobytes"
+          },
+          {
+            "name": "p75_kb",
+            "type": "number",
+            "description": "Three quarters of home pages are this size or smaller, in kilobytes"
+          },
+          {
+            "name": "p90_kb",
+            "type": "number",
+            "description": "Nine tenths of home pages are this size or smaller, in kilobytes"
+          }
+        ],
+        "primaryKey": [
+          "date",
+          "device"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "median-page-weight",
+      "title": "A typical home page was six times as heavy in 2026 as in 2010",
+      "description": "Median size of a home page: half are heavier, half lighter. Desktop rose from about 470 kilobytes in 2010 to 2,900 in 2026. Dashed lines mark a change in the test (October 2012) and in the list of sites (from July 2018). Leave out the jumps when the test or the list changed, and desktop still grew four to five times.",
+      "resourceName": "page-weight",
+      "specType": "plot",
+      "spec": {
+        "height": 400,
+        "dateFields": [
+          "date"
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "label": "Median home page, kilobytes",
+          "tickFormat": ",d",
+          "domain": [
+            0,
+            3600
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "x": "date",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false,
+            "staticData": [
+              {
+                "date": "2012-10-01"
+              },
+              {
+                "date": "2018-07-01"
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "median_kb",
+            "stroke": "#8b929d",
+            "filter": {
+              "field": "device",
+              "eq": "mobile"
+            }
+          },
+          {
+            "type": "line",
+            "x": "date",
+            "y": "median_kb",
+            "stroke": "#111827",
+            "filter": {
+              "field": "device",
+              "eq": "desktop"
+            }
+          },
+          {
+            "type": "text",
+            "x": "date",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "start",
+            "stroke": "#6b7280",
+            "dx": 6,
+            "staticData": [
+              {
+                "date": "2012-10-01",
+                "value": 2300,
+                "label": "New test"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "date",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "end",
+            "stroke": "#6b7280",
+            "dx": -6,
+            "staticData": [
+              {
+                "date": "2018-07-01",
+                "value": 2700,
+                "label": "New site list"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "date",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "start",
+            "stroke": "#111827",
+            "staticData": [
+              {
+                "date": "2010-11-15",
+                "value": 800,
+                "label": "470"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "date",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "end",
+            "stroke": "#111827",
+            "staticData": [
+              {
+                "date": "2026-12-01",
+                "value": 3350,
+                "label": "Desktop: 2,900"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": "date",
+            "y": "value",
+            "text": "label",
+            "textAnchor": "end",
+            "stroke": "#6b7280",
+            "staticData": [
+              {
+                "date": "2026-12-01",
+                "value": 1700,
+                "label": "Mobile: 2,600"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
