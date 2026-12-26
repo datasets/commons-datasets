@@ -18,7 +18,7 @@ When two black holes or neutron stars spiral into each other, they shake space i
 ## Caveats
 
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
-- Some signals are likely but not certain: the catalogue takes those with at least a 50% chance of being real. About 160 have a chance below 90%. The ten found up to 2017 have no such figure.
-- We left out two signals that the online list still has, GW230630_070659 and GW250210_123213. The scientists later [judged them to be noise](https://arxiv.org/abs/2612.23563).
-- 140 signals have no masses in the catalogue, nearly all because they are too faint.
+- Some signals are likely but not certain: the catalogue takes those with at least a 50% chance of being real. About 160 have a chance below 90%. Ten of the eleven found up to 2017 have no such figure.
+- We left out two signals that the online list still has, GW230630_070659 and GW250210_123213. The scientists checked both and judged them to be noise ([the first](https://arxiv.org/abs/2508.18082), [the second](https://arxiv.org/abs/2612.23563)).
+- 140 signals have no masses in the catalogue. The scientists work them out only for signals that noise alone would imitate less than once a year, and all but one of the 140 miss that mark.
 - We left out the error margins, which are wide for many masses and distances, and the figures for chirp mass and spin. Take them from the source for any analysis.
