@@ -1,4 +1,4 @@
-In 5,574 real text messages, published in 2011, one word turns up only in spam: “claim” is in 108 of the 747 spam texts and in none of the 4,827 genuine ones. “Prize” is the same, in 84 and none. No single word is enough, though: most spam has neither. Two researchers, Tiago Almeida and José María Gómez Hidalgo, put the collection together from four earlier sources, and each message is marked spam or genuine. It is a common first exercise in filtering spam.
+In 5,574 real text messages, published in 2011, some words turn up only in spam: “claim” is in 108 of the 747 spam texts and in none of the 4,827 genuine ones. “Prize” is the same, in 84 and none, and so are “won” (73) and “guaranteed” (50). No single word is enough, though: most spam has neither. Two researchers, Tiago Almeida and José María Gómez Hidalgo, put the collection together from four earlier sources, and each message is marked spam or genuine. It is a common first exercise in filtering spam.
 
 ![The SMS Spam Collection page at the UCI Machine Learning Repository](screenshot.png)
 
@@ -12,7 +12,7 @@ In 5,574 real text messages, published in 2011, one word turns up only in spam: 
 ## Getting the data
 
 - Hosted here, counts only: [messages by length](data/lengths.csv), [common words](data/words.csv) and [spam and genuine in brief](data/spam-and-genuine.csv). We don't host the messages, because some hold people's names and phone numbers.
-- At the source: [all the messages](https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip) (a 199 KB zip). Inside is one text file, a message per line: `ham` (genuine) or `spam`, a tab, then the text.
+- At the source: [all the messages](https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip) (a 199 KB zip). Inside is a readme and one text file, a message per line: `ham` (genuine) or `spam`, a tab, then the text.
 - Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit: Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection. UCI Machine Learning Repository. [doi.org/10.24432/C5CC84](https://doi.org/10.24432/C5CC84). The authors also ask you to cite their 2011 paper, “Contributions to the study of SMS spam filtering: new collection and results”, and to tell them if you use the messages.
 
 ## Caveats

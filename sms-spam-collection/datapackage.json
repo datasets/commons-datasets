@@ -38,7 +38,7 @@
       "source": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
       "path": "data/lengths.csv"
     },
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

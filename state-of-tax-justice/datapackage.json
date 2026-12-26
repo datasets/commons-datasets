@@ -40,7 +40,7 @@
       "source": "https://taxjustice.net/wp-content/uploads/2026/11/State-of-Tax-Justice-2026-results.xlsx",
       "path": "data/tax-lost-by-country.csv"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -72,7 +72,7 @@
       "path": "data/tax-lost-by-country.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Estimated tax lost by each country to multinationals' profit shifting and to undeclared offshore wealth, and the losses each causes elsewhere, for 2023 at 2025 prices. World and region totals are left out. Empty mostly means the country gains from profit shifting, has no corporate tax or causes no losses elsewhere; for a few there is no estimate.",
+      "description": "Estimated tax lost by each country to multinationals' profit shifting and to undeclared offshore wealth, and the losses each causes elsewhere, for 2023 at 2025 prices. World and region totals are left out. Empty cells: the corporate figure is empty for 57 countries, 45 that gain from profit shifting or have no corporate tax and 12 with no estimate; the offshore figure is empty for 54, of which 39 are not in the workbook's offshore sheet and 15 are financial centres listed only for the losses they cause; the last column is empty for the 162 that cause no losses elsewhere. The total adds whichever parts the workbook gives, so for 25 countries it is corporate tax alone.",
       "schema": {
         "fields": [
           {
