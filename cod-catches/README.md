@@ -1,4 +1,4 @@
-For centuries, cod from the waters off Newfoundland helped to feed Europe. Then, in under 40 years, trawlers took so much that the stock collapsed. Canada closed the fishery in 1992, which put about 30,000 people out of work, and it became the textbook case of overfishing. It opened again [in 2024](https://www.seafoodsource.com/news/supply-trade/canada-reopens-northern-cod-fishery-after-32-year-moratorium). This is the whole story as one line of numbers.
+For centuries, cod from the waters off Newfoundland helped to feed Europe. Then, in under 40 years, trawlers took so much that the stock collapsed. Canada closed the fishery in 1992, which put about 30,000 people out of work, and it became the textbook case of overfishing. Small inshore catches were [allowed from 1998 to 2003 and again from 2006](https://www.dfo-mpo.gc.ca/fisheries-peches/ifmp-gmp/cod-morue/2020/cod-atl-morue-2020-eng.html), and the commercial fishery opened again [in 2024](https://www.seafoodsource.com/news/supply-trade/canada-reopens-northern-cod-fishery-after-32-year-moratorium). This is the whole story as one line of numbers.
 
 ![The chart at Our World in Data](screenshot.png)
 

@@ -73,7 +73,7 @@
     {
       "name": "catch",
       "title": "The cod catch off Newfoundland peaked at 810,000 tonnes in 1968 and was almost gone by 1995",
-      "description": "Estimated catch of northern cod off Newfoundland and Labrador. Big trawlers drove the peak. Canada closed the fishery in July 1992 and opened it again in 2024, after these figures end. Other researchers put the catches of the 1700s several times higher.",
+      "description": "Estimated catch of northern cod off Newfoundland and Labrador. Big trawlers drove the peak. Canada closed the fishery in July 1992, allowed small inshore catches from 1998 to 2003 and again from 2006, and reopened the commercial fishery in 2024, after these figures end. Other researchers put the catches of the 1700s several times higher.",
       "resourceName": "catches-by-year",
       "specType": "plot",
       "spec": {
