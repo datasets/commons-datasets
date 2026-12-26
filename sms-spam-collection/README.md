@@ -1,4 +1,4 @@
-In 5,574 real text messages, published in 2011, one word gives spam away: “claim” is in 108 of the 747 spam texts and in none of the 4,827 genuine ones. “Prize” is the same, in 84 and none. No single word is enough, though: most spam has neither. Two researchers, Tiago Almeida and José María Gómez Hidalgo, put the collection together from four earlier sources, and each message is marked spam or genuine. It is a common first exercise in filtering spam.
+In 5,574 real text messages, published in 2011, one word turns up only in spam: “claim” is in 108 of the 747 spam texts and in none of the 4,827 genuine ones. “Prize” is the same, in 84 and none. No single word is enough, though: most spam has neither. Two researchers, Tiago Almeida and José María Gómez Hidalgo, put the collection together from four earlier sources, and each message is marked spam or genuine. It is a common first exercise in filtering spam.
 
 ![The SMS Spam Collection page at the UCI Machine Learning Repository](screenshot.png)
 
