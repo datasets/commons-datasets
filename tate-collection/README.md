@@ -12,6 +12,7 @@ Tate runs four galleries, in London, Liverpool and St Ives. In 2013 it put its c
 ## Getting the data
 
 - Hosted here: [every work](data/works.csv) (7 MB), [every artist](data/artists.csv) (0.2 MB) and [works by artist](data/works-by-artist.csv).
+- A fuller copy: [Tate Art Collection on DataHub Core](https://datahub.io/core/tate-collection), with sizes, credit lines, and Tate's swapped heights and widths put right.
 - At the source: [Tate on GitHub](https://github.com/tategallery/collection), with sizes, credit lines, inscriptions, links to pictures, and subjects as JSON files. The live catalogue is at [tate.org.uk](https://www.tate.org.uk/art).
 - Licence: [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Tate asks you to credit it. The pictures are not included and have their own terms.
 
