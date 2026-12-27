@@ -1,7 +1,7 @@
 {
   "name": "dblp",
   "title": "dblp: the computer science bibliography",
-  "description": "The standard index of computer science papers, with hand-curated author records. About 9 million publications by December 2026, free under CC0.",
+  "description": "Computer science now publishes more papers in five minutes than it did in the whole of 1944. dblp is the standard index of them, about 9 million by December 2026, with hand-curated author records, free under CC0.",
   "image": "screenshot.png",
   "homepage": "https://dblp.org/",
   "licenses": [
