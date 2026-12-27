@@ -6,7 +6,7 @@ FiveThirtyEight gave every basketball team a rating that goes up when it wins an
 
 ## What it's good for
 
-- Which team was the best ever? The Chicago Bulls of 1996 reached the highest rating.
+- Which team tops all 69 seasons? The 1996 Chicago Bulls, with the 2015 Golden State Warriors next.
 - How much does it help to play at home?
 
 ## Getting the data

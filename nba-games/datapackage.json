@@ -41,7 +41,7 @@
       "source": "https://raw.githubusercontent.com/fivethirtyeight/data/master/nba-elo/nbaallelo.csv",
       "path": "data/games.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

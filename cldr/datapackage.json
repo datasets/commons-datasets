@@ -41,22 +41,22 @@
       "source": "https://github.com/unicode-org/cldr-json/tree/49.0.0/cldr-json",
       "path": "data/plural-forms-by-language.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
     {
       "name": "cldr-common",
-      "title": "CLDR 49 data (XML)",
-      "path": "https://unicode.org/Public/cldr/49/cldr-common-49.zip",
+      "title": "CLDR 49.1 data (XML)",
+      "path": "https://unicode.org/Public/cldr/49.1/cldr-common-49.1.zip",
       "format": "zip",
       "mediatype": "application/zip",
-      "description": "The production data for CLDR 49 in LDML (XML): locale files for every language at Basic coverage or above, plus supplemental data such as plural rules, currencies, time zones and territory facts. About 36 MB (22 Oct 2026)."
+      "description": "The production data for CLDR 49.1 in LDML (XML): locale files for every language at Basic coverage or above, plus supplemental data such as plural rules, currencies, time zones and territory facts. About 37 MB (23 Dec 2026)."
     },
     {
       "name": "cldr-json-full",
-      "title": "CLDR 49 data (JSON)",
-      "path": "https://github.com/unicode-org/cldr-json/releases/download/49.0.0/cldr-49.0.0-json-full.zip",
+      "title": "CLDR 49.1 data (JSON)",
+      "path": "https://github.com/unicode-org/cldr-json/releases/download/49.1.0/cldr-49.1.0-json-full.zip",
       "format": "zip",
       "mediatype": "application/zip",
       "description": "The same data converted to JSON, all 657 locales including regional variants, split into packages such as cldr-core, cldr-dates-full and cldr-numbers-full. About 76 MB."
