@@ -1,4 +1,4 @@
-Concrete is cement, water, sand and gravel, and it gets harder for months after it is poured. How strong it ends up depends on the mix in ways that are hard to put in a formula. In 1998 I-Cheng Yeh in Taiwan gathered the results of lab tests to see whether a computer could learn the pattern. It has been a favourite for practice ever since.
+Put too much water in concrete and it loses more than half its strength. Concrete is cement, water, sand and gravel, and it gets harder for months after it is poured. How strong it ends up depends on the mix in ways that are hard to put in a formula. In 1998 I-Cheng Yeh in Taiwan gathered the results of lab tests to see whether a computer could learn the pattern. It has been a favourite for practice ever since.
 
 ![The dataset page at the UCI repository](screenshot.png)
 

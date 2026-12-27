@@ -1,7 +1,7 @@
 {
   "name": "concrete-strength",
   "title": "Concrete strength: 1,030 tests of 430 mixes",
-  "description": "What went into 430 mixes of concrete and how much pressure they took before breaking, in 1,030 tests. With little water for the cement they averaged 60 megapascals after four weeks. With a lot it was 26.",
+  "description": "Put too much water in concrete and it loses more than half its strength. This is what went into 430 mixes of concrete and how much pressure they took before breaking, in 1,030 tests. With little water for the cement they averaged 60 megapascals after four weeks. With a lot it was 26.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength",
   "licenses": [
