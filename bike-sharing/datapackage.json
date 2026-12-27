@@ -1,7 +1,7 @@
 {
   "name": "bike-sharing",
   "title": "Bike Sharing Dataset: hourly hires in Washington DC with the weather",
-  "description": "Every hour of bike hires in Washington DC in 2011 and 2012, with temperature, rain and wind. A classic for learning to forecast. On working days the peaks are at 8am and 5pm.",
+  "description": "At 2 in the morning, people in Washington hire six times as many bikes on days off as on working days. This is every hour of bike hires in Washington DC in 2011 and 2012, with temperature, rain and wind. A classic for learning to forecast. On working days the peaks are at 8am and 5pm.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
   "licenses": [

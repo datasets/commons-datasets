@@ -1,4 +1,4 @@
-This is one of the best known practice datasets for forecasting. Hadi Fanaee-T took two years of hires from Capital Bikeshare in Washington DC, counted them by hour and by day, and added the weather and the holidays. There are 3.3 million hires in it. People use it to learn how to predict demand from the time, the season and the weather.
+At 2 in the morning, people in Washington hire six times as many bikes on days off as on working days. This is one of the best known practice datasets for forecasting. Hadi Fanaee-T took two years of hires from Capital Bikeshare in Washington DC, counted them by hour and by day, and added the weather and the holidays. There are 3.3 million hires in it. People use it to learn how to predict demand from the time, the season and the weather.
 
 ![The dataset page at the UCI Machine Learning Repository](screenshot.png)
 
