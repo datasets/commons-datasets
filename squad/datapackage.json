@@ -1,7 +1,7 @@
 {
   "name": "squad",
   "title": "SQuAD: the Stanford Question Answering Dataset",
-  "description": "Reading comprehension questions written by crowdworkers about Wikipedia passages, where the answer is a span of the text or, in version 2.0, there is none. SQuAD 2.0 (2018) holds about 142,000 public questions, 49,000 of them unanswerable.",
+  "description": "Machines beat people at this reading test, 90.9 to 86.8. SQuAD 2.0 (2018) holds about 142,000 public questions written about Wikipedia passages, 49,000 of them with no answer in the text.",
   "image": "screenshot.png",
   "homepage": "https://rajpurkar.github.io/SQuAD-explorer/",
   "licenses": [
