@@ -1,4 +1,4 @@
-A black garden ant can live as long as a lion: 28 years. AnAge covers 4,645 species and gives a maximum lifespan for about 4,100 of them, along with body weight, age at maturity, litter size and how reliable each record is. The oldest animal with an accepted record is a clam, the ocean quahog, at 507 years. The human entry is 122.5 years. The Human Ageing Genomic Resources group, led by João Pedro de Magalhães, runs it; the current build dates from July 2023.
+A black garden ant queen can live as long as a lion: 28 years. AnAge covers 4,645 species and gives a maximum lifespan for about 4,100 of them, along with body weight, age at maturity, litter size and how reliable each record is. The oldest animal with an accepted record is a clam, the ocean quahog, at 507 years. The human entry is 122.5 years. The Human Ageing Genomic Resources group, led by João Pedro de Magalhães, runs it; the current build dates from July 2023.
 
 ![AnAge entry for the bowhead whale](screenshot.png)
 
