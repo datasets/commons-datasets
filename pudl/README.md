@@ -1,4 +1,4 @@
-US electricity data is public but scattered across agencies, formats and decades. The Public Utility Data Liberation project (PUDL), run by Catalyst Cooperative, gathers data from the EIA, FERC, EPA and others (power plants, generation, fuel use, costs and emissions), cleans it and links it into one collection of over 300 tables ([PUDL viewer](https://data.catalyst.coop/)). Stable releases came out every month in 2026, and there is a nightly build.
+In 2001 coal made about 300 times as much US electricity as wind and solar, and since 2024 it has made less. US electricity data is public but scattered across agencies, formats and decades. The Public Utility Data Liberation project (PUDL), run by Catalyst Cooperative, gathers data from the EIA, FERC, EPA and others (power plants, generation, fuel use, costs and emissions), cleans it and links it into one collection of over 300 tables ([PUDL viewer](https://data.catalyst.coop/)). Stable releases came out every month in 2026, and there is a nightly build.
 
 ![PUDL Data Viewer](screenshot.png)
 

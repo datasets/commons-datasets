@@ -1,7 +1,7 @@
 {
   "name": "pudl",
   "title": "PUDL: cleaned, linked US power-sector data (EIA, FERC, EPA)",
-  "description": "US electricity data from the EIA, FERC and EPA, cleaned and linked. Over 300 tables on plants, generation, fuel, costs and emissions, under CC BY 4.0.",
+  "description": "In 2001 coal made about 300 times as much US electricity as wind and solar, and since 2024 it has made less. PUDL cleans and links EIA, FERC and EPA data in over 300 tables, under CC BY 4.0.",
   "image": "screenshot.png",
   "homepage": "https://catalyst.coop/pudl/",
   "licenses": [
