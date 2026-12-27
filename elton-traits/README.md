@@ -1,4 +1,4 @@
-EltonTraits says what each bird and mammal eats, how much of its diet each kind of food makes up, how much it weighs and whether it is active at night; for mammals, also by day or at dusk. Researchers at Yale and elsewhere put it together from field guides and handbooks. It is named after Charles Elton, the ecologist who described an animal by its place in the food chain.
+Four in five kinds of mammal are out at night. EltonTraits says what each bird and mammal eats, how much of its diet each kind of food makes up, how much it weighs and whether it is active at night; for mammals, also by day or at dusk. Researchers at Yale and elsewhere put it together from field guides and handbooks. It is named after Charles Elton, the ecologist who described an animal by its place in the food chain.
 
 ![The dataset page on Figshare](screenshot.png)
 
