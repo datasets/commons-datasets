@@ -1,4 +1,4 @@
-At 19, Dutch women are on average 6 cm taller than Guatemalan men. NCD-RisC is a network of health scientists that pools thousands of population studies to track risk factors such as height, weight, blood pressure and diabetes in every country. Its height estimates for school-aged children cover 200 countries and territories from 1985 to 2019, built from 2,181 studies with 65 million participants (Lancet, 2020). Earlier estimates for adults are in the site's archives.
+At 19, Dutch women are on average 10 cm taller than men in Timor-Leste. NCD-RisC is a network of health scientists that pools thousands of population studies to track risk factors such as height, weight, blood pressure and diabetes in every country. Its height estimates for school-aged children cover 200 countries and territories from 1985 to 2019, built from 2,181 studies with 65 million participants (Lancet, 2020). Earlier estimates for adults are in the site's archives.
 
 ![NCD-RisC height data downloads](screenshot.png)
 
