@@ -1,7 +1,7 @@
 {
   "name": "adult-income",
   "title": "Adult income: who made over $50,000 in a 1994 survey",
-  "description": "A classic for learning machine learning: 48,842 people from an American census survey, with age, schooling, job and whether their income was over $50,000 a year. 41% made that much with a bachelor's degree, 16% with only high school.",
+  "description": "Married Americans were ten times as likely as those who had never married to make over $50,000. A classic for learning machine learning: 48,842 people from an American census survey, with age, schooling, job and whether their income was over $50,000 a year. 41% made that much with a bachelor's degree, 16% with only high school.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/2/adult",
   "licenses": [

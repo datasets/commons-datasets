@@ -1,4 +1,4 @@
-In 1996 two computer scientists took a sample from a survey by the US Census Bureau, the Current Population Survey of March 1994, and set a puzzle: from what you know about someone, can you tell whether they make over $50,000? It has since been used in hundreds of papers. It is also a standard test of whether a model is fair, because men and women, and people of different races, come out so differently.
+Married Americans were ten times as likely as those who had never married to make over $50,000. In 1996 two computer scientists took a sample from a US Census Bureau survey, the Current Population Survey of March 1994, and set a puzzle: from what you know about someone, can you tell whether they make over $50,000? It has since been used in hundreds of papers. It is also a standard test of whether a model is fair, because men and women, and people of different races, come out so differently.
 
 ![The dataset page at the UCI repository](screenshot.png)
 
