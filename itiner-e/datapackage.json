@@ -1,7 +1,7 @@
 {
   "name": "itiner-e",
   "title": "Itiner-e: roads of the Roman Empire",
-  "description": "An open map of 299,000 km of Roman roads, 60% more than the main dataset before it. The exact course is certain for only 2.7% of it.",
+  "description": "We know the exact course of less than 3% of the Roman Empire's roads. This open map covers 299,000 km of them, 60% more than the main dataset before it.",
   "image": "screenshot.png",
   "homepage": "https://itiner-e.org/",
   "licenses": [
