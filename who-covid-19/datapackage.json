@@ -1,7 +1,7 @@
 {
   "name": "who-covid-19",
   "title": "WHO COVID-19 dashboard: reported cases and deaths by country",
-  "description": "The World Health Organization's record of COVID-19 cases, deaths and hospital admissions reported by 240 countries, territories and areas since January 2020. By early December 2026 it counted about 780 million confirmed cases and 7.1 million deaths.",
+  "description": "China reported 40 million Covid cases in a single week of December 2022. The World Health Organization's record covers cases, deaths and hospital admissions reported by 240 countries, territories and areas since January 2020.",
   "image": "screenshot.png",
   "homepage": "https://data.who.int/dashboards/covid19/data",
   "licenses": [
