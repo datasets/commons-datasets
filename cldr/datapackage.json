@@ -1,7 +1,7 @@
 {
   "name": "cldr",
   "title": "Unicode CLDR: locale data for the world's languages",
-  "description": "How software writes dates, numbers, currencies, plurals and sort orders in each language, as open data from the Unicode Consortium. CLDR 49, released in October 2026, covers 185 languages, 100 of them complete enough for a full user interface.",
+  "description": "In the Maldives the week starts on a Friday. How software writes dates, numbers, currencies, plurals and sort orders in each language, as open data from the Unicode Consortium. CLDR 49, released in October 2026, covers 185 languages, 100 of them complete enough for a full user interface.",
   "image": "screenshot.png",
   "homepage": "https://cldr.unicode.org/",
   "licenses": [
