@@ -1,7 +1,7 @@
 {
   "name": "california-housing",
   "title": "California housing: 20,640 areas in the 1990 census",
-  "description": "A classic for learning machine learning: house values, incomes, rooms and people in 20,640 small areas of California in 1990. Where incomes were under $20,000 a typical home was worth $93,000. Over $80,000 it was half a million or more.",
+  "description": "In 1990 California's dearest homes were in its oldest neighbourhoods. A classic for learning machine learning: house values, incomes, rooms and people in 20,640 small areas of California in 1990. Where incomes were under $20,000 a typical home was worth $93,000. Over $80,000 it was half a million or more.",
   "image": "screenshot.png",
   "homepage": "https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset",
   "licenses": [
