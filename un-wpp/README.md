@@ -1,4 +1,4 @@
-World Population Prospects is the UN's official set of estimates and projections of the world's people. The Population Division estimates population, births, deaths and migration for 237 countries and areas from 1950 to 2023, then projects them to 2100 under several scenarios. The current release is the 2024 revision, and it is the source behind many of the population figures you see quoted.
+The Democratic Republic of the Congo will have more people than the United States by 2100, the UN projects. World Population Prospects is its official set of estimates and projections of the world's people. The Population Division estimates population, births, deaths and migration for 237 countries and areas from 1950 to 2023, then projects them to 2100 under several scenarios. The current release is the 2024 revision, and it is the source behind many of the population figures you see quoted.
 
 ![UN World Population Prospects download files page](screenshot.png)
 
