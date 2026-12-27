@@ -1,4 +1,4 @@
-Before Halloween in 2017 Walt Hickey, a writer at the news site FiveThirtyEight, set up a page that showed two sweets at random and asked which you would rather have. People voted about 269,000 times. The table has the result for each sweet and what is in it, so you can work out what makes one a winner.
+A ten-cent coin beat seven kinds of American sweets in a vote on which people would rather have. Before Halloween in 2017 Walt Hickey, a writer at the news site FiveThirtyEight, set up a page that showed two sweets at random and asked which you would rather have. People voted about 269,000 times. The table has the result for each sweet and what is in it, so you can work out what makes one a winner.
 
 ![The folder of this data on GitHub](screenshot.png)
 

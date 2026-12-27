@@ -1,7 +1,7 @@
 {
   "name": "halloween-candy",
   "title": "Halloween candy: which of 85 sweets people like best",
-  "description": "People were shown two American sweets at a time and picked one, about 269,000 times. Reese's Peanut Butter Cup came first and won 84% of its match-ups. All of the top 12 have chocolate.",
+  "description": "A ten-cent coin beat seven kinds of American sweets in a vote on which people would rather have. People were shown two at a time and picked one, about 269,000 times. Reese's Peanut Butter Cup came first and won 84% of its match-ups. All of the top 12 have chocolate.",
   "image": "screenshot.png",
   "homepage": "https://github.com/fivethirtyeight/data/tree/master/candy-power-ranking",
   "licenses": [
