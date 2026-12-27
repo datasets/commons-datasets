@@ -1,7 +1,7 @@
 {
   "name": "openalex",
   "title": "OpenAlex: an open index of the world's research",
-  "description": "An open catalogue of the world's research: works, authors, institutions, topics and citations. About 465 million works in the October 2026 snapshot, free under CC0.",
+  "description": "More research articles came out in 2025 alone than in the whole first half of the 20th century. OpenAlex is an open catalogue of research, with about 465 million works in October 2026, free under CC0.",
   "image": "screenshot.png",
   "homepage": "https://openalex.org/",
   "licenses": [

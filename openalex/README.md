@@ -1,4 +1,4 @@
-OpenAlex is an open catalogue of scholarly works and everything around them: authors, institutions, journals and other sources, topics, funders and the citation links between works. It is the main open replacement for closed indexes such as Scopus and Web of Science. As of the 14 October 2026 release the full snapshot holds about 586 million records, including about 465 million works ([OpenAlex help](https://help.openalex.org/access/snapshot/)).
+More research articles came out in 2025 alone than in the whole first half of the 20th century. OpenAlex is an open catalogue of scholarly works and everything around them: authors, institutions, journals and other sources, topics, funders and the citation links between works. It is the main open replacement for closed indexes such as Scopus and Web of Science. As of the 14 October 2026 release the full snapshot holds about 586 million records, including about 465 million works ([OpenAlex help](https://help.openalex.org/access/snapshot/)).
 
 ![OpenAlex snapshot documentation](screenshot.png)
 
