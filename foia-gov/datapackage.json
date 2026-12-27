@@ -1,7 +1,7 @@
 {
   "name": "foia-gov",
   "title": "FOIA.gov: US federal FOIA offices and request statistics",
-  "description": "Contacts for every US federal FOIA office, plus each agency's annual Freedom of Information Act statistics since 2008. Agencies received a record 1.7 million requests in fiscal year 2025, nearly three times the 2010 figure.",
+  "description": "The US government gets a freedom of information request about every 18 seconds. Contacts for every US federal FOIA office, plus each agency's annual Freedom of Information Act statistics since 2008. Agencies received a record 1.7 million requests in fiscal year 2025, nearly three times the 2010 figure.",
   "image": "screenshot.png",
   "homepage": "https://www.foia.gov/reports.html",
   "licenses": [
