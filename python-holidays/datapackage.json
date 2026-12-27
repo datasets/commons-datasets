@@ -1,7 +1,7 @@
 {
   "name": "python-holidays",
   "title": "holidays: public holidays by country, as a Python library",
-  "description": "Public holiday dates for countries, their states and provinces, and stock exchanges, from an open-source Python library with free calendar downloads. Version 0.111 (15 Dec 2026) covers 250 countries and territories and 51 financial markets.",
+  "description": "Nepal has 32 public holidays in 2027 and Ukraine, under martial law, has none. An open-source Python library works out the dates for 250 countries and territories and 51 financial markets, with free calendar downloads.",
   "image": "screenshot.png",
   "homepage": "https://holidays.readthedocs.io/en/latest/",
   "licenses": [
