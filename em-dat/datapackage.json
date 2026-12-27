@@ -1,7 +1,7 @@
 {
   "name": "em-dat",
   "title": "EM-DAT: the international disaster database",
-  "description": "CRED's global record of disasters since 1900, from floods and earthquakes to epidemics and industrial accidents, with deaths, people affected and economic damage by country. The 30 April 2026 snapshot holds about 27,000 records, around 600 a year lately.",
+  "description": "One flood in China in 1931 killed more people than all the world's earthquakes since 1900. CRED's global record of disasters gives deaths, people affected and economic damage by country, in about 27,000 records.",
   "image": "screenshot.png",
   "homepage": "https://public.emdat.be/",
   "licenses": [
