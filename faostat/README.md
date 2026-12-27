@@ -1,4 +1,4 @@
-FAOSTAT is the UN's database of food and farming: what every country grows and raises, what it trades, what food is available per person, land use, prices and agricultural emissions, mostly from 1961 onward. It is the standard source for global crop and livestock figures.
+The world grows more than a kilo of grain per person per day. FAOSTAT is the UN's database of food and farming: what every country grows and raises, what it trades, what food is available per person, land use, prices and agricultural emissions, mostly from 1961 onward. It is the standard source for global crop and livestock figures.
 
 ![FAOSTAT data domains](screenshot.png)
 

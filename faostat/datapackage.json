@@ -1,7 +1,7 @@
 {
   "name": "faostat",
   "title": "FAOSTAT: food and agriculture statistics for every country since 1961",
-  "description": "What every country grows, raises, trades and eats, mostly since 1961. The UN's standard source for crop and livestock figures, under CC BY 4.0.",
+  "description": "The world grows more than a kilo of grain per person per day. The UN's standard source for what every country grows, raises, trades and eats, mostly since 1961, under CC BY 4.0.",
   "image": "screenshot.png",
   "homepage": "https://www.fao.org/faostat/en/",
   "licenses": [
