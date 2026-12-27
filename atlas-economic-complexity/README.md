@@ -1,4 +1,4 @@
-Harvard's Growth Lab cleans the UN's raw trade records (where exporters' and importers' reports often disagree) into one consistent picture of who sells what to whom: over 6,000 products across 250 countries and territories, from 1995 (a coarser set of about 700 products goes back to 1962). It adds its own measures of economic complexity, which rank countries by how diverse and sophisticated their exports are. The data is on Harvard Dataverse (version 18, April 2026).
+The 2009 crash hit world trade more than three times as hard as Covid did. Harvard's Growth Lab cleans the UN's raw trade records (where exporters' and importers' reports often disagree) into one consistent picture of who sells what to whom: over 6,000 products across 250 countries and territories, from 1995 (a coarser set of about 700 products goes back to 1962). It adds its own measures of economic complexity, which rank countries by how diverse and sophisticated their exports are. The data is on Harvard Dataverse (version 18, April 2026).
 
 ![Atlas of Economic Complexity data downloads](screenshot.png)
 
