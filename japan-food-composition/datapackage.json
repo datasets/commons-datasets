@@ -1,7 +1,7 @@
 {
   "name": "japan-food-composition",
   "title": "Standard Tables of Food Composition in Japan (eighth edition, 2023 expansion)",
-  "description": "Japan's official reference tables of the energy and nutrient content of foods, published by the Ministry of Education, Culture, Sports, Science and Technology (MEXT). The 2023 expansion covers 2,538 foods, with the data files last corrected in March 2026.",
+  "description": "Japan's official food tables include sparrow, whale, frog and tinned bee larvae. They give the energy and nutrients in 2,538 foods, in the government's 2023 expansion, last corrected in March 2026.",
   "image": "screenshot.png",
   "homepage": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html",
   "licenses": [
