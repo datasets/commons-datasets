@@ -1,4 +1,4 @@
-More than a hundred linguists read the grammar books of 2,467 languages, about a third as many as are spoken today, and answered up to 195 questions for each. The result came out in 2023. It shows which ways of building a sentence are common, which are rare, and what is lost when a language dies.
+Three languages in five have no word for "the". More than a hundred linguists read the grammar books of 2,467 languages, about a third as many as are spoken today, and answered up to 195 questions for each. The result came out in 2023. It shows which ways of building a sentence are common, which are rare, and what is lost when a language dies.
 
 ![The home page of Grambank](screenshot.png)
 
