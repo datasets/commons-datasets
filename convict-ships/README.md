@@ -1,4 +1,4 @@
-Between 1788 and 1868 Britain sent about 162,000 convicts to Australia. Tristan Hotham joined the four lists of convict ships on Wikipedia into one table and marked which voyages came from overseas. Cork in Ireland and Portsmouth were the busiest ports of departure, with about 100 each.
+As many convict voyages to Australia sailed from Calcutta as from Plymouth: 36 each. Between 1788 and 1868 Britain sent about 162,000 convicts to Australia. Tristan Hotham joined the four lists of convict ships on Wikipedia into one table and marked which voyages came from overseas. Cork in Ireland and Portsmouth were the busiest ports of departure, with about 100 each.
 
 ![The record on Zenodo](screenshot.png)
 
