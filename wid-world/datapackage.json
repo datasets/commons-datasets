@@ -41,7 +41,7 @@
     "status": "curated",
     "core": null,
     "cached": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -51,7 +51,7 @@
       "path": "https://wid.world/bulk_download/wid_all_data.zip",
       "format": "zip",
       "mediatype": "application/zip",
-      "description": "986,817,841 bytes, last modified 18 December 2026. 696 files: WID_countries.csv (codes and names), 347 WID_data_XX.csv files (country, variable, percentile, year, value, age, pop; about 7.1 GB unzipped in all) and matching WID_metadata_XX.csv files, plus README.md. Semicolon-separated."
+      "description": "986,817,841 bytes, last modified 18 December 2026. 696 files: WID_countries.csv (codes and names), 347 WID_data_XX.csv files (country, variable, percentile, year, value, age, pop, data_quality; about 7.1 GB unzipped in all) and matching WID_metadata_XX.csv files, plus README.md. Semicolon-separated."
     },
     {
       "name": "data-page",

@@ -1,13 +1,13 @@
 {
   "name": "noaa-gsod",
-  "title": "NOAA Global Surface Summary of the Day (GSOD): daily weather at 9,000+ stations since 1929",
-  "description": "Daily weather for the whole world: temperature, rain, wind and more at 9,000+ stations. Records start in 1929 and are free to use without restriction.",
+  "title": "NOAA Global Surface Summary of the Day (GSOD): daily weather at about 12,000 stations, with records from 1929",
+  "description": "Daily weather for the whole world: temperature, rain, wind and more, at about 12,000 stations in recent years. Records start in 1929 and are most complete from 1973. Free to download, with no restrictions on use of the AWS copy; an older NOAA readme limits data from outside the US to non-commercial use.",
   "image": "screenshot.png",
   "homepage": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C00516/html",
   "licenses": [
     {
-      "name": "other-pd",
-      "title": "No restrictions on use (US Government data); NOAA asks for attribution",
+      "name": "other-open",
+      "title": "No restrictions on use (AWS page); NOAA asks for attribution. Its 2020 readme limits data from outside the US to non-commercial use",
       "path": "https://registry.opendata.aws/noaa-gsod/"
     }
   ],
@@ -36,7 +36,7 @@
       "source": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/{YYYY}/ (count of .csv files in each yearly directory listing, 1929 to 2025)",
       "path": "data/stations-per-year.csv"
     },
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -80,7 +80,7 @@
     {
       "name": "stations-per-year",
       "title": "Weather stations in GSOD since 1929",
-      "description": "How many weather stations have daily records in GSOD each year. There were 21 in 1929 and about 4,000 by 1959. Only 587 are in the file for 1972, then 7,996 in 1973, when near-complete coverage begins. The count peaked at 12,426 in 2018 and was 11,656 in 2025.",
+      "description": "How many weather stations have daily records in GSOD each year. There were 21 in 1929 and about 4,000 by 1959. Only 587 are in the file for 1972, then 7,996 in 1973, from when NOAA calls the data most complete. The count peaked at 12,426 in 2018 and was 11,656 in 2025.",
       "resourceName": "stations-per-year",
       "specType": "plot",
       "spec": {

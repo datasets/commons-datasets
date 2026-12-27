@@ -31,7 +31,7 @@
     "status": "stub",
     "core": null,
     "cached": null,
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -39,7 +39,7 @@
       "name": "avg-credit-score-county-2020",
       "path": "https://opportunityinsights.org/wp-content/uploads/2025/07/avg_credit_score_2020_cty.csv",
       "format": "csv",
-      "description": "Example file: average credit score by US county, 2020 (about 2 MB)"
+      "description": "Example file: average credit score in 2020 of people born 1978 to 1985, by the US county they grew up in, their race and their parents' income (about 2 MB). It is not the average score of the people who live in the county now."
     }
   ]
 }

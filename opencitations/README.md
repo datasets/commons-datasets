@@ -1,4 +1,4 @@
-OpenCitations publishes who-cites-whom for the scholarly literature as open data. It has two parts. The **Index** holds citation links between works, gathered from sources such as Crossref: about 2.56 billion citations in the July 2026 dump. **Meta** holds the bibliographic records behind them: over 147 million works, 422 million authors and 2.3 million venues in the June 2026 dump ([downloads](https://download.opencitations.net/)). It is run as community-guided open infrastructure by a research centre at the University of Bologna.
+OpenCitations publishes who-cites-whom for the scholarly literature as open data. It has two parts. The **Index** holds citation links between works, gathered from sources such as Crossref: about 2.56 billion citations in the July 2026 dump. **Meta** holds the bibliographic records behind them: over 147 million works and 2.3 million venues in the June 2026 dump ([downloads](https://download.opencitations.net/)). It lists 422 million authors, but counts a person again for each work they wrote. It is run as community-guided open infrastructure by a research centre at the University of Bologna.
 
 ![OpenCitations data downloads page](screenshot.png)
 
@@ -19,5 +19,5 @@ OpenCitations publishes who-cites-whom for the scholarly literature as open data
 ## Caveats
 
 - The API allows 180 requests a minute per IP address. Use the dumps for anything large.
-- Coverage depends on the sources it ingests, so works from publishers that don't share references are missing.
+- Coverage depends on the sources it ingests, so citations made by works whose publishers don't share their references are missing.
 

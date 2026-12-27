@@ -43,7 +43,7 @@
       "source": "https://raw.githubusercontent.com/marcello-pichini/ai-science-tracker/main/data/discoveries.csv",
       "path": "data/results-by-field-and-test.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

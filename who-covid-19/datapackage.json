@@ -1,7 +1,7 @@
 {
   "name": "who-covid-19",
   "title": "WHO COVID-19 dashboard: reported cases and deaths by country",
-  "description": "The World Health Organization's record of COVID-19 cases, deaths and hospital admissions reported by 240 countries, territories and areas since January 2020. By early December 2026 it counted about 780 million confirmed cases and 7.1 million deaths.",
+  "description": "The World Health Organization's record of COVID-19 cases and deaths reported since January 2020, for 240 countries, territories and areas, with hospital admissions for about 180 of them. By early December 2026 it counted about 780 million confirmed cases and 7.1 million deaths.",
   "image": "screenshot.png",
   "homepage": "https://data.who.int/dashboards/covid19/data",
   "licenses": [
@@ -38,7 +38,7 @@
       "source": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv",
       "path": "data/world-weekly.csv"
     },
-    "checked": "2026-12-22",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

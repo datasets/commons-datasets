@@ -1,7 +1,7 @@
 {
   "name": "esco",
   "title": "ESCO: European classification of occupations and skills",
-  "description": "The European Commission's multilingual dictionary of jobs and skills, with occupation titles and their synonyms in 28 languages. Version 1.2.1 (December 2025) lists 3,039 occupations and 13,939 skills, free to download and reuse.",
+  "description": "The European Commission's multilingual dictionary of jobs and skills, with occupation titles in 28 languages and synonyms in most of them. Version 1.2.1 (December 2025) lists 3,039 occupations and 13,939 skills, free to download and reuse.",
   "image": "screenshot.png",
   "homepage": "https://esco.ec.europa.eu/",
   "licenses": [
@@ -45,7 +45,7 @@
       "source": "https://ec.europa.eu/esco/api/search?type=occupation&language=en&selectedVersion=v1.2.1",
       "path": "data/occupations.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -269,7 +269,7 @@
     {
       "name": "by-group",
       "title": "Half of the 3,000 occupations in ESCO are professional or technical jobs",
-      "description": "Occupations in each major group of the international standard. This counts kinds of job, not workers: about 200 titles are kinds of engineer, while farming, forestry and fishing together have 44.",
+      "description": "Occupations in each major group of the international standard. This counts kinds of job, not workers: about 150 titles are kinds of engineer, while farming, forestry and fishing together have 44.",
       "resourceName": "occupations-by-group",
       "specType": "plot",
       "spec": {

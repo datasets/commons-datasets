@@ -39,7 +39,7 @@
       "source": "https://download.opencitations.net/ (Index dumps, Oct 2023 to Jul 2026) and https://api.figshare.com/v2/articles/6741422/versions (COCI CSV dataset, versions 1 to 19, Jul 2018 to Jan 2023)",
       "path": "data/citations-per-release.csv"
     },
-    "checked": "2026-11-28",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

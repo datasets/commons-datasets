@@ -1,7 +1,7 @@
 {
   "name": "dblp",
   "title": "dblp: the computer science bibliography",
-  "description": "The standard index of computer science papers, with hand-curated author records. About 9 million publications by December 2026, free under CC0.",
+  "description": "The standard index of computer science papers, checked partly by hand and partly with software. About 9 million publications by December 2026, free under CC0.",
   "image": "screenshot.png",
   "homepage": "https://dblp.org/",
   "licenses": [
@@ -39,7 +39,7 @@
       "source": "https://sparql.dblp.org/sparql with query: PREFIX dblp: <https://dblp.org/rdf/schema#> SELECT ?year (COUNT(?publ) AS ?publications) WHERE { ?publ a dblp:Publication ; dblp:yearOfPublication ?year . } GROUP BY ?year ORDER BY ?year",
       "path": "data/publications-per-year.csv"
     },
-    "checked": "2026-11-28",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

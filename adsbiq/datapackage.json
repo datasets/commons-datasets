@@ -1,7 +1,7 @@
 {
   "name": "adsbiq",
   "title": "ADSBiq: daily ADS-B aircraft positions from a volunteer receiver network",
-  "description": "Every aircraft position the ADSBiq volunteer receiver network heard, as one Parquet file per day from 28 June to 10 October 2026. About 42 GB in all, with a typical day holding 34 million rows for about 67,000 aircraft.",
+  "description": "Aircraft positions heard by the ADSBiq volunteer receiver network, thinned to one at least every 30 seconds, as one Parquet file per day from 28 June to 10 October 2026. About 42 GB in all, with a typical day holding 34 million rows for about 67,000 aircraft.",
   "image": "screenshot.png",
   "homepage": "https://github.com/Sky-Power-Services/adsbiq-data",
   "licenses": [
@@ -33,7 +33,7 @@
     "status": "curated",
     "core": null,
     "cached": null,
-    "checked": "2026-12-06",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

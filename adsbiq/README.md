@@ -1,4 +1,4 @@
-ADSBiq is a volunteer network of ADS-B receivers, the radios that pick up the position, altitude and speed every modern aircraft broadcasts. From 28 June to 10 October 2026 it published everything its receivers heard as one Parquet file per day: 102 files and about 42 GB in all. A typical day, 9 October 2026, holds 34 million rows covering about 67,000 aircraft transponders, with roughly 60% of positions over the United States and 27% over Europe.
+ADSBiq is a volunteer network of ADS-B receivers, the radios that pick up the position, altitude and speed many aircraft broadcast. From 28 June to 10 October 2026 it published a thinned record of what its receivers heard, with privacy-restricted aircraft removed, as one Parquet file per day: 102 files and about 42 GB in all. A typical day, 9 October 2026, holds 34 million rows covering about 67,000 aircraft transponders, with roughly 60% of positions over the United States and 27% over Europe.
 
 ![ADSBiq data repository on GitHub](screenshot.png)
 

@@ -1,7 +1,7 @@
 {
   "name": "sec-geographic-revenue",
   "title": "SEC EDGAR geographic revenue breakdowns: where US-listed companies make their sales",
-  "description": "Revenue by country and region for US-listed companies, extracted from their 10-K and 20-F filings on SEC EDGAR. Version 1.4.0 (12 December 2026) covers 410 companies over fiscal years 2023 to 2026 in about 9,900 rows.",
+  "description": "Revenue by country and region for US-listed companies, extracted from their 10-K and 20-F filings on SEC EDGAR. Our copy (version 1.4.0, 12 December 2026) covers 410 companies over fiscal years 2023 to 2026; the source now covers about 580, back to 2016.",
   "image": "screenshot.png",
   "homepage": "https://doi.org/10.5281/zenodo.24744818",
   "licenses": [
@@ -42,7 +42,7 @@
       "source": "https://zenodo.org/records/25126033/files/geo_revenue_lines_filtered.csv",
       "path": "data/geo-revenue-lines.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

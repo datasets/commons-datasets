@@ -1,7 +1,7 @@
 {
   "name": "pudl",
   "title": "PUDL: cleaned, linked US power-sector data (EIA, FERC, EPA)",
-  "description": "US electricity data from the EIA, FERC and EPA, cleaned and linked into one database. Over 300 tables on plants, generation, fuel, costs and emissions, under CC BY 4.0.",
+  "description": "US electricity data from the EIA, FERC and EPA, cleaned and linked. Over 300 tables on plants, generation, fuel, costs and emissions, under CC BY 4.0.",
   "image": "screenshot.png",
   "homepage": "https://catalyst.coop/pudl/",
   "licenses": [
@@ -37,7 +37,7 @@
       "source": "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/out_eia923__yearly_generation_fuel_combined.parquet (stable release, Nov 2026): sum of net_generation_mwh by year of report_date and fuel_type_code_pudl, with wind+solar and hydro+oil+waste+other grouped",
       "path": "data/net-generation-by-fuel.csv"
     },
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -45,7 +45,7 @@
       "name": "pudl-duckdb",
       "path": "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/pudl.duckdb",
       "format": "duckdb",
-      "description": "The whole PUDL database as one DuckDB file (about 9 GB; nightly build)"
+      "description": "PUDL's tables, except the hourly ones, as one DuckDB file (about 11 GB; nightly build). The hourly tables come only as Parquet."
     },
     {
       "name": "net-generation-by-fuel",

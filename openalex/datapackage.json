@@ -1,7 +1,7 @@
 {
   "name": "openalex",
   "title": "OpenAlex: an open index of the world's research",
-  "description": "An open catalogue of the world's research: works, authors, institutions, topics and citations. About 476 million works in the September 2026 snapshot, free under CC0.",
+  "description": "An open catalogue of the world's research: works, authors, institutions, topics and citations. About 465 million works in the October 2026 snapshot, free under CC0.",
   "image": "screenshot.png",
   "homepage": "https://openalex.org/",
   "licenses": [
@@ -39,7 +39,7 @@
       "source": "https://api.openalex.org/works?filter=type:article&group_by=publication_year&mailto=hello@datahub.io",
       "path": "data/articles-per-year.csv"
     },
-    "checked": "2026-11-28",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -55,7 +55,7 @@
       "path": "data/articles-per-year.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Number of works of type article in OpenAlex by publication year, 1900 to 2025, from the OpenAlex API (group_by=publication_year) on 5 Dec 2026. The API's default view, so counts differ a little from the snapshot; 2026 is left out because it is incomplete.",
+      "description": "Number of works of type article in OpenAlex by publication year, 1900 to 2025, from the OpenAlex API (group_by=publication_year) on 5 Dec 2026. The API's default view, which leaves out some articles: 7.0 million for 2025, against 7.7 million with everything included; 2026 is left out because it is incomplete.",
       "schema": {
         "fields": [
           {
