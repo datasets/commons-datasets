@@ -1,7 +1,7 @@
 {
   "name": "microsoft-building-footprints",
   "title": "Microsoft Global ML Building Footprints: building outlines worldwide from aerial imagery",
-  "description": "Building outlines detected by machine learning in Bing Maps imagery, with estimated heights for many, covering most of the world but not China. The 12 November 2026 update holds about 1.4 billion buildings in 225 named places, free under CDLA Permissive 2.0.",
+  "description": "Microsoft has mapped 1.4 billion buildings around the world, and none of them is in China. The outlines were found by machine learning in Bing Maps imagery, for 225 named places, free under CDLA Permissive 2.0.",
   "image": "screenshot.png",
   "homepage": "https://github.com/microsoft/GlobalMLBuildingFootprints",
   "licenses": [
