@@ -1,7 +1,7 @@
 {
   "name": "european-social-survey",
   "title": "European Social Survey: Europe's attitudes survey every two years",
-  "description": "A cross-national survey that has interviewed fresh random samples of people aged 15 and over across Europe every two years since 2002, about trust, politics, religion, wellbeing and immigration. Eleven rounds and 39 countries so far; the latest, ESS11, covers 30 countries (edition 4.3, December 2026).",
+  "description": "Norway and Finland have some of the most gender-balanced parliaments in Europe, and the least support for quotas to keep them that way. The survey has asked Europeans about trust, politics, religion and more every two years since 2002.",
   "image": "screenshot.png",
   "homepage": "https://ess.sikt.no/en/",
   "licenses": [
