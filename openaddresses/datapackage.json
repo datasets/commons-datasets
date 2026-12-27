@@ -1,7 +1,7 @@
 {
   "name": "openaddresses",
   "title": "OpenAddresses: open address points from around the world",
-  "description": "In December 2026 this file had more addresses for Estonia than for Russia. A free collection of street addresses with coordinates, gathered from thousands of official sources and rebuilt every week, with building outlines, parcels and street centrelines alongside. On 23 December 2026 it held about 850 million address points, many of them repeats, in 73 countries and territories.",
+  "description": "In December 2026 this free world address book had more addresses for Estonia than for all of Russia. A free collection of street addresses with coordinates, gathered from thousands of official sources and rebuilt every week, with building outlines, parcels and street centrelines alongside. On 23 December 2026 it held about 850 million address points, many of them repeats, in 73 countries and territories.",
   "image": "screenshot.png",
   "homepage": "https://openaddresses.io/",
   "licenses": [
