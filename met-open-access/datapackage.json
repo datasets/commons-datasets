@@ -1,7 +1,7 @@
 {
   "name": "met-open-access",
   "title": "The Met Open Access: collection data from the Metropolitan Museum of Art",
-  "description": "Records of objects in the Metropolitan Museum of Art's collection, free under CC0 and refreshed weekly. About 504,000 objects in December 2026, half of them public-domain works with open images.",
+  "description": "The Met in New York has 12 times as many costumes as European paintings: 32,000 against 2,650. Records of objects in the Metropolitan Museum of Art's collection, free under CC0 and refreshed weekly. About 504,000 objects in December 2026, half of them public-domain works with open images.",
   "image": "screenshot.png",
   "homepage": "https://github.com/metmuseum/openaccess",
   "licenses": [
