@@ -1,4 +1,4 @@
-Opportunity Insights, the research team behind the "land of opportunity" studies, publishes the data from its papers: children's outcomes in adulthood by the neighbourhood, county and commuting zone they grew up in, by parental income and race, plus newer files on credit, colleges, social capital and public housing ([data library](https://opportunityinsights.org/data/)). Files are free to download as CSV or Stata, with codebooks.
+Nine in ten American children born in the 1940s grew up to earn more than their parents, and today only half do. Opportunity Insights, the research team behind the "land of opportunity" studies, publishes the data from its papers: children's outcomes in adulthood by the neighbourhood, county and commuting zone they grew up in, by parental income and race, plus newer files on credit, colleges, social capital and public housing ([data library](https://opportunityinsights.org/data/)). Files are free to download as CSV or Stata, with codebooks.
 
 ![Opportunity Insights data library](screenshot.png)
 
