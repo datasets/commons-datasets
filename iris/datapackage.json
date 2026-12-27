@@ -1,7 +1,7 @@
 {
   "name": "iris",
   "title": "Iris: the classic flower measurements dataset",
-  "description": "Petal and sepal measurements of 150 iris flowers from three species, the best-known practice dataset in statistics. Petal size alone separates one species completely from the other two.",
+  "description": "You can spot a setosa iris with a ruler: no petal is over 2 cm, and no other iris here has one under 3. Petal and sepal measurements of 150 iris flowers from three species, the best-known practice dataset in statistics.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/53/iris",
   "licenses": [

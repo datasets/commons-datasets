@@ -1,4 +1,4 @@
-Iris is probably the most used practice dataset there is: 150 flowers, 50 from each of three species, with four measurements apiece. R. A. Fisher published it in 1936, using flowers measured by Edgar Anderson, to show how measurements can tell species apart. It joined the UCI repository in 1988 and is still a standard first example in statistics and machine learning courses.
+You can spot a setosa iris with a ruler: no petal is over 2 cm, and no other iris here has one under 3. Iris is probably the most used practice dataset there is: 150 flowers, 50 from each of three species, with four measurements apiece. R. A. Fisher published it in 1936, using flowers measured by Edgar Anderson, to show how measurements can tell species apart. It joined the UCI repository in 1988 and is still a standard first example in statistics and machine learning courses.
 
 ![Iris on the UCI Machine Learning Repository](screenshot.png)
 
