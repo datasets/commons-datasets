@@ -1,4 +1,4 @@
-V-Dem is the most detailed measure of democracy there is. Country experts rate hundreds of aspects of political life (free elections, free speech, courts, corruption, civil society), and V-Dem combines them into indices such as the electoral and liberal democracy index, with uncertainty estimates. Version 16 (March 2026) has 531 V-Dem indicators and 251 indices in its full country-year file ([V-Dem](https://v-dem.net/data/the-v-dem-dataset/)).
+More than half the world's countries are autocracies. V-Dem is the most detailed measure of democracy there is. Country experts rate hundreds of aspects of political life (free elections, free speech, courts, corruption, civil society), and V-Dem combines them into indices such as the electoral and liberal democracy index, with uncertainty estimates. Version 16 (March 2026) has 531 V-Dem indicators and 251 indices in its full country-year file ([V-Dem](https://v-dem.net/data/the-v-dem-dataset/)).
 
 ![V-Dem dataset page](screenshot.png)
 
