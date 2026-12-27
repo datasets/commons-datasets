@@ -1,4 +1,4 @@
-NOAA's record of the world's daily weather starts in 1929 with 21 stations, nearly all of them in Britain and Ireland. GSOD now gives mean, maximum and minimum temperature, dew point, pressure, visibility, wind, precipitation and snow depth, summarised from hourly observations at about 12,000 stations in recent years. It began in 1929 with 21 stations, and coverage is most complete from 1973 ([AWS Registry](https://registry.opendata.aws/noaa-gsod/)). NOAA's National Centers for Environmental Information publish it, and a free copy sits on AWS.
+NOAA's record of the world's daily weather starts in 1929 with 21 stations, nearly all of them in Britain and Ireland. GSOD now gives mean, maximum and minimum temperature, dew point, pressure, visibility, wind, precipitation and snow depth, summarised from hourly observations at about 12,000 stations in recent years. Coverage is most complete from 1973 ([AWS Registry](https://registry.opendata.aws/noaa-gsod/)). NOAA's National Centers for Environmental Information publish it, and a free copy sits on AWS.
 
 ![GSOD on the AWS Registry of Open Data](screenshot.png)
 
