@@ -1,7 +1,7 @@
 {
   "name": "sec-geographic-revenue",
   "title": "SEC EDGAR geographic revenue breakdowns: where US-listed companies make their sales",
-  "description": "Revenue by country and region for US-listed companies, extracted from their 10-K and 20-F filings on SEC EDGAR. Our copy (version 1.4.0, 12 December 2026) covers 410 companies over fiscal years 2023 to 2026; the source now covers about 580, back to 2016.",
+  "description": "Estée Lauder gets a bigger share of its sales from China than Tesla or Apple does. Revenue by country and region for 410 US-listed companies, taken from their annual reports for fiscal 2023 to 2026.",
   "image": "screenshot.png",
   "homepage": "https://doi.org/10.5281/zenodo.24744818",
   "licenses": [
