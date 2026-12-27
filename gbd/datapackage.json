@@ -1,7 +1,7 @@
 {
   "name": "gbd",
   "title": "Global Burden of Disease (GBD 2023): deaths and ill health by cause, country and year",
-  "description": "How people die and what makes them ill, by cause, age, sex and country, 1990 to 2023. Modelled estimates for 204 countries and territories from IHME.",
+  "description": "Road crashes kill more people aged 10 to 39 than anything else does. IHME's modelled estimates show how people die and what makes them ill, by cause, age, sex and country, for 204 countries and territories, 1990 to 2023.",
   "image": "screenshot.png",
   "homepage": "https://www.healthdata.org/research-analysis/gbd",
   "licenses": [
