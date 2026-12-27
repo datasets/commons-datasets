@@ -1,7 +1,7 @@
 {
   "name": "fda-ndc-directory",
   "title": "FDA National Drug Code Directory: 117,000 drug products listed for sale in the US",
-  "description": "The US drug register lists nearly twice as many unapproved homeopathic products as approved new drugs. It gives the name, ingredients, strength, form, company and National Drug Code of about 117,000 products (December 2026).",
+  "description": "One in nine products on the US drug register is an unapproved homeopathic remedy. It gives the name, ingredients, strength, form, company and National Drug Code of about 117,000 products (December 2026).",
   "image": "screenshot.png",
   "homepage": "https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory",
   "licenses": [
