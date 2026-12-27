@@ -1,4 +1,4 @@
-The test comes from a comic strip that Alison Bechdel drew in 1985. A character says she only goes to a film if it has two women in it, who talk to each other, about something besides a man. In 2014 the news site FiveThirtyEight put together the verdicts of volunteers at bechdeltest.com and the budgets and takings of films. For films from 1990 on, it found that those which pass did not earn less for each dollar spent.
+No two women talk to each other in the first three Star Wars films, or in any of The Lord of the Rings trilogy. The Bechdel test comes from a comic strip that Alison Bechdel drew in 1985. A character says she only goes to a film if it has two women in it, who talk to each other, about something besides a man. In 2014 the news site FiveThirtyEight put together the verdicts of volunteers at bechdeltest.com and the budgets and takings of films. For films from 1990 on, it found that those which pass did not earn less for each dollar spent.
 
 ![The folder of this data on GitHub](screenshot.png)
 
