@@ -1,7 +1,7 @@
 {
   "name": "fda-ndc-directory",
   "title": "FDA National Drug Code Directory: 117,000 drug products listed for sale in the US",
-  "description": "The US register of drug products and their National Drug Codes, with name, ingredients, strength, dosage form, labeler (the company on the label) and package. The December 2026 file lists about 117,000 finished products from 7,900 labelers; 44% are generics.",
+  "description": "The US drug register lists nearly twice as many unapproved homeopathic products as approved new drugs. It gives the name, ingredients, strength, form, company and National Drug Code of about 117,000 products (December 2026).",
   "image": "screenshot.png",
   "homepage": "https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory",
   "licenses": [
