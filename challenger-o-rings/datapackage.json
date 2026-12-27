@@ -37,7 +37,7 @@
       "source": "https://archive.ics.uci.edu/static/public/92/challenger+usa+space+shuttle+o+ring.zip",
       "path": "data/flights.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [

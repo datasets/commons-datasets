@@ -1,7 +1,7 @@
 {
   "name": "noaa-gsod",
-  "title": "NOAA Global Surface Summary of the Day (GSOD): daily weather at about 12,000 stations, with records from 1929",
-  "description": "Daily weather for the whole world: temperature, rain, wind and more, at about 12,000 stations in recent years. Records start in 1929 and are most complete from 1973. Free to download, with no restrictions on use of the AWS copy; an older NOAA readme limits data from outside the US to non-commercial use.",
+  "title": "NOAA Global Surface Summary of the Day (GSOD): daily weather at about 12,000 stations",
+  "description": "Daily weather for the whole world: temperature, rain, wind and more. It began in 1929 with 21 stations; now about 12,000 report.",
   "image": "screenshot.png",
   "homepage": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc:C00516/html",
   "licenses": [

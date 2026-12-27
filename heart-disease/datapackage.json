@@ -37,7 +37,7 @@
       "source": "https://archive.ics.uci.edu/static/public/45/heart+disease.zip",
       "path": "data/patients.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -175,7 +175,7 @@
   "views": [
     {
       "name": "by-chest-pain",
-      "title": "79% of patients with typical angina had heart disease, against 14% of those with other chest pain",
+      "title": "79% of patients with typical angina had heart disease; with pain that wasn't angina, 14%",
       "description": "Percent of 920 patients with heart disease, by the kind of chest pain they had. Typical angina is a pressing pain behind the breastbone that comes with effort and goes with rest. All had been sent to a hospital for heart tests, so this does not hold for people in general. Only 46 had no chest pain. The notes at the source name these groups the other way round; the page explains why we changed them.",
       "resourceName": "disease-by-chest-pain",
       "specType": "plot",

@@ -11,7 +11,7 @@ US electricity data is public but scattered across agencies, formats and decades
 
 ## Getting the data
 
-- Most of it in one file: [`pudl.duckdb`](https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/pudl.duckdb) (about 11 GB). It leaves out the hourly tables, which come only as Parquet: get those one by one, or all the Parquet tables together in `pudl_parquet.zip` (about 12 GB), from the free S3 bucket `pudl.catalyst.coop` (no account needed).
+- Most of it in one file: [`pudl.duckdb`](https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/nightly/pudl.duckdb) (about 11 GB). The hourly tables come only as Parquet: `pudl_parquet.zip` (about 12 GB) has everything. Both are in the free S3 bucket `pudl.catalyst.coop` (no account needed).
 - Cached here: [`data/net-generation-by-fuel.csv`](data/net-generation-by-fuel.csv), US net generation by fuel from 2001 to 2025, summed from the stable [`out_eia923__yearly_generation_fuel_combined.parquet`](https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/out_eia923__yearly_generation_fuel_combined.parquet) table on 5 Dec 2026.
 - Browse and export tables: [data.catalyst.coop](https://data.catalyst.coop/).
 - Docs and data dictionary: [docs.catalyst.coop/pudl](https://docs.catalyst.coop/pudl/en/latest/data_access.html). Licence: CC BY 4.0.

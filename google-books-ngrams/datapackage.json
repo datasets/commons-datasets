@@ -41,7 +41,7 @@
       "source": "https://books.google.com/ngrams/json?content=he,He,she,She&year_start=1850&year_end=2022&corpus=en&smoothing=0",
       "path": "data/words-by-year.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
@@ -136,7 +136,7 @@
     {
       "name": "he-she",
       "title": "English books used \"he\" six times for every \"she\" in the 1960s; now it is under two",
-      "description": "Times \"he\" appears for each \"she\" in English books, by year of publication. The fall began in the 1970s, when many writers began to avoid using \"he\" to mean anyone. Google's mix of books changes over the years, so part of the fall may be more novels: in fiction alone the figure has never been above 2.4.",
+      "description": "Times \"he\" appears for each \"she\" in English books, by year of publication. The fall began in the 1970s, when many writers began to avoid using \"he\" to mean anyone. Google's mix of books changes over the years, so part of the fall may be more novels: fiction alone has stayed under 2.4 since 1850.",
       "resourceName": "he-for-every-she",
       "specType": "plot",
       "spec": {

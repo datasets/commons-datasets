@@ -19,5 +19,5 @@ OpenAlex is an open catalogue of scholarly works and everything around them: aut
 ## Caveats
 
 - The API has a daily budget and rate limits. Daily snapshots and sync filters are paid.
-- The API leaves out about a third of the works by default: it counts about 300 million, against about 450 million when you ask for everything. Our articles per year use the default count, so they are lower than the snapshot would give.
+- The API hides a third of the works unless you ask for everything: 300 million by default, 450 million in full. Our chart uses the default.
 

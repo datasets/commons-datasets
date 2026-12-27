@@ -20,7 +20,7 @@ On 28 January 1986 the space shuttle Challenger broke up 73 seconds after launch
 - Our copy is a snapshot taken on 23 Dec 2026. We don't maintain it: go to the source for updates and corrections.
 - Only 23 flights, none colder than 53°F. Any figure for 31°F is a guess far outside the data.
 - 31°F is the forecast given in the notes at the source. The Rogers report says the air was at 36°F when Challenger took off, 15 degrees below the coldest launch before.
-- The temperatures are for the joints, worked out after the fact, and can be off by five degrees. For two warm flights, the third and the thirteenth, the Rogers report has other figures: 80°F and 67°F where this table has 69°F and 78°F.
+- The temperatures are for the joints, worked out after the fact, and can be off by five degrees. The Rogers report has flight 3 at 80°F and flight 12 at 67°F; this table has 69°F and 78°F.
 - The source has two files, one that counts erosion and one that also counts gas blown past the rings. They differ for one flight, number 21. The chart uses the wider count.
 - It counts only the six main O-rings in the field joints of the boosters. The joints at the nozzle had damage on five more of the warm flights, which is not in this table.
 - We joined the two files, added degrees Celsius and counted flights by temperature.

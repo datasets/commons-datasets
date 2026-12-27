@@ -13,7 +13,7 @@ Opportunity Insights, the research team behind the "land of opportunity" studies
 
 - Data library: [opportunityinsights.org/data](https://opportunityinsights.org/data/), filterable by topic, geography and paper. No registration.
 - Economic Tracker files: [GitHub](https://github.com/OpportunityInsights/EconomicTracker).
-- Licence: not stated on the data library page. Check each paper's files before reuse. The Economic Tracker's GitHub page says anyone may use its data if they name the data providers and cite the paper and the tracker.
+- Licence: not stated on the data library page. Check each paper's files before reuse. The Economic Tracker's data is free for anyone who cites it and its data providers.
 
 ## Caveats
 

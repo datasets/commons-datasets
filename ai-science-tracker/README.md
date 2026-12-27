@@ -14,7 +14,7 @@ AI Science Tracker is a catalogue of scientific results that were reached with t
 - Hosted here: [results by kind of test](data/results-by-test.csv) and [by field, year, test and publication status](data/results-by-field-and-test.csv), counted from the 22 December file.
 - Current files, updated most days, from the [GitHub repository](https://github.com/marcello-pichini/ai-science-tracker): [discoveries.csv](https://raw.githubusercontent.com/marcello-pichini/ai-science-tracker/main/data/discoveries.csv) (about 11 MB) and [discoveries.json](https://raw.githubusercontent.com/marcello-pichini/ai-science-tracker/main/data/discoveries.json) (about 13 MB). One row per result, with title, summary, field, AI method, organisation, source links, dates, publication status, test type and 1 to 5 scores for impact, validation and novelty.
 - A citable snapshot is on [Zenodo](https://doi.org/10.5281/zenodo.24748543) (2 December 2026, about 5,400 records), and the same files are mirrored on [Hugging Face](https://huggingface.co/datasets/marcello-pichini/ai-science-tracker).
-- The [dataset page](https://aisciencetracker.org/dataset.html) lists the other collections (AI safety, AI models, open problems, software vulnerabilities and others) and a read-only API.
+- The [dataset page](https://aisciencetracker.org/dataset.html) lists the other collections (AI models, open problems, software vulnerabilities) and a read-only API.
 - Licence: the discoveries catalogue is CC BY 4.0. Some other components on the site carry different terms, including a non-commercial benchmark file.
 
 ## Caveats

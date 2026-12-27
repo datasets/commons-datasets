@@ -1,7 +1,7 @@
 {
   "name": "esco",
   "title": "ESCO: European classification of occupations and skills",
-  "description": "The European Commission's multilingual dictionary of jobs and skills, with occupation titles in 28 languages and synonyms in most of them. Version 1.2.1 (December 2025) lists 3,039 occupations and 13,939 skills, free to download and reuse.",
+  "description": "The European Commission's multilingual dictionary of jobs and skills, with occupation titles and their synonyms in 28 languages. Version 1.2.1 (December 2025) lists 3,039 occupations and 13,939 skills, free to download and reuse.",
   "image": "screenshot.png",
   "homepage": "https://esco.ec.europa.eu/",
   "licenses": [

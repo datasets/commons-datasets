@@ -18,7 +18,6 @@ The Metropolitan Museum of Art in New York publishes records of about half a mil
 
 ## Caveats
 
-- The Met calls these "select datasets" and does not say they cover everything it holds.
 - The CSV carries no images. Image URLs come from the API, and only for public-domain objects; records of works still in copyright are included but their images are not open.
 - Public-domain share varies widely by department: 97% of Medieval Art but 6% of Modern and Contemporary Art and 18% of Photographs.
 - Drawings and Prints makes up 186,000 rows, over a third of the file, so counts of "objects" lean heavily towards works on paper.
