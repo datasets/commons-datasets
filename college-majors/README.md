@@ -1,4 +1,4 @@
-In 2014 Ben Casselman of FiveThirtyEight took a very large survey by the US Census Bureau and worked out what young graduates earn by what they studied. His point was that the choice of subject matters a great deal. The table is a favourite for teaching statistics.
+Architecture graduates were more likely to be out of work than drama graduates. In 2014 Ben Casselman of FiveThirtyEight took a very large survey by the US Census Bureau and worked out what young graduates earn by what they studied. His point was that the choice of subject matters a great deal. The table is a favourite for teaching statistics.
 
 ![The folder of this data on GitHub](screenshot.png)
 

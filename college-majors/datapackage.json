@@ -1,7 +1,7 @@
 {
   "name": "college-majors",
   "title": "College majors: what American graduates earn",
-  "description": "Pay, jobs and share of women for 173 college majors in the United States, for graduates under 28 in 2010 to 2012. Engineering graduates earned $56,000 a year, and people who studied psychology or social work $31,000.",
+  "description": "Architecture graduates were more likely to be out of work than drama graduates. Pay, jobs and share of women for 173 college majors in the United States, for graduates under 28 in 2010 to 2012. Engineering graduates earned $56,000 a year, and people who studied psychology or social work $31,000.",
   "image": "screenshot.png",
   "homepage": "https://github.com/fivethirtyeight/data/tree/master/college-majors",
   "licenses": [
