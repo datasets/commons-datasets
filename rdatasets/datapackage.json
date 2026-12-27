@@ -1,7 +1,7 @@
 {
   "name": "rdatasets",
   "title": "Rdatasets: datasets from R packages as CSV",
-  "description": "Thousands of example datasets from R and its add-on packages, each as a CSV with its documentation page. As of June 2026 it holds 3,648 datasets from 104 packages, from airquality and Titanic to fivethirtyeight and nycflights13.",
+  "description": "R's example datasets include three on Prussian soldiers kicked to death by horses. This is thousands of example datasets from R and its add-on packages, each as a CSV with its documentation page. As of June 2026 it holds 3,648 datasets from 104 packages, from airquality and Titanic to fivethirtyeight and nycflights13.",
   "image": "screenshot.png",
   "homepage": "https://vincentarelbundock.github.io/Rdatasets/",
   "licenses": [
