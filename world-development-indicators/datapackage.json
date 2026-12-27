@@ -1,7 +1,7 @@
 {
   "name": "world-development-indicators",
   "title": "World Development Indicators: the World Bank's country statistics",
-  "description": "The World Bank's main database of development statistics, from population and GDP to poverty, health, education and emissions. The December 2026 release covers about 1,500 indicators for 217 economies, yearly from 1960 to 2025.",
+  "description": "A child born in China is now less likely to die before the age of five than one born in the United States. The World Bank's main database of development statistics covers about 1,500 indicators for 217 economies, 1960 to 2025.",
   "image": "screenshot.png",
   "homepage": "https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators",
   "licenses": [
