@@ -1,7 +1,7 @@
 {
   "name": "wid-world",
   "title": "WID.world: the World Inequality Database",
-  "description": "Estimates of how income and wealth are distributed within about 220 countries and territories, from the bottom half to the top 0.001%, some series back to 1800. In 2025 the richest tenth of the world's adults received 53% of pre-tax income and held 74% of personal wealth.",
+  "description": "Fewer than 60,000 people own three times as much as the poorer half of humanity. The World Inequality Database estimates how income and wealth are shared out in about 220 countries and territories, some back to 1800.",
   "image": "screenshot.png",
   "homepage": "https://wid.world/",
   "licenses": [
