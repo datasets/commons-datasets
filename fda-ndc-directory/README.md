@@ -6,7 +6,7 @@ The National Drug Code (NDC) Directory is the US Food and Drug Administration's 
 
 ## What it's good for
 
-- What is the drug behind an NDC on a pharmacy claim or a pill bottle, which company sells it, and in what strengths and pack sizes?
+- What is the drug behind an NDC on a pharmacy claim or a pill bottle, who sells it, and in what strengths and pack sizes?
 - How many companies sell a given ingredient, such as metformin or tirzepatide, and how many of those products are generics?
 
 ## Getting the data
@@ -20,7 +20,7 @@ The National Drug Code (NDC) Directory is the US Food and Drug Administration's 
 
 ## Caveats
 
-- A listing is not an approval. FDA says the labeler, which may be a repackager and not the maker, is responsible for each entry, it does not verify them, and an NDC does not mean a product is FDA-approved or covered by Medicare or Medicaid.
+- A listing is not an approval. FDA says the labeler is responsible for each entry, it does not verify them, and an NDC does not mean a product is FDA-approved or covered by Medicare or Medicaid.
 - The directory is not complete: it leaves out animal drugs, blood products, drugs made under contract and drugs sold only inside kits. It shows only products currently on the market, so for discontinued codes use the excluded file.
 - One drug has many NDCs, one per labeler, product and pack size, so count by ingredient or by RxNorm concept, not by code. FDA has adopted a uniform 12-digit NDC format that takes effect on 7 March 2033.
 

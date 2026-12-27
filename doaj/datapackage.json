@@ -1,7 +1,7 @@
 {
   "name": "doaj",
   "title": "DOAJ: 24,000 open access journals, their fees and licences",
-  "description": "The Directory of Open Access Journals lists journals that anyone can read free, with country, licence, fees and review process. Indonesia publishes more of them than any other country, and six in ten charge authors no publication fee.",
+  "description": "The Directory of Open Access Journals lists journals that anyone can read free, with country, licence, fees and review process. Six in ten charge authors no publication fee. Indonesia publishes the most.",
   "image": "screenshot.png",
   "homepage": "https://doaj.org/",
   "licenses": [
@@ -37,7 +37,7 @@
       "source": "https://doaj.org/csv",
       "path": "data/journals.csv"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-27",
     "screenshot": "screenshot.png"
   },
   "resources": [
