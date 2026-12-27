@@ -1,7 +1,7 @@
 {
   "name": "ai-science-tracker",
   "title": "AI Science Tracker: a catalogue of scientific results reached with AI",
-  "description": "A source-linked catalogue of AI-assisted scientific results, from drug discovery to mathematics, recording what the AI did and how each result was tested. On 22 December 2026 it held about 6,000 results published since 2020, more than half of them in medicine.",
+  "description": "Four in five medical results credited to AI have only been tested on past data or a benchmark. This source-linked catalogue records what the AI did and how each result was tested, for about 6,000 results from 2020 to December 2026.",
   "image": "screenshot.png",
   "homepage": "https://aisciencetracker.org/dataset.html",
   "licenses": [
