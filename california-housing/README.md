@@ -1,4 +1,4 @@
-In 1990 California's dearest homes were in its oldest neighbourhoods. Every beginner in machine learning meets this table sooner or later. Kelley Pace and Ronald Barry took it from the census of 1990 for a paper on a faster way to do statistics on places, with house values as the example, and the popular Python library scikit-learn uses it in its lessons. Each row is a block group, an area of usually 600 to 3,000 people.
+In 1990 homes in California's oldest neighbourhoods were worth over 40% more than the rest. Every beginner in machine learning meets this table sooner or later. Kelley Pace and Ronald Barry took it from the census of 1990 for a paper on a faster way to do statistics on places, with house values as the example, and the popular Python library scikit-learn uses it in its lessons. Each row is a block group, an area of usually 600 to 3,000 people.
 
 ![The page about this data in the scikit-learn manual](screenshot.png)
 
