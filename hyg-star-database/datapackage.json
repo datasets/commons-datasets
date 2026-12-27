@@ -1,7 +1,7 @@
 {
   "name": "hyg-star-database",
   "title": "HYG: 120,000 stars with distance, brightness and colour",
-  "description": "A star catalogue that joins three professional ones into a single table, made for star maps and amateur astronomy. Of the stars you can see with the naked eye, 99% give off more light than the Sun.",
+  "description": "Nearly every star you can see with the naked eye gives off more light than the Sun. A star catalogue that joins three professional ones into a single table, made for star maps and amateur astronomy.",
   "image": "screenshot.png",
   "homepage": "https://codeberg.org/astronexus/hyg",
   "licenses": [

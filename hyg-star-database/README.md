@@ -1,4 +1,4 @@
-HYG puts three star catalogues into one plain table: Hipparcos, the Yale Bright Star Catalogue and the Gliese catalogue of nearby stars (hence H, Y, G). For about 120,000 stars it gives position, distance, brightness, colour, type and movement, plus the common names. David Nash compiled it and uses it for the star charts on his own site, [astronexus.com](https://www.astronexus.com).
+Nearly every star you can see with the naked eye gives off more light than the Sun. HYG puts three star catalogues into one plain table: Hipparcos, the Yale Bright Star Catalogue and the Gliese catalogue of nearby stars (hence H, Y, G). For about 120,000 stars it gives position, distance, brightness, colour, type and movement, plus the common names. David Nash compiled it and uses it for the star charts on his own site, [astronexus.com](https://www.astronexus.com).
 
 ![The HYG repository on Codeberg](screenshot.png)
 
