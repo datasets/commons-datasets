@@ -1,7 +1,7 @@
 {
   "name": "openneuro",
   "title": "OpenNeuro: the open archive of brain imaging data",
-  "description": "More than 100 of the brain studies here scanned just one person. OpenNeuro is a free public archive of MRI, PET, MEG and EEG data, with 1,974 datasets from about 94,000 participants in December 2026.",
+  "description": "More than 100 of the brain studies here looked inside just one person's head. OpenNeuro is a free public archive of MRI, PET, MEG and EEG data, with 1,974 datasets from about 94,000 participants in December 2026.",
   "image": "screenshot.png",
   "homepage": "https://openneuro.org/",
   "licenses": [
