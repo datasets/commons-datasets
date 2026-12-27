@@ -1,4 +1,4 @@
-Glottolog aims to list every known language, place each in a family tree and record how endangered it is. Version 5.4 (2026) has about 8,200 languages. For the 7,850 spoken and signed languages with a status, 34% are safe, 12% are extinct and the rest are somewhere on the way. It is run by the Max Planck Institute for Evolutionary Anthropology in Leipzig, and its language codes (Glottocodes) are used across linguistics.
+Papua New Guinea has more languages than India and Mexico put together. Glottolog aims to list every known language, place each in a family tree and record how endangered it is. Version 5.4 (2026) has about 8,200 languages. For the 7,850 spoken and signed languages with a status, 34% are safe, 12% are extinct and the rest are somewhere on the way. It is run by the Max Planck Institute for Evolutionary Anthropology in Leipzig, and its language codes (Glottocodes) are used across linguistics.
 
 ![The language list on Glottolog](screenshot.png)
 
