@@ -1,7 +1,7 @@
 {
   "name": "agribalyse",
   "title": "AGRIBALYSE: the footprint of 2,451 foods, from farm to plate",
-  "description": "France's public database of what food costs the environment, version 3.2. A kilo of beef burger accounts for 45 kg of CO2 equivalent and a kilo of cooked lentils for half a kilo.",
+  "description": "A kilo of dark chocolate does more harm to the climate than two kilos of pork chops. From France's public database of what food costs the environment, version 3.2. A kilo of beef burger accounts for 45 kg of CO2 equivalent and a kilo of cooked lentils for half a kilo.",
   "image": "screenshot.png",
   "homepage": "https://agribalyse.ademe.fr/",
   "licenses": [

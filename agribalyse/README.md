@@ -1,4 +1,4 @@
-The French environment agency ADEME and the research institute INRAE worked out what 2,451 foods cost the environment, from farm to plate. For each one, from raw carrots to moussaka, there is a figure for greenhouse gases, land and water. Lamb and beef stand far above most everyday foods.
+A kilo of dark chocolate does more harm to the climate than two kilos of pork chops. The French environment agency ADEME and the research institute INRAE worked out what 2,451 foods cost the environment, from farm to plate. For each one, from raw carrots to moussaka, there is a figure for greenhouse gases, land and water. Lamb and beef stand far above most everyday foods.
 
 ![The AGRIBALYSE food explorer](screenshot.png)
 
