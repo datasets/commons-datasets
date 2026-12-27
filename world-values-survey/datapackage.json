@@ -1,7 +1,7 @@
 {
   "name": "world-values-survey",
   "title": "World Values Survey: beliefs and values around the world since 1981",
-  "description": "A survey of adults' beliefs and values, from religion and gender equality to trust and democracy, asked with a common questionnaire in almost 100 countries since 1981. Its seventh wave (2017 to 2022) covers 66 countries and territories, and the series holds almost 400,000 interviews.",
+  "description": "In 2000, 98% of Indonesians said religion was very important in their lives, against 3% of people in China. The survey has asked adults in almost 100 countries about their beliefs and values since 1981.",
   "image": "screenshot.png",
   "homepage": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp",
   "licenses": [
