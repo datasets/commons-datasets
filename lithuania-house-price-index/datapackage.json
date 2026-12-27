@@ -1,7 +1,7 @@
 {
   "name": "lithuania-house-price-index",
   "title": "Bank of Lithuania repeat-sales house price index (PSBKI)",
-  "description": "The Bank of Lithuania's monthly index of flat prices since 2006, for Lithuania, Vilnius, Kaunas and Klaipėda, built from flats sold more than once. In November 2026 prices stood at roughly three times their 2015 level, up 17% on a year earlier.",
+  "description": "Flat prices in Lithuania took almost 13 years to get back to their 2008 peak. This is the Bank of Lithuania's monthly index of flat prices since 2006, for Lithuania, Vilnius, Kaunas and Klaipėda, built from flats sold more than once. In November 2026 prices stood at roughly three times their 2015 level, up 17% on a year earlier.",
   "image": "screenshot.png",
   "homepage": "https://data.gov.lt/datasets/2056/",
   "licenses": [
