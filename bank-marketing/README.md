@@ -1,4 +1,4 @@
-A bank in Portugal phoned its clients to sell them a savings deposit that locks money away for a fixed time. Three researchers used the records to see whether a computer could pick out in advance who would say yes, so that the bank could make fewer calls. Only one approach in eight or nine ended in a yes. The clients are not named.
+One client was phoned 63 times in a single campaign and still said no. A bank in Portugal phoned its clients to sell them a savings deposit that locks money away for a fixed time. Three researchers used the records to see whether a computer could pick out in advance who would say yes, so that the bank could make fewer calls. Only one approach in eight or nine ended in a yes. The clients are not named.
 
 ![The dataset page at the UCI repository](screenshot.png)
 

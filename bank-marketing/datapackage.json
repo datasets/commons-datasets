@@ -1,7 +1,7 @@
 {
   "name": "bank-marketing",
   "title": "Bank marketing: 45,000 sales approaches by phone, 12% said yes",
-  "description": "A classic for learning machine learning: 45,211 sales approaches by phone from a Portuguese bank, 2008 to 2010, and whether the client opened a deposit. Of clients who had said yes the last time, 65% did so again.",
+  "description": "One client was phoned 63 times in a single campaign and still said no. A classic for learning machine learning: 45,211 sales approaches by phone from a Portuguese bank, 2008 to 2010, and whether the client opened a deposit. Of clients who had said yes the last time, 65% did so again.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/222/bank+marketing",
   "licenses": [
