@@ -1,7 +1,7 @@
 {
   "name": "opencitations",
   "title": "OpenCitations: open citation data for scholarly works",
-  "description": "The free record of which paper cites which has grown eightfold in eight years. OpenCitations held about 2.56 billion citation links in July 2026, under CC0.",
+  "description": "Read one citation a second and this record of who cites whom would take you 80 years. OpenCitations held about 2.56 billion citation links in July 2026, under CC0.",
   "image": "screenshot.png",
   "homepage": "https://opencitations.net/",
   "licenses": [
