@@ -1,4 +1,4 @@
-This dictionary writes out how 126,000 words and names are said in American English, as a string of 39 sounds. The word "data", for example, is D EY1 T AH0, where the numbers mark the stress. Carnegie Mellon University built it for speech recognition, and it now sits behind rhyme finders, syllable counters and speech software.
+Out of 126,000 words, nothing rhymes with orange, purple or month. This dictionary writes out how words and names are said in American English, as a string of 39 sounds. The word "data", for example, is D EY1 T AH0, where the numbers mark the stress. Carnegie Mellon University built it for speech recognition, and it now sits behind rhyme finders, syllable counters and speech software.
 
 ![The dictionary on GitHub](screenshot.png)
 

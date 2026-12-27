@@ -1,7 +1,7 @@
 {
   "name": "cmu-pronouncing-dictionary",
   "title": "CMU Pronouncing Dictionary: how 126,000 words and names sound",
-  "description": "The sounds, syllables and stress of 126,000 words and names in American English. Used for speech software, rhyming tools and poetry. The commonest last sound is Z, on 15% of words.",
+  "description": "Out of 126,000 words, nothing rhymes with orange, purple or month. The sounds, syllables and stress of words and names in American English. Used for speech software, rhyming tools and poetry. The commonest last sound is Z, on 15% of words.",
   "image": "screenshot.png",
   "homepage": "https://github.com/cmusphinx/cmudict",
   "licenses": [
