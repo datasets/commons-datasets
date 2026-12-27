@@ -1,4 +1,4 @@
-Customers who owed the bank nothing were more likely to default the next month than those who did owe. In 2005 Taiwan had a credit card crisis: banks had given cards to too many people who could not pay. I-Cheng Yeh and Che-hui Lien used customers of one bank to compare six ways to predict who would fail to pay. This file has 30,000 of them, without names.
+More than a third of the customers who had owed this bank nothing for six months defaulted in the seventh. In 2005 Taiwan had a credit card crisis: banks had given cards to too many people who could not pay. I-Cheng Yeh and Che-hui Lien used customers of one bank to compare six ways to predict who would fail to pay. This file has 30,000 of them, without names.
 
 ![The page of this dataset at UCI](screenshot.png)
 
