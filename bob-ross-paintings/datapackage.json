@@ -1,7 +1,7 @@
 {
   "name": "bob-ross-paintings",
   "title": "Bob Ross: what is in the 403 paintings of The Joy of Painting",
-  "description": "Every painting on The Joy of Painting, from 1983 to 1994, and what is in it: trees, clouds, mountains, cabins and some 45 other things. Nine in ten have a tree and four in ten a mountain. Ross himself painted a person only once.",
+  "description": "In 11 years on television, Bob Ross painted a person only once. Every painting on The Joy of Painting, from 1983 to 1994, and what is in it: trees, clouds, mountains, cabins and some 45 other things. Nine in ten have a tree and four in ten a mountain.",
   "image": "screenshot.png",
   "homepage": "https://github.com/fivethirtyeight/data/tree/master/bob-ross",
   "licenses": [

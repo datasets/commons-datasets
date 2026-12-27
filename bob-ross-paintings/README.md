@@ -1,4 +1,4 @@
-Bob Ross painted a landscape in under half an hour on American public television, with a soft voice and "happy little trees". His show ran for 31 seasons, from 1983 to 1994, and has found new fans online since. In 2014 Walt Hickey of FiveThirtyEight looked at pictures of the paintings from all but three of the 403 episodes and noted what was in each.
+In 11 years on television, Bob Ross painted a person only once. He painted a landscape in under half an hour on American public television, with a soft voice and "happy little trees". His show ran for 31 seasons, from 1983 to 1994, and has found new fans online since. In 2014 Walt Hickey of FiveThirtyEight looked at pictures of the paintings from all but three of the 403 episodes and noted what was in each.
 
 ![The folder of this data on GitHub](screenshot.png)
 
