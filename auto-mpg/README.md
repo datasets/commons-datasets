@@ -1,4 +1,4 @@
-Auto MPG lists cars sold in the United States from 1970 to 1982, with their fuel economy in city driving and the facts that might explain it: weight, power, engine size, year and where the maker is from. The American Statistical Association used the data for its 1983 data exposition, and Ross Quinlan used this version in a well-known paper on machine learning in 1993. It is still one of the first datasets many people use to learn prediction.
+A 1979 Peugeot took 25 seconds to reach 60 miles an hour. Auto MPG lists cars sold in the United States from 1970 to 1982, with their fuel economy in city driving and the facts that might explain it: weight, power, engine size, year and where the maker is from. The American Statistical Association used the data for its 1983 data exposition, and Ross Quinlan used this version in a well-known paper on machine learning in 1993. It is still one of the first datasets many people use to learn prediction.
 
 ![The dataset page at the UCI Machine Learning Repository](screenshot.png)
 

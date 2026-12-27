@@ -1,7 +1,7 @@
 {
   "name": "auto-mpg",
   "title": "Auto MPG: fuel economy of 398 cars from 1970 to 1982",
-  "description": "Miles per gallon, weight, power and engine size of 398 cars. A classic for learning statistics. The average rose from 18 miles per gallon for 1970 models to 32 for 1982 ones.",
+  "description": "A 1979 Peugeot took 25 seconds to reach 60 miles an hour. Miles per gallon, weight, power and engine size of 398 cars. A classic for learning statistics. The average rose from 18 miles per gallon for 1970 models to 32 for 1982 ones.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/9/auto+mpg",
   "licenses": [
