@@ -1,7 +1,7 @@
 {
   "name": "credit-card-default",
   "title": "Credit card default: 30,000 customers in Taiwan, 2005",
-  "description": "30,000 credit card customers of a bank in Taiwan in 2005: limits, bills, payments and who failed to pay the month after. Of those two months late in September, 69% defaulted in October. Of those not late, 14% did.",
+  "description": "Customers who owed the bank nothing were more likely to default the next month than those who did owe. This is 30,000 credit card customers of a bank in Taiwan in 2005: limits, bills, payments and who failed to pay the month after. Of those two months late in September, 69% defaulted in October. Of those not late, 14% did.",
   "image": "screenshot.png",
   "homepage": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
   "licenses": [
