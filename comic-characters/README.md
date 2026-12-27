@@ -1,4 +1,4 @@
-Fans of Marvel and DC keep a wiki page for almost every character. In 2014 Walt Hickey of FiveThirtyEight collected the pages for the main world of each publisher to see how many are women. About one in four is, and women are more often good than men: half of those whose side is given, against a third.
+Marvel and DC have more villains than heroes: 9,600 against 7,500. Fans of Marvel and DC keep a wiki page for almost every character. In 2014 Walt Hickey of FiveThirtyEight collected the pages for the main world of each publisher to see how many are women. About one in four is, and women are more often good than men: half of those whose side is given, against a third.
 
 ![The folder of this data on GitHub](screenshot.png)
 

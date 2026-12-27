@@ -1,7 +1,7 @@
 {
   "name": "comic-characters",
   "title": "Comic book characters: 23,000 from Marvel and DC",
-  "description": "23,272 characters from Marvel and DC comics, with sex, good or bad, looks, year and number of appearances. Three in ten of those who came in after 2000 are women, up from one in ten in the 1940s.",
+  "description": "Marvel and DC have more villains than heroes: 9,600 against 7,500. 23,272 characters from Marvel and DC comics, with sex, good or bad, looks, year and number of appearances. Three in ten of those who came in after 2000 are women, up from one in ten in the 1940s.",
   "image": "screenshot.png",
   "homepage": "https://github.com/fivethirtyeight/data/tree/master/comic-characters",
   "licenses": [
