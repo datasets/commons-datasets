@@ -1,75 +1,14 @@
 {
-  "author": "Ahmad Lal (Kahvi Tarjous)",
-  "description": "Annual averages of the Finnish consumer price index for product group 01.2.2 Coffee and coffee substitutes (Kahvi ja kahvinkorvikkeet), index base year 2025 = 100, with year-on-year percentage changes. Compiled by Kahvi Tarjous from Statistics Finland (Tilastokeskus) CPI table 15b5. The index describes the average consumer price level of the product group in Finland; it is not the price of any single brand, pack size, or store offer. Finnish explanation: https://kahvitarjous.com/oppaat/kahvin-hintakehitys/",
-  "homepage": "https://kahvitarjous.com/oppaat/kahvin-hintakehitys/",
-  "keywords": [
-    "coffee",
-    "finland",
-    "consumer price index",
-    "inflation",
-    "unit price",
-    "kahvi",
-    "tilastokeskus"
-  ],
-  "licenses": [
-    {
-      "name": "CC-BY-4.0",
-      "path": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "Creative Commons Attribution 4.0 International"
-    }
-  ],
-  "maintainers": [
-    {
-      "email": "support@kahvitarjous.com",
-      "name": "Ahmad Lal",
-      "web": "https://kahvitarjous.com/"
-    }
-  ],
   "name": "coffee-price-index-finland",
-  "resources": [
-    {
-      "name": "coffee-price-index-finland",
-      "title": "Coffee Price Index in Finland 2015-2025 (CSV, hosted on Zenodo)",
-      "path": "https://doi.org/10.5281/zenodo.25369747",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "schema": {
-        "fields": [
-          {
-            "description": "Calendar year",
-            "name": "year",
-            "type": "integer"
-          },
-          {
-            "description": "Annual average CPI index, base year 2025 = 100",
-            "name": "index_2025_100",
-            "type": "number"
-          },
-          {
-            "description": "Year-on-year percentage change, calculated from unrounded annual averages; empty for 2015",
-            "name": "yoy_change_percent",
-            "type": "number"
-          }
-        ]
-      },
-      "description": "Hosted source file on Zenodo (DOI 10.5281/zenodo.25369747). NOTE: path currently points to the DOI landing page; replace with the direct Zenodo file download URL before submitting the PR if the commons-datasets template requires a direct file link."
-    }
-  ],
-  "sources": [
-    {
-      "path": "https://stat.fi/en/statistics/khi",
-      "title": "Statistics Finland (Tilastokeskus), Consumer Price Index, table 15b5, product group 01.2.2 Coffee and coffee substitutes, monthly series 2015M01-2026M10, retrieved 5 Dec 2026"
-    },
-    {
-      "path": "https://kahvitarjous.com/oppaat/kahvin-hintakehitys/",
-      "title": "Kahvi Tarjous — Kahvin hintakehitys (Finnish explanation and methodology)"
-    }
-  ],
-  "title": "Coffee Price Index in Finland 2015-2025 (Kahvin hintakehitys Suomessa)",
-  "commons": {
-    "topic": "Economics",
-    "status": "published",
-    "website": "https://kahvitarjous.com/oppaat/kahvin-hintakehitys/",
-    "screenshot": "screenshot.png"
-  }
+  "title": "Coffee Price Index in Finland 2015-2025",
+  "description": "Annual averages of the Finnish consumer price index for product group 01.2.2 Coffee and coffee substitutes (Kahvi ja kahvinkorvikkeet), index base year 2025 = 100, with year-on-year percentage changes. Source data: Tilastokeskus (Statistics Finland), consumer price index, table 11xl -- Consumer Price Index (2015=100), monthly and annual data by commodity group (COICOP). Accessed 2026-12-30. Documentation and methodology: https://kahvitarjous.com/oppaat/kahvin-hintakehitys/ (Finnish). Note: this is a price index, not a euro price per kilogram. Published by Kahvi Tarjous under CC BY 4.0; underlying official statistics remain attributable to Tilastokeskus.",
+  "image": "screenshot.png",
+  "homepage": "https://kahvitarjous.com/oppaat/kahvin-hintakehitys/",
+  "author": "Ahmad Lal (Kahvi Tarjous)",
+  "maintainers": [{"name": "Ahmad Lal", "email": "support@kahvitarjous.com", "web": "https://kahvitarjous.com/"}],
+  "licenses": [{"name": "CC-BY-4.0", "title": "Creative Commons Attribution 4.0 International", "path": "https://creativecommons.org/licenses/by/4.0/"}],
+  "sources": [{"title": "Tilastokeskus (Statistics Finland), Consumer Price Index, table 11xl, product group 01.2.2", "path": "https://stat.fi/en/statistics/khi"}, {"title": "Zenodo record, DOI 10.5281/zenodo.25369747", "path": "https://doi.org/10.5281/zenodo.25369747"}],
+  "keywords": ["commons", "coffee", "finland", "consumer price index", "inflation", "unit price", "kahvi", "tilastokeskus"],
+  "commons": {"type": "dataset", "access": ["download"], "status": "curated", "core": null, "checked": "2026-12-30", "screenshot": "screenshot.png"},
+  "resources": [{"name": "coffee-price-index-finland", "title": "Coffee Price Index in Finland 2015-2025 (CSV, hosted on Zenodo)", "path": "https://zenodo.org/records/25369747/files/kahvin-hintakehitys-suomessa-2015-2025.csv?download=1", "format": "csv", "mediatype": "text/csv", "description": "Annual coffee CPI (2025=100) and year-on-year change, 2015-2025. Direct CSV file from the Zenodo record (DOI 10.5281/zenodo.25369747); a snapshot is also included at data/data.csv.", "schema": {"fields": [{"name": "year", "type": "integer", "description": "Calendar year (annual average)"}, {"name": "coffee_cpi_2025_100", "type": "number", "description": "Consumer price index, product group 01.2.2 Coffee and coffee substitutes, annual average, rebased 2025=100"}, {"name": "yoy_change_pct", "type": "number", "description": "Year-on-year percentage change of the index"}], "primaryKey": "year"}}]
 }
