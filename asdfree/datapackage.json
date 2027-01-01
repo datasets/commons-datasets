@@ -1,0 +1,56 @@
+{
+  "name": "asdfree",
+  "title": "Analyze Survey Data for Free: code to open 49 public surveys",
+  "description": "Forty-nine big public datasets, from the US census survey to Brazil's school exams, each with the code to download and analyse it correctly. Anthony Damico's free online book saves days of reading manuals, and its examples check themselves against published figures.",
+  "image": "screenshot.png",
+  "homepage": "https://asdfree.com/",
+  "licenses": [
+    {
+      "name": "GPL-3.0",
+      "title": "GPL-3.0 for the code; each survey has its own terms",
+      "path": "https://github.com/ajdamico/asdfree"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthony Damico, Analyze Survey Data for Free",
+      "path": "https://asdfree.com/"
+    }
+  ],
+  "keywords": [
+    "survey data",
+    "survey microdata",
+    "R survey package",
+    "public use microdata",
+    "asdfree",
+    "commons"
+  ],
+  "commons": {
+    "type": "catalogue",
+    "access": [
+      "web",
+      "git"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "site",
+      "title": "The online book",
+      "path": "https://asdfree.com/",
+      "format": "html",
+      "description": "One chapter per dataset. Not itself a data file."
+    },
+    {
+      "name": "repository",
+      "title": "Source on GitHub",
+      "path": "https://github.com/ajdamico/asdfree",
+      "format": "html",
+      "description": "The code and text of every chapter."
+    }
+  ]
+}
