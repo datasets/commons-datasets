@@ -1,0 +1,183 @@
+{
+  "name": "crossref-public-data-file",
+  "title": "Crossref public data file: details of 180 million scholarly works",
+  "description": "Ten million of the works published in 2025 have a Crossref record, five times as many as for 2000. Crossref gives research papers, book chapters and datasets their permanent links (DOIs). Once a year it puts every record in one free file: titles, authors, journals, references and more.",
+  "image": "screenshot.png",
+  "homepage": "https://www.crossref.org/documentation/retrieve-metadata/bulk-downloads/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Crossref treats most of its metadata as public domain (CC0); abstracts stay under their publishers' or authors' copyright",
+      "path": "https://www.crossref.org/documentation/retrieve-metadata/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Crossref",
+      "path": "https://www.crossref.org/documentation/retrieve-metadata/bulk-downloads/"
+    }
+  ],
+  "keywords": [
+    "Crossref metadata",
+    "DOI dataset",
+    "scholarly metadata",
+    "bibliographic data",
+    "citations",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2027-01-01",
+      "source": "https://api.crossref.org/works?rows=0&facet=published:*",
+      "path": "data/records-by-year.csv"
+    },
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "records-by-year",
+      "title": "Crossref records by year of publication",
+      "path": "data/records-by-year.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Works published each year, 1950 to 2025, that have a Crossref record.",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of publication"
+          },
+          {
+            "name": "records",
+            "type": "integer",
+            "description": "Records"
+          },
+          {
+            "name": "records_millions",
+            "type": "number",
+            "description": "Records, in millions"
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "records-by-type",
+      "title": "Crossref records by type",
+      "path": "data/records-by-type.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All records by type of work.",
+      "schema": {
+        "fields": [
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Type of work"
+          },
+          {
+            "name": "records",
+            "type": "integer",
+            "description": "Records"
+          },
+          {
+            "name": "percent_of_all",
+            "type": "number",
+            "description": "Percent of all records"
+          }
+        ],
+        "primaryKey": "type"
+      }
+    },
+    {
+      "name": "download-page",
+      "title": "How to get the public data file",
+      "path": "https://www.crossref.org/documentation/retrieve-metadata/bulk-downloads/",
+      "format": "html",
+      "description": "The yearly file is on Academic Torrents and Amazon S3. Not itself a data file."
+    }
+  ],
+  "views": [
+    {
+      "name": "by-year",
+      "title": "Research published in 2025 has five times as many Crossref records as in 2000",
+      "description": "Papers, chapters, datasets and other works with a Crossref record, by the year they were published, in millions. There are 2 million for 2000, a peak of 10.3 million for 2023 and 10 million for 2025. Part of the rise is that more kinds of work now get a record.",
+      "resourceName": "records-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 60,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "label": "Records (millions)",
+          "tickFormat": "d",
+          "grid": true,
+          "domain": [
+            0,
+            12
+          ]
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "records_millions",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "records_millions",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2000,
+                "v": 1.97,
+                "label": "2000: 2 million"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": -4,
+            "dy": -14,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2023,
+                "v": 10.32,
+                "label": "2023: 10.3 million"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -16,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}
