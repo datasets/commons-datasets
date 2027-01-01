@@ -1,0 +1,55 @@
+{
+  "name": "real-interest-rates-eight-centuries",
+  "title": "Eight centuries of real interest rates, 1311 to 2018 (Schmelzing)",
+  "description": "Lending to governments earned about 11% a year after inflation in the 1400s, and 1% in the 1900s. Paul Schmelzing went through archives and old accounts to put together interest rates and inflation for the leading economies back to the 1300s, in a Bank of England working paper from 2020.",
+  "image": "screenshot.png",
+  "homepage": "https://www.bankofengland.co.uk/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018",
+  "licenses": [
+    {
+      "name": "unknown",
+      "title": "No licence stated for this file; the Bank of England's website terms allow personal or internal non-commercial use",
+      "path": "https://www.bankofengland.co.uk/legal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Paul Schmelzing (2020), Bank of England Staff Working Paper No. 845",
+      "path": "https://www.bankofengland.co.uk/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018"
+    }
+  ],
+  "keywords": [
+    "long-run interest rates",
+    "real interest rates history",
+    "Schmelzing",
+    "economic history",
+    "sovereign debt",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "data",
+      "title": "Data for the paper (Excel)",
+      "path": "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018-data.xlsx",
+      "format": "xlsx",
+      "description": "About 2 MB, ten sheets: world rates, eight countries, loans to rulers, wars and sources."
+    },
+    {
+      "name": "paper",
+      "title": "The paper (PDF)",
+      "path": "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf",
+      "format": "pdf",
+      "description": "Staff Working Paper No. 845."
+    }
+  ]
+}
