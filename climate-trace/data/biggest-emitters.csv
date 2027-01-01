@@ -1,0 +1,10 @@
+kind,place,source_name,country_code,million_tonnes_co2e,climate_trace_id
+Road traffic,Los Angeles,Los Angeles Urban Area,USA,64.5,37806718
+Steelworks,POSCO Gwangyang,POSCO Gwangyang steel plant,KOR,36.7,1566956
+Power station,Vindhyachal,Vindhyachal power station,IND,33.4,25451489
+"Port, international ships",Singapore,Singapore,SGP,22.2,2801126
+"Airport, international flights",Dubai,Dubai International Airport,ARE,21.3,3166444
+Oil refinery,Jamnagar,RPL (Reliance Petroleum Limited) Jamnagar Refinery,IND,19.4,3143912
+Coal mine,North Antelope Rochelle,North Antelope Rochelle Coal Mine,USA,14.8,16439
+Cement works,Changzhou,Jinfeng Cement Changzhou Cement Plant,CHN,11.4,32437866
+Landfill,Sudokwon,Sudokwon,KOR,5.5,46010384

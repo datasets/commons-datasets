@@ -1,0 +1,146 @@
+{
+  "name": "climate-trace",
+  "title": "Climate TRACE: greenhouse gas emissions, source by source",
+  "description": "Traffic in greater Los Angeles put out more greenhouse gas in 2025 than any power station or steelworks in the world. Climate TRACE estimates emissions for 2.8 million separate sources, from coal mines to airports, and updates them every month.",
+  "image": "screenshot.png",
+  "homepage": "https://climatetrace.org/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0, except some data from EDGAR, FAOSTAT, CEDS and national registers",
+      "path": "https://climatetrace.org/terms"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Climate TRACE",
+      "path": "https://climatetrace.org/data"
+    }
+  ],
+  "keywords": [
+    "Climate TRACE data",
+    "greenhouse gas emissions by source",
+    "power plant emissions",
+    "emissions by country",
+    "climate data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2027-01-01",
+      "source": "https://api.climatetrace.org/v6/assets?year=2025&gas=co2e_100yr",
+      "path": "data/biggest-emitters.csv"
+    },
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "biggest-emitters",
+      "title": "The biggest emitter of each kind, 2025",
+      "path": "data/biggest-emitters.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "The single largest source in each of nine kinds, by greenhouse gas emissions in 2025.",
+      "schema": {
+        "fields": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Kind of source"
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Short name"
+          },
+          {
+            "name": "source_name",
+            "type": "string",
+            "description": "Name in Climate TRACE"
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Country, three-letter code"
+          },
+          {
+            "name": "million_tonnes_co2e",
+            "type": "number",
+            "description": "Emissions in 2025, in million tonnes of CO2 equivalent over 100 years"
+          },
+          {
+            "name": "climate_trace_id",
+            "type": "integer",
+            "description": "Number of the source in Climate TRACE"
+          }
+        ],
+        "primaryKey": "kind"
+      }
+    },
+    {
+      "name": "downloads",
+      "title": "Download page",
+      "path": "https://climatetrace.org/data",
+      "format": "html",
+      "description": "Zipped CSV packages by country and sector, or a custom query. Not itself a data file."
+    },
+    {
+      "name": "geometries",
+      "title": "Shapes of area sources (geopackage)",
+      "path": "https://downloads.climatetrace.org/latest/reference/geometries.gpkg.zip",
+      "format": "zip",
+      "description": "Boundaries of the sources that are areas, not points."
+    }
+  ],
+  "views": [
+    {
+      "name": "biggest",
+      "title": "Los Angeles traffic puts out more than any power station or steelworks",
+      "description": "The biggest source of each kind in 2025, in million tonnes of greenhouse gas: Los Angeles's roads, the POSCO steelworks at Gwangyang in South Korea, Vindhyachal power station in India, international shipping at Singapore, and so on. Oil and gas fields are left out.",
+      "resourceName": "biggest-emitters",
+      "specType": "plot",
+      "spec": {
+        "height": 330,
+        "marginLeft": 190,
+        "x": {
+          "label": "Million tonnes of CO2 equivalent, 2025",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            78
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "million_tonnes_co2e",
+            "y": "kind",
+            "fill": "#111827",
+            "sort": "million_tonnes_co2e"
+          },
+          {
+            "type": "text",
+            "x": "million_tonnes_co2e",
+            "y": "kind",
+            "text": "million_tonnes_co2e",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
