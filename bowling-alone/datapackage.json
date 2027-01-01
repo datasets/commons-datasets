@@ -1,0 +1,69 @@
+{
+  "name": "bowling-alone",
+  "title": "Bowling Alone: survey data on American community life, 1975 to 1998",
+  "description": "In 1975 more than six in ten Americans went to a club meeting at least once a year. By 1998 fewer than four in ten did. This is the data behind Robert Putnam's book Bowling Alone: 85,000 survey answers on how Americans spent their time, and a score for how close-knit each state was.",
+  "image": "screenshot.png",
+  "homepage": "http://robertdputnam.com/bowling-alone/research/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Copyright DDB Worldwide; fair use for scholarly and academic research",
+      "path": "http://robertdputnam.com/bowling-alone/research/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Robert D. Putnam, Bowling Alone: research data",
+      "path": "http://robertdputnam.com/bowling-alone/research/"
+    }
+  ],
+  "keywords": [
+    "Bowling Alone data",
+    "social capital",
+    "Robert Putnam",
+    "DDB Life Style survey",
+    "civic engagement",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "state-measures",
+      "title": "State measures of social capital (Excel)",
+      "path": "http://robertdputnam.com/wp-content/uploads/2016/06/StateMeasures.xls",
+      "format": "xls",
+      "description": "18 KB: a score and 14 measures for each state."
+    },
+    {
+      "name": "state-measures-txt",
+      "title": "State measures of social capital (tab-separated)",
+      "path": "http://robertdputnam.com/wp-content/uploads/2016/06/StateMeasures.txt",
+      "format": "tsv",
+      "description": "The same as text."
+    },
+    {
+      "name": "life-style-spss",
+      "title": "DDB Life Style survey, 1975 to 1998 (SPSS)",
+      "path": "http://robertdputnam.com/wp-content/uploads/2016/06/DDBSPSS9.zip",
+      "format": "zip",
+      "description": "11 MB zipped: 84,989 people, 389 questions."
+    },
+    {
+      "name": "codebook",
+      "title": "Codebook (Word)",
+      "path": "http://robertdputnam.com/wp-content/uploads/2016/06/codebook-1.doc",
+      "format": "doc",
+      "description": "What each question and code means."
+    }
+  ]
+}
