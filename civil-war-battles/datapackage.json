@@ -1,0 +1,63 @@
+{
+  "name": "civil-war-battles",
+  "title": "American Civil War battles: dates, forces, commanders and casualties",
+  "description": "A third of the main battles of the American Civil War were fought in one state, Virginia. Jeffrey Arnold brought together several lists of the war's battles, old and new, with dates, places, commanders, numbers of troops and casualties, so that they can be compared.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/jrnold/acw_battle_data",
+  "licenses": [
+    {
+      "name": "ODC-BY-1.0",
+      "title": "Open Data Commons Attribution 1.0",
+      "path": "https://opendatacommons.org/licenses/by/1-0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jeffrey B. Arnold, American Civil War Battle Data",
+      "path": "https://github.com/jrnold/acw_battle_data"
+    }
+  ],
+  "keywords": [
+    "Civil War battles dataset",
+    "American Civil War",
+    "battle casualties",
+    "military history",
+    "US history",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "git"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "cwsac-battles",
+      "title": "The 384 main battles (CSV)",
+      "path": "https://raw.githubusercontent.com/jrnold/acw_battle_data/main/build/acw_battle_data/cwsac_battles.csv",
+      "format": "csv",
+      "description": "481 KB: name, state, campaign, dates, result, strength, casualties and a description."
+    },
+    {
+      "name": "cwsac-forces",
+      "title": "Forces in the main battles (CSV)",
+      "path": "https://raw.githubusercontent.com/jrnold/acw_battle_data/main/build/acw_battle_data/cwsac_forces.csv",
+      "format": "csv",
+      "description": "39 KB: each side in each battle."
+    },
+    {
+      "name": "all-files",
+      "title": "All the files",
+      "path": "https://github.com/jrnold/acw_battle_data/tree/main/build/acw_battle_data",
+      "format": "html",
+      "description": "Every table, by source. Not itself a data file."
+    }
+  ]
+}
