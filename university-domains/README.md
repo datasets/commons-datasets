@@ -1,4 +1,4 @@
-An email address ending in .edu doesn't always belong to an American. In this list, more than 200 universities and colleges in other countries use one too, from Spain to Bangladesh. It gives the name, country and web domain of about 10,300 institutions in 201 countries and territories, and anyone can suggest a correction on GitHub.
+An email address ending in .edu doesn't always belong to an American. In this list, more than 200 universities and colleges in other countries use one too, from Spain to Bangladesh. It gives the name, country and web domain of about 10,300 institutions in 200 countries and territories, and anyone can suggest a correction on GitHub.
 
 ![The list's repository on GitHub](screenshot.png)
 

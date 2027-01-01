@@ -1,7 +1,7 @@
 {
   "name": "university-domains",
   "title": "University domains: 10,300 universities and their web addresses",
-  "description": "An email address ending in .edu doesn't always belong to an American: more than 200 universities in other countries use one too. The name, country and web domain of about 10,300 institutions in 201 countries and territories, kept up by volunteers.",
+  "description": "An email address ending in .edu doesn't always belong to an American: more than 200 universities in other countries use one too. The name, country and web domain of about 10,300 institutions in 200 countries and territories, kept up by volunteers.",
   "image": "screenshot.png",
   "homepage": "https://github.com/Hipo/university-domains-list",
   "licenses": [
