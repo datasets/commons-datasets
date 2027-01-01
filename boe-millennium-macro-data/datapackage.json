@@ -1,0 +1,48 @@
+{
+  "name": "boe-millennium-macro-data",
+  "title": "A millennium of macroeconomic data for the UK (Bank of England)",
+  "description": "An English worker's pay bought more in 1464 than in any year for the next four centuries. This Bank of England spreadsheet holds prices, pay, output, debt, interest rates and population for England and the UK, some back to the 1200s, with a few figures for 1086. It ends in 2016.",
+  "image": "screenshot.png",
+  "homepage": "https://www.bankofengland.co.uk/statistics/research-datasets",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Bank of England website terms: personal or internal non-commercial use; ask for permission to reuse",
+      "path": "https://www.bankofengland.co.uk/legal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bank of England, A millennium of macroeconomic data, version 3.1",
+      "path": "https://www.bankofengland.co.uk/statistics/research-datasets"
+    }
+  ],
+  "keywords": [
+    "UK economic history",
+    "Bank of England",
+    "long-run inflation",
+    "real wages",
+    "historical GDP",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "spreadsheet",
+      "title": "The whole dataset (Excel)",
+      "path": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/research-datasets/a-millennium-of-macroeconomic-data-for-the-uk.xlsx",
+      "format": "xlsx",
+      "description": "About 28 MB. Yearly, quarterly, monthly, weekly and daily sheets. Start with sheet A1, the headline yearly series."
+    }
+  ]
+}
