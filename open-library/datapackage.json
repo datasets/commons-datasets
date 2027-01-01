@@ -1,0 +1,71 @@
+{
+  "name": "open-library",
+  "title": "Open Library data dumps: a catalogue of books, and who wants to read them",
+  "description": "On Open Library, more than 60,000 people want to read Atomic Habits. Fewer than 2,000 say they have. The Internet Archive's book catalogue can be downloaded whole every month: editions, works and authors, plus ratings and 13.5 million entries from readers' lists.",
+  "image": "screenshot.png",
+  "homepage": "https://openlibrary.org/developers/dumps",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "No new rights claimed by the Internet Archive; some contributions may carry rights",
+      "path": "https://openlibrary.org/developers/licensing"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Open Library, Internet Archive",
+      "path": "https://openlibrary.org/developers/dumps"
+    }
+  ],
+  "keywords": [
+    "Open Library data dump",
+    "book dataset",
+    "bibliographic data",
+    "ISBN",
+    "library catalogue",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "api",
+      "web"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "editions",
+      "title": "Editions (gzipped, tab-separated)",
+      "path": "https://openlibrary.org/data/ol_dump_editions_latest.txt.gz",
+      "format": "gz",
+      "description": "About 9.2 GB. One record per edition, as JSON in the last column."
+    },
+    {
+      "name": "works",
+      "title": "Works (gzipped, tab-separated)",
+      "path": "https://openlibrary.org/data/ol_dump_works_latest.txt.gz",
+      "format": "gz",
+      "description": "About 2.9 GB. One record per work, whatever the edition."
+    },
+    {
+      "name": "authors",
+      "title": "Authors (gzipped, tab-separated)",
+      "path": "https://openlibrary.org/data/ol_dump_authors_latest.txt.gz",
+      "format": "gz",
+      "description": "About 0.5 GB."
+    },
+    {
+      "name": "reading-log",
+      "title": "Reading log (gzipped, tab-separated)",
+      "path": "https://openlibrary.org/data/ol_dump_reading-log_latest.txt.gz",
+      "format": "gz",
+      "description": "128 MB in the 30 November 2026 dump: work, edition, shelf and date. No user names."
+    }
+  ]
+}
