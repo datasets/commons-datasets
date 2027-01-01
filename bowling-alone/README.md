@@ -1,4 +1,4 @@
-In 1975 more than six in ten Americans went to a club meeting at least once a year. By 1998 fewer than four in ten did. Numbers like these made Robert Putnam's *Bowling Alone* famous: Americans were drifting away from clubs, neighbours and each other. His website still shares the data. It has a yearly survey of how 85,000 people spent their time, and a score for each state, from North Dakota at the top to Nevada at the bottom.
+In 1975 more than six in ten married Americans went to a club meeting at least once a year. By 1998 fewer than four in ten did. Numbers like these made Robert Putnam's *Bowling Alone* famous: Americans were drifting away from clubs, neighbours and each other. His website still shares the data. It has a yearly survey, 85,000 people in all, of how Americans spent their time, and a score for each state, from North Dakota at the top to Nevada at the bottom.
 
 ![The research page of Robert Putnam's website](screenshot.png)
 
@@ -20,6 +20,6 @@ In 1975 more than six in ten Americans went to a club meeting at least once a ye
 
 - The link marked "Tab-Delimited" gives the portable SPSS file, not text.
 - In pandas or R the SPSS file needs its text encoding set to Latin-1, or it fails to open.
-- The survey changed in 1985. In 1981 and 1984 almost everyone in it was married; from 1985 more than a fifth were not. Compare married people only, or start in 1985. The fall in club meetings shows up either way.
+- Before 1985 the survey covered only married households, and `MARITAL` is blank for most of those years. To compare over time, take everyone before 1985 and married people (`MARITAL` = 1) from then on. The figures above do this.
 - Use the `WEIGHT` column. Our figures do.
 - Alaska and Hawaii have no score, and the data stops before the web took off.

@@ -1,4 +1,4 @@
-How do you know you have analysed a survey correctly? Here the code tells you. In the chapter on the international maths and science tests, it stops unless Australia's average comes out at 515.880, the published figure. Anthony Damico's free online book does this kind of work for 49 public datasets, from the American Community Survey to Brazil's school exams, with R code that downloads each one and gets the awkward parts right.
+Run the code in this free book and it stops unless Australia's average fourth-grade maths score comes out at 515.880, the published figure. Anthony Damico wrote it to do this kind of work for 49 public datasets, from the American Community Survey to Brazil's school exams, with R code that downloads each one and gets the awkward parts right.
 
 ![The front page of Analyze Survey Data for Free](screenshot.png)
 
@@ -11,7 +11,7 @@ How do you know you have analysed a survey correctly? Here the code tells you. I
 
 ## Getting the data
 
-- [The online book](https://asdfree.com/) has a chapter for each dataset: what to read first, how to download it, worked examples, and a check against a published figure.
+- [The online book](https://asdfree.com/) has a chapter for each dataset: what to read first, how to download it, worked examples and, in nearly every one, a check against a published figure.
 - The chapters, in [R](https://www.r-project.org/), are also [on GitHub](https://github.com/ajdamico/asdfree), last updated in December 2026.
 - The book doesn't hold the data. The code fetches it from the agency that ran the survey.
 - Licence: [GPL-3.0](https://github.com/ajdamico/asdfree) for the code. Each survey has its own terms.

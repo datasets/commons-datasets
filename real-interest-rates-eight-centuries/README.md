@@ -1,4 +1,4 @@
-Lending to governments earned about 11% a year after inflation in the 1400s, and 1% in the 1900s. Paul Schmelzing went through archives and old accounts to trace interest rates back to the 1300s, and found a slow fall lasting seven centuries. So the low rates of the 2010s look less like a strange break and more like a return to the trend. Early loans were risky: loans to kings and emperors averaged 24% in 1336.
+Lending to governments earned about 11% a year after inflation in the 1400s, and 1% in the 1900s. Paul Schmelzing went through archives and old accounts to trace interest rates back to the 1300s, and found a slow fall lasting seven centuries. So the low rates of the 2010s look less like a strange break and more like a return to the trend. Loans made to rulers themselves cost far more: about 20% a year after inflation around 1336.
 
 ![The working paper on the Bank of England website](screenshot.png)
 
@@ -12,7 +12,7 @@ Lending to governments earned about 11% a year after inflation in the 1400s, and
 ## Getting the data
 
 - At the source: [the data in Excel](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018-data.xlsx) (2 MB), [the paper](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf) and [an appendix](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018-appendix.pdf) on sources. The sheet "II. Headline series" has the world rate for each year.
-- Terms: no licence is given for the file. The Bank's [legal page](https://www.bankofengland.co.uk/legal) allows personal use, or non-commercial use inside an organisation, and asks you to apply for anything more. So we don't host a copy.
+- Terms: the Bank owns the copyright. Its [legal page](https://www.bankofengland.co.uk/legal) lets you download for "personal use or internal use within an individual organisation for non-commercial purposes", and says it "typically grants permission for non-commercial re-use". So we don't host a copy.
 
 ## Caveats
 

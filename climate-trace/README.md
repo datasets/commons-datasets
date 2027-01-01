@@ -1,4 +1,4 @@
-Traffic in greater Los Angeles put out more greenhouse gas in 2025 than any single power station, steelworks or oil refinery in the world: about 65 million tonnes, against 37 million for the biggest steelworks. That is an estimate by Climate TRACE, a coalition that works out emissions place by place, not just country by country. It now covers 2.8 million sources, and the December 2026 release runs to October 2026.
+Traffic in greater Los Angeles put out more greenhouse gas in 2025 than any single power station, steelworks or oil refinery in the world: about 65 million tonnes, against 37 million for the biggest steelworks. That is an estimate, and a rough one: Climate TRACE, which made it, rates its own confidence in it as very low. The coalition works out emissions place by place, not just country by country. Its data now covers 2.8 million sources, and the December 2026 release runs to October 2026.
 
 ![The download page at Climate TRACE](screenshot.png)
 
@@ -19,7 +19,7 @@ Traffic in greater Los Angeles put out more greenhouse gas in 2025 than any sing
 ## Caveats
 
 - Our copy is a snapshot taken on 1 Jan 2027. We don't maintain it: go to the source for updates and corrections.
-- These are estimates from models, not meter readings. Each source comes with a confidence rating, and many are low.
+- These are estimates from models, not meter readings. Each source comes with a confidence rating, and many are low. The Los Angeles road figure is rated very low.
 - Every release revises earlier years, so name the version you used. Ours is from the API on 1 January 2027, after release 5.14.0.
 - Sources differ in size by nature: one is a factory, another a whole city's roads. Oil and gas is counted by field or basin, often far bigger than anything in our table, so we left it out.
 - Carbon dioxide, methane and nitrous oxide are added up by their warming effect over 100 years.

@@ -1,4 +1,4 @@
-Half the bank codes in this file are British, and Bank of Scotland alone has more than 3,500 of them. A BIC, often called a SWIFT code, says where to send money. An LEI says which legal company you are dealing with. This file joins the two: 38,851 pairs in December 2026. SWIFT, which hands out the BICs, works out the matches.
+Bank of Scotland has more than 3,500 codes in this file, almost one in ten of all of them, while most companies have just one. A BIC, often called a SWIFT code, says where to send money. An LEI says which legal company you are dealing with. This file joins the two: 38,851 pairs in December 2026. SWIFT, which hands out the BICs, works out the matches.
 
 ![The BIC-to-LEI download page at GLEIF](screenshot.png)
 
@@ -17,7 +17,7 @@ Half the bank codes in this file are British, and Bank of Scotland alone has mor
 
 ## Caveats
 
-- It is not a full list of BICs. Codes for branches, test systems and firms with no LEI are mostly missing.
+- It is not a full list of BICs: codes with no LEI are left out. Some banks, mostly British, list a code for every branch; many list only the head office (ending XXX).
 - It has no names or addresses, only the two codes.
 - One company can have many codes: 1,160 of the 19,534 companies have more than one. A few codes match two companies.
 - Old pairs are removed, so keep earlier files if you need history.

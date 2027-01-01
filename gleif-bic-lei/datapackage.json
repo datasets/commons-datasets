@@ -1,7 +1,7 @@
 {
   "name": "gleif-bic-lei",
   "title": "BIC to LEI: which company is behind a bank code",
-  "description": "Half the bank codes in this file are British, and Bank of Scotland alone has more than 3,500. It matches the codes used to send money abroad (BIC, or SWIFT code) to the worldwide company number (LEI) of the firm behind each one. Free and updated every month by SWIFT and GLEIF.",
+  "description": "Bank of Scotland has more than 3,500 of the 38,851 codes in this file, while most companies have just one. It matches the codes used to send money abroad (BIC, or SWIFT code) to the worldwide company number (LEI) of the firm behind each one. Free and updated every month by SWIFT and GLEIF.",
   "image": "screenshot.png",
   "homepage": "https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files",
   "licenses": [

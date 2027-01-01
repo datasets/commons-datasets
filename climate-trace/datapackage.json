@@ -1,7 +1,7 @@
 {
   "name": "climate-trace",
   "title": "Climate TRACE: greenhouse gas emissions, source by source",
-  "description": "Traffic in greater Los Angeles put out more greenhouse gas in 2025 than any power station or steelworks in the world. Climate TRACE estimates emissions for 2.8 million separate sources, from coal mines to airports, and updates them every month.",
+  "description": "By a rough estimate, traffic in greater Los Angeles put out more greenhouse gas in 2025 than any power station or steelworks in the world. Climate TRACE estimates emissions for 2.8 million separate sources, from coal mines to airports, and updates them every month.",
   "image": "screenshot.png",
   "homepage": "https://climatetrace.org/data",
   "licenses": [

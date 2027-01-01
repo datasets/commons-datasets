@@ -1,7 +1,7 @@
 {
   "name": "bowling-alone",
   "title": "Bowling Alone: survey data on American community life, 1975 to 1998",
-  "description": "In 1975 more than six in ten Americans went to a club meeting at least once a year. By 1998 fewer than four in ten did. This is the data behind Robert Putnam's book Bowling Alone: 85,000 survey answers on how Americans spent their time, and a score for how close-knit each state was.",
+  "description": "In 1975 more than six in ten married Americans went to a club meeting at least once a year. By 1998 fewer than four in ten did. This is the data behind Robert Putnam's book Bowling Alone: answers from 85,000 people on how Americans spent their time, and a score for how close-knit each state was.",
   "image": "screenshot.png",
   "homepage": "http://robertdputnam.com/bowling-alone/research/",
   "licenses": [

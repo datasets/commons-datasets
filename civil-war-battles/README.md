@@ -1,4 +1,4 @@
-A third of the main battles of the American Civil War were fought in one state, Virginia: 124 out of 384. The Union won half of them and the Confederates a third, and the rest settled nothing. Jeffrey Arnold brought together several lists of the war's battles, from a 1908 book to the official survey of battlefields, and turned them into tables that can be compared.
+A third of the main battles of the American Civil War were fought in one state, Virginia: 124 out of 384. There the Confederates won 44 and the Union 37, and 43 settled nothing. Across the whole war the Union won half the battles and the Confederates a third. Jeffrey Arnold brought together several lists of the war's battles, from a 1908 book to the official survey of battlefields, and turned them into tables that can be compared.
 
 ![The dataset's repository on GitHub](screenshot.png)
 
@@ -17,7 +17,8 @@ A third of the main battles of the American Civil War were fought in one state, 
 
 ## Caveats
 
-- Casualty figures are estimates. Most are a single total for each side, and about one battle in six has none.
+- Casualty figures are estimates. About one battle in six has no total, and more than a third have no figure for either side.
+- The main battles table gives troop numbers for only 59 of the 384. Look to the other sources' tables for more.
 - The same battle can have different names, dates and numbers in different tables. That is the point of having several.
 - Virginia here doesn't include West Virginia, which has another 15 battles.
 - Smaller fights are not among the 384.

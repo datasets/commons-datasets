@@ -68,7 +68,7 @@
     {
       "name": "files",
       "title": "All the files, by word",
-      "path": "https://console.cloud.google.com/storage/browser/quickdraw_dataset/full/simplified",
+      "path": "https://github.com/googlecreativelab/quickdraw-dataset#get-the-data",
       "format": "html",
       "description": "Simplified drawings as one ndjson file per word, 24 GB in all. Not itself a data file."
     },

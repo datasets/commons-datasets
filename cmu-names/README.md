@@ -1,4 +1,4 @@
-More than a third of the women's names in this list end in an *a*. Only one in a hundred of the men's do. That makes it a neat first exercise in teaching a computer to guess, and a neat lesson in where guessing fails: 365 names, from Abbey to Wynn, are on both lists. Mark Kantrowitz put the lists together in 1991 and last changed them in 1994.
+More than a third of the women's names in this list end in an *a*. Only one in a hundred of the men's do. It makes a good first exercise in teaching a computer to guess, and shows where guessing fails: 365 names, from Abbey to Wynn, are on both lists. Mark Kantrowitz put the lists together in 1991 and last changed them in 1994.
 
 ![The folder with the name lists at Carnegie Mellon](screenshot.png)
 

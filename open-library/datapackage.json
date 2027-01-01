@@ -44,21 +44,21 @@
       "title": "Editions (gzipped, tab-separated)",
       "path": "https://openlibrary.org/data/ol_dump_editions_latest.txt.gz",
       "format": "gz",
-      "description": "About 9.2 GB. One record per edition, as JSON in the last column."
+      "description": "About 12.7 GB. One record per edition, as JSON in the last column."
     },
     {
       "name": "works",
       "title": "Works (gzipped, tab-separated)",
       "path": "https://openlibrary.org/data/ol_dump_works_latest.txt.gz",
       "format": "gz",
-      "description": "About 2.9 GB. One record per work, whatever the edition."
+      "description": "About 4.1 GB. One record per work, whatever the edition."
     },
     {
       "name": "authors",
       "title": "Authors (gzipped, tab-separated)",
       "path": "https://openlibrary.org/data/ol_dump_authors_latest.txt.gz",
       "format": "gz",
-      "description": "About 0.5 GB."
+      "description": "About 0.8 GB."
     },
     {
       "name": "reading-log",

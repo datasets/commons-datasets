@@ -1,6 +1,6 @@
 {
   "name": "cmu-names",
-  "title": "CMU name corpus: 7,900 first names, male and female",
+  "title": "CMU name corpus: 7,600 first names, male and female",
   "description": "More than a third of the women's names in this list end in an a. Only one in a hundred of the men's do. Mark Kantrowitz's list of about 2,900 male and 5,000 female first names, last changed in 1994, comes with a short list of pet names.",
   "image": "screenshot.png",
   "homepage": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/",
