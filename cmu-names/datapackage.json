@@ -1,0 +1,69 @@
+{
+  "name": "cmu-names",
+  "title": "CMU name corpus: 7,900 first names, male and female",
+  "description": "More than a third of the women's names in this list end in an a. Only one in a hundred of the men's do. Mark Kantrowitz's list of about 2,900 male and 5,000 female first names, last changed in 1994, comes with a short list of pet names.",
+  "image": "screenshot.png",
+  "homepage": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "Free for any use with credit; copies must include the README; copyright Mark Kantrowitz",
+      "path": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/readme.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mark Kantrowitz, Name Corpus, CMU Artificial Intelligence Repository",
+      "path": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/"
+    }
+  ],
+  "keywords": [
+    "first names list",
+    "male and female names",
+    "names corpus",
+    "gender by name",
+    "natural language processing",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "female",
+      "title": "Female names",
+      "path": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/female.txt",
+      "format": "txt",
+      "description": "5,000 different names, one per line, after a short header."
+    },
+    {
+      "name": "male",
+      "title": "Male names",
+      "path": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/male.txt",
+      "format": "txt",
+      "description": "2,943 names."
+    },
+    {
+      "name": "pet",
+      "title": "Pet names",
+      "path": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/pet.txt",
+      "format": "txt",
+      "description": "18 pets and what animal each is."
+    },
+    {
+      "name": "readme",
+      "title": "Terms of use",
+      "path": "https://www.cs.cmu.edu/afs/cs/project/ai-repository/ai/areas/nlp/corpora/names/readme.txt",
+      "format": "txt",
+      "description": "Who made the lists and how they may be used."
+    }
+  ]
+}
