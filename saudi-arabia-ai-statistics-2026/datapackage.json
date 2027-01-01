@@ -1,0 +1,88 @@
+{
+  "name": "saudi-arabia-ai-statistics-2026",
+  "title": "Saudi Arabia AI Statistics 2026",
+  "description": "Verified statistics on Saudi Arabia's AI economy — business registrations, adoption, training, funding and policy dates — each attributed to its official source (Ministry of Commerce, SDAIA, GASTAT).",
+  "homepage": "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SaudiWe — Saudi Arabia AI Statistics 2026",
+      "path": "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/"
+    },
+    {
+      "title": "Zenodo record (DOI 10.5281/zenodo.25190857)",
+      "path": "https://doi.org/10.5281/zenodo.25190857"
+    },
+    {
+      "title": "Saudi Ministry of Commerce via SPA",
+      "path": "https://spa.gov.sa/en/N2735093"
+    },
+    {
+      "title": "SDAIA State of AI study",
+      "path": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/State-of-AI.pdf"
+    },
+    {
+      "title": "GASTAT AI adoption statistics",
+      "path": "https://jornews.com/post/160621"
+    }
+  ],
+  "keywords": ["saudi-arabia", "artificial-intelligence", "ai-statistics", "business-registrations", "adoption", "training", "sdaia", "gastat"],
+  "resources": [
+    {
+      "name": "saudi-arabia-ai-statistics-2026",
+      "title": "Saudi Arabia AI Statistics 2026 (CSV)",
+      "path": "saudi-arabia-ai-statistics-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {"name": "statistic", "type": "string", "description": "Indicator name"},
+          {"name": "value", "type": "any", "description": "Indicator value: numeric for counts and percentages; ISO date for policy-date rows"},
+          {"name": "change", "type": "string", "description": "Change or context note (e.g. +31% YoY)"},
+          {"name": "source", "type": "string", "description": "Official source attribution"},
+          {"name": "source_url", "type": "string", "description": "URL of the official source"},
+          {"name": "as_of", "type": "string", "description": "Reference period (e.g. 2026-Q3)"}
+        ]
+      }
+    },
+    {
+      "name": "saudi-arabia-ai-statistics-2026-json",
+      "title": "Saudi Arabia AI Statistics 2026 (JSON)",
+      "path": "saudi-arabia-ai-statistics-2026.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "zenodo-record",
+      "title": "Zenodo record — DOI 10.5281/zenodo.25190857",
+      "path": "https://doi.org/10.5281/zenodo.25190857",
+      "format": "html"
+    }
+  ],
+  "views": [
+    {
+      "name": "indicator-values",
+      "title": "Indicator values",
+      "resources": ["saudi-arabia-ai-statistics-2026"],
+      "specType": "simple",
+      "spec": {"type": "bar", "group": "statistic", "series": ["value"]}
+    }
+  ],
+  "commons": {
+    "maintainer": "SaudiWe",
+    "maintainer_url": "https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/",
+    "cadence": "Updated as official Saudi sources publish new figures",
+    "scale": "19 indicators; one row per indicator",
+    "topics": ["Saudi Arabia", "artificial intelligence", "economy", "statistics"],
+    "geography": "Saudi Arabia",
+    "time_span": "2021-2027 (indicators as of 2025-2026, plus an announced 2027 policy deadline)",
+    "formats": ["CSV", "JSON"],
+    "access": "Free download (CSV/JSON) from the landing page and Zenodo; no registration"
+  }
+}
