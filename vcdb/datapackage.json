@@ -1,0 +1,146 @@
+{
+  "name": "vcdb",
+  "title": "VERIS Community Database: 11,700 security incidents",
+  "description": "Almost a quarter of the security incidents in this database were somebody's mistake, not an attack. It describes about 11,700 publicly reported incidents, from hacking to lost laptops: what happened, to whom and how. The security team at Verizon started it, and it is still updated.",
+  "image": "screenshot.png",
+  "homepage": "https://github.com/vz-risk/VCDB",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0",
+      "path": "https://github.com/vz-risk/VCDB/blob/master/LICENSE.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "VERIS Community Database (Verizon RISK Team and volunteers)",
+      "path": "https://github.com/vz-risk/VCDB"
+    }
+  ],
+  "keywords": [
+    "VCDB",
+    "VERIS",
+    "security incidents dataset",
+    "data breaches",
+    "cybersecurity data",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download",
+      "git"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": {
+      "date": "2027-01-01",
+      "source": "https://raw.githubusercontent.com/vz-risk/VCDB/master/data/csv/vcdb.csv.zip",
+      "path": "data/incidents-by-action.csv"
+    },
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "incidents-by-action",
+      "title": "Incidents by what happened",
+      "path": "data/incidents-by-action.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Incidents by kind of action. One incident can be in several rows.",
+      "schema": {
+        "fields": [
+          {
+            "name": "action",
+            "type": "string",
+            "description": "What happened"
+          },
+          {
+            "name": "incidents",
+            "type": "integer",
+            "description": "Incidents"
+          },
+          {
+            "name": "percent_of_incidents",
+            "type": "integer",
+            "description": "Percent of all incidents"
+          }
+        ],
+        "primaryKey": "action"
+      }
+    },
+    {
+      "name": "mistakes",
+      "title": "The commonest mistakes",
+      "path": "data/mistakes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Incidents by kind of mistake: the five commonest.",
+      "schema": {
+        "fields": [
+          {
+            "name": "mistake",
+            "type": "string",
+            "description": "Kind of mistake"
+          },
+          {
+            "name": "incidents",
+            "type": "integer",
+            "description": "Incidents"
+          }
+        ],
+        "primaryKey": "mistake"
+      }
+    },
+    {
+      "name": "vcdb-csv",
+      "title": "Every incident (zipped CSV)",
+      "path": "https://raw.githubusercontent.com/vz-risk/VCDB/master/data/csv/vcdb.csv.zip",
+      "format": "zip",
+      "description": "About 17 MB zipped, 196 MB unzipped: one row per incident, 2,688 columns."
+    }
+  ],
+  "views": [
+    {
+      "name": "by-action",
+      "title": "One security incident in four involves a mistake",
+      "description": "Percent of about 11,700 incidents that involved each kind of action. Hacking leads, at 40%. Mistakes come second, and the commonest is sending something to the wrong person. An incident can count in more than one bar.",
+      "resourceName": "incidents-by-action",
+      "specType": "plot",
+      "spec": {
+        "height": 260,
+        "marginLeft": 140,
+        "x": {
+          "label": "Percent of incidents",
+          "tickFormat": "d",
+          "domain": [
+            0,
+            48
+          ]
+        },
+        "y": {
+          "label": null,
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "percent_of_incidents",
+            "y": "action",
+            "fill": "#111827",
+            "sort": "percent_of_incidents"
+          },
+          {
+            "type": "text",
+            "x": "percent_of_incidents",
+            "y": "action",
+            "text": "percent_of_incidents",
+            "dx": 6,
+            "textAnchor": "start"
+          }
+        ]
+      }
+    }
+  ]
+}
