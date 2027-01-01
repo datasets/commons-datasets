@@ -1,0 +1,55 @@
+{
+  "name": "gleif-bic-lei",
+  "title": "BIC to LEI: which company is behind a bank code",
+  "description": "Half the bank codes in this file are British, and Bank of Scotland alone has more than 3,500. It matches the codes used to send money abroad (BIC, or SWIFT code) to the worldwide company number (LEI) of the firm behind each one. Free and updated every month by SWIFT and GLEIF.",
+  "image": "screenshot.png",
+  "homepage": "https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files",
+  "licenses": [
+    {
+      "name": "other",
+      "title": "BIC/LEI Mapping Table License Agreement: free for any use, with SWIFT's notice on every copy",
+      "path": "https://www.gleif.org/lei-data/lei-mapping/download-bic-to-lei-relationship-files/2017-12-21_annex-2_bic-to-lei-mapping-table-license-agreement_final.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GLEIF and SWIFT, BIC-to-LEI relationship files",
+      "path": "https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files"
+    }
+  ],
+  "keywords": [
+    "BIC codes",
+    "SWIFT codes list",
+    "LEI",
+    "bank identifier codes",
+    "company identifiers",
+    "commons"
+  ],
+  "commons": {
+    "type": "dataset",
+    "access": [
+      "download"
+    ],
+    "status": "curated",
+    "core": null,
+    "cached": null,
+    "checked": "2027-01-01",
+    "screenshot": "screenshot.png"
+  },
+  "resources": [
+    {
+      "name": "december-2026",
+      "title": "BIC to LEI, December 2026 (zipped CSV)",
+      "path": "https://mapping.gleif.org/api/v2/bic-lei/b612d7d6-b795-46a0-bdb4-33774c4bf8be/download",
+      "format": "zip",
+      "description": "366 KB zipped. 38,851 rows with two columns, LEI and BIC."
+    },
+    {
+      "name": "all-months",
+      "title": "Every monthly file",
+      "path": "https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files",
+      "format": "html",
+      "description": "Download page. Not itself a data file."
+    }
+  ]
+}
